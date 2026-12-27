@@ -724,11 +724,15 @@
       },
       {
        "n": 7,
-       "stem": "R B I R T H D A Y Q _______"
+       "stem": "R B I R T H D A Y Q _______",
+       "key": "BIRTHDAY",
+       "key_text": "BIRTHDAY"
       },
       {
        "n": 8,
-       "stem": "Z P L A N E T K F _______"
+       "stem": "Z P L A N E T K F _______",
+       "key": "PLANET",
+       "key_text": "PLANET"
       }
      ]
     },
@@ -1970,15 +1974,21 @@
       },
       {
        "n": 2,
-       "stem": "recycle · plant trees · waste energy · save water _______"
+       "stem": "recycle · plant trees · waste energy · save water _______",
+       "key": "waste energy (the others help the",
+       "key_text": "waste energy (the others help the"
       },
       {
        "n": 3,
-       "stem": "volcano · flood · tsunami · jellyfish _______"
+       "stem": "volcano · flood · tsunami · jellyfish _______",
+       "key": "jellyfish (the others are natural disasters)",
+       "key_text": "jellyfish (the others are natural disasters)"
       },
       {
        "n": 4,
-       "stem": "must · need to · shouldn't · yesterday _______"
+       "stem": "must · need to · shouldn't · yesterday _______",
+       "key": "yesterday (the",
+       "key_text": "yesterday (the"
       },
       {
        "n": 5,
@@ -3453,26 +3463,26 @@
       {
        "n": 1,
        "stem": "I hurt me when I fell off my bike.",
-       "key": "I hurt myself when I fell off my bike",
-       "key_text": "I hurt myself when I fell off my bike"
+       "key": "Would you rather go diving or go caving? → I'd",
+       "key_text": "Would you rather go diving or go caving? → I'd"
       },
       {
        "n": 2,
        "stem": "She enjoyed himself at the adventure park.",
-       "key": "She enjoyed herself at the",
-       "key_text": "She enjoyed herself at the"
+       "key": "Would you rather watch the sunrise or the sunset?",
+       "key_text": "Would you rather watch the sunrise or the sunset?"
       },
       {
        "n": 3,
        "stem": "After we had ate lunch, we went caving.",
-       "key": "After we had eaten lunch, we went caving",
-       "key_text": "After we had eaten lunch, we went caving"
+       "key": "Would you rather camp in a wood or",
+       "key_text": "Would you rather camp in a wood or"
       },
       {
        "n": 4,
        "stem": "They taught themself to dive last summer.",
-       "key": "They",
-       "key_text": "They"
+       "key": "Would you rather try",
+       "key_text": "Would you rather try"
       },
       {
        "n": 5,
@@ -3482,7 +3492,9 @@
       },
       {
        "n": 6,
-       "stem": "We looked at ourself in the photo of the race."
+       "stem": "We looked at ourself in the photo of the race.",
+       "key": "We looked at ourselves in the photo of",
+       "key_text": "We looked at ourselves in the photo of"
       }
      ]
     },

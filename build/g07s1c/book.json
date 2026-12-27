@@ -2040,11 +2040,15 @@
       },
       {
        "n": 3,
-       "stem": "January · March · winter · June _______"
+       "stem": "January · March · winter · June _______",
+       "key": "winter (the others are",
+       "key_text": "winter (the others are"
       },
       {
        "n": 4,
-       "stem": "sound · light · heat · ticket _______"
+       "stem": "sound · light · heat · ticket _______",
+       "key": "ticket (the others are kinds of energy)",
+       "key_text": "ticket (the others are kinds of energy)"
       },
       {
        "n": 5,
@@ -3653,8 +3657,8 @@
       {
        "n": 1,
        "stem": "It mustn't be a bird. Look — it has a beak and wings!",
-       "key": "It must be a bird. Look — it has a beak and wings!",
-       "key_text": "It must be a bird. Look — it has a beak and wings!"
+       "key": "Do you like butterflies? → I'm crazy about them!",
+       "key_text": "Do you like butterflies? → I'm crazy about them!"
       },
       {
        "n": 2,
@@ -3665,14 +3669,14 @@
       {
        "n": 3,
        "stem": "If you will come with us, you'll see the oryx.",
-       "key": "If you come with us, you'll see the oryx",
-       "key_text": "If you come with us, you'll see the oryx"
+       "key": "Do you like cats? →",
+       "key_text": "Do you like cats? →"
       },
       {
        "n": 4,
        "stem": "If it rains tomorrow, we stay at home.",
-       "key": "If it rains tomorrow, we'll stay at home",
-       "key_text": "If it rains tomorrow, we'll stay at home"
+       "key": "Do you like bees? → I don't mind them — they help",
+       "key_text": "Do you like bees? → I don't mind them — they help"
       },
       {
        "n": 5,
@@ -3682,7 +3686,9 @@
       },
       {
        "n": 6,
-       "stem": "If a bee sting you, it will hurt."
+       "stem": "If a bee sting you, it will hurt.",
+       "key": "If a bee stings you, it will hurt",
+       "key_text": "If a bee stings you, it will hurt"
       }
      ]
     },

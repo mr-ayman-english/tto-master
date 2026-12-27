@@ -1084,7 +1084,9 @@
     "options": [],
     "page": 8,
     "y": 607.3,
-    "key_raw": null
+    "key_raw": "BIRTHDAY",
+    "key": "BIRTHDAY",
+    "key_text": "BIRTHDAY"
    },
    {
     "n": 8,
@@ -1092,7 +1094,9 @@
     "options": [],
     "page": 8,
     "y": 623.9,
-    "key_raw": null
+    "key_raw": "PLANET",
+    "key": "PLANET",
+    "key_text": "PLANET"
    }
   ],
   "section": null,
@@ -1104,7 +1108,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 7,
   "total": 8
  },
  {
@@ -2978,7 +2982,9 @@
     "options": [],
     "page": 22,
     "y": 101.9,
-    "key_raw": null
+    "key_raw": "waste energy (the others help the",
+    "key": "waste energy (the others help the",
+    "key_text": "waste energy (the others help the"
    },
    {
     "n": 3,
@@ -2986,7 +2992,9 @@
     "options": [],
     "page": 22,
     "y": 118.5,
-    "key_raw": null
+    "key_raw": "jellyfish (the others are natural disasters)",
+    "key": "jellyfish (the others are natural disasters)",
+    "key_text": "jellyfish (the others are natural disasters)"
    },
    {
     "n": 4,
@@ -2994,7 +3002,9 @@
     "options": [],
     "page": 22,
     "y": 135.1,
-    "key_raw": null
+    "key_raw": "yesterday (the",
+    "key": "yesterday (the",
+    "key_text": "yesterday (the"
    },
    {
     "n": 5,
@@ -3014,7 +3024,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 1,
+  "keyed": 4,
   "total": 5
  },
  {
@@ -5236,9 +5246,9 @@
     "options": [],
     "page": 37,
     "y": 524.0,
-    "key_raw": "I hurt myself when I fell off my bike",
-    "key": "I hurt myself when I fell off my bike",
-    "key_text": "I hurt myself when I fell off my bike"
+    "key_raw": "Would you rather go diving or go caving? → I'd",
+    "key": "Would you rather go diving or go caving? → I'd",
+    "key_text": "Would you rather go diving or go caving? → I'd"
    },
    {
     "n": 2,
@@ -5246,9 +5256,9 @@
     "options": [],
     "page": 37,
     "y": 540.6,
-    "key_raw": "She enjoyed herself at the",
-    "key": "She enjoyed herself at the",
-    "key_text": "She enjoyed herself at the"
+    "key_raw": "Would you rather watch the sunrise or the sunset?",
+    "key": "Would you rather watch the sunrise or the sunset?",
+    "key_text": "Would you rather watch the sunrise or the sunset?"
    },
    {
     "n": 3,
@@ -5256,9 +5266,9 @@
     "options": [],
     "page": 37,
     "y": 557.2,
-    "key_raw": "After we had eaten lunch, we went caving",
-    "key": "After we had eaten lunch, we went caving",
-    "key_text": "After we had eaten lunch, we went caving"
+    "key_raw": "Would you rather camp in a wood or",
+    "key": "Would you rather camp in a wood or",
+    "key_text": "Would you rather camp in a wood or"
    },
    {
     "n": 4,
@@ -5266,9 +5276,9 @@
     "options": [],
     "page": 37,
     "y": 573.8,
-    "key_raw": "They",
-    "key": "They",
-    "key_text": "They"
+    "key_raw": "Would you rather try",
+    "key": "Would you rather try",
+    "key_text": "Would you rather try"
    },
    {
     "n": 5,
@@ -5286,7 +5296,9 @@
     "options": [],
     "page": 37,
     "y": 607.0,
-    "key_raw": null
+    "key_raw": "We looked at ourselves in the photo of",
+    "key": "We looked at ourselves in the photo of",
+    "key_text": "We looked at ourselves in the photo of"
    }
   ],
   "section": null,
@@ -5298,7 +5310,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {

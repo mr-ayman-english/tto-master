@@ -98,9 +98,28 @@ def main():
 
     def from_models(unit, want):
         w = norm_label(want)
+        if 'challenge' in w:
+            merged, rows_u = {}, mrow.get(unit, [])
+            for i, r in enumerate(rows_u):
+                if 'challenge' in norm_label(r['label']):
+                    merged.update(r['answers'])
+                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
+                        merged.update(rows_u[i + 1]['answers'])
+            return merged or None
         for r in mrow.get(unit, []):
             if norm_label(r['label']).startswith(w):
                 return r['answers']
+        # a Challenge key can wrap its label across two rows ("★ Challenge (odd" /
+        # "one out)"); gather every Challenge row of the unit and merge them
+        if 'challenge' in w:
+            merged, rows_u = {}, mrow.get(unit, [])
+            for i, r in enumerate(rows_u):
+                if 'challenge' in norm_label(r['label']):
+                    merged.update(r['answers'])
+                    # the label's tail ("one out)") prints as the next row with no digits
+                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
+                        merged.update(rows_u[i + 1]['answers'])
+            return merged or None
         return None
 
     covered = missed = 0

@@ -1263,7 +1263,9 @@
     ],
     "page": 11,
     "y": 258.2,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -1273,7 +1275,9 @@
     ],
     "page": 11,
     "y": 270.7,
-    "key_raw": null
+    "key_raw": "c (didn't use to)",
+    "key": 2,
+    "key_text": "didn't use to"
    },
    {
     "n": 3,
@@ -1283,7 +1287,9 @@
     ],
     "page": 11,
     "y": 283.1,
-    "key_raw": null
+    "key_raw": "d (leaves — timetable)",
+    "key": 3,
+    "key_text": "leaves — timetable"
    },
    {
     "n": 4,
@@ -1293,7 +1299,9 @@
     ],
     "page": 11,
     "y": 295.6,
-    "key_raw": null
+    "key_raw": "a (are visiting —",
+    "key": "a (are visiting —",
+    "key_text": "a (are visiting —"
    },
    {
     "n": 5,
@@ -1301,7 +1309,9 @@
     "options": [],
     "page": 11,
     "y": 308.0,
-    "key_raw": null
+    "key_raw": "b (roundabout)",
+    "key": 1,
+    "key_text": "roundabout"
    },
    {
     "n": 6,
@@ -1309,7 +1319,9 @@
     "options": [],
     "page": 11,
     "y": 320.5,
-    "key_raw": null
+    "key_raw": "coach",
+    "key": "coach",
+    "key_text": "coach"
    },
    {
     "n": 7,
@@ -1317,7 +1329,9 @@
     "options": [],
     "page": 11,
     "y": 332.9,
-    "key_raw": null
+    "key_raw": "luggage",
+    "key": "luggage",
+    "key_text": "luggage"
    },
    {
     "n": 8,
@@ -1325,7 +1339,9 @@
     "options": [],
     "page": 11,
     "y": 345.4,
-    "key_raw": null
+    "key_raw": "statue",
+    "key": "statue",
+    "key_text": "statue"
    }
   ],
   "section": null,
@@ -1341,7 +1357,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 0,
+  "keyed": 8,
   "total": 8
  },
  {
@@ -3336,7 +3352,9 @@
     "options": [],
     "page": 26,
     "y": 276.7,
-    "key_raw": null
+    "key_raw": "She might travel abroad next year. (mights — modals never",
+    "key": "She might travel abroad next year. (mights — modals never",
+    "key_text": "She might travel abroad next year. (mights — modals never"
    },
    {
     "n": 3,
@@ -3344,7 +3362,9 @@
     "options": [],
     "page": 26,
     "y": 293.3,
-    "key_raw": null
+    "key_raw": "Will you come to my party on Friday? (comes — base form",
+    "key": "Will you come to my party on Friday? (comes — base form",
+    "key_text": "Will you come to my party on Friday? (comes — base form"
    },
    {
     "n": 4,
@@ -3352,7 +3372,9 @@
     "options": [],
     "page": 26,
     "y": 309.9,
-    "key_raw": null
+    "key_raw": "He may be a diver one day. (may is — base form be after",
+    "key": "He may be a diver one day. (may is — base form be after",
+    "key_text": "He may be a diver one day. (may is — base form be after"
    },
    {
     "n": 5,
@@ -3360,7 +3382,9 @@
     "options": [],
     "page": 26,
     "y": 326.5,
-    "key_raw": null
+    "key_raw": "They won't save money this year. (won't to save — no to after",
+    "key": "They won't save money this year. (won't to save — no to after",
+    "key_text": "They won't save money this year. (won't to save — no to after"
    },
    {
     "n": 6,
@@ -3380,7 +3404,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 1,
+  "keyed": 5,
   "total": 6
  },
  {
@@ -5854,7 +5878,9 @@
     "options": [],
     "page": 44,
     "y": 319.5,
-    "key_raw": null
+    "key_raw": "tunnel — the others are parts of a",
+    "key": "tunnel — the others are parts of a",
+    "key_text": "tunnel — the others are parts of a"
    },
    {
     "n": 4,
@@ -5862,7 +5888,9 @@
     "options": [],
     "page": 44,
     "y": 336.1,
-    "key_raw": null
+    "key_raw": "poetry — the others are Geography topics for comparing",
+    "key": "poetry — the others are Geography topics for comparing",
+    "key_text": "poetry — the others are Geography topics for comparing"
    },
    {
     "n": 5,
@@ -5870,7 +5898,9 @@
     "options": [],
     "page": 44,
     "y": 352.7,
-    "key_raw": null
+    "key_raw": "he reads — active; the others are passive",
+    "key": "he reads — active; the others are passive",
+    "key_text": "he reads — active; the others are passive"
    },
    {
     "n": 6,
@@ -5878,7 +5908,9 @@
     "options": [],
     "page": 44,
     "y": 369.3,
-    "key_raw": null
+    "key_raw": "was stolen — a",
+    "key": "was stolen — a",
+    "key_text": "was stolen — a"
    }
   ],
   "section": null,
@@ -5892,7 +5924,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 2,
+  "keyed": 6,
   "total": 6
  },
  {

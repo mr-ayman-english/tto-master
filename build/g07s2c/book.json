@@ -806,7 +806,7 @@
      "page": 11,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -815,47 +815,61 @@
        "stem": "People used to travel _______",
        "options": [
         "at nine o'clock every day."
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
        "stem": "The bus for the city _______",
        "options": [
         "is a return ticket to Fez?"
-       ]
+       ],
+       "key": 2,
+       "key_text": "didn't use to"
       },
       {
        "n": 3,
        "stem": "We are meeting at the station _______",
        "options": [
         "to and from businesses in the city."
-       ]
+       ],
+       "key": 3,
+       "key_text": "leaves — timetable"
       },
       {
        "n": 4,
        "stem": "Excuse me, how much _______",
        "options": [
         "at half past nine tomorrow."
-       ]
+       ],
+       "key": "a (are visiting —",
+       "key_text": "a (are visiting —"
       },
       {
        "n": 5,
-       "stem": "There didn't use to be _______"
+       "stem": "There didn't use to be _______",
+       "key": 1,
+       "key_text": "roundabout"
       },
       {
        "n": 6,
-       "stem": "The museum opens _______"
+       "stem": "The museum opens _______",
+       "key": "coach",
+       "key_text": "coach"
       },
       {
        "n": 7,
-       "stem": "I'm visiting my cousins _______"
+       "stem": "I'm visiting my cousins _______",
+       "key": "luggage",
+       "key_text": "luggage"
       },
       {
        "n": 8,
-       "stem": "Trains used to take things _______"
+       "stem": "Trains used to take things _______",
+       "key": "statue",
+       "key_text": "statue"
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "4.box11_2",
@@ -2192,19 +2206,27 @@
       },
       {
        "n": 2,
-       "stem": "She mights travel abroad next year."
+       "stem": "She mights travel abroad next year.",
+       "key": "She might travel abroad next year. (mights — modals never",
+       "key_text": "She might travel abroad next year. (mights — modals never"
       },
       {
        "n": 3,
-       "stem": "Will you comes to my party on Friday?"
+       "stem": "Will you comes to my party on Friday?",
+       "key": "Will you come to my party on Friday? (comes — base form",
+       "key_text": "Will you come to my party on Friday? (comes — base form"
       },
       {
        "n": 4,
-       "stem": "He may is a diver one day."
+       "stem": "He may is a diver one day.",
+       "key": "He may be a diver one day. (may is — base form be after",
+       "key_text": "He may be a diver one day. (may is — base form be after"
       },
       {
        "n": 5,
-       "stem": "They won't to save money this year."
+       "stem": "They won't to save money this year.",
+       "key": "They won't save money this year. (won't to save — no to after",
+       "key_text": "They won't save money this year. (won't to save — no to after"
       },
       {
        "n": 6,
@@ -3747,19 +3769,27 @@
       },
       {
        "n": 3,
-       "stem": "peak · slope · foot )of a mountain( · tunnel _______"
+       "stem": "peak · slope · foot )of a mountain( · tunnel _______",
+       "key": "tunnel — the others are parts of a",
+       "key_text": "tunnel — the others are parts of a"
       },
       {
        "n": 4,
-       "stem": "climate · population · location · poetry _______"
+       "stem": "climate · population · location · poetry _______",
+       "key": "poetry — the others are Geography topics for comparing",
+       "key_text": "poetry — the others are Geography topics for comparing"
       },
       {
        "n": 5,
-       "stem": "was built · is visited · are taken · he reads _______"
+       "stem": "was built · is visited · are taken · he reads _______",
+       "key": "he reads — active; the others are passive",
+       "key_text": "he reads — active; the others are passive"
       },
       {
        "n": 6,
-       "stem": "bigger than · smaller than · the same as · was stolen _______"
+       "stem": "bigger than · smaller than · the same as · was stolen _______",
+       "key": "was stolen — a",
+       "key_text": "was stolen — a"
       }
      ]
     },

@@ -3032,7 +3032,9 @@
     "options": [],
     "page": 23,
     "y": 585.0,
-    "key_raw": null
+    "key_raw": "winter (the others are",
+    "key": "winter (the others are",
+    "key_text": "winter (the others are"
    },
    {
     "n": 4,
@@ -3040,7 +3042,9 @@
     "options": [],
     "page": 23,
     "y": 601.6,
-    "key_raw": null
+    "key_raw": "ticket (the others are kinds of energy)",
+    "key": "ticket (the others are kinds of energy)",
+    "key_text": "ticket (the others are kinds of energy)"
    },
    {
     "n": 5,
@@ -3060,7 +3064,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 2,
+  "keyed": 4,
   "total": 5
  },
  {
@@ -5462,9 +5466,9 @@
     "options": [],
     "page": 40,
     "y": 387.5,
-    "key_raw": "It must be a bird. Look — it has a beak and wings!",
-    "key": "It must be a bird. Look — it has a beak and wings!",
-    "key_text": "It must be a bird. Look — it has a beak and wings!"
+    "key_raw": "Do you like butterflies? → I'm crazy about them!",
+    "key": "Do you like butterflies? → I'm crazy about them!",
+    "key_text": "Do you like butterflies? → I'm crazy about them!"
    },
    {
     "n": 2,
@@ -5482,9 +5486,9 @@
     "options": [],
     "page": 40,
     "y": 420.7,
-    "key_raw": "If you come with us, you'll see the oryx",
-    "key": "If you come with us, you'll see the oryx",
-    "key_text": "If you come with us, you'll see the oryx"
+    "key_raw": "Do you like cats? →",
+    "key": "Do you like cats? →",
+    "key_text": "Do you like cats? →"
    },
    {
     "n": 4,
@@ -5492,9 +5496,9 @@
     "options": [],
     "page": 40,
     "y": 437.3,
-    "key_raw": "If it rains tomorrow, we'll stay at home",
-    "key": "If it rains tomorrow, we'll stay at home",
-    "key_text": "If it rains tomorrow, we'll stay at home"
+    "key_raw": "Do you like bees? → I don't mind them — they help",
+    "key": "Do you like bees? → I don't mind them — they help",
+    "key_text": "Do you like bees? → I don't mind them — they help"
    },
    {
     "n": 5,
@@ -5512,7 +5516,9 @@
     "options": [],
     "page": 40,
     "y": 470.5,
-    "key_raw": null
+    "key_raw": "If a bee stings you, it will hurt",
+    "key": "If a bee stings you, it will hurt",
+    "key_text": "If a bee stings you, it will hurt"
    }
   ],
   "section": null,
@@ -5524,7 +5530,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {
