@@ -11,7 +11,7 @@ self.addEventListener('install', function (e) {
         if (!hit) await cache.add(new Request(f, {cache: 'reload'}));
       } catch (err) {}
       done++;
-      const clients = await self.clients.matchAll();
+      const clients = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
       clients.forEach(function (c) { c.postMessage({type: 'progress', done: done, total: FILES.length}); });
     }
     self.skipWaiting();
