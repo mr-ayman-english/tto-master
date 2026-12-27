@@ -13,6 +13,7 @@
 .firstload{position:fixed;top:0;left:0;right:0;z-index:99;background:#6B1220;color:#fff;
  padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:13px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .firstload.hidden{display:none}
+body.flon #lib{padding-top:46px}
 .firstload .fltxt{flex:0 0 auto}
 .firstload .flbar{flex:1 1 auto;height:6px;background:rgba(255,255,255,.25);border-radius:3px;overflow:hidden}
 .firstload .flbar i{display:block;height:100%;width:0;background:#F5C542;transition:width .2s}
@@ -73,9 +74,10 @@
   var TOTAL = 435, MB = 38;
   var bar = document.getElementById('firstload'), pct = document.getElementById('flpct'),
       fill = document.getElementById('flfill'), msg = document.getElementById('flmsg');
-  document.getElementById('flhide').onclick = function(){ bar.classList.add('hidden'); };
+  document.getElementById('flhide').onclick = function(){ bar.classList.add('hidden'); document.body.classList.remove('flon'); };
   function show(done){
     bar.classList.remove('hidden');
+    document.body.classList.add('flon');
     var p = Math.min(100, Math.round(done * 100 / TOTAL));
     pct.textContent = p + '%';
     fill.style.width = p + '%';
@@ -84,7 +86,7 @@
   if (!('serviceWorker' in navigator)) { return; }
   navigator.serviceWorker.addEventListener('message', function(e){
     var d = e.data || {};
-    if (d.type === 'progress') { show(d.done); if (d.done >= d.total) setTimeout(function(){ bar.classList.add('hidden'); }, 1200); }
+    if (d.type === 'progress') { show(d.done); if (d.done >= d.total) setTimeout(function(){ bar.classList.add('hidden'); document.body.classList.remove('flon'); }, 1200); }
   });
   navigator.serviceWorker.register('sw.js').then(function(){
     if (window.caches) {
