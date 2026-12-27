@@ -26,6 +26,7 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--boxes', help='build/<book>/boxes.json: the printed study boxes')
     ap.add_argument('--exams', help='build/<book>/exams.json: the mock exam units')
+    ap.add_argument('--tables', help='build/<book>/tables.json: exercises whose questions are a printed table')
     a = ap.parse_args()
     items = json.load(open('build/%s/items.keyed.json' % a.book))
     boxes = json.load(open(a.boxes)) if a.boxes else []
@@ -101,6 +102,17 @@ def main():
             e.pop('_y', None)
 
     book = {'book': 'g07s1', 'units': [units[u] for u in order]}
+    if a.tables:
+        tbl = {t['exercise']: t for t in json.load(open(a.tables))}
+        for u in book['units']:
+            for e in u['exercises']:
+                t = tbl.get(e['id'])
+                if not t:
+                    continue
+                e['img'] = t['img']
+                # the numbered gaps live in the table, so the answer boxes carry the number
+                for it in e.get('items', []):
+                    it['stem'] = ''
     if a.exams:
         for u in json.load(open(a.exams))['units']:
             book['units'].append(u)

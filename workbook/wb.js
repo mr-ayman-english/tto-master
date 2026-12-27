@@ -123,6 +123,10 @@
       var parts = ex.passage.split('\n');
       html += '<div class="passage"><h4 dir="auto">' + esc(parts[0]) + '</h4><p dir="auto">' + esc(parts.slice(1).join('\n')) + '</p></div>';
     }
+    if (ex.img) {
+      // the exercise's questions are a printed table: show the table itself
+      html += '<div class="eximg"><img src="' + esc(ex.img) + '" alt=""></div>';
+    }
     if (ex.wordbox && ex.wordbox.length) {
       html += '<div class="wordbox">' + ex.wordbox.map(function (w) { return '<span dir="auto">' + esc(w) + '</span>'; }).join('') + '</div>';
     }

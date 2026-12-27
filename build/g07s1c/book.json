@@ -353,37 +353,37 @@
      "items": [
       {
        "n": 1,
-       "stem": "_______ Muscat",
+       "stem": "",
        "key": "twelve (12)",
        "key_text": "twelve (12)"
       },
       {
        "n": 2,
-       "stem": "_______",
+       "stem": "",
        "key": "English",
        "key_text": "English"
       },
       {
        "n": 3,
-       "stem": "_______",
+       "stem": "",
        "key": "Sohar",
        "key_text": "Sohar"
       },
       {
        "n": 4,
-       "stem": "_______",
+       "stem": "",
        "key": "camping (near the beach)",
        "key_text": "camping (near the beach)"
       },
       {
        "n": 5,
-       "stem": "_______ Rustaq",
+       "stem": "",
        "key": "twelve (12)",
        "key_text": "twelve (12)"
       },
       {
        "n": 6,
-       "stem": "Khalid plays football _______.",
+       "stem": "",
        "options": [
         "every day",
         "every Friday",
@@ -394,7 +394,7 @@
       },
       {
        "n": 7,
-       "stem": "This year, Omar is going to learn _______.",
+       "stem": "",
        "options": [
         "to cook",
         "to take photos",
@@ -405,7 +405,8 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/W.Listen1.mp3"
+     "audioUrl": "audio/g07s1/W.Listen1.mp3",
+     "img": "workbook/img/g07s1c/table_p6.png"
     },
     {
      "id": "W.Gramma1",

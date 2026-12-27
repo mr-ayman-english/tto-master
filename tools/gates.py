@@ -51,12 +51,26 @@ def gate_no_stem(data):
         for e in u['exercises']:
             if e.get('type') == 'study':
                 continue
-            if e.get('passage') or e.get('wordbox'):
+            if e.get('passage') or e.get('wordbox') or e.get('img'):
                 continue
             for it in e.get('items', []):
                 if (it.get('stem') or '').strip() or it.get('img') or it.get('audio'):
                     continue
                 bad.append((e['id'], it['n'], (e.get('shape') or '')[:18]))
+    return bad
+
+def gate_bare_blank(data):
+    """An item that is only a blank, in an exercise with no passage and no printed table,
+    asks the student nothing: the question was a table or a picture the app does not show."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('passage') or e.get('img') or e.get('type') == 'study':
+                continue
+            for it in e.get('items', []):
+                s = (it.get('stem') or '').strip()
+                if s and len(s.strip('_ .')) < 6 and not it.get('img'):
+                    bad.append((e['id'], it['n'], s[:20]))
     return bad
 
 def gate_bar_artefact(data):
@@ -190,6 +204,7 @@ def main():
     gates = [
         ('stem with no blank where the answer goes', gate_no_gap(data)),
         ('item with nothing to answer (no stem, picture or audio)', gate_no_stem(data)),
+        ('bare blank with no table or picture behind it', gate_bare_blank(data)),
         ('bar artefact in a stem ("|__")', gate_bar_artefact(data)),
         ('items repeating options with no stem and no picture', gate_repeated_options(data)),
         ('picture that resolves to no file', gate_pictures(data, a.root)),

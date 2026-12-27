@@ -189,3 +189,6 @@ html[dir="rtl"] .qpage{float:left}
 .sblk.k-dialogue ul.sln li,.sblk.k-pattern ul.sln li{line-height:1.9}
 
 .study .boximg{width:100%;max-width:100%;height:auto;display:block;border:1px solid #E8DFD2;border-radius:10px;background:#fff}
+
+.eximg{margin:8px 0 12px}
+.eximg img{width:100%;max-width:100%;height:auto;display:block;border:1px solid #E8DFD2;border-radius:10px;background:#fff}
