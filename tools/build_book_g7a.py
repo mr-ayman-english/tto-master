@@ -24,8 +24,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--book', required=True)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--boxes', help='build/<book>/boxes.json: the printed study boxes')
     a = ap.parse_args()
     items = json.load(open('build/%s/items.keyed.json' % a.book))
+    boxes = json.load(open(a.boxes)) if a.boxes else []
 
     units, order = {}, []
     counters = {}
@@ -74,13 +76,32 @@ def main():
         if unit not in units:
             units[unit] = {'id': unit_code(unit), 'title': unit, 'titleAr': UNIT_NAME[unit], 'exercises': []}
             order.append(unit)
+        ex['_y'] = min((it.get('y', 0) for it in e['items']), default=0)
         units[unit]['exercises'].append(ex)
+
+    # the printed study boxes join their unit in page order, so a vocabulary table sits
+    # where the book prints it, before the exercises that practise it
+    for b in boxes:
+        page = b['page']
+        unit = 'Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3'))
+        if unit not in units:
+            continue
+        sec = b.get('section') or ''
+        title = b['heading']
+        ex = {'id': '%s.box%d' % (unit_code(unit), page), 'page': page, 'title': title[:80],
+              'titleAr': SECTION_AR.get(sec, title[:40]), 'type': 'study',
+              'blocks': [{'k': 'note', 't': [title]}], 'img': b['img'], '_y': b['y0']}
+        units[unit]['exercises'].append(ex)
+    for u in units.values():
+        u['exercises'].sort(key=lambda e: (e['page'], e.get('_y', 0)))
+        for e in u['exercises']:
+            e.pop('_y', None)
 
     book = {'book': 'g07s1', 'units': [units[u] for u in order]}
     json.dump(book, open(a.out, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(x['exercises']) for x in book['units'])
-    keys = sum(1 for u in book['units'] for x in u['exercises'] for r in x['items'] if 'key' in r)
-    allit = sum(len(x['items']) for u in book['units'] for x in u['exercises'])
+    keys = sum(1 for u in book['units'] for x in u['exercises'] for r in x.get('items', []) if 'key' in r)
+    allit = sum(len(x.get('items', [])) for u in book['units'] for x in u['exercises'])
     print('%s: %d units, %d exercises, %d items, %d with a printed key' % (a.out, len(book['units']), tot, allit, keys))
     for u in book['units']:
         print('  %-8s %d exercises' % (u['title'], len(u['exercises'])))
