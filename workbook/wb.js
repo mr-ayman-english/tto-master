@@ -311,7 +311,9 @@
       if (!us.some(function (x) { return x.id === ex.id; })) continue;
       var studies = us.filter(function (x) { return x.type === 'study'; });
       if (!studies.length) return '';
-      var hit = studies.filter(function (x) { return key && (x.title || '').toUpperCase().indexOf(key) >= 0; })[0] || studies[0];
+      if (!key) return '';
+      var hit = studies.filter(function (x) { return (x.title || '').toUpperCase().indexOf(key) >= 0; })[0];
+      if (!hit) return '';
       return hit.titleAr || hit.title || '';
     }
     return '';
