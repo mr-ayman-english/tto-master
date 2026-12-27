@@ -1425,35 +1425,65 @@
      "title": "Vocabulary Exercises C",
      "titleAr": "تمارين المفردات",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "",
+       "options": [
+        "go to university",
+        "retire",
+        "be born",
+        "move house"
+       ],
        "key": 0,
        "key_text": "go to university"
       },
       {
        "n": 2,
        "stem": "",
+       "options": [
+        "save money",
+        "find a job",
+        "grow up",
+        "go to school"
+       ],
        "key": 1,
        "key_text": "find a job"
       },
       {
        "n": 3,
        "stem": "",
+       "options": [
+        "diver",
+        "graphic designer",
+        "hairdresser",
+        "manager"
+       ],
        "key": 1,
        "key_text": "graphic designer"
       },
       {
        "n": 4,
        "stem": "",
+       "options": [
+        "dentist",
+        "novelist",
+        "game designer",
+        "electric vehicle technician"
+       ],
        "key": 0
       },
       {
        "n": 5,
        "stem": "",
+       "options": [
+        "start a business",
+        "learn a new language",
+        "travel abroad",
+        "get a degree"
+       ],
        "key": 2,
        "key_text": "travel abroad"
       }
@@ -1466,36 +1496,66 @@
      "title": "Vocabulary Exercises A",
      "titleAr": "تمارين المفردات",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "A _______ cuts people's hair.",
+       "options": [
+        "dentist",
+        "hairdresser",
+        "diver",
+        "manager"
+       ],
        "key": 1,
        "key_text": "hairdresser"
       },
       {
        "n": 2,
        "stem": "A _______ designs new buildings, schools and hospitals.",
+       "options": [
+        "architect",
+        "journalist",
+        "novelist",
+        "chef"
+       ],
        "key": 0,
        "key_text": "architect"
       },
       {
        "n": 3,
        "stem": "An _______ makes new things that nobody has made before.",
+       "options": [
+        "actor",
+        "inventor",
+        "librarian",
+        "builder"
+       ],
        "key": 1,
        "key_text": "inventor"
       },
       {
        "n": 4,
        "stem": "After university, students _______ and can start working.",
+       "options": [
+        "are born",
+        "retire",
+        "get a degree",
+        "grow up"
+       ],
        "key": 2,
        "key_text": "get a degree"
       },
       {
        "n": 5,
        "stem": "When people stop working at about sixty-five, they _______.",
+       "options": [
+        "retire",
+        "go to school",
+        "move house",
+        "find a job"
+       ],
        "key": 0
       }
      ]
@@ -1547,32 +1607,57 @@
      "title": "Listening 1",
      "titleAr": "الاستماع",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "listening",
      "items": [
       {
        "n": 1,
        "stem": "When Omar grows up, he will be a _______.",
+       "options": [
+        "game designer",
+        "dentist",
+        "journalist"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Layla will be a _______.",
+       "options": [
+        "hairdresser",
+        "dentist",
+        "diver"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "Layla thinks she will work in _______.",
+       "options": [
+        "a big hospital",
+        "a school",
+        "a small clinic"
+       ],
        "key": 2
       },
       {
        "n": 4,
        "stem": "Omar's brother might be a _______.",
+       "options": [
+        "manager",
+        "architect",
+        "professional footballer"
+       ],
        "key": 2
       },
       {
        "n": 5,
        "stem": "One day, Layla may _______.",
+       "options": [
+        "work in another",
+        "retire",
+        "move house"
+       ],
        "key": 0
       }
      ],
@@ -1585,36 +1670,66 @@
      "title": "Vocabulary Exercises D",
      "titleAr": "تمارين المفردات",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "A _______ writes books and stories that people read for fun.",
+       "options": [
+        "novelist",
+        "diver",
+        "musician",
+        "nurse"
+       ],
        "key": 0,
        "key_text": "novelist"
       },
       {
        "n": 2,
        "stem": "A _______ works in and under the water.",
+       "options": [
+        "astronaut",
+        "diver",
+        "scientist",
+        "artist"
+       ],
        "key": 1,
        "key_text": "diver"
       },
       {
        "n": 3,
        "stem": "Your personal ideas about something are your _______.",
+       "options": [
+        "housework",
+        "blog",
+        "opinion",
+        "celebration"
+       ],
        "key": 2,
        "key_text": "opinion"
       },
       {
        "n": 4,
        "stem": "Cleaning and cooking at home are part of the _______.",
+       "options": [
+        "feelings",
+        "housework",
+        "degree",
+        "business"
+       ],
        "key": 1,
        "key_text": "housework"
       },
       {
        "n": 5,
        "stem": "A _______ looks after sick people in a hospital with the doctor.",
+       "options": [
+        "nurse",
+        "actor",
+        "builder",
+        "librarian"
+       ],
        "key": 0,
        "key_text": "nurse"
       }
@@ -1626,32 +1741,57 @@
      "title": "Listening 3",
      "titleAr": "الاستماع",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "listening",
      "items": [
       {
        "n": 1,
        "stem": "When Mariam leaves school, she may _______.",
+       "options": [
+        "travel abroad",
+        "retire",
+        "start a business"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Mariam will get a degree at _______.",
+       "options": [
+        "school",
+        "university",
+        "a café"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "After her degree, Mariam will _______.",
+       "options": [
+        "move house",
+        "learn French",
+        "find a job and save"
+       ],
        "key": 2
       },
       {
        "n": 4,
        "stem": "Yusuf might _______.",
+       "options": [
+        "start a business",
+        "be a dentist",
+        "write a novel"
+       ],
        "key": 0
       },
       {
        "n": 5,
        "stem": "When Yusuf retires, he might _______.",
+       "options": [
+        "go to school",
+        "move house and live",
+        "become a footballer"
+       ],
        "key": 1
       }
      ],
@@ -1664,22 +1804,37 @@
      "title": "Listening 2",
      "titleAr": "الاستماع",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "listening",
      "items": [
       {
        "n": 1,
        "stem": "Aisha wants to be a _______.",
+       "options": [
+        "novelist",
+        "journalist",
+        "graphic designer"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Khalid will be an _______.",
+       "options": [
+        "architect",
+        "electric vehicle",
+        "inventor"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "Most students in the class want to be _______.",
+       "options": [
+        "divers",
+        "journalists",
+        "teachers"
+       ],
        "key": 2
       },
       {
@@ -1755,36 +1910,66 @@
      "title": "Grammar A",
      "titleAr": "القواعد",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "I'm sure. I _______ a teacher when I grow up.",
+       "options": [
+        "will be",
+        "will to be",
+        "am yesterday",
+        "be will"
+       ],
        "key": 0,
        "key_text": "will be"
       },
       {
        "n": 2,
        "stem": "Watch out! You _______ your books.",
+       "options": [
+        "will drops",
+        "will drop",
+        "drop will to",
+        "will dropping yesterday"
+       ],
        "key": 1,
        "key_text": "will drop"
       },
       {
        "n": 3,
        "stem": "He loves football, but he _______ a professional footballer. He never practises.",
+       "options": [
+        "will be",
+        "is being yesterday",
+        "won't be",
+        "be won't"
+       ],
        "key": 2,
        "key_text": "won't be"
       },
       {
        "n": 4,
        "stem": "_______ you _______ to university next year?",
+       "options": [
+        "Will … go",
+        "Will … goes",
+        "Does … will go",
+        "Will … to go"
+       ],
        "key": 0,
        "key_text": "Will … go"
       },
       {
        "n": 5,
        "stem": "“Will she find a job soon?” — “Yes, _______.”",
+       "options": [
+        "she wills",
+        "she will",
+        "she does will",
+        "will she"
+       ],
        "key": "b (she",
        "key_text": "b (she"
       }
@@ -1837,22 +2022,37 @@
      "title": "Grammar C",
      "titleAr": "القواعد",
      "marks": 3,
-     "type": "typed",
+     "type": "choice",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "Your friend is carrying six heavy books. You want to offer help.",
+       "options": [
+        "Would you like a hand?",
+        "I disagree!",
+        "I'm not sure."
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Your classmate says, “Shall I open the window for you?” You want to accept.",
+       "options": [
+        "No, I won't.",
+        "That would be great!",
+        "Will you be a dentist?"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "You see your teacher with a big box. Make an offer with I'll.",
+       "options": [
+        "I'll carry it for you.",
+        "I might yesterday.",
+        "It will rains."
+       ],
        "key": 0
       }
      ]
@@ -1932,32 +2132,57 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 10,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "In 2050, robots will _______.",
+       "options": [
+        "clean houses and cook",
+        "go to school",
+        "write novels only"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Most people will work _______.",
+       "options": [
+        "on farms",
+        "from home",
+        "under the sea"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "Children will go to school in _______.",
+       "options": [
+        "electric vehicles",
+        "planes",
+        "boats"
+       ],
        "key": 0
       },
       {
        "n": 4,
        "stem": "Teachers will still teach in classrooms because children need people who _______",
+       "options": [
+        "cook meals",
+        "drive buses",
+        "understand their"
+       ],
        "key": 2
       },
       {
        "n": 5,
        "stem": "Many people will retire at _______.",
+       "options": [
+        "sixty",
+        "seventy",
+        "one hundred"
+       ],
        "key": 1
       },
       {
@@ -1996,32 +2221,62 @@
      "title": "Unit Quiz",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "unit-quiz",
      "items": [
       {
        "n": 1,
        "stem": "A _______ designs computer games for phones and tablets.",
+       "options": [
+        "game designer",
+        "hairdresser",
+        "diver",
+        "librarian"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "I promise I _______ you with your homework tomorrow.",
+       "options": [
+        "will helps",
+        "will help",
+        "help will to",
+        "will helping yesterday"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "She isn't sure about university. She _______ study Maths.",
+       "options": [
+        "might",
+        "mights",
+        "might to",
+        "is might yesterday"
+       ],
        "key": 0
       },
       {
        "n": 4,
        "stem": "When you stop working at sixty-five, you _______.",
+       "options": [
+        "are born",
+        "retire",
+        "go to school",
+        "get a degree"
+       ],
        "key": 1
       },
       {
        "n": 5,
        "stem": "“Would you like a hand with that bag?” — “_______”",
+       "options": [
+        "I disagree!",
+        "That would be great!",
+        "I was born in Oman.",
+        "She might."
+       ],
        "key": 1
       }
      ]
@@ -2032,27 +2287,55 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "I'm certain. We _______ win the match on Saturday.",
+       "options": [
+        "will",
+        "will to",
+        "are will yesterday",
+        "willing to yesterday",
+        "mights",
+        "might",
+        "might to",
+        "is might"
+       ],
        "key": 0
       },
       {
        "n": 3,
        "stem": "_______ he _______ a new language next year?",
+       "options": [
+        "Will … learns",
+        "Will … learn",
+        "Does … will learn",
+        "Will … to learn"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "They _______ move house. Their house is too small now.",
+       "options": [
+        "could",
+        "coulds",
+        "could to",
+        "are could yesterday"
+       ],
        "key": 0
       },
       {
        "n": 5,
        "stem": "It _______ rain tomorrow, so take an umbrella — but I'm not sure.",
+       "options": [
+        "may",
+        "mays",
+        "may to",
+        "is maying"
+       ],
        "key": 0
       }
      ]
@@ -2063,32 +2346,62 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "A _______ looks after people's teeth.",
+       "options": [
+        "dentist",
+        "diver",
+        "novelist",
+        "manager"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "An _______ repairs and looks after cars that use electricity.",
+       "options": [
+        "architect",
+        "electric vehicle technician",
+        "journalist",
+        "actor"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "If you keep some of your money for later, you _______.",
+       "options": [
+        "save money",
+        "are born",
+        "grow up",
+        "move house"
+       ],
        "key": 0
       },
       {
        "n": 4,
        "stem": "A _______ is in charge of a company or a team of workers.",
+       "options": [
+        "hairdresser",
+        "graphic designer",
+        "manager",
+        "scientist"
+       ],
        "key": 2
       },
       {
        "n": 5,
        "stem": "To visit another country is to _______.",
+       "options": [
+        "travel abroad",
+        "start a business",
+        "get a degree",
+        "retire"
+       ],
        "key": 0
       }
      ]
@@ -2146,40 +2459,80 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": null,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
-       "stem": "Some people think children will study _______."
+       "stem": "Some people think children will study _______.",
+       "options": [
+        "at home with",
+        "under the sea",
+        "only at night"
+       ]
       },
       {
        "n": 2,
-       "stem": "In the future school of these people's dreams, _______ will answer all the"
+       "stem": "In the future school of these people's dreams, _______ will answer all the",
+       "options": [
+        "parents",
+        "robot teachers",
+        "older students"
+       ]
       },
       {
        "n": 3,
-       "stem": "Other people say schools are also places where children _______."
+       "stem": "Other people say schools are also places where children _______.",
+       "options": [
+        "make friends and play",
+        "sleep all day",
+        "work in factories"
+       ]
       },
       {
        "n": 4,
-       "stem": "A robot cannot _______."
+       "stem": "A robot cannot _______.",
+       "options": [
+        "give information",
+        "laugh at a joke",
+        "answer quickly"
+       ]
       },
       {
        "n": 5,
-       "stem": "Classrooms of the future may have _______."
+       "stem": "Classrooms of the future may have _______.",
+       "options": [
+        "screens on every wall",
+        "no teachers at all",
+        "beds for students"
+       ]
       },
       {
        "n": 6,
-       "stem": "Students might learn some lessons from _______."
+       "stem": "Students might learn some lessons from _______.",
+       "options": [
+        "divers",
+        "teachers in other",
+        "robots only"
+       ]
       },
       {
        "n": 7,
-       "stem": "Most experts agree that _______."
+       "stem": "Most experts agree that _______.",
+       "options": [
+        "schools will never",
+        "schools will close",
+        "schools will change"
+       ]
       },
       {
        "n": 8,
-       "stem": "The text says learning is about _______."
+       "stem": "The text says learning is about _______.",
+       "options": [
+        "people, not only",
+        "computers only",
+        "homework"
+       ]
       }
      ],
      "noKey": true
@@ -2222,36 +2575,66 @@
      "title": "Extra A",
      "titleAr": "تدريب إضافي",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "extra",
      "items": [
       {
        "n": 1,
        "stem": "A _______ takes photographs and writes for a newspaper.",
+       "options": [
+        "journalist",
+        "builder",
+        "astronaut",
+        "chef"
+       ],
        "key": 0,
        "key_text": "journalist"
       },
       {
        "n": 2,
        "stem": "An _______ travels into space.",
+       "options": [
+        "actor",
+        "astronaut",
+        "musician",
+        "diver"
+       ],
        "key": 1,
        "key_text": "astronaut"
       },
       {
        "n": 3,
        "stem": "A party for an important life event is a _______.",
+       "options": [
+        "celebration",
+        "degree",
+        "blog",
+        "hand"
+       ],
        "key": 0,
        "key_text": "celebration"
       },
       {
        "n": 4,
        "stem": "Your personal journal on the internet is a _______.",
+       "options": [
+        "blog",
+        "business",
+        "shelf",
+        "clinic"
+       ],
        "key": 0,
        "key_text": "blog"
       },
       {
        "n": 5,
        "stem": "A _______ works in a library and helps you find books.",
+       "options": [
+        "librarian",
+        "scientist",
+        "artist",
+        "manager"
+       ],
        "key": 0,
        "key_text": "librarian"
       }
@@ -2304,24 +2687,42 @@
      "title": "Extra D",
      "titleAr": "تدريب إضافي",
      "marks": 3,
-     "type": "typed",
+     "type": "choice",
      "shape": "extra",
      "items": [
       {
        "n": 1,
        "stem": "The person in charge of a company or a team is the _______.",
+       "options": [
+        "manager",
+        "diver",
+        "actor",
+        "chef"
+       ],
        "key": 0,
        "key_text": "manager"
       },
       {
        "n": 2,
        "stem": "Happy, sad and worried are examples of _______.",
+       "options": [
+        "feelings",
+        "housework",
+        "degrees",
+        "businesses"
+       ],
        "key": 0,
        "key_text": "feelings"
       },
       {
        "n": 3,
        "stem": "A _______ studies the world and does experiments.",
+       "options": [
+        "scientist",
+        "hairdresser",
+        "librarian",
+        "professional footballer"
+       ],
        "key": 0,
        "key_text": "scientist"
       }
@@ -2362,30 +2763,54 @@
      "title": "Extra F",
      "titleAr": "تدريب إضافي",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "extra",
      "items": [
       {
        "n": 1,
        "stem": "Robots make cars in a _______.",
+       "options": [
+        "factory",
+        "attic",
+        "farm",
+        "office"
+       ],
        "key": "“Would you like a hand?”",
        "key_text": "“Would you like a hand?”"
       },
       {
        "n": 2,
        "stem": "The room under the roof of a house is the _______.",
+       "options": [
+        "decision",
+        "attic",
+        "machine",
+        "feeling"
+       ],
        "key": "“I'll clean your desk for you.”",
        "key_text": "“I'll clean your desk for you.”"
       },
       {
        "n": 3,
        "stem": "A person who is ill and is looked after in a hospital is a _______.",
+       "options": [
+        "patient",
+        "doctor",
+        "robot",
+        "manager"
+       ],
        "key": "“Shall I open it for you?”",
        "key_text": "“Shall I open it for you?”"
       },
       {
        "n": 4,
        "stem": "_______ means machines that can think like people.",
+       "options": [
+        "Artificial Intelligence",
+        "Housework",
+        "A degree",
+        "A factory"
+       ],
        "key": "“Would you like a hand with those books?”",
        "key_text": "“Would you like a hand with those books?”"
       }
@@ -2404,47 +2829,93 @@
      "title": "Vocabulary Exercises A",
      "titleAr": "تمارين المفردات",
      "marks": 7,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "A _______ is the true story of a real person’s life.",
+       "options": [
+        "biography",
+        "recipe book",
+        "drama",
+        "poetry"
+       ],
        "key": 0,
        "key_text": "biography"
       },
       {
        "n": 2,
        "stem": "A _______ tells you how to cook delicious food.",
+       "options": [
+        "science fiction",
+        "recipe book",
+        "biography",
+        "horror story"
+       ],
        "key": 1,
        "key_text": "recipe book"
       },
       {
        "n": 3,
        "stem": "Very small means _______.",
+       "options": [
+        "huge",
+        "steep",
+        "tiny",
+        "bright",
+        "castle",
+        "tunnel",
+        "sign",
+        "league"
+       ],
        "key": 2,
        "key_text": "tiny"
       },
       {
        "n": 5,
        "stem": "An _______ is a person who helps someone do their job.",
+       "options": [
+        "suspect",
+        "author",
+        "assistant",
+        "bookworm"
+       ],
        "key": 2
       },
       {
        "n": 6,
        "stem": "Very beautiful means _______.",
+       "options": [
+        "terrible",
+        "gorgeous",
+        "empty",
+        "dark"
+       ],
        "key": 1,
        "key_text": "gorgeous"
       },
       {
        "n": 7,
        "stem": "Stories about other planets, robots and the future are _______.",
+       "options": [
+        "poetry",
+        "biography",
+        "recipe book",
+        "science fiction"
+       ],
        "key": 3,
        "key_text": "science fiction"
       },
       {
        "n": 8,
        "stem": "A _______ is a board with words or pictures that gives information.",
+       "options": [
+        "sign",
+        "plan",
+        "clue",
+        "advertisement"
+       ],
        "key": 0,
        "key_text": "sign"
       }
@@ -2456,36 +2927,66 @@
      "title": "Vocabulary Exercises C",
      "titleAr": "تمارين المفردات",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "",
+       "options": [
+        "detective",
+        "recipe",
+        "biography",
+        "drama"
+       ],
        "key": 0,
        "key_text": "detective"
       },
       {
        "n": 2,
        "stem": "",
+       "options": [
+        "horror",
+        "poetry",
+        "science fiction",
+        "fantasy"
+       ],
        "key": 1,
        "key_text": "poetry"
       },
       {
        "n": 3,
        "stem": "",
+       "options": [
+        "recipe",
+        "classic",
+        "science fiction",
+        "mystery"
+       ],
        "key": 2,
        "key_text": "science fiction"
       },
       {
        "n": 4,
        "stem": "",
+       "options": [
+        "tiny",
+        "empty",
+        "steep",
+        "huge"
+       ],
        "key": 3,
        "key_text": "huge"
       },
       {
        "n": 5,
        "stem": "",
+       "options": [
+        "signs",
+        "tunnels",
+        "leagues",
+        "clues"
+       ],
        "key": 0,
        "key_text": "signs"
       }
@@ -2588,30 +3089,54 @@
      "title": "Vocabulary Exercises D",
      "titleAr": "تمارين المفردات",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
       {
        "n": 1,
        "stem": "A _______ is a group of people who join together for a purpose.",
+       "options": [
+        "league",
+        "sign",
+        "plan",
+        "castle"
+       ],
        "key": 0,
        "key_text": "league"
       },
       {
        "n": 2,
        "stem": "The noises came from a _______ room that nobody knew about.",
+       "options": [
+        "bright",
+        "secret",
+        "popular",
+        "gorgeous"
+       ],
        "key": 1,
        "key_text": "secret"
       },
       {
        "n": 3,
        "stem": "I could not sleep after that _______ story — it was so scary!",
+       "options": [
+        "mystery",
+        "horror",
+        "recipe",
+        "classic"
+       ],
        "key": 1,
        "key_text": "horror"
       },
       {
        "n": 4,
        "stem": "The view from the top of the tower was _______.",
+       "options": [
+        "terrible",
+        "empty",
+        "gorgeous",
+        "dark"
+       ],
        "key": 2,
        "key_text": "gorgeous"
       }
@@ -2623,32 +3148,57 @@
      "title": "Listening 1",
      "titleAr": "الاستماع",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "listening",
      "items": [
       {
        "n": 1,
        "stem": "Khalid is reading _______.",
+       "options": [
+        "science fiction",
+        "a detective story",
+        "a biography"
+       ],
        "key": 1
       },
       {
        "n": 2,
        "stem": "Khalid’s sister loves _______.",
+       "options": [
+        "poetry",
+        "horror stories",
+        "graphic novels"
+       ],
        "key": 0
       },
       {
        "n": 3,
        "stem": "Omar’s brother prefers _______.",
+       "options": [
+        "adventure stories",
+        "biographies",
+        "poems"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "Omar does not like horror stories because they are _______.",
+       "options": [
+        "boring",
+        "too long",
+        "too scary"
+       ],
        "key": 2
       },
       {
        "n": 5,
        "stem": "The library is buying the new graphic novels _______.",
+       "options": [
+        "next month",
+        "next week",
+        "on Thursday"
+       ],
        "key": 0
       }
      ],
@@ -2661,40 +3211,80 @@
      "title": "Reading",
      "titleAr": "القراءة",
      "marks": null,
-     "type": "typed",
+     "type": "choice",
      "shape": "reading",
      "items": [
       {
        "n": 1,
-       "stem": "Mr Wilson had _______."
+       "stem": "Mr Wilson had _______.",
+       "options": [
+        "black hair",
+        "red hair",
+        "no hair"
+       ]
       },
       {
        "n": 2,
-       "stem": "Vincent Spaulding was Mr Wilson’s _______."
+       "stem": "Vincent Spaulding was Mr Wilson’s _______.",
+       "options": [
+        "brother",
+        "customer",
+        "assistant"
+       ]
       },
       {
        "n": 3,
-       "stem": "The Red-Headed League job was from _______."
+       "stem": "The Red-Headed League job was from _______.",
+       "options": [
+        "10 a.m. to 2 p.m.",
+        "9 a.m. to 5 p.m.",
+        "2 p.m. to 6 p.m."
+       ]
       },
       {
        "n": 4,
-       "stem": "Mr Wilson learned that the League was closed when he saw _______."
+       "stem": "Mr Wilson learned that the League was closed when he saw _______.",
+       "options": [
+        "a letter",
+        "a sign on the door",
+        "a newspaper"
+       ]
       },
       {
        "n": 5,
-       "stem": "At the shop, Holmes noticed that Spaulding had _______."
+       "stem": "At the shop, Holmes noticed that Spaulding had _______.",
+       "options": [
+        "dirty trousers",
+        "red hair",
+        "a new hat"
+       ]
       },
       {
        "n": 6,
-       "stem": "Spaulding and Mr Ross were making _______."
+       "stem": "Spaulding and Mr Ross were making _______.",
+       "options": [
+        "a painting",
+        "a tunnel to the bank",
+        "a secret room"
+       ]
       },
       {
        "n": 7,
-       "stem": "Spaulding and Mr Ross wanted to _______."
+       "stem": "Spaulding and Mr Ross wanted to _______.",
+       "options": [
+        "buy the shop",
+        "rob the bank",
+        "close the library"
+       ]
       },
       {
        "n": 8,
-       "stem": "Their plan failed because _______."
+       "stem": "Their plan failed because _______.",
+       "options": [
+        "the tunnel fell down",
+        "Mr Ross left London",
+        "Holmes understood the"
+       ]
       }
      ],
      "noKey": true
@@ -2752,27 +3342,51 @@
      "title": "Grammar B",
      "titleAr": "القواعد",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "He said, “I am tired.” → He said that _______ was tired.",
+       "options": [
+        "I",
+        "he",
+        "she",
+        "we"
+       ],
        "key": 1
       },
       {
        "n": 2,
        "stem": "“We like mysteries,” they said. → They said that they _______ mysteries.",
+       "options": [
+        "like",
+        "likes",
+        "liked",
+        "liking"
+       ],
        "key": 2
       },
       {
        "n": 3,
        "stem": "Aida said, “My parents want to visit England.” → Aida said that _______",
+       "options": [
+        "my",
+        "her",
+        "his",
+        "their"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "“I don’t feel well,” she told me. → She told me that she _______ well.",
+       "options": [
+        "doesn’t feel",
+        "not feel",
+        "didn’t feel",
+        "isn’t feel"
+       ],
        "key": 2
       }
      ]
@@ -2783,27 +3397,51 @@
      "title": "Grammar E",
      "titleAr": "القواعد",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "“Detective stories are better than films.” — The best way to AGREE is:",
+       "options": [
+        "I totally agree.",
+        "I don’t think so.",
+        "What a shame!",
+        "Hold on."
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "“Poetry is boring.” — The best way to DISAGREE politely is:",
+       "options": [
+        "Absolutely!",
+        "That’s so true.",
+        "I totally disagree.",
+        "You’re right."
+       ],
        "key": 2
       },
       {
        "n": 3,
        "stem": "Which sentence makes a SUGGESTION?",
+       "options": [
+        "Shall we visit the castle on Friday?",
+        "I disagree.",
+        "That’s true.",
+        "Hold on."
+       ],
        "key": 0
       },
       {
        "n": 4,
        "stem": "“Shall we take her to the Science Museum?” — A positive reply is:",
+       "options": [
+        "No, I don’t think so.",
+        "Yes, great idea!",
+        "I totally disagree.",
+        "What a shame!"
+       ],
        "key": 1
       }
      ]
@@ -2859,27 +3497,51 @@
      "title": "Grammar D",
      "titleAr": "القواعد",
      "marks": 4,
-     "type": "typed",
+     "type": "choice",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "The story _______ by a young writer last year.",
+       "options": [
+        "writes",
+        "wrote",
+        "was written",
+        "is write"
+       ],
        "key": 2
       },
       {
        "n": 2,
        "stem": "English _______ in many countries.",
+       "options": [
+        "speaks",
+        "is spoken",
+        "spoke",
+        "speaking"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "The secret room _______ only on Fridays.",
+       "options": [
+        "opens",
+        "is opened",
+        "open",
+        "opening"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "The old bridge _______ in 1900.",
+       "options": [
+        "is built",
+        "builds",
+        "was built",
+        "build"
+       ],
        "key": 2
       }
      ]
@@ -2929,62 +3591,122 @@
      "title": "Unit Quiz",
      "titleAr": "اختبار الوحدة",
      "marks": 10,
-     "type": "typed",
+     "type": "choice",
      "shape": "unit-quiz",
      "items": [
       {
        "n": 1,
        "stem": "A _______ tells the true story of a real person’s life.",
+       "options": [
+        "biography",
+        "fantasy story",
+        "recipe book",
+        "drama"
+       ],
        "key": "steep",
        "key_text": "steep"
       },
       {
        "n": 2,
        "stem": "The hill was so _______ that we had to climb very slowly.",
+       "options": [
+        "tiny",
+        "steep",
+        "secret",
+        "popular"
+       ],
        "key": "was built",
        "key_text": "was built"
       },
       {
        "n": 3,
        "stem": "A person who helps someone do their job is an _______.",
+       "options": [
+        "suspect",
+        "assistant",
+        "author",
+        "bookworm"
+       ],
        "key": "are read",
        "key_text": "are read"
       },
       {
        "n": 4,
        "stem": "The highest point of a mountain is its _______.",
+       "options": [
+        "foot",
+        "slope",
+        "peak",
+        "glacier"
+       ],
        "key": "said",
        "key_text": "said"
       },
       {
        "n": 5,
        "stem": "Salalah is _______ Muscat in summer — the weather is not the same.",
+       "options": [
+        "different from",
+        "the same as",
+        "bigger than",
+        "smaller than"
+       ],
        "key": "clue",
        "key_text": "clue"
       },
       {
        "n": 6,
        "stem": "She said, “I am busy.” → She said that she _______ busy.",
+       "options": [
+        "is",
+        "was",
+        "be",
+        "were"
+       ],
        "key": 1
       },
       {
        "n": 7,
        "stem": "The castle _______ by tourists every year.",
+       "options": [
+        "visits",
+        "is visited",
+        "visited it",
+        "visiting"
+       ],
        "key": 1
       },
       {
        "n": 8,
        "stem": "The gold _______ from the bank in 1950.",
+       "options": [
+        "steals",
+        "was stolen",
+        "is steal",
+        "stole it"
+       ],
        "key": 1
       },
       {
        "n": 9,
        "stem": "They told us that they _______ reading.",
+       "options": [
+        "enjoy",
+        "enjoyed",
+        "enjoys",
+        "enjoying"
+       ],
        "key": 1
       },
       {
        "n": 10,
        "stem": "Mr Wilson’s assistant in the detective story was _______.",
+       "options": [
+        "Mr Ross",
+        "Holmes",
+        "Vincent Spaulding",
+        "Dr Watson"
+       ],
        "key": 2
       }
      ]
@@ -2995,32 +3717,62 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "A scary story that makes people feel afraid is a _______.",
+       "options": [
+        "horror story",
+        "recipe book",
+        "biography",
+        "poetry"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "Very big means _______.",
+       "options": [
+        "tiny",
+        "steep",
+        "huge",
+        "dark"
+       ],
        "key": 2
       },
       {
        "n": 3,
        "stem": "A _______ is a large, thick sheet of ice that moves very slowly.",
+       "options": [
+        "peak",
+        "glacier",
+        "slope",
+        "foot"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "Her house is _______ mine — both are small and white.",
+       "options": [
+        "the same as",
+        "different from",
+        "bigger than",
+        "a peak"
+       ],
        "key": 0
       },
       {
        "n": 5,
        "stem": "A _______ helps a detective find the answer.",
+       "options": [
+        "sign",
+        "clue",
+        "league",
+        "plan"
+       ],
        "key": 1
       }
      ]
@@ -3031,32 +3783,57 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 10,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "Library week starts on _______.",
+       "options": [
+        "Monday",
+        "Tuesday",
+        "Sunday"
+       ],
        "key": 2
       },
       {
        "n": 2,
        "stem": "The exhibition of old books opens at _______.",
+       "options": [
+        "eight o’clock",
+        "nine o’clock",
+        "ten o’clock"
+       ],
        "key": 1
       },
       {
        "n": 3,
        "stem": "The famous writer talks to Grade Seven students on _______.",
+       "options": [
+        "Sunday",
+        "Tuesday",
+        "Wednesday"
+       ],
        "key": 1
       },
       {
        "n": 4,
        "stem": "Copies of the writer’s new book are sold in _______.",
+       "options": [
+        "the main hall",
+        "the school bookshop",
+        "the library"
+       ],
        "key": 1
       },
       {
        "n": 5,
        "stem": "The competition winner is announced on _______.",
+       "options": [
+        "Thursday",
+        "Wednesday",
+        "Sunday"
+       ],
        "key": 0
       },
       {
@@ -3097,32 +3874,62 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": 5,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "“I like poetry,” he said. → He said that he _______ poetry.",
+       "options": [
+        "liked",
+        "likes",
+        "like",
+        "liking"
+       ],
        "key": 0
       },
       {
        "n": 2,
        "stem": "The tower _______ in 1800.",
+       "options": [
+        "builds",
+        "building",
+        "is built",
+        "was built"
+       ],
        "key": 3
       },
       {
        "n": 3,
        "stem": "Novels _______ by millions of readers every year.",
+       "options": [
+        "reads",
+        "reading",
+        "are read",
+        "readed"
+       ],
        "key": 2
       },
       {
        "n": 4,
        "stem": "She told me that she _______ tired.",
+       "options": [
+        "was",
+        "is",
+        "be",
+        "are"
+       ],
        "key": 0
       },
       {
        "n": 5,
        "stem": "We said that we _______ the castle.",
+       "options": [
+        "enjoy",
+        "enjoys",
+        "enjoyed",
+        "enjoying"
+       ],
        "key": 2
       }
      ]
@@ -3186,40 +3993,80 @@
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
      "marks": null,
-     "type": "typed",
+     "type": "choice",
      "shape": "exam",
      "items": [
       {
        "n": 1,
-       "stem": "Yusuf visits the bookshop _______."
+       "stem": "Yusuf visits the bookshop _______.",
+       "options": [
+        "every day",
+        "every Saturday",
+        "every Friday"
+       ]
       },
       {
        "n": 2,
-       "stem": "The bookshop is owned by _______."
+       "stem": "The bookshop is owned by _______.",
+       "options": [
+        "Yusuf",
+        "Mr Karim",
+        "an old lady"
+       ]
       },
       {
        "n": 3,
-       "stem": "The strange book had a _______ cover."
+       "stem": "The strange book had a _______ cover.",
+       "options": [
+        "bright red",
+        "dark blue",
+        "secret"
+       ]
       },
       {
        "n": 4,
-       "stem": "Mr Karim knew the book was strange because _______."
+       "stem": "Mr Karim knew the book was strange because _______.",
+       "options": [
+        "it was very expensive",
+        "it was on the wrong",
+        "it was very old"
+       ]
       },
       {
        "n": 5,
-       "stem": "Inside the book there was _______."
+       "stem": "Inside the book there was _______.",
+       "options": [
+        "a tiny key",
+        "a piece of paper",
+        "a photograph"
+       ]
       },
       {
        "n": 6,
-       "stem": "The words on the paper were for _______."
+       "stem": "The words on the paper were for _______.",
+       "options": [
+        "Mr Karim",
+        "the old lady",
+        "the best young reader"
+       ]
       },
       {
        "n": 7,
-       "stem": "The book was hidden in the shop by _______."
+       "stem": "The book was hidden in the shop by _______.",
+       "options": [
+        "the old lady, years ago",
+        "Yusuf, last night",
+        "Mr Karim, last week"
+       ]
       },
       {
        "n": 8,
-       "stem": "At the end, Yusuf _______."
+       "stem": "At the end, Yusuf _______.",
+       "options": [
+        "gave the book back",
+        "bought the book",
+        "closed the shop"
+       ]
       }
      ],
      "noKey": true

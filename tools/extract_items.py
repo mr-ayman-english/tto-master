@@ -28,7 +28,7 @@ HEAD = [
 WORD = re.compile(r'^W\s*O\s*R\s*D\s*B\s*A\s*N\s*K\b\s*(.*)$')
 ITEM = re.compile(r'^(\d{1,2})[.)]\s+(.*)$')
 NUMONLY = re.compile(r'^(\d{1,2})[.)]$')
-OPT = re.compile(r'^([a-d])[.)]\s+(.*)$')
+OPT = re.compile(r'^([a-d])[.)(]\s*(.*)$')
 BLANK_GAP = 22.0     # points between two words on one line where the book printed a rule
 
 def blankify(text):

@@ -1970,35 +1970,60 @@
    {
     "n": 1,
     "stem": "A _______ cuts people's hair.",
-    "options": [],
+    "options": [
+     "dentist",
+     "hairdresser",
+     "diver",
+     "manager"
+    ],
     "page": 21,
     "y": 240.3
    },
    {
     "n": 2,
     "stem": "A _______ designs new buildings, schools and hospitals.",
-    "options": [],
+    "options": [
+     "architect",
+     "journalist",
+     "novelist",
+     "chef"
+    ],
     "page": 21,
     "y": 287.1
    },
    {
     "n": 3,
     "stem": "An _______ makes new things that nobody has made before.",
-    "options": [],
+    "options": [
+     "actor",
+     "inventor",
+     "librarian",
+     "builder"
+    ],
     "page": 21,
     "y": 333.9
    },
    {
     "n": 4,
     "stem": "After university, students _______ and can start working.",
-    "options": [],
+    "options": [
+     "are born",
+     "retire",
+     "get a degree",
+     "grow up"
+    ],
     "page": 21,
     "y": 380.7
    },
    {
     "n": 5,
     "stem": "When people stop working at about sixty-five, they _______.",
-    "options": [],
+    "options": [
+     "retire",
+     "go to school",
+     "move house",
+     "find a job"
+    ],
     "page": 21,
     "y": 427.5
    }
@@ -2071,35 +2096,60 @@
    {
     "n": 1,
     "stem": "",
-    "options": [],
+    "options": [
+     "go to university",
+     "retire",
+     "be born",
+     "move house"
+    ],
     "page": 22,
     "y": 89.3
    },
    {
     "n": 2,
     "stem": "",
-    "options": [],
+    "options": [
+     "save money",
+     "find a job",
+     "grow up",
+     "go to school"
+    ],
     "page": 22,
     "y": 136.1
    },
    {
     "n": 3,
     "stem": "",
-    "options": [],
+    "options": [
+     "diver",
+     "graphic designer",
+     "hairdresser",
+     "manager"
+    ],
     "page": 22,
     "y": 182.9
    },
    {
     "n": 4,
     "stem": "",
-    "options": [],
+    "options": [
+     "dentist",
+     "novelist",
+     "game designer",
+     "electric vehicle technician"
+    ],
     "page": 22,
     "y": 229.7
    },
    {
     "n": 5,
     "stem": "",
-    "options": [],
+    "options": [
+     "start a business",
+     "learn a new language",
+     "travel abroad",
+     "get a degree"
+    ],
     "page": 22,
     "y": 276.5
    }
@@ -2126,35 +2176,60 @@
    {
     "n": 1,
     "stem": "A _______ writes books and stories that people read for fun.",
-    "options": [],
+    "options": [
+     "novelist",
+     "diver",
+     "musician",
+     "nurse"
+    ],
     "page": 22,
     "y": 335.2
    },
    {
     "n": 2,
     "stem": "A _______ works in and under the water.",
-    "options": [],
+    "options": [
+     "astronaut",
+     "diver",
+     "scientist",
+     "artist"
+    ],
     "page": 22,
     "y": 382.0
    },
    {
     "n": 3,
     "stem": "Your personal ideas about something are your _______.",
-    "options": [],
+    "options": [
+     "housework",
+     "blog",
+     "opinion",
+     "celebration"
+    ],
     "page": 22,
     "y": 428.8
    },
    {
     "n": 4,
     "stem": "Cleaning and cooking at home are part of the _______.",
-    "options": [],
+    "options": [
+     "feelings",
+     "housework",
+     "degree",
+     "business"
+    ],
     "page": 22,
     "y": 475.5
    },
    {
     "n": 5,
     "stem": "A _______ looks after sick people in a hospital with the doctor.",
-    "options": [],
+    "options": [
+     "nurse",
+     "actor",
+     "builder",
+     "librarian"
+    ],
     "page": 22,
     "y": 522.3
    }
@@ -2183,35 +2258,55 @@
    {
     "n": 1,
     "stem": "When Omar grows up, he will be a _______.",
-    "options": [],
+    "options": [
+     "game designer",
+     "dentist",
+     "journalist"
+    ],
     "page": 23,
     "y": 31.6
    },
    {
     "n": 2,
     "stem": "Layla will be a _______.",
-    "options": [],
+    "options": [
+     "hairdresser",
+     "dentist",
+     "diver"
+    ],
     "page": 23,
     "y": 64.9
    },
    {
     "n": 3,
     "stem": "Layla thinks she will work in _______.",
-    "options": [],
+    "options": [
+     "a big hospital",
+     "a school",
+     "a small clinic"
+    ],
     "page": 23,
     "y": 96.9
    },
    {
     "n": 4,
     "stem": "Omar's brother might be a _______.",
-    "options": [],
+    "options": [
+     "manager",
+     "architect",
+     "professional footballer"
+    ],
     "page": 23,
     "y": 129.0
    },
    {
     "n": 5,
     "stem": "One day, Layla may _______.",
-    "options": [],
+    "options": [
+     "work in another",
+     "retire",
+     "move house"
+    ],
     "page": 23,
     "y": 175.0
    }
@@ -2239,21 +2334,33 @@
    {
     "n": 1,
     "stem": "Aisha wants to be a _______.",
-    "options": [],
+    "options": [
+     "novelist",
+     "journalist",
+     "graphic designer"
+    ],
     "page": 23,
     "y": 338.3
    },
    {
     "n": 2,
     "stem": "Khalid will be an _______.",
-    "options": [],
+    "options": [
+     "architect",
+     "electric vehicle",
+     "inventor"
+    ],
     "page": 23,
     "y": 370.4
    },
    {
     "n": 3,
     "stem": "Most students in the class want to be _______.",
-    "options": [],
+    "options": [
+     "divers",
+     "journalists",
+     "teachers"
+    ],
     "page": 23,
     "y": 416.4
    },
@@ -2295,35 +2402,55 @@
    {
     "n": 1,
     "stem": "When Mariam leaves school, she may _______.",
-    "options": [],
+    "options": [
+     "travel abroad",
+     "retire",
+     "start a business"
+    ],
     "page": 23,
     "y": 623.6
    },
    {
     "n": 2,
     "stem": "Mariam will get a degree at _______.",
-    "options": [],
+    "options": [
+     "school",
+     "university",
+     "a café"
+    ],
     "page": 23,
     "y": 655.6
    },
    {
     "n": 3,
     "stem": "After her degree, Mariam will _______.",
-    "options": [],
+    "options": [
+     "move house",
+     "learn French",
+     "find a job and save"
+    ],
     "page": 24,
     "y": 46.3
    },
    {
     "n": 4,
     "stem": "Yusuf might _______.",
-    "options": [],
+    "options": [
+     "start a business",
+     "be a dentist",
+     "write a novel"
+    ],
     "page": 24,
     "y": 92.3
    },
    {
     "n": 5,
     "stem": "When Yusuf retires, he might _______.",
-    "options": [],
+    "options": [
+     "go to school",
+     "move house and live",
+     "become a footballer"
+    ],
     "page": 24,
     "y": 124.4
    }
@@ -2435,35 +2562,60 @@
    {
     "n": 1,
     "stem": "I'm sure. I _______ a teacher when I grow up.",
-    "options": [],
+    "options": [
+     "will be",
+     "will to be",
+     "am yesterday",
+     "be will"
+    ],
     "page": 25,
     "y": 295.2
    },
    {
     "n": 2,
     "stem": "Watch out! You _______ your books.",
-    "options": [],
+    "options": [
+     "will drops",
+     "will drop",
+     "drop will to",
+     "will dropping yesterday"
+    ],
     "page": 25,
     "y": 342.0
    },
    {
     "n": 3,
     "stem": "He loves football, but he _______ a professional footballer. He never practises.",
-    "options": [],
+    "options": [
+     "will be",
+     "is being yesterday",
+     "won't be",
+     "be won't"
+    ],
     "page": 25,
     "y": 388.8
    },
    {
     "n": 4,
     "stem": "_______ you _______ to university next year?",
-    "options": [],
+    "options": [
+     "Will … go",
+     "Will … goes",
+     "Does … will go",
+     "Will … to go"
+    ],
     "page": 25,
     "y": 435.6
    },
    {
     "n": 5,
     "stem": "“Will she find a job soon?” — “Yes, _______.”",
-    "options": [],
+    "options": [
+     "she wills",
+     "she will",
+     "she does will",
+     "will she"
+    ],
     "page": 25,
     "y": 482.4
    }
@@ -2537,21 +2689,33 @@
    {
     "n": 1,
     "stem": "Your friend is carrying six heavy books. You want to offer help.",
-    "options": [],
+    "options": [
+     "Would you like a hand?",
+     "I disagree!",
+     "I'm not sure."
+    ],
     "page": 26,
     "y": 78.5
    },
    {
     "n": 2,
     "stem": "Your classmate says, “Shall I open the window for you?” You want to accept.",
-    "options": [],
+    "options": [
+     "No, I won't.",
+     "That would be great!",
+     "Will you be a dentist?"
+    ],
     "page": 26,
     "y": 124.6
    },
    {
     "n": 3,
     "stem": "You see your teacher with a big box. Make an offer with I'll.",
-    "options": [],
+    "options": [
+     "I'll carry it for you.",
+     "I might yesterday.",
+     "It will rains."
+    ],
     "page": 26,
     "y": 170.6
    }
@@ -2706,35 +2870,60 @@
    {
     "n": 1,
     "stem": "A _______ designs computer games for phones and tablets.",
-    "options": [],
+    "options": [
+     "game designer",
+     "hairdresser",
+     "diver",
+     "librarian"
+    ],
     "page": 28,
     "y": 115.9
    },
    {
     "n": 2,
     "stem": "I promise I _______ you with your homework tomorrow.",
-    "options": [],
+    "options": [
+     "will helps",
+     "will help",
+     "help will to",
+     "will helping yesterday"
+    ],
     "page": 28,
     "y": 162.7
    },
    {
     "n": 3,
     "stem": "She isn't sure about university. She _______ study Maths.",
-    "options": [],
+    "options": [
+     "might",
+     "mights",
+     "might to",
+     "is might yesterday"
+    ],
     "page": 28,
     "y": 209.5
    },
    {
     "n": 4,
     "stem": "When you stop working at sixty-five, you _______.",
-    "options": [],
+    "options": [
+     "are born",
+     "retire",
+     "go to school",
+     "get a degree"
+    ],
     "page": 28,
     "y": 256.3
    },
    {
     "n": 5,
     "stem": "“Would you like a hand with that bag?” — “_______”",
-    "options": [],
+    "options": [
+     "I disagree!",
+     "That would be great!",
+     "I was born in Oman.",
+     "She might."
+    ],
     "page": 28,
     "y": 303.1
    }
@@ -2752,35 +2941,55 @@
    {
     "n": 1,
     "stem": "In 2050, robots will _______.",
-    "options": [],
+    "options": [
+     "clean houses and cook",
+     "go to school",
+     "write novels only"
+    ],
     "page": 28,
     "y": 630.9
    },
    {
     "n": 2,
     "stem": "Most people will work _______.",
-    "options": [],
+    "options": [
+     "on farms",
+     "from home",
+     "under the sea"
+    ],
     "page": 29,
     "y": 29.4
    },
    {
     "n": 3,
     "stem": "Children will go to school in _______.",
-    "options": [],
+    "options": [
+     "electric vehicles",
+     "planes",
+     "boats"
+    ],
     "page": 29,
     "y": 63.8
    },
    {
     "n": 4,
     "stem": "Teachers will still teach in classrooms because children need people who _______",
-    "options": [],
+    "options": [
+     "cook meals",
+     "drive buses",
+     "understand their"
+    ],
     "page": 29,
     "y": 98.1
    },
    {
     "n": 5,
     "stem": "Many people will retire at _______.",
-    "options": [],
+    "options": [
+     "sixty",
+     "seventy",
+     "one hundred"
+    ],
     "page": 29,
     "y": 162.7
    },
@@ -2846,35 +3055,60 @@
    {
     "n": 1,
     "stem": "A _______ looks after people's teeth.",
-    "options": [],
+    "options": [
+     "dentist",
+     "diver",
+     "novelist",
+     "manager"
+    ],
     "page": 29,
     "y": 324.8
    },
    {
     "n": 2,
     "stem": "An _______ repairs and looks after cars that use electricity.",
-    "options": [],
+    "options": [
+     "architect",
+     "electric vehicle technician",
+     "journalist",
+     "actor"
+    ],
     "page": 29,
     "y": 374.7
    },
    {
     "n": 3,
     "stem": "If you keep some of your money for later, you _______.",
-    "options": [],
+    "options": [
+     "save money",
+     "are born",
+     "grow up",
+     "move house"
+    ],
     "page": 29,
     "y": 424.7
    },
    {
     "n": 4,
     "stem": "A _______ is in charge of a company or a team of workers.",
-    "options": [],
+    "options": [
+     "hairdresser",
+     "graphic designer",
+     "manager",
+     "scientist"
+    ],
     "page": 29,
     "y": 474.7
    },
    {
     "n": 5,
     "stem": "To visit another country is to _______.",
-    "options": [],
+    "options": [
+     "travel abroad",
+     "start a business",
+     "get a degree",
+     "retire"
+    ],
     "page": 29,
     "y": 524.6
    }
@@ -2893,28 +3127,52 @@
    {
     "n": 1,
     "stem": "I'm certain. We _______ win the match on Saturday.",
-    "options": [],
+    "options": [
+     "will",
+     "will to",
+     "are will yesterday",
+     "willing to yesterday",
+     "mights",
+     "might",
+     "might to",
+     "is might"
+    ],
     "page": 29,
     "y": 612.2
    },
    {
     "n": 3,
     "stem": "_______ he _______ a new language next year?",
-    "options": [],
+    "options": [
+     "Will … learns",
+     "Will … learn",
+     "Does … will learn",
+     "Will … to learn"
+    ],
     "page": 30,
     "y": 63.2
    },
    {
     "n": 4,
     "stem": "They _______ move house. Their house is too small now.",
-    "options": [],
+    "options": [
+     "could",
+     "coulds",
+     "could to",
+     "are could yesterday"
+    ],
     "page": 30,
     "y": 113.2
    },
    {
     "n": 5,
     "stem": "It _______ rain tomorrow, so take an umbrella — but I'm not sure.",
-    "options": [],
+    "options": [
+     "may",
+     "mays",
+     "may to",
+     "is maying"
+    ],
     "page": 30,
     "y": 163.2
    }
@@ -2994,56 +3252,88 @@
    {
     "n": 1,
     "stem": "Some people think children will study _______.",
-    "options": [],
+    "options": [
+     "at home with",
+     "under the sea",
+     "only at night"
+    ],
     "page": 31,
     "y": 346.8
    },
    {
     "n": 2,
     "stem": "In the future school of these people's dreams, _______ will answer all the",
-    "options": [],
+    "options": [
+     "parents",
+     "robot teachers",
+     "older students"
+    ],
     "page": 31,
     "y": 396.1
    },
    {
     "n": 3,
     "stem": "Other people say schools are also places where children _______.",
-    "options": [],
+    "options": [
+     "make friends and play",
+     "sleep all day",
+     "work in factories"
+    ],
     "page": 31,
     "y": 445.8
    },
    {
     "n": 4,
     "stem": "A robot cannot _______.",
-    "options": [],
+    "options": [
+     "give information",
+     "laugh at a joke",
+     "answer quickly"
+    ],
     "page": 31,
     "y": 495.0
    },
    {
     "n": 5,
     "stem": "Classrooms of the future may have _______.",
-    "options": [],
+    "options": [
+     "screens on every wall",
+     "no teachers at all",
+     "beds for students"
+    ],
     "page": 31,
     "y": 529.4
    },
    {
     "n": 6,
     "stem": "Students might learn some lessons from _______.",
-    "options": [],
+    "options": [
+     "divers",
+     "teachers in other",
+     "robots only"
+    ],
     "page": 31,
     "y": 578.6
    },
    {
     "n": 7,
     "stem": "Most experts agree that _______.",
-    "options": [],
+    "options": [
+     "schools will never",
+     "schools will close",
+     "schools will change"
+    ],
     "page": 31,
     "y": 627.8
    },
    {
     "n": 8,
     "stem": "The text says learning is about _______.",
-    "options": [],
+    "options": [
+     "people, not only",
+     "computers only",
+     "homework"
+    ],
     "page": 32,
     "y": 29.4
    }
@@ -3062,35 +3352,60 @@
    {
     "n": 1,
     "stem": "A _______ takes photographs and writes for a newspaper.",
-    "options": [],
+    "options": [
+     "journalist",
+     "builder",
+     "astronaut",
+     "chef"
+    ],
     "page": 33,
     "y": 280.5
    },
    {
     "n": 2,
     "stem": "An _______ travels into space.",
-    "options": [],
+    "options": [
+     "actor",
+     "astronaut",
+     "musician",
+     "diver"
+    ],
     "page": 33,
     "y": 330.5
    },
    {
     "n": 3,
     "stem": "A party for an important life event is a _______.",
-    "options": [],
+    "options": [
+     "celebration",
+     "degree",
+     "blog",
+     "hand"
+    ],
     "page": 33,
     "y": 380.5
    },
    {
     "n": 4,
     "stem": "Your personal journal on the internet is a _______.",
-    "options": [],
+    "options": [
+     "blog",
+     "business",
+     "shelf",
+     "clinic"
+    ],
     "page": 33,
     "y": 430.4
    },
    {
     "n": 5,
     "stem": "A _______ works in a library and helps you find books.",
-    "options": [],
+    "options": [
+     "librarian",
+     "scientist",
+     "artist",
+     "manager"
+    ],
     "page": 33,
     "y": 480.4
    }
@@ -3203,21 +3518,36 @@
    {
     "n": 1,
     "stem": "The person in charge of a company or a team is the _______.",
-    "options": [],
+    "options": [
+     "manager",
+     "diver",
+     "actor",
+     "chef"
+    ],
     "page": 34,
     "y": 114.1
    },
    {
     "n": 2,
     "stem": "Happy, sad and worried are examples of _______.",
-    "options": [],
+    "options": [
+     "feelings",
+     "housework",
+     "degrees",
+     "businesses"
+    ],
     "page": 34,
     "y": 164.1
    },
    {
     "n": 3,
     "stem": "A _______ studies the world and does experiments.",
-    "options": [],
+    "options": [
+     "scientist",
+     "hairdresser",
+     "librarian",
+     "professional footballer"
+    ],
     "page": 34,
     "y": 214.0
    }
@@ -3269,28 +3599,48 @@
    {
     "n": 1,
     "stem": "Robots make cars in a _______.",
-    "options": [],
+    "options": [
+     "factory",
+     "attic",
+     "farm",
+     "office"
+    ],
     "page": 34,
     "y": 343.3
    },
    {
     "n": 2,
     "stem": "The room under the roof of a house is the _______.",
-    "options": [],
+    "options": [
+     "decision",
+     "attic",
+     "machine",
+     "feeling"
+    ],
     "page": 34,
     "y": 393.3
    },
    {
     "n": 3,
     "stem": "A person who is ill and is looked after in a hospital is a _______.",
-    "options": [],
+    "options": [
+     "patient",
+     "doctor",
+     "robot",
+     "manager"
+    ],
     "page": 34,
     "y": 443.2
    },
    {
     "n": 4,
     "stem": "_______ means machines that can think like people.",
-    "options": [],
+    "options": [
+     "Artificial Intelligence",
+     "Housework",
+     "A degree",
+     "A factory"
+    ],
     "page": 34,
     "y": 493.2
    }
@@ -3509,49 +3859,88 @@
    {
     "n": 1,
     "stem": "A _______ is the true story of a real person’s life.",
-    "options": [],
+    "options": [
+     "biography",
+     "recipe book",
+     "drama",
+     "poetry"
+    ],
     "page": 37,
     "y": 492.3
    },
    {
     "n": 2,
     "stem": "A _______ tells you how to cook delicious food.",
-    "options": [],
+    "options": [
+     "science fiction",
+     "recipe book",
+     "biography",
+     "horror story"
+    ],
     "page": 37,
     "y": 568.1
    },
    {
     "n": 3,
     "stem": "Very small means _______.",
-    "options": [],
+    "options": [
+     "huge",
+     "steep",
+     "tiny",
+     "bright",
+     "castle",
+     "tunnel",
+     "sign",
+     "league"
+    ],
     "page": 37,
     "y": 614.9
    },
    {
     "n": 5,
     "stem": "An _______ is a person who helps someone do their job.",
-    "options": [],
+    "options": [
+     "suspect",
+     "author",
+     "assistant",
+     "bookworm"
+    ],
     "page": 38,
     "y": 61.0
    },
    {
     "n": 6,
     "stem": "Very beautiful means _______.",
-    "options": [],
+    "options": [
+     "terrible",
+     "gorgeous",
+     "empty",
+     "dark"
+    ],
     "page": 38,
     "y": 107.8
    },
    {
     "n": 7,
     "stem": "Stories about other planets, robots and the future are _______.",
-    "options": [],
+    "options": [
+     "poetry",
+     "biography",
+     "recipe book",
+     "science fiction"
+    ],
     "page": 38,
     "y": 154.6
    },
    {
     "n": 8,
     "stem": "A _______ is a board with words or pictures that gives information.",
-    "options": [],
+    "options": [
+     "sign",
+     "plan",
+     "clue",
+     "advertisement"
+    ],
     "page": 38,
     "y": 201.4
    }
@@ -3631,35 +4020,60 @@
    {
     "n": 1,
     "stem": "",
-    "options": [],
+    "options": [
+     "detective",
+     "recipe",
+     "biography",
+     "drama"
+    ],
     "page": 38,
     "y": 527.5
    },
    {
     "n": 2,
     "stem": "",
-    "options": [],
+    "options": [
+     "horror",
+     "poetry",
+     "science fiction",
+     "fantasy"
+    ],
     "page": 38,
     "y": 574.3
    },
    {
     "n": 3,
     "stem": "",
-    "options": [],
+    "options": [
+     "recipe",
+     "classic",
+     "science fiction",
+     "mystery"
+    ],
     "page": 38,
     "y": 621.1
    },
    {
     "n": 4,
     "stem": "",
-    "options": [],
+    "options": [
+     "tiny",
+     "empty",
+     "steep",
+     "huge"
+    ],
     "page": 39,
     "y": 28.9
    },
    {
     "n": 5,
     "stem": "",
-    "options": [],
+    "options": [
+     "signs",
+     "tunnels",
+     "leagues",
+     "clues"
+    ],
     "page": 39,
     "y": 75.7
    }
@@ -3687,28 +4101,48 @@
    {
     "n": 1,
     "stem": "A _______ is a group of people who join together for a purpose.",
-    "options": [],
+    "options": [
+     "league",
+     "sign",
+     "plan",
+     "castle"
+    ],
     "page": 39,
     "y": 134.4
    },
    {
     "n": 2,
     "stem": "The noises came from a _______ room that nobody knew about.",
-    "options": [],
+    "options": [
+     "bright",
+     "secret",
+     "popular",
+     "gorgeous"
+    ],
     "page": 39,
     "y": 181.2
    },
    {
     "n": 3,
     "stem": "I could not sleep after that _______ story — it was so scary!",
-    "options": [],
+    "options": [
+     "mystery",
+     "horror",
+     "recipe",
+     "classic"
+    ],
     "page": 39,
     "y": 228.0
    },
    {
     "n": 4,
     "stem": "The view from the top of the tower was _______.",
-    "options": [],
+    "options": [
+     "terrible",
+     "empty",
+     "gorgeous",
+     "dark"
+    ],
     "page": 39,
     "y": 274.8
    }
@@ -3737,35 +4171,55 @@
    {
     "n": 1,
     "stem": "Khalid is reading _______.",
-    "options": [],
+    "options": [
+     "science fiction",
+     "a detective story",
+     "a biography"
+    ],
     "page": 39,
     "y": 430.9
    },
    {
     "n": 2,
     "stem": "Khalid’s sister loves _______.",
-    "options": [],
+    "options": [
+     "poetry",
+     "horror stories",
+     "graphic novels"
+    ],
     "page": 39,
     "y": 462.9
    },
    {
     "n": 3,
     "stem": "Omar’s brother prefers _______.",
-    "options": [],
+    "options": [
+     "adventure stories",
+     "biographies",
+     "poems"
+    ],
     "page": 39,
     "y": 495.0
    },
    {
     "n": 4,
     "stem": "Omar does not like horror stories because they are _______.",
-    "options": [],
+    "options": [
+     "boring",
+     "too long",
+     "too scary"
+    ],
     "page": 39,
     "y": 527.1
    },
    {
     "n": 5,
     "stem": "The library is buying the new graphic novels _______.",
-    "options": [],
+    "options": [
+     "next month",
+     "next week",
+     "on Thursday"
+    ],
     "page": 39,
     "y": 559.1
    }
@@ -3872,56 +4326,88 @@
    {
     "n": 1,
     "stem": "Mr Wilson had _______.",
-    "options": [],
+    "options": [
+     "black hair",
+     "red hair",
+     "no hair"
+    ],
     "page": 41,
     "y": 434.3
    },
    {
     "n": 2,
     "stem": "Vincent Spaulding was Mr Wilson’s _______.",
-    "options": [],
+    "options": [
+     "brother",
+     "customer",
+     "assistant"
+    ],
     "page": 41,
     "y": 466.4
    },
    {
     "n": 3,
     "stem": "The Red-Headed League job was from _______.",
-    "options": [],
+    "options": [
+     "10 a.m. to 2 p.m.",
+     "9 a.m. to 5 p.m.",
+     "2 p.m. to 6 p.m."
+    ],
     "page": 41,
     "y": 498.5
    },
    {
     "n": 4,
     "stem": "Mr Wilson learned that the League was closed when he saw _______.",
-    "options": [],
+    "options": [
+     "a letter",
+     "a sign on the door",
+     "a newspaper"
+    ],
     "page": 41,
     "y": 530.5
    },
    {
     "n": 5,
     "stem": "At the shop, Holmes noticed that Spaulding had _______.",
-    "options": [],
+    "options": [
+     "dirty trousers",
+     "red hair",
+     "a new hat"
+    ],
     "page": 41,
     "y": 576.6
    },
    {
     "n": 6,
     "stem": "Spaulding and Mr Ross were making _______.",
-    "options": [],
+    "options": [
+     "a painting",
+     "a tunnel to the bank",
+     "a secret room"
+    ],
     "page": 41,
     "y": 608.6
    },
    {
     "n": 7,
     "stem": "Spaulding and Mr Ross wanted to _______.",
-    "options": [],
+    "options": [
+     "buy the shop",
+     "rob the bank",
+     "close the library"
+    ],
     "page": 41,
     "y": 654.7
    },
    {
     "n": 8,
     "stem": "Their plan failed because _______.",
-    "options": [],
+    "options": [
+     "the tunnel fell down",
+     "Mr Ross left London",
+     "Holmes understood the"
+    ],
     "page": 42,
     "y": 46.3
    }
@@ -4045,28 +4531,48 @@
    {
     "n": 1,
     "stem": "He said, “I am tired.” → He said that _______ was tired.",
-    "options": [],
+    "options": [
+     "I",
+     "he",
+     "she",
+     "we"
+    ],
     "page": 42,
     "y": 418.9
    },
    {
     "n": 2,
     "stem": "“We like mysteries,” they said. → They said that they _______ mysteries.",
-    "options": [],
+    "options": [
+     "like",
+     "likes",
+     "liked",
+     "liking"
+    ],
     "page": 42,
     "y": 465.7
    },
    {
     "n": 3,
     "stem": "Aida said, “My parents want to visit England.” → Aida said that _______",
-    "options": [],
+    "options": [
+     "my",
+     "her",
+     "his",
+     "their"
+    ],
     "page": 42,
     "y": 512.5
    },
    {
     "n": 4,
     "stem": "“I don’t feel well,” she told me. → She told me that she _______ well.",
-    "options": [],
+    "options": [
+     "doesn’t feel",
+     "not feel",
+     "didn’t feel",
+     "isn’t feel"
+    ],
     "page": 42,
     "y": 573.2
    }
@@ -4139,28 +4645,48 @@
    {
     "n": 1,
     "stem": "The story _______ by a young writer last year.",
-    "options": [],
+    "options": [
+     "writes",
+     "wrote",
+     "was written",
+     "is write"
+    ],
     "page": 43,
     "y": 245.1
    },
    {
     "n": 2,
     "stem": "English _______ in many countries.",
-    "options": [],
+    "options": [
+     "speaks",
+     "is spoken",
+     "spoke",
+     "speaking"
+    ],
     "page": 43,
     "y": 291.8
    },
    {
     "n": 3,
     "stem": "The secret room _______ only on Fridays.",
-    "options": [],
+    "options": [
+     "opens",
+     "is opened",
+     "open",
+     "opening"
+    ],
     "page": 43,
     "y": 338.6
    },
    {
     "n": 4,
     "stem": "The old bridge _______ in 1900.",
-    "options": [],
+    "options": [
+     "is built",
+     "builds",
+     "was built",
+     "build"
+    ],
     "page": 43,
     "y": 385.4
    }
@@ -4179,28 +4705,48 @@
    {
     "n": 1,
     "stem": "“Detective stories are better than films.” — The best way to AGREE is:",
-    "options": [],
+    "options": [
+     "I totally agree.",
+     "I don’t think so.",
+     "What a shame!",
+     "Hold on."
+    ],
     "page": 43,
     "y": 513.2
    },
    {
     "n": 2,
     "stem": "“Poetry is boring.” — The best way to DISAGREE politely is:",
-    "options": [],
+    "options": [
+     "Absolutely!",
+     "That’s so true.",
+     "I totally disagree.",
+     "You’re right."
+    ],
     "page": 43,
     "y": 560.0
    },
    {
     "n": 3,
     "stem": "Which sentence makes a SUGGESTION?",
-    "options": [],
+    "options": [
+     "Shall we visit the castle on Friday?",
+     "I disagree.",
+     "That’s true.",
+     "Hold on."
+    ],
     "page": 43,
     "y": 606.8
    },
    {
     "n": 4,
     "stem": "“Shall we take her to the Science Museum?” — A positive reply is:",
-    "options": [],
+    "options": [
+     "No, I don’t think so.",
+     "Yes, great idea!",
+     "I totally disagree.",
+     "What a shame!"
+    ],
     "page": 44,
     "y": 28.9
    }
@@ -4317,70 +4863,120 @@
    {
     "n": 1,
     "stem": "A _______ tells the true story of a real person’s life.",
-    "options": [],
+    "options": [
+     "biography",
+     "fantasy story",
+     "recipe book",
+     "drama"
+    ],
     "page": 45,
     "y": 513.0
    },
    {
     "n": 2,
     "stem": "The hill was so _______ that we had to climb very slowly.",
-    "options": [],
+    "options": [
+     "tiny",
+     "steep",
+     "secret",
+     "popular"
+    ],
     "page": 45,
     "y": 559.8
    },
    {
     "n": 3,
     "stem": "A person who helps someone do their job is an _______.",
-    "options": [],
+    "options": [
+     "suspect",
+     "assistant",
+     "author",
+     "bookworm"
+    ],
     "page": 45,
     "y": 606.5
    },
    {
     "n": 4,
     "stem": "The highest point of a mountain is its _______.",
-    "options": [],
+    "options": [
+     "foot",
+     "slope",
+     "peak",
+     "glacier"
+    ],
     "page": 45,
     "y": 653.3
    },
    {
     "n": 5,
     "stem": "Salalah is _______ Muscat in summer — the weather is not the same.",
-    "options": [],
+    "options": [
+     "different from",
+     "the same as",
+     "bigger than",
+     "smaller than"
+    ],
     "page": 46,
     "y": 61.0
    },
    {
     "n": 6,
     "stem": "She said, “I am busy.” → She said that she _______ busy.",
-    "options": [],
+    "options": [
+     "is",
+     "was",
+     "be",
+     "were"
+    ],
     "page": 46,
     "y": 119.7
    },
    {
     "n": 7,
     "stem": "The castle _______ by tourists every year.",
-    "options": [],
+    "options": [
+     "visits",
+     "is visited",
+     "visited it",
+     "visiting"
+    ],
     "page": 46,
     "y": 166.5
    },
    {
     "n": 8,
     "stem": "The gold _______ from the bank in 1950.",
-    "options": [],
+    "options": [
+     "steals",
+     "was stolen",
+     "is steal",
+     "stole it"
+    ],
     "page": 46,
     "y": 213.3
    },
    {
     "n": 9,
     "stem": "They told us that they _______ reading.",
-    "options": [],
+    "options": [
+     "enjoy",
+     "enjoyed",
+     "enjoys",
+     "enjoying"
+    ],
     "page": 46,
     "y": 260.1
    },
    {
     "n": 10,
     "stem": "Mr Wilson’s assistant in the detective story was _______.",
-    "options": [],
+    "options": [
+     "Mr Ross",
+     "Holmes",
+     "Vincent Spaulding",
+     "Dr Watson"
+    ],
     "page": 46,
     "y": 306.8
    }
@@ -4402,35 +4998,55 @@
    {
     "n": 1,
     "stem": "Library week starts on _______.",
-    "options": [],
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Sunday"
+    ],
     "page": 47,
     "y": 182.4
    },
    {
     "n": 2,
     "stem": "The exhibition of old books opens at _______.",
-    "options": [],
+    "options": [
+     "eight o’clock",
+     "nine o’clock",
+     "ten o’clock"
+    ],
     "page": 47,
     "y": 227.8
    },
    {
     "n": 3,
     "stem": "The famous writer talks to Grade Seven students on _______.",
-    "options": [],
+    "options": [
+     "Sunday",
+     "Tuesday",
+     "Wednesday"
+    ],
     "page": 47,
     "y": 262.1
    },
    {
     "n": 4,
     "stem": "Copies of the writer’s new book are sold in _______.",
-    "options": [],
+    "options": [
+     "the main hall",
+     "the school bookshop",
+     "the library"
+    ],
     "page": 47,
     "y": 296.5
    },
    {
     "n": 5,
     "stem": "The competition winner is announced on _______.",
-    "options": [],
+    "options": [
+     "Thursday",
+     "Wednesday",
+     "Sunday"
+    ],
     "page": 47,
     "y": 345.7
    },
@@ -4494,35 +5110,60 @@
    {
     "n": 1,
     "stem": "A scary story that makes people feel afraid is a _______.",
-    "options": [],
+    "options": [
+     "horror story",
+     "recipe book",
+     "biography",
+     "poetry"
+    ],
     "page": 47,
     "y": 650.1
    },
    {
     "n": 2,
     "stem": "Very big means _______.",
-    "options": [],
+    "options": [
+     "tiny",
+     "steep",
+     "huge",
+     "dark"
+    ],
     "page": 48,
     "y": 63.2
    },
    {
     "n": 3,
     "stem": "A _______ is a large, thick sheet of ice that moves very slowly.",
-    "options": [],
+    "options": [
+     "peak",
+     "glacier",
+     "slope",
+     "foot"
+    ],
     "page": 48,
     "y": 113.2
    },
    {
     "n": 4,
     "stem": "Her house is _______ mine — both are small and white.",
-    "options": [],
+    "options": [
+     "the same as",
+     "different from",
+     "bigger than",
+     "a peak"
+    ],
     "page": 48,
     "y": 163.2
    },
    {
     "n": 5,
     "stem": "A _______ helps a detective find the answer.",
-    "options": [],
+    "options": [
+     "sign",
+     "clue",
+     "league",
+     "plan"
+    ],
     "page": 48,
     "y": 213.1
    }
@@ -4541,35 +5182,60 @@
    {
     "n": 1,
     "stem": "“I like poetry,” he said. → He said that he _______ poetry.",
-    "options": [],
+    "options": [
+     "liked",
+     "likes",
+     "like",
+     "liking"
+    ],
     "page": 48,
     "y": 328.5
    },
    {
     "n": 2,
     "stem": "The tower _______ in 1800.",
-    "options": [],
+    "options": [
+     "builds",
+     "building",
+     "is built",
+     "was built"
+    ],
     "page": 48,
     "y": 378.4
    },
    {
     "n": 3,
     "stem": "Novels _______ by millions of readers every year.",
-    "options": [],
+    "options": [
+     "reads",
+     "reading",
+     "are read",
+     "readed"
+    ],
     "page": 48,
     "y": 428.4
    },
    {
     "n": 4,
     "stem": "She told me that she _______ tired.",
-    "options": [],
+    "options": [
+     "was",
+     "is",
+     "be",
+     "are"
+    ],
     "page": 48,
     "y": 478.4
    },
    {
     "n": 5,
     "stem": "We said that we _______ the castle.",
-    "options": [],
+    "options": [
+     "enjoy",
+     "enjoys",
+     "enjoyed",
+     "enjoying"
+    ],
     "page": 48,
     "y": 528.3
    }
@@ -4649,56 +5315,88 @@
    {
     "n": 1,
     "stem": "Yusuf visits the bookshop _______.",
-    "options": [],
+    "options": [
+     "every day",
+     "every Saturday",
+     "every Friday"
+    ],
     "page": 50,
     "y": 123.4
    },
    {
     "n": 2,
     "stem": "The bookshop is owned by _______.",
-    "options": [],
+    "options": [
+     "Yusuf",
+     "Mr Karim",
+     "an old lady"
+    ],
     "page": 50,
     "y": 157.8
    },
    {
     "n": 3,
     "stem": "The strange book had a _______ cover.",
-    "options": [],
+    "options": [
+     "bright red",
+     "dark blue",
+     "secret"
+    ],
     "page": 50,
     "y": 192.1
    },
    {
     "n": 4,
     "stem": "Mr Karim knew the book was strange because _______.",
-    "options": [],
+    "options": [
+     "it was very expensive",
+     "it was on the wrong",
+     "it was very old"
+    ],
     "page": 50,
     "y": 226.5
    },
    {
     "n": 5,
     "stem": "Inside the book there was _______.",
-    "options": [],
+    "options": [
+     "a tiny key",
+     "a piece of paper",
+     "a photograph"
+    ],
     "page": 50,
     "y": 275.7
    },
    {
     "n": 6,
     "stem": "The words on the paper were for _______.",
-    "options": [],
+    "options": [
+     "Mr Karim",
+     "the old lady",
+     "the best young reader"
+    ],
     "page": 50,
     "y": 310.1
    },
    {
     "n": 7,
     "stem": "The book was hidden in the shop by _______.",
-    "options": [],
+    "options": [
+     "the old lady, years ago",
+     "Yusuf, last night",
+     "Mr Karim, last week"
+    ],
     "page": 50,
     "y": 359.3
    },
    {
     "n": 8,
     "stem": "At the end, Yusuf _______.",
-    "options": [],
+    "options": [
+     "gave the book back",
+     "bought the book",
+     "closed the shop"
+    ],
     "page": 50,
     "y": 408.5
    }
