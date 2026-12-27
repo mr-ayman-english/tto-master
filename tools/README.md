@@ -43,9 +43,13 @@ from (channel Drive file id). `extract_text.py --pdf <path>` takes a local copy.
 - Stage 1 (`extract_text.py`) works: g07s2 -> `build/g07s2/pages.json`, 146 pages.
 - Stage 1b (`extract_boxes.py`) works: word boxes rebuilt into lines, which is what keeps a two-column
   a) b) c) d) list from being interleaved. g07s2 -> `build/g07s2/lines.json`.
-- Stage 2 (`find_exercises.py`) is v1: it finds the `A.`/`B.`/`C.` grammar sections, their numbered
-  items and their printed options (g07s2: 26 headings, 80 items, 4 options each where the book
-  prints four). It does NOT yet find the other heading families in this book: `8 Unit Quiz`,
-  `UNIT 4`, the listening sections, `[ End of Unit Exam ]` and the mock exams at the back.
-  Extending the heading set is the next job, and each new family needs its printed page checked
-  by eye before it is trusted.
+- Stage 2 (`find_exercises.py`) is v2. It knows every heading family this book uses: `UNIT 4`,
+  numbered sections (`1 Vocabulary`, `6 Speaking`, `8 Unit Quiz`), `Exercise A.`, `Extra A.`,
+  `A. used to — choose the correct answer`, `Listening 1 — ...`, `[ End of Unit Exam ]`, `★`.
+  On g07s2: 82 headings, 41 with items, 176 items. The answer pages and the listening transcripts
+  at the back are recognised and left out of the exercise list.
+  Checked against the printed page 5 (Exercise A: 5 items, four options each, item 1's full
+  sentence) - the parse and the page agree.
+  Not done yet: the cloze passages (`Exercise C. Read the passage ... for each gap`, pages 5 and 21)
+  where the gaps are numbered inside a paragraph rather than listed; they are reported as
+  `items: []` rather than guessed.

@@ -16,6 +16,7 @@ def main():
     ap.add_argument('--book', required=True)
     ap.add_argument('--pdf', required=True)
     ap.add_argument('--tolerance', type=float, default=3.0, help='same-line y tolerance in points')
+    ap.add_argument('--gap', type=float, default=14.0, help='x gap in points that starts a new column')
     a = ap.parse_args()
 
     xml = subprocess.run(['pdftotext', '-bbox', a.pdf, '-'],
@@ -43,9 +44,20 @@ def main():
         out = []
         for ln in lines:
             ws = sorted(ln['words'], key=lambda w: w['x0'])
-            out.append({'y': round(ln['_y'], 1), 'x0': round(ws[0]['x0'], 1),
-                        'x1': round(ws[-1]['x1'], 1),
-                        'text': ' '.join(w['text'] for w in ws)})
+            # a wide gap on the same baseline is a different column (a sidebar, a two-column
+            # option list), not more of the same sentence: split it into its own line
+            seg = [ws[0]]
+            for w in ws[1:]:
+                if w['x0'] - seg[-1]['x1'] > a.gap:
+                    out.append({'y': round(ln['_y'], 1), 'x0': round(seg[0]['x0'], 1),
+                                'x1': round(seg[-1]['x1'], 1),
+                                'text': ' '.join(x['text'] for x in seg)})
+                    seg = [w]
+                else:
+                    seg.append(w)
+            out.append({'y': round(ln['_y'], 1), 'x0': round(seg[0]['x0'], 1),
+                        'x1': round(seg[-1]['x1'], 1),
+                        'text': ' '.join(x['text'] for x in seg)})
         pages.append({'n': i, 'lines': out})
 
     path = os.path.join('build', a.book, 'lines.json')

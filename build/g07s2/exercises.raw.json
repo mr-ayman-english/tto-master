@@ -1,7 +1,318 @@
 [
  {
+  "page": 2,
+  "heading": "★ Challenge to stretch you, and a short quiz on the unit — followed by a full unit exam.",
+  "kind": "challenge",
+  "y": 474.4,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 4,
+  "heading": "1 Vocabulary",
+  "kind": "section",
+  "y": 259.5,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 5,
+  "heading": "Exercise A. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 157.4,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A person who travels from place to place with a bag on his back and not much money is a _______.",
+    "options": [
+     "backpacker",
+     "tour guide",
+     "statue",
+     "lorry"
+    ],
+    "y": 172.1
+   },
+   {
+    "n": 2,
+    "stem": "You can ask for maps and information at the _______.",
+    "options": [
+     "traffic jam",
+     "tourist information centre",
+     "pavement",
+     "lorry"
+    ],
+    "y": 259.9
+   },
+   {
+    "n": 3,
+    "stem": "The bags and suitcases that you take when you travel are your _______.",
+    "options": [
+     "accommodation",
+     "monument",
+     "luggage",
+     "fountain"
+    ],
+    "y": 306.7
+   },
+   {
+    "n": 4,
+    "stem": "Cars must stop when the _______ are red.",
+    "options": [
+     "road signs",
+     "crossroads",
+     "roundabouts",
+     "traffic lights"
+    ],
+    "y": 353.5
+   },
+   {
+    "n": 5,
+    "stem": "A _______ carries people by road on long journeys and tours.",
+    "options": [
+     "taxi",
+     "fire engine",
+     "lorry",
+     "coach"
+    ],
+    "y": 400.3
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 5,
+  "heading": "Exercise B. Complete the sentences with words from the box.",
+  "kind": "exercise",
+  "y": 444.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "We waited at the _______ for the train to Salalah.",
+    "options": [],
+    "y": 496.8
+   },
+   {
+    "n": 2,
+    "stem": "The _______ in the square is very tall; you can see the time from far away.",
+    "options": [],
+    "y": 513.4
+   },
+   {
+    "n": 3,
+    "stem": "There is a famous _______ of a sailor in the middle of the square.",
+    "options": [],
+    "y": 530.0
+   },
+   {
+    "n": 4,
+    "stem": "Our _______ is quiet, and all the houses are close together.",
+    "options": [],
+    "y": 546.5
+   },
+   {
+    "n": 5,
+    "stem": "We were late because of a long _______ on the main road.",
+    "options": [],
+    "y": 563.1
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 5,
+  "heading": "Exercise C. Read the passage and choose the correct answer for each gap.",
+  "kind": "exercise",
+  "y": 576.9,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 6,
+  "heading": "Exercise D — Extra practice. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 303.6,
+  "items": [
+   {
+    "n": 1,
+    "stem": "In an emergency, a _______ comes quickly with water and ladders.",
+    "options": [
+     "coach",
+     "fire engine",
+     "taxi",
+     "statue"
+    ],
+    "y": 318.4
+   },
+   {
+    "n": 2,
+    "stem": "Please walk on the _______, not in the road with the cars.",
+    "options": [
+     "roundabout",
+     "luggage",
+     "pavement",
+     "fountain"
+    ],
+    "y": 365.2
+   },
+   {
+    "n": 3,
+    "stem": "Slow down! There is a _______ ahead, where two roads meet.",
+    "options": [
+     "crossroads",
+     "clock tower",
+     "monument",
+     "airport"
+    ],
+    "y": 412.0
+   },
+   {
+    "n": 4,
+    "stem": "A _______ carries heavy things from city to city.",
+    "options": [
+     "taxi",
+     "coach",
+     "tourist",
+     "lorry"
+    ],
+    "y": 458.7
+   },
+   {
+    "n": 5,
+    "stem": "The _______ in the park plays with water in the sun.",
+    "options": [
+     "statue",
+     "fountain",
+     "road sign",
+     "police station"
+    ],
+    "y": 505.5
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 6,
+  "heading": "3 Listening",
+  "kind": "section",
+  "y": 556.9,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 6,
+  "heading": "Listening 1 — What life used to be like",
+  "kind": "listening",
+  "y": 576.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Grandad grew up in _______.",
+    "options": [],
+    "y": 661.6
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 7,
+  "heading": "Listening 2 — At the tourist information centre",
+  "kind": "listening",
+  "y": 202.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A return ticket to Nizwa costs _______.",
+    "options": [
+     "three rials",
+     "six rials",
+     "ten rials"
+    ],
+    "y": 319.8
+   },
+   {
+    "n": 2,
+    "stem": "What time does the next coach leave? Answer:",
+    "options": [],
+    "y": 351.8
+   },
+   {
+    "n": 3,
+    "stem": "A single ticket costs _______.",
+    "options": [
+     "six rials",
+     "two rials",
+     "three rials and fifty"
+    ],
+    "y": 397.2
+   },
+   {
+    "n": 4,
+    "stem": "How long does the journey take? Answer:",
+    "options": [],
+    "y": 443.2
+   },
+   {
+    "n": 5,
+    "stem": "The coach leaves from bus stop number _______.",
+    "options": [
+     "two",
+     "four",
+     "five"
+    ],
+    "y": 488.6
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 7,
+  "heading": "Listening 3 — Planning a city day out",
+  "kind": "listening",
+  "y": 520.7,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Noura and Khalid are going to the city on _______.",
+    "options": [
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ],
+    "y": 606.1
+   },
+   {
+    "n": 2,
+    "stem": "They are meeting at _______.",
+    "options": [
+     "the museum",
+     "the city square",
+     "the railway station"
+    ],
+    "y": 638.2
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 8,
+  "heading": "4 Reading",
+  "kind": "section",
+  "y": 129.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 9,
+  "heading": "5 Grammar",
+  "kind": "section",
+  "y": 347.6,
+  "items": [],
+  "numbering": []
+ },
+ {
   "page": 9,
   "heading": "A. used to — choose the correct answer.",
+  "kind": "grammar",
   "y": 474.3,
   "items": [
    {
@@ -48,11 +359,13 @@
     ],
     "y": 631.7
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 10,
   "heading": "B. Present continuous for future plans — choose the correct answer.",
+  "kind": "grammar",
   "y": 75.8,
   "items": [
    {
@@ -110,11 +423,13 @@
     ],
     "y": 279.9
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 10,
   "heading": "C. Present simple for timetables — choose the correct answer.",
+  "kind": "grammar",
   "y": 326.8,
   "items": [
    {
@@ -172,11 +487,13 @@
     ],
     "y": 531.0
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 10,
   "heading": "D. Asking for travel information — choose the best question or answer.",
+  "kind": "grammar",
   "y": 641.3,
   "items": [
    {
@@ -185,11 +502,92 @@
     "options": [],
     "y": 658.3
    }
-  ]
+  ],
+  "numbering": []
+ },
+ {
+  "page": 11,
+  "heading": "★ CHALLENGE",
+  "kind": "challenge",
+  "y": 192.1,
+  "items": [
+   {
+    "n": 1,
+    "stem": "People used to travel",
+    "options": [
+     "at nine o'clock every day."
+    ],
+    "y": 258.2
+   },
+   {
+    "n": 2,
+    "stem": "The bus for the city",
+    "options": [
+     "is a return ticket to Fez?"
+    ],
+    "y": 270.7
+   },
+   {
+    "n": 3,
+    "stem": "We are meeting at the station c) to and from businesses in the city.",
+    "options": [],
+    "y": 283.1
+   },
+   {
+    "n": 4,
+    "stem": "Excuse me, how much",
+    "options": [
+     "at half past nine tomorrow."
+    ],
+    "y": 295.6
+   },
+   {
+    "n": 5,
+    "stem": "There didn't use to be",
+    "options": [],
+    "y": 308.0
+   },
+   {
+    "n": 6,
+    "stem": "The museum opens",
+    "options": [],
+    "y": 320.5
+   },
+   {
+    "n": 7,
+    "stem": "I'm visiting my cousins",
+    "options": [],
+    "y": 332.9
+   },
+   {
+    "n": 8,
+    "stem": "Trains used to take things",
+    "options": [],
+    "y": 345.4
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 11,
+  "heading": "6 Speaking",
+  "kind": "section",
+  "y": 377.6,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 17,
+  "heading": "★ Keep Practising — Extra Exercises (not part of the exam)",
+  "kind": "challenge",
+  "y": 627.8,
+  "items": [],
+  "numbering": []
  },
  {
   "page": 17,
   "heading": "Extra A. Choose the correct answer.",
+  "kind": "extra",
   "y": 646.2,
   "items": [
    {
@@ -198,11 +596,13 @@
     "options": [],
     "y": 661.0
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 18,
   "heading": "Extra B. Choose the correct answer.",
+  "kind": "extra",
   "y": 245.3,
   "items": [
    {
@@ -282,11 +682,311 @@
     ],
     "y": 540.8
    }
-  ]
+  ],
+  "numbering": []
+ },
+ {
+  "page": 20,
+  "heading": "1 Vocabulary",
+  "kind": "section",
+  "y": 247.4,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 21,
+  "heading": "Exercise A. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 225.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ cuts people's hair.",
+    "options": [
+     "dentist",
+     "hairdresser",
+     "diver",
+     "manager"
+    ],
+    "y": 240.3
+   },
+   {
+    "n": 2,
+    "stem": "A ______ designs new buildings, schools and hospitals.",
+    "options": [
+     "architect",
+     "journalist",
+     "novelist",
+     "chef"
+    ],
+    "y": 287.1
+   },
+   {
+    "n": 3,
+    "stem": "An ______ makes new things that nobody has made before.",
+    "options": [
+     "actor",
+     "inventor",
+     "librarian",
+     "builder"
+    ],
+    "y": 333.9
+   },
+   {
+    "n": 4,
+    "stem": "After university, students ______ and can start working.",
+    "options": [
+     "are born",
+     "retire",
+     "get a degree",
+     "grow up"
+    ],
+    "y": 380.7
+   },
+   {
+    "n": 5,
+    "stem": "When people stop working at about sixty-five, they ______.",
+    "options": [
+     "retire",
+     "go to school",
+     "move house",
+     "find a job"
+    ],
+    "y": 427.5
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 21,
+  "heading": "Exercise B. Complete the sentences with words from the box.",
+  "kind": "exercise",
+  "y": 471.4,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ interviews people and writes articles for a newspaper.",
+    "options": [],
+    "y": 523.9
+   },
+   {
+    "n": 2,
+    "stem": "A ______ makes posters and adverts on a computer.",
+    "options": [],
+    "y": 540.5
+   },
+   {
+    "n": 3,
+    "stem": "A ______ plays football for a famous team and earns money from it.",
+    "options": [],
+    "y": 557.1
+   },
+   {
+    "n": 4,
+    "stem": "If you don't spend all your money, you can ______ for the future.",
+    "options": [],
+    "y": 573.7
+   },
+   {
+    "n": 5,
+    "stem": "Next summer, we will ______ and visit a new country.",
+    "options": [],
+    "y": 590.3
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 21,
+  "heading": "Exercise C. Read the passage and choose the correct answer for each gap.",
+  "kind": "exercise",
+  "y": 604.0,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 22,
+  "heading": "Exercise D — Extra practice. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 320.4,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ writes books and stories that people read for fun.",
+    "options": [
+     "novelist",
+     "diver",
+     "musician",
+     "nurse"
+    ],
+    "y": 335.2
+   },
+   {
+    "n": 2,
+    "stem": "A ______ works in and under the water.",
+    "options": [
+     "astronaut",
+     "diver",
+     "scientist",
+     "artist"
+    ],
+    "y": 382.0
+   },
+   {
+    "n": 3,
+    "stem": "Your personal ideas about something are your ______.",
+    "options": [
+     "housework",
+     "blog",
+     "opinion",
+     "celebration"
+    ],
+    "y": 428.8
+   },
+   {
+    "n": 4,
+    "stem": "Cleaning and cooking at home are part of the ______.",
+    "options": [
+     "feelings",
+     "housework",
+     "degree",
+     "business"
+    ],
+    "y": 475.5
+   },
+   {
+    "n": 5,
+    "stem": "A ______ looks after sick people in a hospital with the doctor.",
+    "options": [
+     "nurse",
+     "actor",
+     "builder",
+     "librarian"
+    ],
+    "y": 522.3
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 22,
+  "heading": "3 Listening",
+  "kind": "section",
+  "y": 573.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 22,
+  "heading": "Listening 1 — Future jobs and ambitions",
+  "kind": "listening",
+  "y": 593.0,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 23,
+  "heading": "Listening 2 — A class survey about jobs",
+  "kind": "listening",
+  "y": 221.1,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Aisha wants to be a ______.",
+    "options": [
+     "novelist",
+     "journalist",
+     "graphic designer"
+    ],
+    "y": 338.3
+   },
+   {
+    "n": 2,
+    "stem": "Khalid will be an ______.",
+    "options": [
+     "architect",
+     "electric vehicle",
+     "inventor"
+    ],
+    "y": 370.4
+   },
+   {
+    "n": 3,
+    "stem": "Most students in the class want to be ______.",
+    "options": [
+     "divers",
+     "journalists",
+     "teachers"
+    ],
+    "y": 416.4
+   },
+   {
+    "n": 4,
+    "stem": "How many students want to be journalists? Answer:",
+    "options": [],
+    "y": 448.5
+   },
+   {
+    "n": 5,
+    "stem": "What will all cars use in the future? Answer:",
+    "options": [],
+    "y": 493.9
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 23,
+  "heading": "Listening 3 — Life events in the future",
+  "kind": "listening",
+  "y": 538.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "When Mariam leaves school, she may ______.",
+    "options": [
+     "travel abroad",
+     "retire",
+     "start a business"
+    ],
+    "y": 623.6
+   },
+   {
+    "n": 2,
+    "stem": "Mariam will get a degree at ______.",
+    "options": [],
+    "y": 655.6
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 24,
+  "heading": "4 Reading",
+  "kind": "section",
+  "y": 175.0,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Budoor was talking to some friends about robots.",
+    "options": [],
+    "y": 648.0
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 25,
+  "heading": "5 Grammar",
+  "kind": "section",
+  "y": 189.4,
+  "items": [],
+  "numbering": []
  },
  {
   "page": 25,
   "heading": "A. will for predictions — choose the correct answer.",
+  "kind": "grammar",
   "y": 278.2,
   "items": [
    {
@@ -344,11 +1044,13 @@
     ],
     "y": 482.4
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 25,
   "heading": "B. Complete the sentences with might, may or could (more than one answer is",
+  "kind": "grammar",
   "y": 529.2,
   "items": [
    {
@@ -377,15 +1079,17 @@
    },
    {
     "n": 5,
-    "stem": "When I retire, I ______ sit by the sea with my family.",
+    "stem": "When I retire, I ______ sit by the sea with my family. Language panel — Making and responding to offers of help. Offer: Would you like a hand? · Shall I carry that for you? · I'll clean the shelves. Respond: That would be great! · Yes,",
     "options": [],
     "y": 625.9
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 26,
   "heading": "C. Offers of help — choose the best answer for each situation.",
+  "kind": "grammar",
   "y": 61.5,
   "items": [
    {
@@ -418,11 +1122,74 @@
     ],
     "y": 170.6
    }
-  ]
+  ],
+  "numbering": []
+ },
+ {
+  "page": 26,
+  "heading": "★ CHALLENGE",
+  "kind": "challenge",
+  "y": 214.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "I will to be a game designer when I grow up.",
+    "options": [],
+    "y": 260.1
+   },
+   {
+    "n": 2,
+    "stem": "She mights travel abroad next year.",
+    "options": [],
+    "y": 276.7
+   },
+   {
+    "n": 3,
+    "stem": "Will you comes to my party on Friday?",
+    "options": [],
+    "y": 293.3
+   },
+   {
+    "n": 4,
+    "stem": "He may is a diver one day.",
+    "options": [],
+    "y": 309.9
+   },
+   {
+    "n": 5,
+    "stem": "They won't to save money this year.",
+    "options": [],
+    "y": 326.5
+   },
+   {
+    "n": 6,
+    "stem": "I could finds a job in a big city.",
+    "options": [],
+    "y": 343.1
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 26,
+  "heading": "6 Speaking",
+  "kind": "section",
+  "y": 370.0,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 33,
+  "heading": "★ Keep Practising — Extra Exercises (not part of the exam)",
+  "kind": "challenge",
+  "y": 246.5,
+  "items": [],
+  "numbering": []
  },
  {
   "page": 33,
   "heading": "Extra A. Choose the correct answer.",
+  "kind": "extra",
   "y": 265.8,
   "items": [
    {
@@ -480,11 +1247,13 @@
     ],
     "y": 480.4
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 33,
   "heading": "Extra B. Complete each sentence with will, won't, might, may or could.",
+  "kind": "extra",
   "y": 528.2,
   "items": [
    {
@@ -517,11 +1286,13 @@
     "options": [],
     "y": 615.0
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 33,
   "heading": "Extra C. Make offers of help. Complete each offer.",
+  "kind": "extra",
   "y": 630.9,
   "items": [
    {
@@ -530,11 +1301,13 @@
     "options": [],
     "y": 645.7
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 34,
   "heading": "Extra D. Choose the correct answer.",
+  "kind": "extra",
   "y": 99.4,
   "items": [
    {
@@ -570,11 +1343,13 @@
     ],
     "y": 214.0
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 34,
   "heading": "Extra E. Complete each sentence with will, might, may or could.",
+  "kind": "extra",
   "y": 261.9,
   "items": [
    {
@@ -595,11 +1370,13 @@
     "options": [],
     "y": 312.7
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 34,
   "heading": "Extra F. Choose the correct answer.",
+  "kind": "extra",
   "y": 328.6,
   "items": [
    {
@@ -646,11 +1423,300 @@
     ],
     "y": 493.2
    }
-  ]
+  ],
+  "numbering": []
+ },
+ {
+  "page": 36,
+  "heading": "1 Vocabulary",
+  "kind": "section",
+  "y": 271.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 37,
+  "heading": "Exercise A. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 476.9,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ is the true story of a real person’s life.",
+    "options": [
+     "biography",
+     "recipe book",
+     "drama",
+     "poetry"
+    ],
+    "y": 492.3
+   },
+   {
+    "n": 2,
+    "stem": "A ______ tells you how to cook delicious food.",
+    "options": [
+     "science fiction",
+     "recipe book",
+     "biography",
+     "horror story"
+    ],
+    "y": 568.1
+   },
+   {
+    "n": 3,
+    "stem": "Very small means ______.",
+    "options": [
+     "huge",
+     "steep",
+     "tiny",
+     "bright"
+    ],
+    "y": 614.9
+   },
+   {
+    "n": 4,
+    "stem": "A ______ is a long, narrow space under the ground.",
+    "options": [],
+    "y": 661.6
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 38,
+  "heading": "Exercise B. Complete the sentences with words from the box.",
+  "kind": "exercise",
+  "y": 245.3,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ has lots of pictures and some text.",
+    "options": [],
+    "y": 297.8
+   },
+   {
+    "n": 2,
+    "stem": "The detective found an important ______ near the door.",
+    "options": [],
+    "y": 314.4
+   },
+   {
+    "n": 3,
+    "stem": "The police questioned the ______ for two hours.",
+    "options": [],
+    "y": 331.0
+   },
+   {
+    "n": 4,
+    "stem": "Cody and Nancy wanted to ______ the mystery of the castle.",
+    "options": [],
+    "y": 347.6
+   },
+   {
+    "n": 5,
+    "stem": "The old castle stood on a ______ hill above the village.",
+    "options": [],
+    "y": 364.2
+   },
+   {
+    "n": 6,
+    "stem": "It was a ______ little village by the sea.",
+    "options": [],
+    "y": 380.8
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 38,
+  "heading": "Exercise C. Read the passage and choose the correct answer for each gap.",
+  "kind": "exercise",
+  "y": 394.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "detective",
+     "recipe",
+     "biography",
+     "drama"
+    ],
+    "y": 527.5
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "horror",
+     "poetry",
+     "science fiction",
+     "fantasy"
+    ],
+    "y": 574.3
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [
+     "recipe",
+     "classic",
+     "science fiction",
+     "mystery"
+    ],
+    "y": 621.1
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 39,
+  "heading": "Exercise D — Extra practice. Choose the correct answer.",
+  "kind": "exercise",
+  "y": 119.6,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ is a group of people who join together for a purpose.",
+    "options": [
+     "league",
+     "sign",
+     "plan",
+     "castle"
+    ],
+    "y": 134.4
+   },
+   {
+    "n": 2,
+    "stem": "The noises came from a ______ room that nobody knew about.",
+    "options": [
+     "bright",
+     "secret",
+     "popular",
+     "gorgeous"
+    ],
+    "y": 181.2
+   },
+   {
+    "n": 3,
+    "stem": "I could not sleep after that ______ story — it was so scary!",
+    "options": [
+     "mystery",
+     "horror",
+     "recipe",
+     "classic"
+    ],
+    "y": 228.0
+   },
+   {
+    "n": 4,
+    "stem": "The view from the top of the tower was ______.",
+    "options": [
+     "terrible",
+     "empty",
+     "gorgeous",
+     "dark"
+    ],
+    "y": 274.8
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 39,
+  "heading": "3 Listening",
+  "kind": "section",
+  "y": 326.1,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 39,
+  "heading": "Listening 1 — Two friends talk about the books they like",
+  "kind": "listening",
+  "y": 345.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Khalid is reading ______.",
+    "options": [
+     "science fiction",
+     "a detective story",
+     "a biography"
+    ],
+    "y": 430.9
+   },
+   {
+    "n": 2,
+    "stem": "Khalid’s sister loves ______.",
+    "options": [
+     "poetry",
+     "horror stories",
+     "graphic novels"
+    ],
+    "y": 462.9
+   },
+   {
+    "n": 3,
+    "stem": "Omar’s brother prefers ______.",
+    "options": [
+     "adventure stories",
+     "biographies",
+     "poems"
+    ],
+    "y": 495.0
+   },
+   {
+    "n": 4,
+    "stem": "Omar does not like horror stories because they are ______.",
+    "options": [
+     "boring",
+     "too long",
+     "too scary"
+    ],
+    "y": 527.1
+   },
+   {
+    "n": 5,
+    "stem": "The library is buying the new graphic novels ______.",
+    "options": [
+     "next month",
+     "next week",
+     "on Thursday"
+    ],
+    "y": 559.1
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 39,
+  "heading": "Listening 2 — A radio interview with a young writer",
+  "kind": "listening",
+  "y": 591.2,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 40,
+  "heading": "Listening 3 — A guide talks about a famous castle",
+  "kind": "listening",
+  "y": 170.5,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 40,
+  "heading": "4 Reading",
+  "kind": "section",
+  "y": 337.5,
+  "items": [],
+  "numbering": []
  },
  {
   "page": 42,
   "heading": "A. Rewrite the sentences as reported speech.",
+  "kind": "grammar",
   "y": 185.6,
   "items": [
    {
@@ -689,11 +1755,13 @@
     "options": [],
     "y": 368.6
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 42,
   "heading": "B. Reported speech — choose the correct answer.",
+  "kind": "grammar",
   "y": 401.9,
   "items": [
    {
@@ -720,7 +1788,7 @@
    },
    {
     "n": 3,
-    "stem": "Aida said, “My parents want to visit England.” → Aida said that ______",
+    "stem": "Aida said, “My parents want to visit England.” → Aida said that ______ parents wanted to visit England.",
     "options": [
      "my",
      "her",
@@ -740,11 +1808,13 @@
     ],
     "y": 573.2
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 43,
   "heading": "C. Complete the sentences with the Present or Past simple passive of the verb in",
+  "kind": "grammar",
   "y": 98.0,
   "items": [
    {
@@ -783,11 +1853,13 @@
     "options": [],
     "y": 211.4
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 43,
   "heading": "D. The passive — choose the correct answer.",
+  "kind": "grammar",
   "y": 228.0,
   "items": [
    {
@@ -834,11 +1906,13 @@
     ],
     "y": 385.4
    }
-  ]
+  ],
+  "numbering": []
  },
  {
   "page": 43,
   "heading": "E. Panel practice — choose the best reply.",
+  "kind": "grammar",
   "y": 496.2,
   "items": [
    {
@@ -874,42 +1948,289 @@
     ],
     "y": 606.8
    }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 44,
+  "heading": "6 Speaking",
+  "kind": "section",
+  "y": 80.3,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 44,
+  "heading": "★ CHALLENGE — Odd one out",
+  "kind": "challenge",
+  "y": 247.0,
+  "items": [
+   {
+    "n": 1,
+    "stem": "fantasy story · science fiction · horror story · recipe book",
+    "options": [],
+    "y": 286.3
+   },
+   {
+    "n": 2,
+    "stem": "tiny · huge · steep · solve",
+    "options": [],
+    "y": 302.9
+   },
+   {
+    "n": 3,
+    "stem": "peak · slope · foot )of a mountain( · tunnel",
+    "options": [],
+    "y": 319.5
+   },
+   {
+    "n": 4,
+    "stem": "climate · population · location · poetry",
+    "options": [],
+    "y": 336.1
+   },
+   {
+    "n": 5,
+    "stem": "was built · is visited · are taken · he reads",
+    "options": [],
+    "y": 352.7
+   },
+   {
+    "n": 6,
+    "stem": "bigger than · smaller than · the same as · was stolen 7 Writing — A detective story Write a good detective story (at least 100 words). Plan first: a crime or mystery · a detective · two or three clues · a suspect · a surprising ending that solves the mystery. Use adjectives from this unit (dark, secret, strange, tiny, huge) and at least two passive sentences (The window was broken. The letter was found under the desk.). Use correct punctuation for speech.",
+    "options": [],
+    "y": 369.3
+   }
+  ],
+  "numbering": []
+ },
+ {
+  "page": 111,
+  "heading": "Listening 1",
+  "kind": "listening",
+  "y": 222.5,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 111,
+  "heading": "Listening 2",
+  "kind": "listening",
+  "y": 238.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 111,
+  "heading": "Listening 3",
+  "kind": "listening",
+  "y": 266.8,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 111,
+  "heading": "★ Challenge",
+  "kind": "challenge",
+  "y": 436.3,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 115,
+  "heading": "Listening 1",
+  "kind": "listening",
+  "y": 222.5,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 115,
+  "heading": "Listening 2",
+  "kind": "listening",
+  "y": 238.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 115,
+  "heading": "Listening 3",
+  "kind": "listening",
+  "y": 254.9,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 115,
+  "heading": "★ Challenge (error-",
+  "kind": "challenge",
+  "y": 409.6,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 118,
+  "heading": "★ More Practice — with Answers",
+  "kind": "challenge",
+  "y": 30.9,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ designs the pages and pictures for websites and adverts. → a) graphic designer",
+    "options": [
+     "diver",
+     "hairdresser"
+    ],
+    "y": 64.3
+   },
+   {
+    "n": 2,
+    "stem": "I ______ my degree next year — I'm sure. → a) will gets b) will get c) gets will",
+    "options": [],
+    "y": 95.9
+   },
+   {
+    "n": 3,
+    "stem": "She ______ move house, but she isn't sure yet. → a) may b) mays c) may to",
+    "options": [],
+    "y": 113.0
+   },
+   {
+    "n": 4,
+    "stem": "“Shall I help you with the shopping?” → a) I disagree! b) That would be great! c) I was born here.",
+    "options": [],
+    "y": 130.1
+   },
+   {
+    "n": 5,
+    "stem": "People usually ______ when they are about sixty-five. → a) are born b) go to school c) retire Write each sentence correctly.",
+    "options": [],
+    "y": 161.7
+   },
+   {
+    "n": 1,
+    "stem": "He wills be a doctor. → He will be a doctor.",
+    "options": [],
+    "y": 205.2
+   },
+   {
+    "n": 2,
+    "stem": "I might to travel abroad. → I might travel abroad.",
+    "options": [],
+    "y": 222.3
+   },
+   {
+    "n": 3,
+    "stem": "Will she comes tomorrow? → Will she come tomorrow? Writing — marking What to look for guide (15 marks) Content (5) Organisation (5) Language (5)",
+    "options": [],
+    "y": 239.4
+   }
+  ],
+  "numbering": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   1,
+   2,
+   3
   ]
  },
  {
-  "page": 111,
-  "heading": "★ Challenge 1–e (People used to travel by horse and carriage) · 2–g (The bus for the",
-  "y": 436.3,
-  "items": []
- },
- {
-  "page": 111,
-  "heading": "Unit Quiz 1 b · 2 c (didn't use to) · 3 d (leaves — timetable) · 4 a (are visiting —",
-  "y": 487.6,
-  "items": []
- },
- {
-  "page": 115,
-  "heading": "★ Challenge (error- 1 I will be a game designer when I grow up. (will to be ✗ — no to after",
-  "y": 409.6,
-  "items": []
- },
- {
-  "page": 115,
-  "heading": "Unit Quiz 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept:",
-  "y": 559.2,
-  "items": []
+  "page": 119,
+  "heading": "Listening 1",
+  "kind": "listening",
+  "y": 210.6,
+  "items": [],
+  "numbering": []
  },
  {
   "page": 119,
-  "heading": "★ Challenge (odd 1 recipe book — the others are story/fiction types · 2 solve — a verb;",
+  "heading": "Listening 2",
+  "kind": "listening",
+  "y": 226.8,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 119,
+  "heading": "Listening 3 (notes)",
+  "kind": "listening",
+  "y": 254.9,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 119,
+  "heading": "★ Challenge (odd",
+  "kind": "challenge",
   "y": 488.3,
-  "items": []
+  "items": [],
+  "numbering": []
  },
  {
-  "page": 119,
-  "heading": "Unit Quiz Vocabulary: 1 a · 2 b · 3 b · 4 c · 5 a · Grammar & Reading: 6 b · 7 b · 8 b ·",
-  "y": 551.5,
-  "items": []
+  "page": 126,
+  "heading": "Listening 1 (Items 1–5)",
+  "kind": "listening",
+  "y": 317.0,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 126,
+  "heading": "Listening 2 (Items 6–10) 6. True · 7. False · 8. False · 9. True · 10. False",
+  "kind": "listening",
+  "y": 342.1,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 126,
+  "heading": "Listening 1 (Audio: G7B_M1_listening1.mp3)",
+  "kind": "listening",
+  "y": 507.0,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 127,
+  "heading": "Listening 2 (Audio: G7B_M1_listening2.mp3)",
+  "kind": "listening",
+  "y": 298.3,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 131,
+  "heading": "Listening 2 (Audio: G7B_M2_listening2.mp3)",
+  "kind": "listening",
+  "y": 106.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 134,
+  "heading": "Listening 2 (Audio: G7B_M3_listening2.mp3)",
+  "kind": "listening",
+  "y": 138.6,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 137,
+  "heading": "Listening 2 (Audio: G7B_M4_listening2.mp3)",
+  "kind": "listening",
+  "y": 106.7,
+  "items": [],
+  "numbering": []
+ },
+ {
+  "page": 140,
+  "heading": "Listening 2 (Audio: G7B_M5_listening2.mp3)",
+  "kind": "listening",
+  "y": 106.7,
+  "items": [],
+  "numbering": []
  }
 ]
