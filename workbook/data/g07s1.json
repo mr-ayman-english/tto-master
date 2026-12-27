@@ -536,7 +536,39 @@
      "scored": false,
      "items": [],
      "instr": "Form: I / you / we / they have + past participle; he / she / it has + past participle. Examples: I've been a comedian for a long time. He's lived here since he was eight. She hasn't visited the planetarium yet. Use: for things that started in the past and are still true now. for + a period of time: for ten years / for a long time / for two weeks. since + a point in time: since 2019 / since he was eight / since last Friday. Exam tip: for answers 'How long?' with a period; since answers with a starting point. Never use a finished past time with the present perfect.",
-     "titleAr": "شرح القاعدة: المضارع التام مع since و for"
+     "titleAr": "شرح القاعدة: المضارع التام مع since و for",
+     "blocks": [
+      {
+       "k": "form",
+       "t": [
+        "I / you / we / they + have + past participle",
+        "he / she / it + has + past participle"
+       ]
+      },
+      {
+       "k": "examples",
+       "t": [
+        "I've been a comedian for a long time.",
+        "He's lived here since he was eight.",
+        "She hasn't visited the planetarium yet."
+       ]
+      },
+      {
+       "k": "use",
+       "t": [
+        "لأشياء بدأت في الماضي وما زالت صحيحة الآن.",
+        "for + مدة زمنية: for ten years / for a long time / for two weeks",
+        "since + نقطة زمنية: since 2019 / since he was eight / since last Friday"
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "for مع السؤال How long? والإجابة بمدة، و since مع نقطة بداية.",
+        "لا تستخدم زمناً منتهياً مع المضارع التام."
+       ]
+      }
+     ]
     },
     {
      "id": "1.11",
@@ -552,7 +584,35 @@
      "scored": false,
      "items": [],
      "instr": "Use the present continuous (am/is/are + verb-ing) for future plans that are already arranged - we know the time and place. I'm seeing friends tonight - we decided the time. We're going to the museum tomorrow - we have the tickets. She isn't working on Friday - it's in her plan. There is almost always a future time word: tonight, tomorrow, next week, on Friday. Exam tip: if the sentence has tonight / tomorrow / next week and an arrangement, choose the -ing form: 'We are visiting the aquarium tomorrow.'",
-     "titleAr": "شرح القاعدة: المضارع المستمر للمستقبل (ترتيبات مؤكدة)"
+     "titleAr": "شرح القاعدة: المضارع المستمر للمستقبل (ترتيبات مؤكدة)",
+     "blocks": [
+      {
+       "k": "use",
+       "t": [
+        "نستخدم المضارع المستمر (am/is/are + verb-ing) لخطط المستقبل المرتّبة — نعرف الوقت والمكان."
+       ]
+      },
+      {
+       "k": "examples",
+       "t": [
+        "I'm seeing friends tonight — we decided the time.",
+        "We're going to the museum tomorrow — we have the tickets.",
+        "She isn't working on Friday — it's in her plan."
+       ]
+      },
+      {
+       "k": "note",
+       "t": [
+        "غالباً يوجد ظرف زمن مستقبلي: tonight, tomorrow, next week, on Friday."
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "لو الجملة فيها tonight / tomorrow / next week وترتيب مؤكد، اختر صيغة -ing: We are visiting the aquarium tomorrow."
+       ]
+      }
+     ]
     },
     {
      "id": "1.12",
@@ -796,7 +856,27 @@
      "scored": false,
      "items": [],
      "instr": "Reading skill - reading adverts: an advert gives facts fast: what the event is, where and when it happens, and how much tickets cost. When you read an advert, find these four facts first - exam questions almost always test them. Question Where to look in the advert What is the event? the big title Where is it? the place line, near the bottom When is it? the date and time How much is it? the price line (adult / child) Culture note: performers around the world entertain people in different ways: clowns and acrobats in circuses, puppeteers in street theatres, and stunt performers in films. In Oman, storytellers and musicians have entertained families for hundreds of years, and today presenters and performers entertain us on TV and at festivals.",
-     "titleAr": "مهارة القراءة والثقافة: الإعلانات والفنانون حول العالم"
+     "titleAr": "مهارة القراءة والثقافة: الإعلانات والفنانون حول العالم",
+     "blocks": [
+      {
+       "k": "skill",
+       "t": [
+        "الإعلان يعطي الحقائق بسرعة: ما الحدث، وأين ومتى، وبكم التذاكر.",
+        "وأنت تقرأ إعلاناً، ابحث عن هذه الحقائق الأربع أولاً — أسئلة الامتحان تختبرها دائماً.",
+        "ما الحدث؟ ← العنوان الكبير",
+        "أين؟ ← سطر المكان، قرب أسفل الإعلان",
+        "متى؟ ← التاريخ والوقت",
+        "بكم؟ ← سطر السعر (كبير / صغير)"
+       ]
+      },
+      {
+       "k": "culture",
+       "t": [
+        "الفنانون حول العالم يسلّون الناس بطرق مختلفة: المهرّجون والأكروبات في السيرك، ومحرّكو العرائس في مسارح الشارع، ومؤدو المشاهد الخطرة في الأفلام.",
+        "في عُمان، الحكواتيون والموسيقيون يسلّون العائلات منذ مئات السنين، واليوم يسلّينا المذيعون والفنانون في التلفزيون والمهرجانات."
+       ]
+      }
+     ]
     },
     {
      "id": "1.16",
@@ -988,7 +1068,39 @@
      "scored": false,
      "items": [],
      "instr": "Buying tickets: Can I have four tickets, please? - Yes, of course. Adults or children? | One adult and three children, please. - That's twenty-five rials, please. | What time does the show start? - At seven thirty. Enjoy the show! Pronunciation - the schwa /ə/: many job words end with the weak sound /ə/: presenter, performer, writer, animator, operator, designer, editor. The last part is never strong. Listen and repeat: presENter, perFORMer, WAITer. Mini dialogue: A: Can I have three tickets for the puppet show, please? B: Adults or children? A: One adult and two children, please. B: That's twelve rials. A: What time does it start? B: At five o'clock.",
-     "titleAr": "إنجليزي في الحياة والنطق: شراء التذاكر"
+     "titleAr": "إنجليزي في الحياة والنطق: شراء التذاكر",
+     "blocks": [
+      {
+       "k": "dialogue",
+       "t": [
+        "A: Can I have four tickets, please?",
+        "B: Yes, of course. Adults or children?",
+        "A: One adult and three children, please.",
+        "B: That's twenty-five rials, please.",
+        "A: What time does the show start?",
+        "B: At seven thirty. Enjoy the show!"
+       ]
+      },
+      {
+       "k": "pron",
+       "t": [
+        "الصوت الضعيف /ə/: كثير من أسماء المهن تنتهي بهذا الصوت: presenter, performer, writer, animator, operator, designer, editor.",
+        "الجزء الأخير لا يُنطق قوياً أبداً.",
+        "اسمع وكرّر: presENter, perFORMer, WAITer."
+       ]
+      },
+      {
+       "k": "pattern",
+       "t": [
+        "A: Can I have three tickets for the puppet show, please?",
+        "B: Adults or children?",
+        "A: One adult and two children, please.",
+        "B: That's twelve rials.",
+        "A: What time does it start?",
+        "B: At five o'clock."
+       ]
+      }
+     ]
     },
     {
      "id": "1.21",
@@ -1004,7 +1116,34 @@
      "scored": false,
      "items": [],
      "instr": "Complete the dialogue with your own words. Then practise it with a partner. A: Can I help you? B: A: Adults or children? B: A: That's fifteen rials, please. B: A: The show starts at six o'clock, B: Now change roles and make your own dialogue for the 3D cinema or the ice rink!",
-     "titleAr": "تدريب المحادثة: في شبّاك التذاكر"
+     "titleAr": "تدريب المحادثة: في شبّاك التذاكر",
+     "blocks": [
+      {
+       "k": "task",
+       "t": [
+        "أكمل الحوار بكلماتك، ثم تدرّب عليه مع زميل."
+       ]
+      },
+      {
+       "k": "dialogue",
+       "t": [
+        "A: Can I help you?",
+        "B: …",
+        "A: Adults or children?",
+        "B: …",
+        "A: That's fifteen rials, please.",
+        "B: …",
+        "A: The show starts at six o'clock.",
+        "B: …"
+       ]
+      },
+      {
+       "k": "task",
+       "t": [
+        "بدّلا الدور، واعملا حواراً جديداً للسينما ثلاثية الأبعاد أو حلبة التزحلق!"
+       ]
+      }
+     ]
     },
     {
      "id": "1.22",
@@ -3231,7 +3370,30 @@
      "scored": false,
      "items": [],
      "instr": "How sure? / Modal / Example. sure (yes): must + be / have - It has a hump - it must be a camel. possible: may / might / could + be / have - It may be a bird. It could have fur. sure (no): can't + be / have - It can't be a hedgehog - it's too big! We make deductions from evidence - something we can see or know: 'It has feathers, so it must be a bird.' Exam tip: can't is the opposite of must in deductions - not of ability. 'It can't be a lion' = I'm sure it is NOT a lion.",
-     "titleAr": "شرح القاعدة: أفعال الاستنتاج must و may و might و could و can't"
+     "titleAr": "شرح القاعدة: أفعال الاستنتاج must و may و might و could و can't",
+     "blocks": [
+      {
+       "k": "rule",
+       "t": [
+        "متأكد (نعم): must + be / have — It has a hump — it must be a camel.",
+        "محتمل: may / might / could + be / have — It may be a bird. It could have fur.",
+        "متأكد (لا): can't + be / have — It can't be a hedgehog — it's too big!"
+       ]
+      },
+      {
+       "k": "use",
+       "t": [
+        "نستنتج من دليل نراه أو نعرفه: It has feathers, so it must be a bird."
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "can't عكس must في الاستنتاج، وليست عكس القدرة.",
+        "It can't be a lion = أنا متأكد أنه ليس أسداً."
+       ]
+      }
+     ]
     },
     {
      "id": "2.11",
@@ -3247,7 +3409,35 @@
      "scored": false,
      "items": [],
      "instr": "For real future possibilities, use if + present simple in one half and will + verb in the other. If you come with us, you'll see amazing animals. If it rains, we won't go to the park. The two halves can change places: You'll see amazing animals if you come with us. (no comma) Be careful: after if we use the present simple, NOT 'will': If you come, not 'If you will come'. Exam tip: find the half with if first - it is always present simple. The other half has will / won't.",
-     "titleAr": "شرح القاعدة: الشرط الأول (first conditional)"
+     "titleAr": "شرح القاعدة: الشرط الأول (first conditional)",
+     "blocks": [
+      {
+       "k": "form",
+       "t": [
+        "if + المضارع البسيط في نصف الجملة، و will + الفعل في النصف الآخر.",
+        "If you come with us, you'll see amazing animals.",
+        "If it rains, we won't go to the park."
+       ]
+      },
+      {
+       "k": "note",
+       "t": [
+        "يمكن أن يتبادل النصفان مكانهما: You'll see amazing animals if you come with us. (بدون فاصلة)"
+       ]
+      },
+      {
+       "k": "careful",
+       "t": [
+        "بعد if نستخدم المضارع البسيط، لا will: نقول If you come، وليس If you will come."
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "ابحث أولاً عن نصف الجملة الذي فيه if — هو دائماً مضارع بسيط. النصف الآخر فيه will / won't."
+       ]
+      }
+     ]
     },
     {
      "id": "2.12",
@@ -3452,7 +3642,27 @@
      "scored": false,
      "items": [],
      "instr": "Reading skill - information texts: an information text gives facts about one thing. Before you read, look at the title and any pictures - they tell you the topic. Each paragraph usually tells you one group of facts: where it lives, what it looks like, what it eats, how it lives. When you answer questions, find the paragraph for that fact first. Culture note: many countries have a national animal. Scotland's national animal is the unicorn (yes, a magic animal!). Australia has the kangaroo. India has the tiger, and the USA has the bald eagle. Oman is famous for the Arabian oryx - a beautiful white desert antelope. It almost died out, but Oman brought it back to the wild. You can see it on Omani stamps and on the tails of Oman Air planes!",
-     "titleAr": "مهارة القراءة والثقافة: النصوص المعلوماتية والحيوانات الوطنية"
+     "titleAr": "مهارة القراءة والثقافة: النصوص المعلوماتية والحيوانات الوطنية",
+     "blocks": [
+      {
+       "k": "skill",
+       "t": [
+        "النص المعلوماتي يعطي حقائق عن شيء واحد.",
+        "قبل القراءة، انظر إلى العنوان والصور — تخبرك بالموضوع.",
+        "كل فقرة عادةً تعطي مجموعة حقائق: أين يعيش، وكيف يبدو، وماذا يأكل، وكيف يحيا.",
+        "عند الإجابة، ابحث أولاً عن الفقرة التي فيها تلك الحقيقة."
+       ]
+      },
+      {
+       "k": "culture",
+       "t": [
+        "كثير من الدول لها حيوان وطني. الحيوان الوطني لاسكتلندا هو وحيد القرن (نعم، حيوان سحري!).",
+        "أستراليا عندها الكنغر، والهند عندها النمر، وأمريكا عندها النسر الأصلع.",
+        "عُمان مشهورة بالمها العربي — ظبي صحراوي أبيض جميل. كاد ينقرض، لكن عُمان أعادته إلى البرية.",
+        "تراه على الطوابع العُمانية وعلى ذيل طائرات الطيران العُماني!"
+       ]
+      }
+     ]
     },
     {
      "id": "2.16",
@@ -3644,7 +3854,37 @@
      "scored": false,
      "items": [],
      "instr": "Strong feeling: I can't stand spiders! (= I hate them) | I love dolphins. | They terrify me! Friendly feeling: I don't mind ants. (= they are OK) | I quite like cats. | They're not my favourite, but they're OK. Useful pattern: What do you think of snakes? - I can't stand them! / I don't mind them. Pronunciation - stressed syllables: in long words, one syllable is strong: ANtennae (an-TEN-ee), WHISkers, FLIPpers. Listen and repeat: BEAK, TONGUE, HUMP, an-TEN-nae, FLIP-pers, WHIS-kers. Mini dialogue: A: What do you think of scorpions? B: I can't stand them! They terrify me. A: Really? I don't mind them.",
-     "titleAr": "إنجليزي في الحياة والنطق: التعبير عمّا تحب"
+     "titleAr": "إنجليزي في الحياة والنطق: التعبير عمّا تحب",
+     "blocks": [
+      {
+       "k": "rule",
+       "t": [
+        "شعور قوي: I can't stand spiders! (= I hate them) / I love dolphins. / They terrify me!",
+        "شعور ودّي: I don't mind ants. (= they are OK) / I quite like cats. / They're not my favourite, but they're OK."
+       ]
+      },
+      {
+       "k": "pattern",
+       "t": [
+        "What do you think of snakes? — I can't stand them! / I don't mind them."
+       ]
+      },
+      {
+       "k": "pron",
+       "t": [
+        "المقاطع المشدّدة: في الكلمات الطويلة مقطع واحد يكون قوياً: ANtennae (an-TEN-ee), WHISkers, FLIPpers.",
+        "اسمع وكرّر: BEAK, TONGUE, HUMP, an-TEN-nae, FLIP-pers, WHIS-kers."
+       ]
+      },
+      {
+       "k": "dialogue",
+       "t": [
+        "A: What do you think of scorpions?",
+        "B: I can't stand them! They terrify me.",
+        "A: Really? I don't mind them."
+       ]
+      }
+     ]
     },
     {
      "id": "2.21",
@@ -3660,7 +3900,34 @@
      "scored": false,
      "items": [],
      "instr": "Complete the dialogue with your own answers. Then practise it with a partner. A: What do you think of snakes? B: A: And what about spiders? B: A: Which animal do you love? Why? B: A: If we go to the safari park tomorrow, what will you take? B: Now change roles. Ask about two more animals!",
-     "titleAr": "تدريب المحادثة: ما رأيك؟"
+     "titleAr": "تدريب المحادثة: ما رأيك؟",
+     "blocks": [
+      {
+       "k": "task",
+       "t": [
+        "أكمل الحوار بإجاباتك، ثم تدرّب عليه مع زميل."
+       ]
+      },
+      {
+       "k": "dialogue",
+       "t": [
+        "A: What do you think of snakes?",
+        "B: …",
+        "A: And what about spiders?",
+        "B: …",
+        "A: Which animal do you love? Why?",
+        "B: …",
+        "A: If we go to the safari park tomorrow, what will you take?",
+        "B: …"
+       ]
+      },
+      {
+       "k": "task",
+       "t": [
+        "بدّلا الدور، واسألا عن حيوانين آخرين!"
+       ]
+      }
+     ]
     },
     {
      "id": "2.22",
@@ -6010,7 +6277,30 @@
      "scored": false,
      "items": [],
      "instr": "Use / Form / Example. a plan (decided before now): going to + verb - We are going to travel to Salalah next week. a prediction from evidence you see: going to + verb - Look at those clouds! It is going to rain. a decision you make NOW: will + verb - 'The bags are heavy!' 'I'll help you.' a prediction or opinion (I think...): will + verb - I think the trip will be amazing. Short forms: I'll, we'll, you'll; negative: won't (= will not), isn't/aren't going to. Exam tip: if the sentence starts with Look! or evidence you can see, choose going to. If it starts with I think, choose will.",
-     "titleAr": "شرح القاعدة: الحديث عن المستقبل بـ going to و will"
+     "titleAr": "شرح القاعدة: الحديث عن المستقبل بـ going to و will",
+     "blocks": [
+      {
+       "k": "rule",
+       "t": [
+        "خطة مقرّرة قبل الآن: going to + الفعل — We are going to travel to Salalah next week.",
+        "توقّع من دليل تراه: going to + الفعل — Look at those clouds! It is going to rain.",
+        "قرار تتخذه الآن: will + الفعل — 'The bags are heavy!' 'I'll help you.'",
+        "توقّع أو رأي (I think...): will + الفعل — I think the trip will be amazing."
+       ]
+      },
+      {
+       "k": "note",
+       "t": [
+        "الصيغ القصيرة: I'll, we'll, you'll؛ النفي: won't (= will not), isn't/aren't going to."
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "لو الجملة تبدأ بـ Look! أو دليل تراه، اختر going to. ولو تبدأ بـ I think، اختر will."
+       ]
+      }
+     ]
     },
     {
      "id": "3.11",
@@ -6026,7 +6316,42 @@
      "scored": false,
      "items": [],
      "instr": "For fixed times - timetables, programmes and schedules - we use the present simple to talk about the future. a bus schedule: The bus leaves at 7.30 tomorrow morning. a flight schedule: The plane arrives in Salalah at 10 o'clock. a school programme: The trip starts on Thursday and finishes on Saturday. Be careful: use this only for fixed public times, not for your own plans. The train leaves at 9 (timetable) but We're going to catch the 9 o'clock train (our plan). Remember the -s with he/she/it: The plane lands at six. Exam tip: bus/train/flight/ship + a clock time in the sentence = present simple for the future.",
-     "titleAr": "شرح القاعدة: المضارع البسيط للمستقبل (الجداول والمواعيد)"
+     "titleAr": "شرح القاعدة: المضارع البسيط للمستقبل (الجداول والمواعيد)",
+     "blocks": [
+      {
+       "k": "use",
+       "t": [
+        "للأوقات الثابتة — الجداول والبرامج والمواعيد — نستخدم المضارع البسيط للحديث عن المستقبل."
+       ]
+      },
+      {
+       "k": "examples",
+       "t": [
+        "جدول باص: The bus leaves at 7.30 tomorrow morning.",
+        "جدول رحلة: The plane arrives in Salalah at 10 o'clock.",
+        "برنامج مدرسي: The trip starts on Thursday and finishes on Saturday."
+       ]
+      },
+      {
+       "k": "careful",
+       "t": [
+        "استخدم هذا للأوقات العامة الثابتة فقط، لا لخططك الشخصية.",
+        "The train leaves at 9 (جدول) لكن We're going to catch the 9 o'clock train (خطتنا)."
+       ]
+      },
+      {
+       "k": "note",
+       "t": [
+        "تذكّر إضافة -s مع he/she/it: The plane lands at six."
+       ]
+      },
+      {
+       "k": "tip",
+       "t": [
+        "bus/train/flight/ship + وقت بالساعة في الجملة = مضارع بسيط للمستقبل."
+       ]
+      }
+     ]
     },
     {
      "id": "3.12",
@@ -6228,7 +6553,27 @@
      "scored": false,
      "items": [],
      "instr": "Reading skill - stories and narratives: a story tells events in time order. While you read, follow who, where and when, and watch for time words: first, then, suddenly, at last, after that. They help you put the events in order and answer questions. Culture note - famous railways: trains changed the way people travel. The Trans-Siberian Railway in Russia is the longest railway line in the world - about 9,289 km from Moscow to Vladivostok, and the journey takes about seven days! The famous Orient Express carried passengers in luxury from Paris to Istanbul. Today, high-speed trains in Japan and China travel at more than 300 km per hour. Here in the Gulf, the new Etihad Rail connects the cities of the UAE - one day, trains may connect all of Arabia!",
-     "titleAr": "مهارة القراءة والثقافة: قصص السفر وأشهر السكك الحديدية"
+     "titleAr": "مهارة القراءة والثقافة: قصص السفر وأشهر السكك الحديدية",
+     "blocks": [
+      {
+       "k": "skill",
+       "t": [
+        "القصة تحكي الأحداث بترتيب زمني.",
+        "وأنت تقرأ، تابع مَن وأين ومتى، وانتبه لكلمات الزمن: first, then, suddenly, at last, after that.",
+        "هذه الكلمات تساعدك على ترتيب الأحداث والإجابة."
+       ]
+      },
+      {
+       "k": "culture",
+       "t": [
+        "القطارات غيّرت طريقة سفر الناس.",
+        "سكة حديد ترانس سيبيريا في روسيا أطول خط حديد في العالم — نحو 9,289 كم من موسكو إلى فلاديفوستوك، والرحلة تستغرق نحو سبعة أيام!",
+        "قطار الشرق السريع الشهير نقل المسافرين برفاهية من باريس إلى إستنبول.",
+        "اليوم قطارات اليابان والصين السريعة تسير بأكثر من 300 كم في الساعة.",
+        "هنا في الخليج، قطار الاتحاد الجديد يربط مدن الإمارات — ويوماً ما قد تربط القطارات كل الجزيرة العربية!"
+       ]
+      }
+     ]
     },
     {
      "id": "3.16",
@@ -6415,7 +6760,38 @@
      "scored": false,
      "items": [],
      "instr": "Feeling - What you say: happy and excited - I can't wait! / I'm really looking forward to the trip. | a little worried - I'm a bit nervous about the flight. / I hope it won't rain. | sure and calm - Don't worry - everything will be fine. / I'm sure we'll have a great time. Useful pattern: How do you feel about the trip? - I'm excited! I can't wait to explore the mountains. Pronunciation - stress in questions: in Wh-questions, the important word is strong, and the voice goes DOWN at the end: WHERE are you GOing? WHEN does the bus LEAVE? In yes/no questions, the voice goes UP at the end: Are you READy? Mini dialogue: A: How do you feel about the school trip? B: I'm excited - I can't wait! But I'm a bit nervous about the long bus journey. A: Don't worry, it'll be fun!",
-     "titleAr": "إنجليزي في الحياة والنطق: المشاعر تجاه المستقبل"
+     "titleAr": "إنجليزي في الحياة والنطق: المشاعر تجاه المستقبل",
+     "blocks": [
+      {
+       "k": "rule",
+       "t": [
+        "سعيد ومتحمس: I can't wait! / I'm really looking forward to the trip.",
+        "قلق قليلاً: I'm a bit nervous about the flight. / I hope it won't rain.",
+        "واثق وهادئ: Don't worry — everything will be fine. / I'm sure we'll have a great time."
+       ]
+      },
+      {
+       "k": "pattern",
+       "t": [
+        "How do you feel about the trip? — I'm excited! I can't wait to explore the mountains."
+       ]
+      },
+      {
+       "k": "pron",
+       "t": [
+        "التشديد في الأسئلة: في أسئلة Wh يكون المهم قوياً، والصوت ينزل في النهاية: WHERE are you GOing? WHEN does the bus LEAVE?",
+        "في أسئلة نعم/لا، الصوت يعلو في النهاية: Are you READy?"
+       ]
+      },
+      {
+       "k": "dialogue",
+       "t": [
+        "A: How do you feel about the school trip?",
+        "B: I'm excited — I can't wait! But I'm a bit nervous about the long bus journey.",
+        "A: Don't worry, it'll be fun!"
+       ]
+      }
+     ]
     },
     {
      "id": "3.21",
@@ -6431,7 +6807,34 @@
      "scored": false,
      "items": [],
      "instr": "Complete the dialogue with your own answers. Then practise it with a partner. A: Where are you going for your next holiday? B: A: How are you going to travel there? B: A: What are you going to take with you? B: A: When does your bus or plane leave? B: Now change roles. Ask your own questions, too!",
-     "titleAr": "تدريب المحادثة: مقابلة العطلة"
+     "titleAr": "تدريب المحادثة: مقابلة العطلة",
+     "blocks": [
+      {
+       "k": "task",
+       "t": [
+        "أكمل الحوار بإجاباتك، ثم تدرّب عليه مع زميل."
+       ]
+      },
+      {
+       "k": "dialogue",
+       "t": [
+        "A: Where are you going for your next holiday?",
+        "B: …",
+        "A: How are you going to travel there?",
+        "B: …",
+        "A: What are you going to take with you?",
+        "B: …",
+        "A: When does your bus or plane leave?",
+        "B: …"
+       ]
+      },
+      {
+       "k": "task",
+       "t": [
+        "بدّلا الدور، واسألا أسئلتكما أيضاً!"
+       ]
+      }
+     ]
     },
     {
      "id": "3.22",

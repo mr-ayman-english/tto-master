@@ -415,15 +415,36 @@
         : (score === total ? 'ممتاز! كل الإجابات صحيحة.' : 'راجع الإجابات الخاطئة بالأحمر.')) + '</p>');
   }
 
+  var STUDY_LABEL = {
+    form: 'الصيغة (Form)', examples: 'أمثلة (Examples)', use: 'الاستخدام (Use)',
+    rule: 'القاعدة (Rule)', careful: 'خُد بالك (Careful)', note: 'ملاحظة (Note)',
+    tip: 'نصيحة امتحان (Exam tip)', skill: 'مهارة القراءة (Reading skill)',
+    culture: 'ملاحظة ثقافية (Culture note)', pron: 'النطق (Pronunciation)',
+    pattern: 'تعبير مفيد (Useful pattern)', dialogue: 'حوار (Dialogue)', task: 'المطلوب (Task)'
+  };
+
   function renderStudy(ex) {
     var head = '<div class="wbhead"><button class="ico" id="exBack">&#8594;</button>' +
       '<div class="hdr"><div class="t" dir="auto">' + esc(ex.titleAr || ex.title) + '</div>' +
       '<div class="s">صفحة ' + ex.page + ' · شرح من الكتاب</div></div>' +
       '<button class="ico txt" id="exPage">صفحة الكتاب</button></div>';
-    var body = '<div class="wbbody wr"><div class="q">' +
-      '<div class="prompt" dir="auto">' + esc(ex.prompt || ex.instr || '') + '</div>' +
-      '<button class="btn" id="studyDone" style="margin-top:14px">تم — قرأت الشرح</button>' +
-      '</div></div>';
+    var body;
+    if (ex.blocks && ex.blocks.length) {
+      var LAB = STUDY_LABEL;
+      var blocksHtml = ex.blocks.map(function (b) {
+        var lines = (b.t || []).map(function (l) { return '<li dir="auto">' + esc(l) + '</li>'; }).join('');
+        return '<div class="sblk k-' + esc(b.k || 'note') + '">' +
+          '<div class="slab" dir="auto">' + esc(LAB[b.k] || LAB.note) + '</div>' +
+          '<ul class="sln">' + lines + '</ul></div>';
+      }).join('');
+      body = '<div class="wbbody wr"><div class="study">' + blocksHtml + '</div>' +
+        '<button class="btn" id="studyDone" style="margin-top:14px">تم — قرأت الشرح</button></div>';
+    } else {
+      body = '<div class="wbbody wr"><div class="q">' +
+        '<div class="prompt" dir="auto">' + esc(ex.prompt || ex.instr || '') + '</div>' +
+        '<button class="btn" id="studyDone" style="margin-top:14px">تم — قرأت الشرح</button>' +
+        '</div></div>';
+    }
     exEl.innerHTML = head + body;
     $('exBack').onclick = backToList;
     $('exPage').onclick = function () { if (window.openReader) window.openReader(state.book, ex.page, true); };
