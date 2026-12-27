@@ -147,6 +147,8 @@ def gate_exams(data, qr_path):
                 printed.add(int(m.group(1)))
     shown = 0
     for u in data['units']:
+        if 'mock' in (u.get('title') or '').lower() or 'mock' in (u.get('id') or '').lower():
+            shown += 1
         for e in u['exercises']:
             if 'mock' in (e.get('title') or '').lower() or 'mock' in (e.get('id') or '').lower():
                 shown += 1

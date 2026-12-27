@@ -1,0 +1,1972 @@
+{
+ "book": "g07s1",
+ "units": [
+  {
+   "id": "E1",
+   "title": "Mock Exam 1",
+   "titleAr": "الامتحان التجريبي 1",
+   "exercises": [
+    {
+     "id": "E1.Listening1",
+     "page": 64,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What does Khalid do on Friday mornings?",
+       "img": "workbook/img/g07s1c/exam1_i1.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "Where does Muna go after lunch?",
+       "img": "workbook/img/g07s1c/exam1_i2.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "What animal does Omar have?",
+       "img": "workbook/img/g07s1c/exam1_i3.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 4,
+       "stem": "What are the students going to bake next week?",
+       "img": "workbook/img/g07s1c/exam1_i4.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "How does Yusuf travel to school?",
+       "img": "workbook/img/g07s1c/exam1_i5.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 1,
+       "key_text": "B"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+    },
+    {
+     "id": "E1.Listening2",
+     "page": 65,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The school play is about a young farmer.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "Twelve actors are needed for the play.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "The auditions are on Sunday and Monday.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "Practices are in the sports hall.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "Families must pay for their tickets.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+    },
+    {
+     "id": "E1.GrammarVocab",
+     "page": 65,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "by",
+        "with",
+        "on"
+       ],
+       "key": 0,
+       "key_text": "by"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 1,
+       "key_text": "at"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "with",
+        "between",
+        "under"
+       ],
+       "key": 0,
+       "key_text": "with"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "see",
+        "sees",
+        "saw"
+       ],
+       "key": 2,
+       "key_text": "saw"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "very",
+        "much",
+        "many"
+       ],
+       "key": 0,
+       "key_text": "very"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "eat",
+        "ate",
+        "eats"
+       ],
+       "key": 1,
+       "key_text": "ate"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "asked",
+        "asks",
+        "ask"
+       ],
+       "key": 0,
+       "key_text": "asked"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "answer",
+        "answered",
+        "answering"
+       ],
+       "key": 1,
+       "key_text": "answered"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "about",
+        "from",
+        "into"
+       ],
+       "key": 0,
+       "key_text": "about"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "good",
+        "better",
+        "best"
+       ],
+       "key": 2,
+       "key_text": "best"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. 65 65 A School Trip to the Museum Last month, our class visited the National Museum in Muscat. We (1) (2) travelled bus and arrived nine o'clock. Our (3) teacher told us to stay our groups. In the museum, we (4) old boats, silver jewellery and beautiful doors. I was (5) interested in the old maps. After the visit, we (6) lunch in the museum garden. Then our guide (7) (8) us questions about the visit, and my group (9) all of them correctly! I bought a small book Omani ships (10) in the shop. It was the school trip of the year."
+    },
+    {
+     "id": "E1.Reading1",
+     "page": 66,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Are you interested in science?",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "Do you want to be fit and",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 3,
+       "stem": "If you love drawing and",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 4,
+       "stem": "The Music Club is looking for",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "Do you enjoy taking photos of",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      }
+     ]
+    },
+    {
+     "id": "E1.Reading2",
+     "page": 67,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where did Ahmed and Layla go last Saturday?",
+       "key": "To the beach",
+       "key_text": "To the beach"
+      },
+      {
+       "n": 2,
+       "stem": "What colour was Ahmed's kite?",
+       "key": "Red",
+       "key_text": "Red"
+      },
+      {
+       "n": 3,
+       "stem": "Who stayed at home?",
+       "key": "Their father",
+       "key_text": "Their father"
+      },
+      {
+       "n": 4,
+       "stem": "Where did the red kite land?",
+       "key": "On a small boat",
+       "key_text": "On a small boat"
+      },
+      {
+       "n": 5,
+       "stem": "What did Ahmed offer the fisherman?",
+       "key": "A",
+       "key_text": "A"
+      }
+     ]
+    },
+    {
+     "id": "E1.W1",
+     "page": 68,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a text about the Arabian oryx. Use ALL the information points below in your text. • lives in the deserts of Oman and Arabia • is white with long, straight horns • eats grass and desert plants • can live for a long time without water • moves in groups of about ten animals • was in danger in the past, but is protected now 68 68 • is a famous symbol of Oman Your writing should be clear and organised. Average"
+    },
+    {
+     "id": "E1.W2",
+     "page": 69,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Hi! Next month I am visiting Oman for the first time with my family. We are staying in Muscat for five days. What places should we visit? What is the weather like in December? What food should we try? Write back soon! — Adam Write an email to Adam. Answer all his questions and give him your advice. Write at least 80 words. Your writing should be clear and organised. 69 69 Average"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "title": "Mock Exam 2",
+   "titleAr": "الامتحان التجريبي 2",
+   "exercises": [
+    {
+     "id": "E2.Listening1",
+     "page": 77,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where did Huda sit in the cinema?",
+       "img": "workbook/img/g07s1c/exam2_i1.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "Who does Bilal go to the circus with?",
+       "img": "workbook/img/g07s1c/exam2_i2.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "What instrument does Aisha play?",
+       "img": "workbook/img/g07s1c/exam2_i3.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 4,
+       "stem": "What did Faisal see a model of in the museum?",
+       "img": "workbook/img/g07s1c/exam2_i4.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "What are Layla's uncle's puppets made from?",
+       "img": "workbook/img/g07s1c/exam2_i5.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+    },
+    {
+     "id": "E2.Listening2",
+     "page": 78,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Saturday's show starts at half past seven.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Front tickets cost three rials each.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Sara buys tickets at the back of the theatre.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "Visitors can take photos during the show.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "The doors open at seven o'clock.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+    },
+    {
+     "id": "E2.GrammarVocab",
+     "page": 78,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "from",
+        "of",
+        "at"
+       ],
+       "key": 0,
+       "key_text": "from"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "about",
+        "with",
+        "for"
+       ],
+       "key": 0,
+       "key_text": "about"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "ago",
+        "before",
+        "last"
+       ],
+       "key": 0,
+       "key_text": "ago"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "has",
+        "have",
+        "having"
+       ],
+       "key": 1,
+       "key_text": "have"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "we",
+        "us",
+        "our"
+       ],
+       "key": 1,
+       "key_text": "us"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 2,
+       "key_text": "on"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "is",
+        "are",
+        "be"
+       ],
+       "key": 1,
+       "key_text": "are"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "good",
+        "best",
+        "better"
+       ],
+       "key": 1,
+       "key_text": "best"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "get",
+        "gets",
+        "getting"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "we",
+        "us",
+        "our"
+       ],
+       "key": 2,
+       "key_text": "our"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. 78 78 Our School Film Festival Next week, our school is holding a film festival. Students (1) every class are making short films. My group is making (2) a film a clever cat. We started filming two weeks (3) (4) , and we almost finished. Our teacher helps (5) (6) with the camera. The films will be shown (7) Friday evening in the school hall. Parents invited to (8) watch them. A famous actor will choose the film, and (9) (10) the winners will a small prize. I hope film wins, but all the films are great."
+    },
+    {
+     "id": "E2.Reading1",
+     "page": 79,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Come and see the amazing",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "The Puppet Theatre presents a",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 3,
+       "stem": "Music lovers! The Oman Youth",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 4,
+       "stem": "Visit the Science Museum's new",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Book your seats now for the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E2.Reading2",
+     "page": 80,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How many parents came to the concert?",
+       "key": "Two hundred",
+       "key_text": "Two hundred"
+      },
+      {
+       "n": 2,
+       "stem": "What time did the first song begin?",
+       "key": "At seven o'clock",
+       "key_text": "At seven o'clock"
+      },
+      {
+       "n": 3,
+       "stem": "Who had the clever idea?",
+       "key": "Miss Amal",
+       "key_text": "Miss Amal"
+      },
+      {
+       "n": 4,
+       "stem": "What did the parents switch on?",
+       "key": "Phone torches",
+       "key_text": "Phone torches"
+      },
+      {
+       "n": 5,
+       "stem": "How long did everybody clap at the end?",
+       "key": "Five minutes",
+       "key_text": "Five minutes"
+      }
+     ]
+    },
+    {
+     "id": "E2.W1",
+     "page": 81,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a text about a new cinema in your town. Use ALL the information points below in your text. • opened last month in the city centre • has six big screens and 400 seats • shows films in Arabic and English • tickets cost three rials for students • has a small café selling juice and popcorn • is open every day from 10 a.m. to midnight • students can book tickets online or at the door 81 81 Your writing should be clear and organised. Average"
+    },
+    {
+     "id": "E2.W2",
+     "page": 82,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Hi! My school is having a talent show next Friday, but I am too shy to sing in front of people. Did you ever sing or act in a show? How did you feel? Have you got any advice for me? — Tom Write an email to Tom. Answer all his questions and give him your advice. Write at least 80 words. Your writing should be clear and organised. 82 82 Average"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "title": "Mock Exam 3",
+   "titleAr": "الامتحان التجريبي 3",
+   "exercises": [
+    {
+     "id": "E3.Listening1",
+     "page": 89,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "When does the desert fox look for food?",
+       "img": "workbook/img/g07s1c/exam3_i1.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "Where do the turtles lay their eggs?",
+       "img": "workbook/img/g07s1c/exam3_i2.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "What does Said's grandfather feed his falcon?",
+       "img": "workbook/img/g07s1c/exam3_i3.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 4,
+       "stem": "What colour is the smallest goat?",
+       "img": "workbook/img/g07s1c/exam3_i4.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "What did Hamid see near the boat?",
+       "img": "workbook/img/g07s1c/exam3_i5.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+    },
+    {
+     "id": "E3.Listening2",
+     "page": 90,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "There are twenty-three oryx in the park.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "The monkeys are fed at ten o'clock.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Visitors can give bananas to the monkeys.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "The café is near the lake.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 10,
+       "stem": "The little train costs two rials.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+    },
+    {
+     "id": "E3.GrammarVocab",
+     "page": 90,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "of",
+        "for",
+        "with"
+       ],
+       "key": 0,
+       "key_text": "of"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "but",
+        "so",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "but"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "every",
+        "all",
+        "any"
+       ],
+       "key": 0,
+       "key_text": "every"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "still",
+        "yet",
+        "ever"
+       ],
+       "key": 0,
+       "key_text": "still"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "it",
+        "its",
+        "it's"
+       ],
+       "key": 1,
+       "key_text": "its"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "at",
+        "in",
+        "on"
+       ],
+       "key": 0,
+       "key_text": "at"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "with",
+        "of",
+        "by"
+       ],
+       "key": 0,
+       "key_text": "with"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "is",
+        "are",
+        "be"
+       ],
+       "key": 1,
+       "key_text": "are"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "since",
+        "for",
+        "from"
+       ],
+       "key": 1,
+       "key_text": "for"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "you",
+        "your",
+        "yours"
+       ],
+       "key": 1,
+       "key_text": "your"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. 90 90 Looking After a Pet (1) Many children dream having a pet. A pet can be a (2) wonderful friend, you must look after it every day. Give your pet clean water and the right food. Dogs need a long walk (3) morning and evening. Cats are quieter, but they (4) (5) need love and play. Keep your pet bed (6) clean. If your pet is ill, take it to the animal doctor once. (7) A pet is a living animal feelings, not a toy. When you (8) (9) kind to your pet, it will love you many years. (10) Enjoy time together."
+    },
+    {
+     "id": "E3.Reading1",
+     "page": 91,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The Arabian sand cat is a small",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 2,
+       "stem": "Sea turtles travel thousands of",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 3,
+       "stem": "The falcon is one of the fastest",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 4,
+       "stem": "Mountain goats climb high rocks",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 5,
+       "stem": "Dolphins are famous for being",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      }
+     ]
+    },
+    {
+     "id": "E3.Reading2",
+     "page": 92,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "In which month did Salim find the bird?",
+       "key": "In January",
+       "key_text": "In January"
+      },
+      {
+       "n": 2,
+       "stem": "Where was the bird?",
+       "key": "Under a tree",
+       "key_text": "Under a tree"
+      },
+      {
+       "n": 3,
+       "stem": "What was wrong with the bird?",
+       "key": "A broken wing",
+       "key_text": "A broken wing"
+      },
+      {
+       "n": 4,
+       "stem": "Who helped Salim with the bird?",
+       "key": "Mr Rashid",
+       "key_text": "Mr Rashid"
+      },
+      {
+       "n": 5,
+       "stem": "What did Salim give the bird every morning?"
+      }
+     ]
+    },
+    {
+     "id": "E3.W1",
+     "page": 93,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a text about the Arabian leopard. Use ALL the information points below in your text. • lives in the mountains of Dhofar in the south of Oman • is smaller than African leopards • has golden fur with dark spots • hunts at night and sleeps in caves in the day • eats mountain goats, birds and small animals • there are very few left in the wild • is protected by law in Oman Your writing should be clear and organised. 93 93 Average"
+    },
+    {
+     "id": "E3.W2",
+     "page": 94,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Hi! Yesterday my class visited a farm and I held a baby goat! Do you like animals? Have you got a pet, or would you like one? Which animal would you choose and why? — Emma Write an email to Emma. Answer all her questions. Write at least 80 words. Your writing should be clear and organised. 94 94 Average"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "title": "Mock Exam 4",
+   "titleAr": "الامتحان التجريبي 4",
+   "exercises": [
+    {
+     "id": "E4.Listening1",
+     "page": 100,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How long was Rashid's train journey?",
+       "img": "workbook/img/g07s1c/exam4_i1.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "Where does Amal's family stay at the beach?",
+       "img": "workbook/img/g07s1c/exam4_i2.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "What time did Nasser start climbing?",
+       "img": "workbook/img/g07s1c/exam4_i3.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 4,
+       "stem": "What swam under Dana's boat?",
+       "img": "workbook/img/g07s1c/exam4_i4.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "What do Khalid and his cousins count at night?",
+       "img": "workbook/img/g07s1c/exam4_i5.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+    },
+    {
+     "id": "E4.Listening2",
+     "page": 101,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The next bus to Nizwa leaves at two o'clock.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "The journey to Nizwa takes about two hours.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "Mr Hamed's ticket costs four rials.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "Mr Hamed chooses an aisle seat.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "Passengers must go to Gate Three.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+    },
+    {
+     "id": "E4.GrammarVocab",
+     "page": 101,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "by",
+        "with",
+        "in"
+       ],
+       "key": 0,
+       "key_text": "by"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "because",
+        "but",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "because"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "and",
+        "so",
+        "if"
+       ],
+       "key": 0,
+       "key_text": "and"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "has",
+        "have",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "has"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "put",
+        "puts",
+        "putting"
+       ],
+       "key": 0,
+       "key_text": "put"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 1,
+       "key_text": "at"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "go",
+        "goes",
+        "went"
+       ],
+       "key": 0,
+       "key_text": "go"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "about",
+        "between",
+        "under"
+       ],
+       "key": 0,
+       "key_text": "about"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "forward",
+        "after",
+        "for"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "will"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. 101 101 Packing for a Trip (1) Tomorrow, our family is travelling to Salalah car. Today, we are packing our bags. Mum told me to pack warm clothes (2) the evenings are cool there. I have packed two shirts, a (3) (4) jacket my camera. My sister packed her (5) swimming things already. Dad the map and water in the (6) car an hour ago. We are leaving five o'clock in the (7) morning, so I must to bed early. The journey will take (8) (9) eight hours. I am looking to the green (10) mountains. I hope the weather be sunny!"
+    },
+    {
+     "id": "E4.Reading1",
+     "page": 102,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Hi Mum! Our plane landed",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 2,
+       "stem": "Dear Uncle, thank you for the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "Hello Sara! I am writing from",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 4,
+       "stem": "Hi Grandpa! We are on the boat",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 5,
+       "stem": "Dear Teacher, I am sorry I was",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      }
+     ]
+    },
+    {
+     "id": "E4.Reading2",
+     "page": 103,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where was Majid travelling to?",
+       "key": "To River City",
+       "key_text": "To River City"
+      },
+      {
+       "n": 2,
+       "stem": "What time was Majid's train?",
+       "key": "At ten o'clock",
+       "key_text": "At ten o'clock"
+      },
+      {
+       "n": 3,
+       "stem": "From which platform did his train really leave?",
+       "key": "Platform Three",
+       "key_text": "Platform Three"
+      },
+      {
+       "n": 4,
+       "stem": "Who did Majid phone?",
+       "key": "His mother",
+       "key_text": "His mother"
+      },
+      {
+       "n": 5,
+       "stem": "Who took Majid home in the end?",
+       "key": "His uncle",
+       "key_text": "His uncle"
+      }
+     ]
+    },
+    {
+     "id": "E4.W1",
+     "page": 104,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a text about Salalah. Use ALL the information points below in your text. • a city in Dhofar, in the south of Oman • famous for the khareef season from June to September • in khareef it rains and the mountains become green • visitors enjoy waterfalls, bananas and coconuts there • has beautiful beaches and old frankincense markets • people travel there by car, bus or plane • the weather in khareef is cool, about 25 degrees Your writing should be clear and organised. 104 104 Average"
+    },
+    {
+     "id": "E4.W2",
+     "page": 105,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Hi! In August I am going camping with my family for the first time. Have you ever been camping? Where did you go and what did you do? What should I take with me? — Leo Write an email to Leo. Answer all his questions and give him your advice. Write at least 80 words. Your writing should be clear and organised. 105 105 Average"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "title": "Mock Exam 5",
+   "titleAr": "الامتحان التجريبي 5",
+   "exercises": [
+    {
+     "id": "E5.Listening1",
+     "page": 111,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What instrument does Maha play?",
+       "img": "workbook/img/g07s1c/exam5_i1.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "Where did Tariq's teacher put his painting?",
+       "img": "workbook/img/g07s1c/exam5_i2.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "What did Jana win last month?",
+       "img": "workbook/img/g07s1c/exam5_i3.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 4,
+       "stem": "What does Adil look at the stars with?",
+       "img": "workbook/img/g07s1c/exam5_i4.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 5,
+       "stem": "Where does Reem's team practise?",
+       "img": "workbook/img/g07s1c/exam5_i5.png",
+       "options": [
+        "A",
+        "B",
+        "C"
+       ],
+       "key": 0,
+       "key_text": "A"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+    },
+    {
+     "id": "E5.Listening2",
+     "page": 112,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Each class can perform for twenty minutes.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "Hiba's class can practise in the hall on",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "Parents need tickets for the evening.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "The entertainment evening finishes at half past",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 10,
+       "stem": "Performers must wear school uniform.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+    },
+    {
+     "id": "E5.GrammarVocab",
+     "page": 112,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "more",
+        "most",
+        "much"
+       ],
+       "key": 1,
+       "key_text": "most"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "takes",
+        "take",
+        "taking"
+       ],
+       "key": 0,
+       "key_text": "takes"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "every",
+        "all",
+        "any"
+       ],
+       "key": 0,
+       "key_text": "every"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "do",
+        "does",
+        "doing"
+       ],
+       "key": 2,
+       "key_text": "doing"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "we",
+        "us",
+        "our"
+       ],
+       "key": 1,
+       "key_text": "us"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 1,
+       "key_text": "at"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "win",
+        "won",
+        "wins"
+       ],
+       "key": 1,
+       "key_text": "won"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "to",
+        "for",
+        "of"
+       ],
+       "key": 0,
+       "key_text": "to"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "can",
+        "cans",
+        "is can"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "for",
+        "to",
+        "with"
+       ],
+       "key": 1,
+       "key_text": "to"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. 112 112 Sports Day at Our School (1) (2) Sports Day is the exciting day of the year. It place next Thursday in the school field. There will be races for (3) class, and parents can watch. I am running in the 200- (4) metre race, and Omar is the long jump. Our teacher has (5) trained for three weeks. The winners will get medals (6) (7) the end of the day. Last year, our class the (8) football competition. This year we hope win the running (9) cup too. Bring water and a hat — the sun be very hot. (10) Good luck everyone!"
+    },
+    {
+     "id": "E5.Reading1",
+     "page": 113,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Are you free on Saturday",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "Join the Young Readers' Club at",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "Do you want to learn a new",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 4,
+       "stem": "Calling all young artists! Bring",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "The Chess Club meets every",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E5.Reading2",
+     "page": 114,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What time do the fishermen leave the house?",
+       "key": "At four o'clock",
+       "key_text": "At four o'clock"
+      },
+      {
+       "n": 2,
+       "stem": "How old is Yasir?",
+       "key": "Twelve",
+       "key_text": "Twelve"
+      },
+      {
+       "n": 3,
+       "stem": "What animals swam next to the boat?",
+       "key": "Dolphins",
+       "key_text": "Dolphins"
+      },
+      {
+       "n": 4,
+       "stem": "How long did they fish?",
+       "key": "Five hours",
+       "key_text": "Five hours"
+      },
+      {
+       "n": 5,
+       "stem": "Who taught Yasir to sail the boat?",
+       "key": "His",
+       "key_text": "His"
+      }
+     ]
+    },
+    {
+     "id": "E5.W1",
+     "page": 115,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a text about a famous TV presenter. Use ALL the information points below in your text. • his name is Khalid Al Balushi and he is 35 years old • was born in Muscat and studied at university there • presents a popular morning show about travel in Oman • travels to a different Omani town every week • interviews local people and tries their food • speaks Arabic and English very well 115 115 • wants to make a programme for children next year Your writing should be clear and organised. Average"
+    },
+    {
+     "id": "E5.W2",
+     "page": 116,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Hi! Summer is coming and I have no plans yet! What are you going to do in the summer holidays? Are you travelling anywhere? Who are you spending the holidays with? — Mia Write an email to Mia. Answer all her questions. Write at least 80 words. Your writing should be clear and organised. 116 116 Average"
+    }
+   ]
+  }
+ ]
+}

@@ -3,17 +3,20 @@
 
     python3 tools/read_exam_keys.py --book g07s1c [--from 142 --to 157]
 
-The back matter prints, per exam, "MOCK EXAM n — ANSWERS (Total: 40 marks)" and then one line
-per section: the section name on the left, the answers on the right separated by middle dots
-("1. A · 2. A · 3. B …"). Writes build/<book>/exam-keys.json:
+The back matter prints, per exam, "MOCK EXAM n — ANSWERS (Total: 40 marks)", then a section
+name in the left column and its answers in the right column separated by middle dots
+("1. C · 2. D · 3. E"). The name and its answers are not always on the same line: a wrapped
+key can put an answer above or below its label, so each answer line is matched to the nearest
+label on its page, which is how the page reads.
 
-    {"exam": 1, "sections": [{"name": "Listening 1", "answers": {"1": "A", ...}}]}
+Writes build/<book>/exam-keys.json.
 """
 import argparse, json, re
 
 HEAD = re.compile(r'^MOCK EXAM\s+(\d+)\s*[—-]\s*ANSWERS')
 NAME = re.compile(r'^(Listening\s+\d|Grammar/Vocab|Reading\s+\d|Writing)\b')
 ANS = re.compile(r'(\d{1,2})\.\s*([^·]+)')
+STOP = re.compile(r'^Listening transcripts')
 
 def main():
     ap = argparse.ArgumentParser()
@@ -22,34 +25,57 @@ def main():
     ap.add_argument('--to', dest='hi', type=int, default=157)
     a = ap.parse_args()
     pages = {p['n']: p['lines'] for p in json.load(open('build/%s/lines.json' % a.book))}
-    exams, cur_exam, cur_sec = [], None, None
+
+    exams, cur = [], None
     for pg in range(a.lo, a.hi + 1):
+        labels, answers = [], []
         for ln in sorted(pages.get(pg, []), key=lambda l: (l['y'], l['x0'])):
             t = ln['text'].strip()
             if not t:
                 continue
             m = HEAD.match(t)
             if m:
-                cur_exam = {'exam': int(m.group(1)), 'sections': []}
-                exams.append(cur_exam); cur_sec = None
+                cur = {'exam': int(m.group(1)), 'sections': []}
+                exams.append(cur)
                 continue
-            if re.match(r'^Listening transcripts', t):
-                cur_exam, cur_sec = None, None
+            if STOP.match(t):
+                cur = None
                 continue
-            if cur_exam is None:
+            if cur is None:
                 continue
-            m = NAME.match(t)
-            if m and ln['x0'] < 200:
-                cur_sec = {'name': m.group(1), 'answers': {}}
-                cur_exam['sections'].append(cur_sec)
-                # some exams print the section name and its answers on one line
-                rest = t[m.end():]
+            nm = NAME.match(t)
+            if nm and ln['x0'] < 160:
+                sec = {'name': nm.group(1), 'answers': {}}
+                cur['sections'].append(sec)
+                labels.append((ln['y'], sec))
+                rest = t[nm.end():]
                 for mm in ANS.finditer(rest):
-                    cur_sec['answers'][mm.group(1)] = mm.group(2).strip(' ·.')
+                    sec['answers'][mm.group(1)] = mm.group(2).strip(' ·.')
                 continue
-            if cur_sec is not None:
-                for mm in ANS.finditer(t):
-                    cur_sec['answers'][mm.group(1)] = mm.group(2).strip(' ·.')
+            if re.match(r'^Keep Practising', t) and ln['x0'] < 160:
+                labels.append((ln['y'], None))      # its answers are not part of the exam
+                continue
+            if ANS.search(t) and ln['x0'] >= 150:
+                answers.append((ln['y'], t))
+        # attach each answer line to the nearest label on this page
+        for y, t in answers:
+            if not labels:
+                continue
+            best = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))
+            if best[1] is None:
+                continue
+            for mm in ANS.finditer(t):
+                v = mm.group(2).strip(' ·.')
+                if v:
+                    best[1]['answers'][mm.group(1)] = v
+            tail = re.search(r'(\d{1,2})\.\s*$', t)
+            if tail:
+                best[1]['pending'] = tail.group(1)
+
+    # a key split across two lines ("… 9." then "get · 10. our")
+    for e in exams:
+        for s in e['sections']:
+            s.pop('pending', None)
     json.dump(exams, open('build/%s/exam-keys.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     print('%s: %d exams' % (a.book, len(exams)))
     for e in exams:

@@ -40,21 +40,21 @@
    {
     "name": "Reading 1",
     "answers": {
-     "1": "To the beach",
-     "2": "Red",
-     "3": "Their father",
-     "4": "On a small boat",
-     "5": "A"
+     "1": "C",
+     "2": "D",
+     "3": "E",
+     "4": "A",
+     "5": "B"
     }
    },
    {
     "name": "Reading 2",
     "answers": {
-     "1": "c",
-     "2": "b",
-     "3": "b",
-     "4": "b",
-     "5": "b"
+     "1": "To the beach",
+     "2": "Red",
+     "3": "Their father",
+     "4": "On a small boat",
+     "5": "A"
     }
    }
   ]
@@ -99,21 +99,21 @@
    {
     "name": "Reading 1",
     "answers": {
-     "1": "Two hundred",
-     "2": "At seven o'clock",
-     "3": "Miss Amal",
-     "4": "Phone torches",
+     "1": "A",
+     "2": "C",
+     "3": "B",
+     "4": "D",
      "5": "E"
     }
    },
    {
     "name": "Reading 2",
     "answers": {
-     "5": "b",
-     "1": "b",
-     "2": "a",
-     "3": "a",
-     "4": "b"
+     "1": "Two hundred",
+     "2": "At seven o'clock",
+     "3": "Miss Amal",
+     "4": "Phone torches",
+     "5": "Five minutes"
     }
    }
   ]
@@ -159,21 +159,20 @@
    {
     "name": "Reading 1",
     "answers": {
-     "1": "In January",
-     "2": "Under a tree",
-     "3": "A broken wing",
-     "4": "Mr Rashid",
+     "1": "B",
+     "2": "C",
+     "3": "A",
+     "4": "E",
      "5": "D"
     }
    },
    {
     "name": "Reading 2",
     "answers": {
-     "1": "a",
-     "2": "b",
-     "3": "b",
-     "4": "b",
-     "5": "b"
+     "1": "In January",
+     "2": "Under a tree",
+     "3": "A broken wing",
+     "4": "Mr Rashid"
     }
    }
   ]
@@ -218,21 +217,21 @@
    {
     "name": "Reading 1",
     "answers": {
-     "1": "To River City",
-     "2": "At ten o'clock",
-     "3": "Platform Three",
-     "4": "His mother",
+     "1": "D",
+     "2": "E",
+     "3": "A",
+     "4": "B",
      "5": "C"
     }
    },
    {
     "name": "Reading 2",
     "answers": {
-     "5": "b",
-     "1": "b",
-     "2": "a",
-     "3": "b",
-     "4": "c"
+     "1": "To River City",
+     "2": "At ten o'clock",
+     "3": "Platform Three",
+     "4": "His mother",
+     "5": "His uncle"
     }
    }
   ]
@@ -277,21 +276,21 @@
    {
     "name": "Reading 1",
     "answers": {
-     "1": "At four o'clock",
-     "2": "Twelve",
-     "3": "Dolphins",
-     "4": "Five hours",
-     "5": "His"
+     "1": "C",
+     "2": "A",
+     "3": "B",
+     "4": "D",
+     "5": "E"
     }
    },
    {
     "name": "Reading 2",
     "answers": {
-     "1": "b",
-     "2": "b",
-     "3": "b",
-     "4": "b",
-     "5": "a"
+     "1": "At four o'clock",
+     "2": "Twelve",
+     "3": "Dolphins",
+     "4": "Five hours",
+     "5": "His"
     }
    }
   ]

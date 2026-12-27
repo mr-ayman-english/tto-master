@@ -66,6 +66,22 @@ def main():
                     it['options'].append(t)
                     continue
                 cur['lines'].append(t)
+        # a statement can print on the line under its number ("6." then "Each class can …")
+        for sec in exam['sections']:
+            if sec['kind'] == 'writing':
+                continue
+            for i, it in enumerate(sec['items']):
+                if it['text'] or sec['kind'] == 'grammar':
+                    continue          # a grammar gap's words live in the passage, not here
+                nxt = sec['items'][i + 1]['y'] if i + 1 < len(sec['items']) else 10 ** 6
+                cand = [l for l in pages.get(it['page'], [])
+                        if l['y'] > it['y'] + 2 and l['y'] < nxt
+                        and len(l['text'].strip()) > 12
+                        and not l['text'].strip() in ('A', 'B', 'C', 'True', 'False')
+                        and 'SCORE' not in l['text']
+                        and not SEC.match(l['text'].strip())]
+                if cand:
+                    it['text'] = cand[0]['text'].strip()
         # a listening item's picture options sit between its question and the next question
         for sec in exam['sections']:
             if sec['kind'] != 'listening' or not sec['piccols']:

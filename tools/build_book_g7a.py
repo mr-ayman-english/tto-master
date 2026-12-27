@@ -25,6 +25,7 @@ def main():
     ap.add_argument('--book', required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--boxes', help='build/<book>/boxes.json: the printed study boxes')
+    ap.add_argument('--exams', help='build/<book>/exams.json: the mock exam units')
     a = ap.parse_args()
     items = json.load(open('build/%s/items.keyed.json' % a.book))
     boxes = json.load(open(a.boxes)) if a.boxes else []
@@ -100,6 +101,9 @@ def main():
             e.pop('_y', None)
 
     book = {'book': 'g07s1', 'units': [units[u] for u in order]}
+    if a.exams:
+        for u in json.load(open(a.exams))['units']:
+            book['units'].append(u)
     json.dump(book, open(a.out, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(x['exercises']) for x in book['units'])
     keys = sum(1 for u in book['units'] for x in u['exercises'] for r in x.get('items', []) if 'key' in r)
