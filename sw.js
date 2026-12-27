@@ -41,6 +41,8 @@ self.addEventListener('activate', function (e) {
 // Code, pages and the workbook data go to the network first so a new build actually arrives;
 // pictures, audio and the PDF come from the cache first so they work with no connection at all.
 function isCode(url) {
+  // A navigation has no file extension (/, /?cb=12), and it must never be served from the
+  // cache first: the page carries the version of every asset the app then asks for.
   return /\.(js|css|html|json)(\?|$)/.test(url) || url.indexOf('manifest.webmanifest') >= 0;
 }
 
@@ -66,7 +68,7 @@ self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
   const url = e.request.url;
   if (e.request.headers.get('range')) { e.respondWith(rangeResponse(e.request)); return; }
-  if (isCode(url)) {
+  if (e.request.mode === 'navigate' || isCode(url)) {
     e.respondWith(fetch(e.request, {cache: 'reload'}).then(function (resp) {
       const copy = resp.clone();
       caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
