@@ -1100,8 +1100,8 @@
  },
  {
   "page": 10,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks)",
   "items": [
    {
     "n": 1,
@@ -1194,16 +1194,24 @@
     "y": 238.4
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": null,
+  "pre": [
+   "Listen to a teacher welcoming a new student, Layla. You will hear the recording",
+   "Questions 1–5: For each item, shade in the bubble (",
+   "next to the correct option.",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "twice."
+  ],
   "numbered_ok": true
  },
  {
   "page": 11,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks) — Choose the correct answer.",
   "items": [
    {
     "n": 1,
@@ -1261,16 +1269,15 @@
     "y": 400.3
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": null,
   "numbered_ok": true
  },
  {
   "page": 11,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks) — Choose the correct answer.",
   "items": [
    {
     "n": 1,
@@ -1328,16 +1335,15 @@
     "y": 577.7
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": null,
   "numbered_ok": true
  },
  {
-  "page": 12,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "page": 11,
+  "kind": "exampart",
+  "heading": "Reading (15 marks)",
   "items": [
    {
     "n": 1,
@@ -1389,16 +1395,30 @@
     "y": 302.3
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": null,
+  "pre": [
+   "Text 1 — Read the text. Write True or False.",
+   "The School Book Club",
+   "Our school book club started in September. It was Mrs Amal's idea,",
+   "and now twenty-four students are members. The club meets every",
+   "Tuesday after school in the library. In October, the members read an",
+   "adventure novel about a journey across the desert, and everyone had",
+   "to write one question about it. The members choose the next book by",
+   "voting, so every voice is important. This term, the club is also making",
+   "a small magazine with book reviews and short stories. New members",
+   "are always welcome — just write your name on the list at the library"
+  ],
+  "body": [
+   "door."
+  ],
   "numbered_ok": true
  },
  {
   "page": 12,
-  "kind": "section_cont_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart_cont",
+  "heading": "Reading (15 marks)",
   "items": [
    {
     "n": 1,
@@ -1489,8 +1509,8 @@
     "y": 156.4
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
+  "section": null,
+  "name": "Exam",
   "letter": null,
   "unit": null,
   "numbered_ok": true
@@ -2580,6 +2600,19 @@
   "page": 24,
   "kind": "quiz",
   "heading": "Unit 1 Exam — Our planet",
+  "items": [],
+  "section": null,
+  "name": "Exam",
+  "unit": 1,
+  "pre": [
+   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
+  ],
+  "numbered_ok": false
+ },
+ {
+  "page": 24,
+  "kind": "exampart",
+  "heading": "LISTENING (10 marks)",
   "items": [
    {
     "n": 1,
@@ -2672,8 +2705,6 @@
   "name": "Exam",
   "unit": 1,
   "pre": [
-   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
-   "LISTENING (10 marks)",
    "You are going to hear a talk about drought and saving water.",
    "Task One: Listen and for each item, shade in the bubble",
    ") next to the correct option. Task Two: Listen. For each",
@@ -2686,8 +2717,8 @@
  },
  {
   "page": 24,
-  "kind": "quiz_cont",
-  "heading": "Unit 1 Exam — Our planet",
+  "kind": "exampart",
+  "heading": "VOCABULARY (5 marks)",
   "items": [
    {
     "n": 1,
@@ -2752,14 +2783,13 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
   "numbered_ok": true
  },
  {
   "page": 25,
-  "kind": "quiz_cont_cont",
-  "heading": "Unit 1 Exam — Our planet",
+  "kind": "exampart",
+  "heading": "GRAMMAR (5 marks)",
   "items": [
    {
     "n": 1,
@@ -2824,14 +2854,13 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
   "numbered_ok": true
  },
  {
-  "page": 26,
-  "kind": "quiz_cont_cont_cont",
-  "heading": "Unit 1 Exam — Our planet",
+  "page": 25,
+  "kind": "exampart",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -2885,14 +2914,33 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
+  "pre": [
+   "Text 1. Read the text. Read the statements and circle True or False. (7",
+   "The Summer the River Ran Dry",
+   "Two years ago, the village of Birkat Al Mouz had its hottest summer in",
+   "living memory. For five months, no rain fell at all. The small river that",
+   "runs through the village became lower and lower, until only stones",
+   "and dry mud were left.",
+   "The farmers were worried. Their banana and lime trees needed water",
+   "every day, but the wells were almost empty. Some families had to",
+   "buy water in tanks, which cost a lot of money.",
+   "Then the village school started a “Save Every Drop” project. Students",
+   "fixed leaking taps, put up posters, and taught younger children to",
+   "take short showers. The village also built three large tanks to catch",
+   "rainwater in winter. Last winter, the tanks filled completely, and this",
+   "summer the farmers used the saved water for their trees. The river is",
+   "still low, but nobody in the village wastes water now."
+  ],
+  "body": [
+   "marks)"
+  ],
   "numbered_ok": true
  },
  {
   "page": 27,
-  "kind": "quiz_cont_cont_cont_cont",
-  "heading": "Unit 1 Exam — Our planet",
+  "kind": "exampart_cont",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -4471,8 +4519,8 @@
  },
  {
   "page": 40,
-  "kind": "section_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks) — “My Adventure Week”",
   "items": [
    {
     "n": 1,
@@ -4570,16 +4618,24 @@
     "y": 605.8
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "Task One: For each item, shade in the bubble (",
+   "the correct option. Task Two: For each question, write a",
+   "short answer (not more than FOUR WORDS or a NUMBER).",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   ") next to"
+  ],
   "numbered_ok": true
  },
  {
   "page": 40,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks)",
   "items": [
    {
     "n": 1,
@@ -4642,16 +4698,15 @@
     "y": 200.6
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
   "numbered_ok": true
  },
  {
   "page": 41,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks)",
   "items": [
    {
     "n": 1,
@@ -4675,16 +4730,15 @@
     "y": 325.6
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
   "numbered_ok": false
  },
  {
   "page": 41,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 1 (7 marks)",
   "items": [
    {
     "n": 1,
@@ -4736,17 +4790,35 @@
     "y": 135.0
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "A Day on the Cliffs",
+   "Last Saturday, Dana and her older brother Omar went rock climbing",
+   "on the cliffs above Blue Bay. Dana had climbed indoors many times,",
+   "but she had never climbed on real rocks by the sea before, so she felt",
+   "a little nervous.",
+   "Their instructor, Mr Fahad, checked their helmets and ropes carefully",
+   "before they started. “Look after yourselves,” he said, “and never",
+   "climb by yourselves.” Omar climbed first. He was fast and confident,",
+   "and he reached the top in ten minutes.",
+   "Then it was Dana's turn. Halfway up, she stopped. The sea below",
+   "looked very far away, and her hands were shaking. But she took a",
+   "deep breath, remembered her indoor lessons, and climbed slowly to",
+   "the top. When she arrived, Omar was waiting with a big smile. “You",
+   "did it by yourself!” he said. Dana felt proud — it was the best day of"
+  ],
+  "body": [
+   "her summer."
+  ],
   "numbered_ok": true,
-  "passage": "Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
+  "passage": "A Day on the Cliffs Last Saturday, Dana and her older brother Omar went rock climbing on the cliffs above Blue Bay. Dana had climbed indoors many times, but she had never climbed on real rocks by the sea before, so she felt a little nervous. Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, and he reached the top in ten minutes. Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
  },
  {
   "page": 42,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 2 (8 marks)",
   "items": [
    {
     "n": 1,
@@ -4845,10 +4917,29 @@
     "y": 201.4
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "Try Something Different!",
+   "Are you bored of football and basketball? Then why not try an",
+   "unusual sport? All over the world, people play sports that most of us",
+   "have never heard of.",
+   "In underwater hockey, two teams of six players play at the bottom",
+   "of a swimming pool. The game was first played in the UK in the",
+   "1950s. Players hit a flat ball, called a puck, into the other team's goal",
+   "with a short stick. A game has two halves of fifteen minutes — and",
+   "the players must hold their breath underwater!",
+   "Bamboo drifting comes from China, where people first used",
+   "bamboo to travel down rivers about a thousand years ago. In this",
+   "sport, you stand on one long piece of bamboo, about nine metres",
+   "long, and move yourself with a thin stick. Some people even dance",
+   "on the bamboo!",
+   "Finally, cycleball is football played on bikes. It started in America in",
+   "1893. There are usually two players on each team, and you can only",
+   "move the ball with your bike — never with your feet or hands. Which",
+   "of these sports would you rather try?"
+  ],
   "numbered_ok": true
  },
  {
@@ -6090,8 +6181,8 @@
  },
  {
   "page": 55,
-  "kind": "section_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks) — “Saving for a Bike”",
   "items": [
    {
     "n": 1,
@@ -6189,16 +6280,24 @@
     "y": 649.0
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "Task One: For each item, shade in the bubble (",
+   "the correct option. Task Two: For each question, write a",
+   "short answer (not more than FOUR WORDS or a NUMBER).",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   ") next to"
+  ],
   "numbered_ok": true
  },
  {
   "page": 56,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks)",
   "items": [
    {
     "n": 1,
@@ -6261,16 +6360,15 @@
     "y": 232.0
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
   "numbered_ok": true
  },
  {
   "page": 56,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks)",
   "items": [
    {
     "n": 1,
@@ -6308,16 +6406,15 @@
     "y": 362.3
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
   "numbered_ok": true
  },
  {
   "page": 56,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 1 (7 marks)",
   "items": [
    {
     "n": 1,
@@ -6369,16 +6466,31 @@
     "y": 124.4
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "The Night Market",
+   "Every Thursday evening, a night market opens in the old town",
+   "square. Farmers sell dates, honey and vegetables that they grew",
+   "themselves, and women sell dresses and bags that they made by",
+   "hand. Nothing in the market comes from far away, so the prices are",
+   "low and the food is always fresh.",
+   "The market is busiest at about eight o'clock. Families walk between",
+   "the stalls, children spend their pocket money on sweets, and old",
+   "friends drink coffee together. There are no tills and no bank cards",
+   "here — everybody pays in cash.",
+   "Last month, a young man called Khalid opened a new stall. He sells",
+   "second-hand books for only one rial each. “If people read more,” he",
+   "says, “they will learn more. And if a book is cheap, everybody can",
+   "afford it.” His stall is now the most popular one in the whole market."
+  ],
   "numbered_ok": true
  },
  {
   "page": 57,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 2 (8 marks)",
   "items": [
    {
     "n": 1,
@@ -6427,60 +6539,30 @@
     ],
     "page": 57,
     "y": 624.9
-   },
-   {
-    "n": 5,
-    "stem": "The spenders usually bought _______.",
-    "options": [
-     "games, sweets and phone cards",
-     "dates and honey",
-     "dresses and bags",
-     "vegetables"
-    ],
-    "page": 58,
-    "y": 28.9
-   },
-   {
-    "n": 6,
-    "stem": "The savers were saving for _______.",
-    "options": [
-     "sweets",
-     "something special, like a bike or a",
-     "phone cards",
-     "nothing at all"
-    ],
-    "page": 58,
-    "y": 75.7
-   },
-   {
-    "n": 7,
-    "stem": "According to the teacher in the text, if you save everything, _______.",
-    "options": [
-     "you will be rich",
-     "life is boring",
-     "you will buy a bike",
-     "experts will be happy"
-    ],
-    "page": 58,
-    "y": 136.5
-   },
-   {
-    "n": 8,
-    "stem": "The “good plan” in the text is to _______.",
-    "options": [
-     "spend everything",
-     "never go shopping",
-     "save half of your money and enjoy",
-     "borrow money from friends"
-    ],
-    "page": 58,
-    "y": 183.3
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "Spenders and Savers",
+   "Are you a spender or a saver? Spenders love buying new things.",
+   "When they see something they like in a shop window, they buy it",
+   "immediately, even if they don't really need it. Savers are different:",
+   "they think carefully before they spend, and they keep most of their",
+   "money for the future.",
+   "Teachers at one school asked a hundred students about their pocket",
+   "money. Half of the students said they spent all their money in the",
+   "first week of the month, usually on games, sweets and phone cards.",
+   "The other half saved at least some of their money every week. The",
+   "savers said they were saving for something special, like a bike, a",
+   "watch or a school trip.",
+   "Experts say the best idea is in the middle: save some of your money,",
+   "and spend some of it. “If you save everything, life is boring,” says",
+   "one teacher. “But if you spend everything, you will have nothing",
+   "when you really need something. A good plan is to save half, and",
+   "enjoy the other half.”"
+  ],
   "numbered_ok": true
  }
 ]

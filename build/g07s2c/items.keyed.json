@@ -1492,6 +1492,19 @@
   "page": 13,
   "kind": "quiz",
   "heading": "Unit 4 Exam — City life",
+  "items": [],
+  "section": null,
+  "name": "Exam",
+  "unit": 4,
+  "pre": [
+   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
+  ],
+  "numbered_ok": false
+ },
+ {
+  "page": 13,
+  "kind": "exampart",
+  "heading": "LISTENING (10 marks)",
   "items": [
    {
     "n": 1,
@@ -1616,8 +1629,6 @@
   "name": "Exam",
   "unit": 4,
   "pre": [
-   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
-   "LISTENING (10 marks)",
    "You are going to hear Sami, a tour guide, talking at the start",
    "of a city walking tour. Task One (Questions 1–5): Listen,",
    "and shade in the bubble (",
@@ -1633,8 +1644,8 @@
  },
  {
   "page": 14,
-  "kind": "quiz_cont",
-  "heading": "Unit 4 Exam — City life",
+  "kind": "exampart",
+  "heading": "VOCABULARY (5 marks)",
   "items": [
    {
     "n": 1,
@@ -1714,16 +1725,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 4,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 14,
-  "kind": "quiz_cont_cont",
-  "heading": "Unit 4 Exam — City life",
+  "kind": "exampart",
+  "heading": "GRAMMAR (5 marks)",
   "items": [
    {
     "n": 1,
@@ -1803,16 +1814,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 4,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 15,
-  "kind": "quiz_cont_cont_cont",
-  "heading": "Unit 4 Exam — City life",
+  "kind": "exampart",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -1887,16 +1898,31 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 4,
+  "pre": [
+   "Text 1. Read the text. Are the statements True or False? Circle True or",
+   "False. (7 marks)",
+   "A New Garden for Our Town",
+   "Twenty years ago, the old railway station in Al Amal Town closed, and",
+   "nobody used the land behind it. Last year, the people of the town",
+   "decided to change the empty land into a garden. Volunteers from the",
+   "town planted flowers, trees and vegetables there.",
+   "Now the garden is open every day from seven in the morning until",
+   "nine in the evening. Local teenagers help to look after the plants",
+   "after school, and school students visit the garden on school trips to",
+   "learn about nature. In the middle of the garden there is a small",
+   "fountain, and there are quiet places where people can sit and rest.",
+   "The garden is a safe, quiet place in the middle of our busy town."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
   "page": 16,
-  "kind": "quiz_cont_cont_cont_cont",
-  "heading": "Unit 4 Exam — City life",
+  "kind": "exampart_cont",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -3588,6 +3614,19 @@
   "page": 28,
   "kind": "quiz",
   "heading": "Unit 5 Exam — Our future",
+  "items": [],
+  "section": null,
+  "name": "Exam",
+  "unit": 5,
+  "pre": [
+   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
+  ],
+  "numbered_ok": false
+ },
+ {
+  "page": 28,
+  "kind": "exampart",
+  "heading": "LISTENING (10 marks)",
   "items": [
    {
     "n": 1,
@@ -3712,8 +3751,6 @@
   "name": "Exam",
   "unit": 5,
   "pre": [
-   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
-   "LISTENING (10 marks)",
    "You are going to hear a talk about life in the year 2050.",
    "Task One (Questions 1–5): Listen, and shade in the",
    ") next to the correct option. Task Two",
@@ -3731,8 +3768,8 @@
  },
  {
   "page": 29,
-  "kind": "quiz_cont",
-  "heading": "Unit 5 Exam — Our future",
+  "kind": "exampart",
+  "heading": "VOCABULARY (5 marks)",
   "items": [
    {
     "n": 1,
@@ -3812,16 +3849,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 5,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 29,
-  "kind": "quiz_cont_cont",
-  "heading": "Unit 5 Exam — Our future",
+  "kind": "exampart",
+  "heading": "GRAMMAR (5 marks)",
   "items": [
    {
     "n": 1,
@@ -3901,16 +3938,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 5,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 30,
-  "kind": "quiz_cont_cont_cont",
-  "heading": "Unit 5 Exam — Our future",
+  "kind": "exampart",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -3985,16 +4022,33 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 5,
+  "pre": [
+   "Text 1. Read the text. Are the statements True or False? Circle True or",
+   "False. (7 marks)",
+   "Robots in the Hospital",
+   "At a big hospital in Muscat, some new helpers are not people at all —",
+   "they are robots. The robots carry medicines and clean towels from",
+   "room to room, so the nurses have more time to talk to sick people",
+   "and look after them.",
+   "The robots do not get tired, and they never forget a job. But they",
+   "cannot understand how a patient feels. A small child who is",
+   "frightened needs a kind nurse, not a machine. The doctors at the",
+   "hospital say the robots are useful helpers, but people will always be",
+   "the most important workers in a hospital.",
+   "In the future, the hospital may buy more robots. However, the",
+   "manager says, “We will never have a hospital with no people in it.",
+   "Our patients need people.”"
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
   "page": 31,
-  "kind": "quiz_cont_cont_cont_cont",
-  "heading": "Unit 5 Exam — Our future",
+  "kind": "exampart_cont",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,

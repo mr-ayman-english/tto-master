@@ -84,11 +84,14 @@ def exam_parts(unit, keys=None, models=None):
             out.append(got)
         return out
     out = []
-    for want in ('Exam Listening', 'Exam Vocabulary', 'Exam Grammar',
-                 'Exam Reading Text 1', 'Exam Reading Text 2'):
+    # a book prints the exam's rows either as "Exam Listening" or as "Listening (10 marks)"
+    # beside the exercise rows "Listening 1", "Listening 2" - so the exam row is tried first,
+    # and only then the same skill followed by its mark count, never a bare skill name.
+    for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading Text 2'):
         got = None
         for r in MODELS_G.get(unit, []):
-            if r['label'].lower().startswith(want.lower()):
+            lab = r['label'].lower().strip()
+            if lab.startswith('exam ' + want.lower()) or lab.startswith(want.lower() + ' ('):
                 got = r['answers']; break
         out.append(got)
     return out

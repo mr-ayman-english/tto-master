@@ -1336,8 +1336,8 @@
  },
  {
   "page": 11,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks)",
   "items": [
    {
     "n": 1,
@@ -1460,18 +1460,29 @@
     "key_text": "In Muscat (at university in Muscat)"
    }
   ],
-  "section": 8,
+  "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": null,
+  "pre": [
+   "You are going to hear a teacher welcoming a new student,",
+   "Yasmin. Listen. Questions 1–5: for each item, shade in the",
+   "عامتسالل حسما",
+   "next to the correct option. Questions 6–10: For",
+   "each question, write a short answer (not more than FOUR",
+   "WORDS or a NUMBER)."
+  ],
+  "body": [
+   "bubble"
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 10,
   "total": 10
  },
  {
   "page": 11,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks) — Choose the correct answer.",
   "items": [
    {
     "n": 1,
@@ -1549,18 +1560,18 @@
     "key_text": "colourful"
    }
   ],
-  "section": 8,
+  "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": null,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 12,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks) — Choose the correct answer.",
   "items": [
    {
     "n": 1,
@@ -1638,18 +1649,18 @@
     "key_text": null
    }
   ],
-  "section": 8,
+  "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": null,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
-  "page": 13,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "page": 12,
+  "kind": "exampart",
+  "heading": "Reading (15 marks)",
   "items": [
    {
     "n": 1,
@@ -1722,18 +1733,31 @@
     "key_text": "False (plant ten trees)"
    }
   ],
-  "section": 8,
+  "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": null,
+  "pre": [
+   "Text 1 — Read the text. Are the statements True or False? Write True or",
+   "False. (7 marks)",
+   "The School Garden Club",
+   "Our school has a Garden Club. It meets every Wednesday after",
+   "lessons in the school garden. Twenty students are in the club this",
+   "year. They grow tomatoes, peppers and flowers. Last month, the club",
+   "sold vegetables at the school market and earned forty rials. With the",
+   "money, they bought new gloves, seeds and a small water tank. The",
+   "club teacher, Mr Said, says gardening teaches students to be patient",
+   "and to work as a team. Next month, the club is going to plant ten",
+   "young trees near the school gate."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
   "page": 13,
-  "kind": "section_cont_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart_cont",
+  "heading": "Reading (15 marks)",
   "items": [
    {
     "n": 1,
@@ -1856,7 +1880,7 @@
     "key_text": null
    }
   ],
-  "section": 8,
+  "section": null,
   "name": "Exam",
   "letter": null,
   "unit": null,
@@ -3215,6 +3239,19 @@
   "page": 25,
   "kind": "quiz",
   "heading": "Unit 1 Exam — Entertainment",
+  "items": [],
+  "section": null,
+  "name": "Exam",
+  "unit": 1,
+  "pre": [
+   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
+  ],
+  "numbered_ok": false
+ },
+ {
+  "page": 25,
+  "kind": "exampart",
+  "heading": "LISTENING (10 marks)",
   "items": [
    {
     "n": 1,
@@ -3334,8 +3371,6 @@
   "name": "Exam",
   "unit": 1,
   "pre": [
-   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
-   "LISTENING (10 marks)",
    "You are going to hear a radio interview with a theme park",
    "manager. Listen. Questions 1–5: for each item, shade in the",
    "next to the correct option. Questions 6–10: For",
@@ -3353,8 +3388,8 @@
  },
  {
   "page": 26,
-  "kind": "quiz_cont",
-  "heading": "Unit 1 Exam — Entertainment",
+  "kind": "exampart",
+  "heading": "VOCABULARY (5 marks)",
   "items": [
    {
     "n": 1,
@@ -3434,16 +3469,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 26,
-  "kind": "quiz_cont_cont",
-  "heading": "Unit 1 Exam — Entertainment",
+  "kind": "exampart",
+  "heading": "GRAMMAR (5 marks)",
   "items": [
    {
     "n": 1,
@@ -3523,16 +3558,16 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 27,
-  "kind": "quiz_cont_cont_cont",
-  "heading": "Unit 1 Exam — Entertainment",
+  "kind": "exampart",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -3607,16 +3642,33 @@
   ],
   "section": null,
   "name": "Exam",
-  "letter": null,
   "unit": 1,
+  "pre": [
+   "Text 1. Read the text. Are the statements True or False? Circle True or",
+   "False. (7 marks)",
+   "A Night at the Science Museum",
+   "Last Friday, the City Science Museum did something very special. It",
+   "opened its doors at night! Three hundred children came with their",
+   "parents for “Night at the Museum”. The fun started at seven o'clock",
+   "in the evening and finished at ten.",
+   "Inside, the children watched a film about the planets in the",
+   "planetarium. Then a presenter showed them amazing experiments",
+   "with light and sound. “The museum needs a lot of electricity for these",
+   "shows,” she explained.",
+   "The best part was the robot show. Two small robots danced on the",
+   "stage, and one robot played the piano! The children clapped and took",
+   "photos. Before they went home, every child got a free ticket for the",
+   "museum's new space exhibition in January."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
   "page": 28,
-  "kind": "quiz_cont_cont_cont_cont",
-  "heading": "Unit 1 Exam — Entertainment",
+  "kind": "exampart_cont",
+  "heading": "READING (15 marks)",
   "items": [
    {
     "n": 1,
@@ -5760,8 +5812,8 @@
  },
  {
   "page": 43,
-  "kind": "section_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks) — “My Day at the Animal Park”",
   "items": [
    {
     "n": 1,
@@ -5774,9 +5826,9 @@
     ],
     "page": 43,
     "y": 116.0,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "b (his school)",
+    "key": 1,
+    "key_text": "his school"
    },
    {
     "n": 2,
@@ -5789,9 +5841,9 @@
     ],
     "page": 43,
     "y": 162.7,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (eight o'clock)",
+    "key": 2,
+    "key_text": "eight o'clock"
    },
    {
     "n": 3,
@@ -5804,9 +5856,9 @@
     ],
     "page": 43,
     "y": 209.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "a (Jumbo)",
+    "key": 0,
+    "key_text": "Jumbo"
    },
    {
     "n": 4,
@@ -5819,9 +5871,9 @@
     ],
     "page": 43,
     "y": 256.3,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (eleven)",
+    "key": 2,
+    "key_text": "eleven"
    },
    {
     "n": 5,
@@ -5834,9 +5886,9 @@
     ],
     "page": 43,
     "y": 303.1,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "b (three",
+    "key": "b (three",
+    "key_text": "b (three"
    },
    {
     "n": 6,
@@ -5844,9 +5896,9 @@
     "options": [],
     "page": 43,
     "y": 349.9,
-    "key_raw": "curls",
-    "key": "curls",
-    "key_text": "curls"
+    "key_raw": "Four metres",
+    "key": "Four metres",
+    "key_text": "Four metres"
    },
    {
     "n": 7,
@@ -5854,9 +5906,9 @@
     "options": [],
     "page": 43,
     "y": 366.5,
-    "key_raw": "roar",
-    "key": "roar",
-    "key_text": "roar"
+    "key_raw": "Different",
+    "key": "Different",
+    "key_text": "Different"
    },
    {
     "n": 8,
@@ -5864,9 +5916,9 @@
     "options": [],
     "page": 43,
     "y": 383.1,
-    "key_raw": "might / may / could",
-    "key": "might / may / could",
-    "key_text": "might / may / could"
+    "key_raw": "Near the lake",
+    "key": "Near the lake",
+    "key_text": "Near the lake"
    },
    {
     "n": 9,
@@ -5874,9 +5926,9 @@
     "options": [],
     "page": 43,
     "y": 399.7,
-    "key_raw": "rains",
-    "key": "rains",
-    "key_text": "rains"
+    "key_raw": "(It was)",
+    "key": "(It was)",
+    "key_text": "(It was)"
    },
    {
     "n": 10,
@@ -5884,23 +5936,31 @@
     "options": [],
     "page": 43,
     "y": 416.3,
-    "key_raw": "I can't stand them",
-    "key": "I can't stand them",
-    "key_text": "I can't stand them"
+    "key_raw": null
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "Questions 1–5: for each item, shade in the bubble",
+   "the correct option. Questions 6–10: For each question, write",
+   "a short answer (not more than FOUR WORDS or a",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "next to",
+   "NUMBER)."
+  ],
   "numbered_ok": true,
-  "keyed": 10,
+  "letter": null,
+  "keyed": 9,
   "total": 10
  },
  {
   "page": 43,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks)",
   "items": [
    {
     "n": 1,
@@ -5913,9 +5973,9 @@
     ],
     "page": 43,
     "y": 449.9,
-    "key_raw": "a",
+    "key_raw": "a (horns)",
     "key": 0,
-    "key_text": null
+    "key_text": "horns"
    },
    {
     "n": 2,
@@ -5928,9 +5988,9 @@
     ],
     "page": 43,
     "y": 496.7,
-    "key_raw": "b",
+    "key_raw": "b (fin)",
     "key": 1,
-    "key_text": null
+    "key_text": "fin"
    },
    {
     "n": 3,
@@ -5943,9 +6003,9 @@
     ],
     "page": 43,
     "y": 543.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (spines)",
+    "key": 2,
+    "key_text": "spines"
    },
    {
     "n": 4,
@@ -5958,9 +6018,9 @@
     ],
     "page": 43,
     "y": 590.3,
-    "key_raw": "b",
+    "key_raw": "b (flew away)",
     "key": 1,
-    "key_text": null
+    "key_text": "flew away"
    },
    {
     "n": 5,
@@ -5973,23 +6033,23 @@
     ],
     "page": 43,
     "y": 637.1,
-    "key_raw": "a",
+    "key_raw": "a (flippers)",
     "key": 0,
-    "key_text": null
+    "key_text": "flippers"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 44,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks)",
   "items": [
    {
     "n": 1,
@@ -5997,9 +6057,9 @@
     "options": [],
     "page": 44,
     "y": 63.4,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "can't",
+    "key": "can't",
+    "key_text": "can't"
    },
    {
     "n": 2,
@@ -6007,9 +6067,9 @@
     "options": [],
     "page": 44,
     "y": 93.9,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "drop",
+    "key": "drop",
+    "key_text": "drop"
    },
    {
     "n": 3,
@@ -6017,9 +6077,9 @@
     "options": [],
     "page": 44,
     "y": 124.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "might / may / could",
+    "key": "might / may / could",
+    "key_text": "might / may / could"
    },
    {
     "n": 4,
@@ -6027,9 +6087,9 @@
     "options": [],
     "page": 44,
     "y": 141.1,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "will drink",
+    "key": "will drink",
+    "key_text": "will drink"
    },
    {
     "n": 5,
@@ -6037,23 +6097,23 @@
     "options": [],
     "page": 44,
     "y": 157.7,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "must",
+    "key": "must",
+    "key_text": "must"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 44,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 1 (7 marks)",
   "items": [
    {
     "n": 1,
@@ -6061,9 +6121,9 @@
     "options": [],
     "page": 44,
     "y": 449.7,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "b (his school)",
+    "key": 1,
+    "key_text": "his school"
    },
    {
     "n": 2,
@@ -6071,9 +6131,9 @@
     "options": [],
     "page": 44,
     "y": 468.1,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (eight o'clock)",
+    "key": 2,
+    "key_text": "eight o'clock"
    },
    {
     "n": 3,
@@ -6081,9 +6141,9 @@
     "options": [],
     "page": 44,
     "y": 486.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "a (Jumbo)",
+    "key": 0,
+    "key_text": "Jumbo"
    },
    {
     "n": 4,
@@ -6091,9 +6151,9 @@
     "options": [],
     "page": 44,
     "y": 504.9,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (eleven)",
+    "key": 2,
+    "key_text": "eleven"
    },
    {
     "n": 5,
@@ -6101,9 +6161,9 @@
     "options": [],
     "page": 44,
     "y": 523.2,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "b (three",
+    "key": "b (three",
+    "key_text": "b (three"
    },
    {
     "n": 6,
@@ -6111,9 +6171,9 @@
     "options": [],
     "page": 44,
     "y": 541.6,
-    "key_raw": "curls",
-    "key": "curls",
-    "key_text": "curls"
+    "key_raw": "Four metres",
+    "key": "Four metres",
+    "key_text": "Four metres"
    },
    {
     "n": 7,
@@ -6121,23 +6181,38 @@
     "options": [],
     "page": 44,
     "y": 560.0,
-    "key_raw": "roar",
-    "key": "roar",
-    "key_text": "roar"
+    "key_raw": "Different",
+    "key": "Different",
+    "key_text": "Different"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "The Snow Leopard",
+   "The snow leopard is a beautiful wild cat that lives in the cold",
+   "mountains of Central Asia. It has thick, soft fur that is grey and white,",
+   "so it is very difficult to see it among the rocks and snow. Its long,",
+   "thick tail helps it to balance when it climbs, and it wraps its tail",
+   "around its body to stay warm.",
+   "Snow leopards hunt at night. They eat wild sheep and goats, and",
+   "they can jump up to fifteen metres to catch their food. A mother",
+   "snow leopard has two or three babies, called cubs, and she looks",
+   "after them for about two years.",
+   "Sadly, snow leopards are in danger. There are only a few thousand",
+   "left in the wild, because people hunt them for their beautiful fur.",
+   "Many countries are now working to protect them."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
-  "page": 45,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "page": 44,
+  "kind": "exampart",
+  "heading": "Reading — Text 2 (8 marks)",
   "items": [
    {
     "n": 1,
@@ -6150,8 +6225,8 @@
     ],
     "page": 45,
     "y": 194.6,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6165,9 +6240,9 @@
     ],
     "page": 45,
     "y": 241.4,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (pollen)",
+    "key": 2,
+    "key_text": "pollen"
    },
    {
     "n": 3,
@@ -6195,9 +6270,9 @@
     ],
     "page": 45,
     "y": 349.0,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "a (hive)",
+    "key": 0,
+    "key_text": "hive"
    },
    {
     "n": 5,
@@ -6210,9 +6285,9 @@
     ],
     "page": 45,
     "y": 395.7,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "c (forty thousand)",
+    "key": 2,
+    "key_text": "forty thousand"
    },
    {
     "n": 6,
@@ -6225,9 +6300,9 @@
     ],
     "page": 45,
     "y": 442.5,
-    "key_raw": "curls",
-    "key": "curls",
-    "key_text": "curls"
+    "key_raw": "a (one)",
+    "key": 0,
+    "key_text": "one"
    },
    {
     "n": 7,
@@ -6240,9 +6315,9 @@
     ],
     "page": 45,
     "y": 489.3,
-    "key_raw": "roar",
-    "key": "roar",
-    "key_text": "roar"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 8,
@@ -6255,16 +6330,31 @@
     ],
     "page": 45,
     "y": 536.1,
-    "key_raw": "might / may / could",
-    "key": "might / may / could",
-    "key_text": "might / may / could"
+    "key_raw": "c (stay calm and quiet)",
+    "key": 2,
+    "key_text": "stay calm and quiet"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 2,
+  "pre": [
+   "Why Bees Matter",
+   "Bees are small insects, but they do a very big job. When a bee visits",
+   "a flower to drink its sweet juice, yellow pollen sticks to the bee's",
+   "body. The bee then carries the pollen to the next flower. This helps",
+   "plants to make seeds, fruit and new plants. Farmers need bees",
+   "because many of the fruits and vegetables we eat grow only when",
+   "bees visit the flowers first.",
+   "Bees live together in large groups in a home called a hive. One hive",
+   "can have up to forty thousand bees, and every hive has one queen.",
+   "The bees make honey inside the hive and keep it for the winter.",
+   "Many people are scared of bees because a bee can sting. But a bee",
+   "only stings when it is frightened, and it dies after it stings. So if a bee",
+   "comes near you, stay calm and quiet — and it will fly away."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 8,
   "total": 8
  },
@@ -7752,8 +7842,8 @@
  },
  {
   "page": 57,
-  "kind": "section_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Listening (10 marks) — “A Train Trip to Visit Grandfather”",
   "items": [
    {
     "n": 1,
@@ -7781,8 +7871,8 @@
     ],
     "page": 57,
     "y": 600.1,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -7796,8 +7886,8 @@
     ],
     "page": 57,
     "y": 646.9,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -7811,8 +7901,8 @@
     ],
     "page": 58,
     "y": 46.3,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -7826,8 +7916,8 @@
     ],
     "page": 58,
     "y": 93.1,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -7836,9 +7926,9 @@
     "options": [],
     "page": 58,
     "y": 139.8,
-    "key_raw": "passport",
-    "key": "passport",
-    "key_text": "passport"
+    "key_raw": "half past six (6.30)",
+    "key": "half past six (6.30)",
+    "key_text": "half past six (6.30)"
    },
    {
     "n": 7,
@@ -7846,9 +7936,9 @@
     "options": [],
     "page": 58,
     "y": 156.4,
-    "key_raw": "seat",
-    "key": "seat",
-    "key_text": "seat"
+    "key_raw": "a pillow",
+    "key": "a pillow",
+    "key_text": "a pillow"
    },
    {
     "n": 8,
@@ -7856,9 +7946,9 @@
     "options": [],
     "page": 58,
     "y": 187.0,
-    "key_raw": "charger",
-    "key": "charger",
-    "key_text": "charger"
+    "key_raw": "eighteen rials",
+    "key": "eighteen rials",
+    "key_text": "eighteen rials"
    },
    {
     "n": 9,
@@ -7866,9 +7956,9 @@
     "options": [],
     "page": 58,
     "y": 203.6,
-    "key_raw": "umbrella",
-    "key": "umbrella",
-    "key_text": "umbrella"
+    "key_raw": "the old souq",
+    "key": "the old souq",
+    "key_text": "the old souq"
    },
    {
     "n": 10,
@@ -7876,21 +7966,33 @@
     "options": [],
     "page": 58,
     "y": 220.2,
-    "key_raw": null
+    "key_raw": "four o'clock (4 p.m.)",
+    "key": "four o'clock (4 p.m.)",
+    "key_text": "four o'clock (4 p.m.)"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "Questions 1–5: for each item, shade in the bubble",
+   "the correct option. Questions 6–10: For each question, write",
+   "a short answer (not more than FOUR WORDS or a",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "next to",
+   "NUMBER)."
+  ],
   "numbered_ok": true,
-  "keyed": 9,
+  "letter": null,
+  "keyed": 10,
   "total": 10
  },
  {
   "page": 58,
-  "kind": "section_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Vocabulary (5 marks)",
   "items": [
    {
     "n": 1,
@@ -7903,9 +8005,9 @@
     ],
     "page": 58,
     "y": 253.9,
-    "key_raw": "a",
+    "key_raw": "a (passport)",
     "key": 0,
-    "key_text": null
+    "key_text": "passport"
    },
    {
     "n": 2,
@@ -7918,9 +8020,9 @@
     ],
     "page": 58,
     "y": 300.7,
-    "key_raw": "b",
+    "key_raw": "b (takes off)",
     "key": 1,
-    "key_text": null
+    "key_text": "takes off"
    },
    {
     "n": 3,
@@ -7933,9 +8035,9 @@
     ],
     "page": 58,
     "y": 347.4,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "c (suitcase)",
+    "key": 2,
+    "key_text": "suitcase"
    },
    {
     "n": 4,
@@ -7948,9 +8050,9 @@
     ],
     "page": 58,
     "y": 394.2,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "a (catch)",
+    "key": 0,
+    "key_text": "catch"
    },
    {
     "n": 5,
@@ -7963,23 +8065,23 @@
     ],
     "page": 58,
     "y": 441.0,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 58,
-  "kind": "section_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Grammar (5 marks)",
   "items": [
    {
     "n": 1,
@@ -7987,9 +8089,9 @@
     "options": [],
     "page": 58,
     "y": 504.9,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "are going to visit",
+    "key": "are going to visit",
+    "key_text": "are going to visit"
    },
    {
     "n": 2,
@@ -7997,9 +8099,9 @@
     "options": [],
     "page": 58,
     "y": 535.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "are going to drop",
+    "key": "are going to drop",
+    "key_text": "are going to drop"
    },
    {
     "n": 3,
@@ -8007,9 +8109,9 @@
     "options": [],
     "page": 58,
     "y": 552.0,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "lands",
+    "key": "lands",
+    "key_text": "lands"
    },
    {
     "n": 4,
@@ -8017,9 +8119,9 @@
     "options": [],
     "page": 58,
     "y": 568.6,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "will help",
+    "key": "will help",
+    "key_text": "will help"
    },
    {
     "n": 5,
@@ -8027,23 +8129,23 @@
     "options": [],
     "page": 58,
     "y": 585.2,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "does …",
+    "key": "does …",
+    "key_text": "does …"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
   "numbered_ok": true,
+  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
-  "page": 59,
-  "kind": "section_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "page": 58,
+  "kind": "exampart",
+  "heading": "Reading — Text 1 (7 marks)",
   "items": [
    {
     "n": 1,
@@ -8071,8 +8173,8 @@
     "options": [],
     "page": 59,
     "y": 284.2,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -8091,8 +8193,8 @@
     "options": [],
     "page": 59,
     "y": 321.4,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -8101,9 +8203,9 @@
     "options": [],
     "page": 59,
     "y": 340.1,
-    "key_raw": "passport",
-    "key": "passport",
-    "key_text": "passport"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 7,
@@ -8111,23 +8213,38 @@
     "options": [],
     "page": 59,
     "y": 358.7,
-    "key_raw": "seat",
-    "key": "seat",
-    "key_text": "seat"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "The Night Coach to the Sea",
+   "Last summer, Omar and his family went on a journey to a small town",
+   "by the sea. They travelled by coach because the train was too",
+   "expensive. The coach left the city at nine o'clock in the evening and",
+   "arrived at five o'clock the next morning.",
+   "Omar took a small bag on the coach with a pillow, a washbag and a",
+   "charger. He slept for most of the journey. His little sister Lina couldn't",
+   "sleep, so she read a guidebook about the town.",
+   "When they arrived, Omar's uncle met them at the station. They",
+   "stayed in a small hotel near the beach for four days. Every morning,",
+   "Omar went swimming, and in the afternoons the family explored the",
+   "old town. On the last day, it rained, so they visited a museum instead",
+   "of the beach. Omar says it was the best holiday of his life."
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 7,
   "total": 7
  },
  {
   "page": 59,
-  "kind": "section_cont_cont_cont_cont_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "exampart",
+  "heading": "Reading — Text 2 (8 marks)",
   "items": [
    {
     "n": 1,
@@ -8155,8 +8272,8 @@
     ],
     "page": 60,
     "y": 75.0,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -8170,8 +8287,8 @@
     ],
     "page": 60,
     "y": 121.8,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -8185,8 +8302,8 @@
     ],
     "page": 60,
     "y": 168.5,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -8200,8 +8317,8 @@
     ],
     "page": 60,
     "y": 229.3,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -8215,9 +8332,9 @@
     ],
     "page": 60,
     "y": 276.1,
-    "key_raw": "passport",
-    "key": "passport",
-    "key_text": "passport"
+    "key_raw": "half past six (6.30)",
+    "key": "half past six (6.30)",
+    "key_text": "half past six (6.30)"
    },
    {
     "n": 7,
@@ -8230,9 +8347,9 @@
     ],
     "page": 60,
     "y": 322.9,
-    "key_raw": "seat",
-    "key": "seat",
-    "key_text": "seat"
+    "key_raw": "a pillow",
+    "key": "a pillow",
+    "key_text": "a pillow"
    },
    {
     "n": 8,
@@ -8245,16 +8362,32 @@
     ],
     "page": 60,
     "y": 369.6,
-    "key_raw": "charger",
-    "key": "charger",
-    "key_text": "charger"
+    "key_raw": "eighteen rials",
+    "key": "eighteen rials",
+    "key_text": "eighteen rials"
    }
   ],
-  "section": 8,
-  "name": "Unit Quiz",
-  "letter": null,
+  "section": null,
+  "name": "Exam",
   "unit": 3,
+  "pre": [
+   "Travelling by Train",
+   "Many people say the train is the best way to travel. On a train, you",
+   "can take a seat by the window and watch towns, mountains and",
+   "rivers go past. You can walk around, buy a drink, or read a book. And",
+   "when the train arrives, you are usually in the centre of a city, not at",
+   "an airport far away.",
+   "Train journeys can be very long. One famous journey in Russia takes",
+   "about a week! Passengers sleep on the train, eat in the restaurant,",
+   "and get off at stations to buy food. For a journey like that, you need",
+   "warm clothes, a washbag — and a lot of patience!",
+   "In Oman, most people travel by car or by coach, but trains are",
+   "becoming popular in many countries because they are comfortable,",
+   "and better for the environment than planes for short journeys. Next",
+   "time you go on a journey, why not try the train?"
+  ],
   "numbered_ok": true,
+  "letter": null,
   "keyed": 8,
   "total": 8
  }

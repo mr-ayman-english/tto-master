@@ -22,6 +22,10 @@ HEAD = [
     ('listen',  re.compile(r'^Listening\s+(\d)\b\s*[—.:-]?\s*(.*)$')),
     ('challenge',re.compile(r'^★\s*(CHALLENGE|Challenge)\b(.*)$')),
     ('quiz',    re.compile(r'^Unit\s+\d+\s+Exam\b(.*)$')),
+    # the unit exam's own parts print as their own headings, each numbering from 1. Without
+    # this they run on under the section heading above them ("8 Unit Quiz") and the app shows
+    # the exam's Listening and Reading screens as more of the quiz.
+    ('exampart',re.compile(r'^(Listening|Vocabulary|Grammar|Reading)\s*(?:[—–-]\s*Text\s*\d)?\s*\(\s*\d+\s*marks?\s*\)', re.I)),
     ('mock',    re.compile(r'^MOCK EXAM\s+(\d+)\b(.*)$')),
     ('end',     re.compile(r'^\[\s*End of (Unit|Welcome) Exam\s*\]')),
 ]
@@ -82,7 +86,7 @@ def main():
                     cur['section'], cur['name'] = None, 'Challenge'
                 if k == 'extra':
                     cur['section'], cur['name'] = None, 'Extra'
-                if k in ('quiz', 'mock'):
+                if k in ('quiz', 'mock', 'exampart'):
                     cur['section'], cur['name'] = None, 'Exam'
                 out.append(cur)
                 i += 1

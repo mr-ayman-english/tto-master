@@ -838,13 +838,13 @@
      "img": "workbook/img/g08s1c/g08s1c_p9_7_writing_a_paragraph_about_yourself.png"
     },
     {
-     "id": "W.UnitQu3",
+     "id": "W.Exam1",
      "page": 10,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 10,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -854,8 +854,8 @@
         "Ibri",
         "Salalah"
        ],
-       "key": 0,
-       "key_text": "How"
+       "key": 1,
+       "key_text": "Ibri"
       },
       {
        "n": 2,
@@ -865,8 +865,8 @@
         "three months ago",
         "last year"
        ],
-       "key": 1,
-       "key_text": "started"
+       "key": 0,
+       "key_text": "three weeks ago"
       },
       {
        "n": 3,
@@ -876,8 +876,8 @@
         "fourteen",
         "sixteen"
        ],
-       "key": 0,
-       "key_text": "timetable"
+       "key": 2,
+       "key_text": "sixteen"
       },
       {
        "n": 4,
@@ -888,7 +888,7 @@
         "an engineer"
        ],
        "key": 1,
-       "key_text": "have lived"
+       "key_text": "a doctor"
       },
       {
        "n": 5,
@@ -898,27 +898,37 @@
         "six",
         "seven"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 6,
-       "stem": "Why did Layla's family move to Muscat? _______"
+       "stem": "Why did Layla's family move to Muscat? _______",
+       "key": "(because of) her father's new job",
+       "key_text": "(because of) her father's new job"
       },
       {
        "n": 7,
-       "stem": "What competition did Layla win last year? _______"
+       "stem": "What competition did Layla win last year? _______",
+       "key": "a badminton",
+       "key_text": "a badminton"
       },
       {
        "n": 8,
-       "stem": "What does Layla like taking photographs of?"
+       "stem": "What does Layla like taking photographs of?",
+       "key": "nature",
+       "key_text": "nature"
       },
       {
        "n": 9,
-       "stem": "What is Layla's favourite subject? _______"
+       "stem": "What is Layla's favourite subject? _______",
+       "key": "maths",
+       "key_text": "maths"
       },
       {
        "n": 10,
-       "stem": "Which club is Layla going to join? _______"
+       "stem": "Which club is Layla going to join? _______",
+       "key": "the photography club",
+       "key_text": "the photography club"
       }
      ]
     },
@@ -995,7 +1005,59 @@
      ]
     },
     {
-     "id": "W.Exam1",
+     "id": "W.Exam4",
+     "page": 11,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The book club started in September.",
+       "key": 1,
+       "key_text": "Ibri"
+      },
+      {
+       "n": 2,
+       "stem": "The club meets on Thursdays.",
+       "key": 0,
+       "key_text": "three weeks ago"
+      },
+      {
+       "n": 3,
+       "stem": "There are twenty-four members in the club.",
+       "key": 2,
+       "key_text": "sixteen"
+      },
+      {
+       "n": 4,
+       "stem": "In October, the members read a science book.",
+       "key": 1,
+       "key_text": "a doctor"
+      },
+      {
+       "n": 5,
+       "stem": "The members choose the next book by voting.",
+       "key": 2
+      },
+      {
+       "n": 6,
+       "stem": "The club meets in a classroom.",
+       "key": "(because of) her father's new job",
+       "key_text": "(because of) her father's new job"
+      },
+      {
+       "n": 7,
+       "stem": "New members can join the club.",
+       "key": "a badminton",
+       "key_text": "a badminton"
+      }
+     ]
+    },
+    {
+     "id": "W.Exam2",
      "page": 11,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
@@ -1061,7 +1123,7 @@
      ]
     },
     {
-     "id": "W.Exam2",
+     "id": "W.Exam3",
      "page": 11,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
@@ -1076,7 +1138,9 @@
         "live",
         "have lived",
         "lives"
-       ]
+       ],
+       "key": 1,
+       "key_text": "Ibri"
       },
       {
        "n": 2,
@@ -1085,7 +1149,9 @@
         "was reading",
         "reads",
         "read every day"
-       ]
+       ],
+       "key": 0,
+       "key_text": "three weeks ago"
       },
       {
        "n": 3,
@@ -1094,7 +1160,9 @@
         "will",
         "yesterday",
         "has"
-       ]
+       ],
+       "key": 2,
+       "key_text": "sixteen"
       },
       {
        "n": 4,
@@ -1103,7 +1171,9 @@
         "Who",
         "Where",
         "When"
-       ]
+       ],
+       "key": 1,
+       "key_text": "a doctor"
       },
       {
        "n": 5,
@@ -1112,14 +1182,13 @@
         "go",
         "went",
         "goes"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
-     "id": "W.Exam4",
+     "id": "W.Exam5",
      "page": 12,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
@@ -1213,58 +1282,6 @@
        ],
        "key": "nature",
        "key_text": "nature"
-      }
-     ]
-    },
-    {
-     "id": "W.Exam3",
-     "page": 12,
-     "title": "Exam",
-     "titleAr": "امتحان الوحدة",
-     "marks": 7,
-     "type": "typed",
-     "shape": "exam",
-     "items": [
-      {
-       "n": 1,
-       "stem": "The book club started in September.",
-       "key": 1,
-       "key_text": "Ibri"
-      },
-      {
-       "n": 2,
-       "stem": "The club meets on Thursdays.",
-       "key": 0,
-       "key_text": "three weeks ago"
-      },
-      {
-       "n": 3,
-       "stem": "There are twenty-four members in the club.",
-       "key": 2,
-       "key_text": "sixteen"
-      },
-      {
-       "n": 4,
-       "stem": "In October, the members read a science book.",
-       "key": 1,
-       "key_text": "a doctor"
-      },
-      {
-       "n": 5,
-       "stem": "The members choose the next book by voting.",
-       "key": 2
-      },
-      {
-       "n": 6,
-       "stem": "The club meets in a classroom.",
-       "key": "(because of) her father's new job",
-       "key_text": "(because of) her father's new job"
-      },
-      {
-       "n": 7,
-       "stem": "New members can join the club.",
-       "key": "a badminton",
-       "key_text": "a badminton"
       }
      ]
     }
@@ -2246,6 +2263,54 @@
      ]
     },
     {
+     "id": "1.Exam4",
+     "page": 25,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Rain fell many times during the hot summer two years True ○ False ○ _______",
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "The river became so low that only stones and dry mud True ○ False ○ _______",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The farmers' trees needed water every day.",
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Buying water in tanks was cheap for the families.",
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "Students in the project taught younger children to take True ○ False ○ _______",
+       "key": 1
+      },
+      {
+       "n": 6,
+       "stem": "The village built three tanks to catch rainwater.",
+       "key": "leaking taps",
+       "key_text": "leaking taps"
+      },
+      {
+       "n": 7,
+       "stem": "This summer, the farmers used the saved water for _______",
+       "key": "the tap",
+       "key_text": "the tap"
+      }
+     ]
+    },
+    {
      "id": "1.Exam3",
      "page": 25,
      "title": "Exam",
@@ -2308,54 +2373,6 @@
         "the centre is yesterday"
        ],
        "key": 1
-      }
-     ]
-    },
-    {
-     "id": "1.Exam4",
-     "page": 26,
-     "title": "Exam",
-     "titleAr": "امتحان الوحدة",
-     "marks": 7,
-     "type": "typed",
-     "shape": "exam",
-     "items": [
-      {
-       "n": 1,
-       "stem": "Rain fell many times during the hot summer two years True ○ False ○ _______",
-       "key": 1
-      },
-      {
-       "n": 2,
-       "stem": "The river became so low that only stones and dry mud True ○ False ○ _______",
-       "key": 1
-      },
-      {
-       "n": 3,
-       "stem": "The farmers' trees needed water every day.",
-       "key": 1
-      },
-      {
-       "n": 4,
-       "stem": "Buying water in tanks was cheap for the families.",
-       "key": 2
-      },
-      {
-       "n": 5,
-       "stem": "Students in the project taught younger children to take True ○ False ○ _______",
-       "key": 1
-      },
-      {
-       "n": 6,
-       "stem": "The village built three tanks to catch rainwater.",
-       "key": "leaking taps",
-       "key_text": "leaking taps"
-      },
-      {
-       "n": 7,
-       "stem": "This summer, the farmers used the saved water for _______",
-       "key": "the tap",
-       "key_text": "the tap"
       }
      ]
     },
@@ -3617,13 +3634,13 @@
      ]
     },
     {
-     "id": "2.UnitQu3",
+     "id": "2.Exam2",
      "page": 40,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -3634,7 +3651,8 @@
         "tent",
         "rope"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "helmet"
       },
       {
        "n": 2,
@@ -3645,7 +3663,8 @@
         "dune",
         "tide"
        ],
-       "key": 2
+       "key": 1,
+       "key_text": "valley"
       },
       {
        "n": 3,
@@ -3656,7 +3675,8 @@
         "go-karting",
         "horse riding"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "paragliding"
       },
       {
        "n": 4,
@@ -3667,7 +3687,8 @@
         "gentle",
         "proud"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "expert"
       },
       {
        "n": 5,
@@ -3678,18 +3699,18 @@
         "brochure",
         "competition"
        ],
-       "key": 0
+       "key": 1
       }
      ]
     },
     {
-     "id": "2.UnitQu2",
+     "id": "2.Exam1",
      "page": 40,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 10,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -3700,7 +3721,8 @@
         "his cousins",
         "his friends"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "his uncle"
       },
       {
        "n": 2,
@@ -3711,7 +3733,8 @@
         "horse riding",
         "diving"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "horse riding"
       },
       {
        "n": 3,
@@ -3722,7 +3745,8 @@
         "hurt himself",
         "stopped at the first corner"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "second"
       },
       {
        "n": 4,
@@ -3733,7 +3757,8 @@
         "their cameras",
         "the map and compass"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "helmets and ropes"
       },
       {
        "n": 5,
@@ -3744,123 +3769,130 @@
         "it rained",
         "the bus was late"
        ],
-       "key": 0
+       "key": 2,
+       "key_text": "it rained"
       },
       {
        "n": 6,
        "stem": "Where were the mountains?",
-       "key": "themselves",
-       "key_text": "themselves"
+       "key": "In the south",
+       "key_text": "In the south"
       },
       {
        "n": 7,
        "stem": "How did Khalid feel before the trip?",
-       "key": "sea ice",
-       "key_text": "sea ice"
+       "key": "A bit nervous",
+       "key_text": "A bit nervous"
       },
       {
        "n": 8,
        "stem": "What was Khalid's horse like? (two adjectives) _______",
-       "key": "had finished",
-       "key_text": "had finished"
+       "key": "Gentle and slow",
+       "key_text": "Gentle and slow"
       },
       {
        "n": 9,
        "stem": "What did they visit on the last day?",
-       "key": "bay",
-       "key_text": "bay"
+       "key": "A",
+       "key_text": "A"
       },
       {
        "n": 10,
-       "stem": "What does Khalid want to try next year?",
-       "key": "Would you prefer to go diving?",
-       "key_text": "Would you prefer to go diving?"
+       "stem": "What does Khalid want to try next year?"
       }
      ]
     },
     {
-     "id": "2.UnitQu5",
+     "id": "2.Exam4",
      "page": 41,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 7,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "Dana and Omar went rock climbing last Saturday.",
-       "key": 1
+       "key": 1,
+       "key_text": "his uncle"
       },
       {
        "n": 2,
        "stem": "",
-       "key": 2
+       "key": 2,
+       "key_text": "horse riding"
       },
       {
        "n": 3,
        "stem": "The instructor checked their helmets and ropes.",
-       "key": 0
+       "key": 1,
+       "key_text": "second"
       },
       {
        "n": 4,
        "stem": "Omar reached the top in ten minutes.",
-       "key": 1
+       "key": 1,
+       "key_text": "helmets and ropes"
       },
       {
        "n": 5,
        "stem": "Dana climbed to the top very quickly and easily.",
-       "key": 0
+       "key": 2,
+       "key_text": "it rained"
       },
       {
        "n": 6,
        "stem": "Omar waited for Dana at the bottom of the cliff.",
-       "key": "themselves",
-       "key_text": "themselves"
+       "key": "In the south",
+       "key_text": "In the south"
       },
       {
        "n": 7,
        "stem": "Dana felt proud at the end of the day.",
-       "key": "sea ice",
-       "key_text": "sea ice"
+       "key": "A bit nervous",
+       "key_text": "A bit nervous"
       }
      ],
-     "passage": "Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
+     "passage": "A Day on the Cliffs Last Saturday, Dana and her older brother Omar went rock climbing on the cliffs above Blue Bay. Dana had climbed indoors many times, but she had never climbed on real rocks by the sea before, so she felt a little nervous. Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, and he reached the top in ten minutes. Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
     },
     {
-     "id": "2.UnitQu4",
+     "id": "2.Exam3",
      "page": 41,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 3,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "She hurt _______ (reflexive) when she fell off her horse. 2. We",
-       "key": 1
+       "key": 1,
+       "key_text": "his uncle"
       },
       {
        "n": 3,
        "stem": "After he _______ (finish) the race, he drank some water. 4. The",
-       "key": 0
+       "key": 1,
+       "key_text": "second"
       },
       {
        "n": 5,
        "stem": "“Would you rather go diving?” — “I'd rather _______ (go) caving.”",
-       "key": 0
+       "key": 2,
+       "key_text": "it rained"
       }
      ]
     },
     {
-     "id": "2.UnitQu6",
+     "id": "2.Exam5",
      "page": 42,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 8,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -3882,7 +3914,8 @@
         "the UK",
         "Oman"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "the UK"
       },
       {
        "n": 3,
@@ -3893,7 +3926,8 @@
         "goal",
         "stick"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "puck"
       },
       {
        "n": 4,
@@ -3904,7 +3938,8 @@
         "thirty minutes",
         "six minutes"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "fifteen minutes"
       },
       {
        "n": 5,
@@ -3915,7 +3950,8 @@
         "America",
         "India"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "China"
       },
       {
        "n": 6,
@@ -3926,8 +3962,7 @@
         "nine metres",
         "fifteen metres"
        ],
-       "key": "themselves",
-       "key_text": "themselves"
+       "key": 2
       },
       {
        "n": 7,
@@ -3938,8 +3973,8 @@
         "a stick",
         "their bike"
        ],
-       "key": "sea ice",
-       "key_text": "sea ice"
+       "key": 3,
+       "key_text": "their bike"
       },
       {
        "n": 8,
@@ -3950,8 +3985,8 @@
         "a thousand years ago",
         "1983"
        ],
-       "key": "had finished",
-       "key_text": "had finished"
+       "key": 0,
+       "key_text": "1893"
       }
      ]
     }
@@ -4884,13 +4919,13 @@
      "passage": "Answer all questions. (10 marks)"
     },
     {
-     "id": "3.UnitQu2",
+     "id": "3.Exam1",
      "page": 55,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 10,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -4901,7 +4936,8 @@
         "red",
         "black"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "green"
       },
       {
        "n": 2,
@@ -4912,7 +4948,8 @@
         "ninety-five",
         "three"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "95"
       },
       {
        "n": 3,
@@ -4923,7 +4960,8 @@
         "none",
         "a quarter"
        ],
-       "key": 2
+       "key": 1,
+       "key_text": "half"
       },
       {
        "n": 4,
@@ -4934,7 +4972,7 @@
         "cleaned his room",
         "cooked lunch"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 5,
@@ -4945,94 +4983,102 @@
         "eighty-five",
         "ninety"
        ],
-       "key": 0
+       "key": 2,
+       "key_text": "85"
       },
       {
        "n": 6,
        "stem": "How much pocket money does Yusuf get every week?",
-       "key": "sale",
-       "key_text": "sale"
+       "key": "three rials",
+       "key_text": "three rials"
       },
       {
        "n": 7,
        "stem": "How much money had Yusuf saved last week?",
-       "key": "cash",
-       "key_text": "cash"
+       "key": "eighty-",
+       "key_text": "eighty-"
       },
       {
        "n": 8,
        "stem": "How much money did Yusuf have left after buying the bike?",
-       "key": "bank card",
-       "key_text": "bank card"
+       "key": "three rials",
+       "key_text": "three rials"
       },
       {
        "n": 9,
        "stem": "What did Yusuf buy with the money he had left?",
-       "key": "assistant",
-       "key_text": "assistant"
+       "key": "a bell",
+       "key_text": "a bell"
       },
       {
        "n": 10,
-       "stem": "What will Yusuf buy next year if he keeps saving? (name two things = four _______"
+       "stem": "What will Yusuf buy next year if he keeps saving? (name two things = four _______",
+       "key": "a helmet and lights",
+       "key_text": "a helmet and lights"
       }
      ]
     },
     {
-     "id": "3.UnitQu5",
+     "id": "3.Exam4",
      "page": 56,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 7,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "The night market opens every Thursday evening.",
-       "key": 0
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "Everything in the market comes from other countries.",
-       "key": 1
+       "key": "False (nothing comes from far away)",
+       "key_text": "False (nothing comes from far away)"
       },
       {
        "n": 3,
        "stem": "The market is busiest at about eight o'clock.",
-       "key": 2
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "People can pay with bank cards at the night market.",
-       "key": 1
+       "key": "False",
+       "key_text": "False"
       },
       {
        "n": 5,
        "stem": "Khalid sells new books at his stall.",
-       "key": 0
+       "key": "False (second-hand books)",
+       "key_text": "False (second-hand books)"
       },
       {
        "n": 6,
        "stem": "Khalid's books cost one rial each.",
-       "key": "sale",
-       "key_text": "sale"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
        "stem": "Khalid's stall is the most popular in the market.",
-       "key": "cash",
-       "key_text": "cash"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
     {
-     "id": "3.UnitQu3",
+     "id": "3.Exam2",
      "page": 56,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -5043,7 +5089,8 @@
         "refund",
         "wish"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "bargain"
       },
       {
        "n": 2,
@@ -5054,7 +5101,8 @@
         "donate",
         "lend"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "afford"
       },
       {
        "n": 3,
@@ -5065,7 +5113,8 @@
         "queue",
         "bank"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "queue"
       },
       {
        "n": 4,
@@ -5076,7 +5125,8 @@
         "gift",
         "cup"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "receipt"
       },
       {
        "n": 5,
@@ -5087,54 +5137,60 @@
         "spend",
         "save"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "exchange"
       }
      ]
     },
     {
-     "id": "3.UnitQu4",
+     "id": "3.Exam3",
      "page": 56,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "If it rains this afternoon, we _______ (stay) at home.",
-       "key": 0
+       "key": "will stay",
+       "key_text": "will stay"
       },
       {
        "n": 2,
        "stem": "If I _______ (be) rich, I would buy a boat.",
-       "key": 1
+       "key": "were",
+       "key_text": "were"
       },
       {
        "n": 3,
        "stem": "She carried all the shopping bags by _______ .",
-       "key": 2
+       "key": "herself",
+       "key_text": "herself"
       },
       {
        "n": 4,
        "stem": "If you heat water to a hundred degrees, it _______ (boil).",
-       "key": 1
+       "key": "boils",
+       "key_text": "boils"
       },
       {
        "n": 5,
        "stem": "If I had a wish, I _______ (wish) for a library in our village.",
-       "key": 0
+       "key": "would wish",
+       "key_text": "would wish"
       }
      ]
     },
     {
-     "id": "3.UnitQu6",
+     "id": "3.Exam5",
      "page": 57,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
-     "marks": 8,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 4,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -5145,7 +5201,7 @@
         "once a year",
         "only online"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 2,
@@ -5167,7 +5223,7 @@
         "two hundred",
         "ten"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 4,
@@ -5178,54 +5234,7 @@
         "in the first week of the month",
         "on bikes"
        ],
-       "key": 1
-      },
-      {
-       "n": 5,
-       "stem": "The spenders usually bought _______.",
-       "options": [
-        "games, sweets and phone cards",
-        "dates and honey",
-        "dresses and bags",
-        "vegetables"
-       ],
-       "key": 0
-      },
-      {
-       "n": 6,
-       "stem": "The savers were saving for _______.",
-       "options": [
-        "sweets",
-        "something special, like a bike or a",
-        "phone cards",
-        "nothing at all"
-       ],
-       "key": "sale",
-       "key_text": "sale"
-      },
-      {
-       "n": 7,
-       "stem": "According to the teacher in the text, if you save everything, _______.",
-       "options": [
-        "you will be rich",
-        "life is boring",
-        "you will buy a bike",
-        "experts will be happy"
-       ],
-       "key": "cash",
-       "key_text": "cash"
-      },
-      {
-       "n": 8,
-       "stem": "The “good plan” in the text is to _______.",
-       "options": [
-        "spend everything",
-        "never go shopping",
-        "save half of your money and enjoy",
-        "borrow money from friends"
-       ],
-       "key": "bank card",
-       "key_text": "bank card"
+       "key": 2
       }
      ]
     }
