@@ -4,15 +4,21 @@ const FILES = ["index.html", "app.js", "app.css", "books.js", "workbook/wb.js", 
 self.addEventListener('install', function (e) {
   e.waitUntil((async function () {
     const cache = await caches.open(CACHE);
+    const missing = [];
     let done = 0;
     for (const f of FILES) {
       try {
         const hit = await cache.match(f, {ignoreSearch: true});
         if (!hit) await cache.add(new Request(f, {cache: 'reload'}));
-      } catch (err) {}
+      } catch (err) { missing.push(f); }
       done++;
       const clients = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
       clients.forEach(function (c) { c.postMessage({type: 'progress', done: done, total: FILES.length}); });
+    }
+    // A file the network dropped on the first pass is retried here, so a single failure
+    // cannot leave the app with no book (or no audio) and no second chance.
+    for (const f of missing) {
+      try { await cache.add(new Request(f, {cache: 'reload'})); } catch (err) {}
     }
     self.skipWaiting();
   })());
@@ -22,6 +28,14 @@ self.addEventListener('activate', function (e) {
     const keys = await caches.keys();
     await Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
     self.clients.claim();
+    // Quietly top up anything still missing from the cache on later visits.
+    (async function () {
+      const cache = await caches.open(CACHE);
+      for (const f of FILES) {
+        const hit = await cache.match(f, {ignoreSearch: true});
+        if (!hit) { try { await cache.add(new Request(f, {cache: 'reload'})); } catch (e) {} }
+      }
+    })();
   })());
 });
 // Code, pages and the workbook data go to the network first so a new build actually arrives;
