@@ -1076,9 +1076,7 @@
         "live",
         "have lived",
         "lives"
-       ],
-       "key": 1,
-       "key_text": "Ibri"
+       ]
       },
       {
        "n": 2,
@@ -1087,9 +1085,7 @@
         "was reading",
         "reads",
         "read every day"
-       ],
-       "key": 0,
-       "key_text": "three weeks ago"
+       ]
       },
       {
        "n": 3,
@@ -1098,9 +1094,7 @@
         "will",
         "yesterday",
         "has"
-       ],
-       "key": 2,
-       "key_text": "sixteen"
+       ]
       },
       {
        "n": 4,
@@ -1109,9 +1103,7 @@
         "Who",
         "Where",
         "When"
-       ],
-       "key": 1,
-       "key_text": "a doctor"
+       ]
       },
       {
        "n": 5,
@@ -1120,10 +1112,11 @@
         "go",
         "went",
         "goes"
-       ],
-       "key": 2
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "W.Exam4",
@@ -2117,7 +2110,7 @@
         "flood",
         "heatwave"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 2,
@@ -2128,7 +2121,7 @@
         "destroy",
         "burn"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 3,
@@ -2150,7 +2143,7 @@
         "Wasted",
         "Shallow"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 5,
@@ -2292,7 +2285,7 @@
         "not to touch",
         "don't touch"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 4,
@@ -2303,7 +2296,7 @@
         "shouldn't",
         "mustn't"
        ],
-       "key": 2
+       "key": 0
       },
       {
        "n": 5,
@@ -2469,9 +2462,7 @@
         "caused by",
         "instead of",
         "because"
-       ],
-       "key": "species",
-       "key_text": "species"
+       ]
       },
       {
        "n": 2,
@@ -2481,9 +2472,7 @@
         "if",
         "that I",
         "what time"
-       ],
-       "key": "tonnes",
-       "key_text": "tonnes"
+       ]
       },
       {
        "n": 3,
@@ -2493,9 +2482,7 @@
         "to not lighting",
         "not to light",
         "don't light"
-       ],
-       "key": "soil",
-       "key_text": "soil"
+       ]
       },
       {
        "n": 4,
@@ -2505,9 +2492,7 @@
         "sandstorm",
         "snowstorm",
         "heatwave"
-       ],
-       "key": "switch off",
-       "key_text": "switch off"
+       ]
       },
       {
        "n": 5,
@@ -2517,11 +2502,11 @@
         "needn't",
         "should",
         "need to"
-       ],
-       "key": "because",
-       "key_text": "because"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "1.Extra2",

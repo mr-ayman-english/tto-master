@@ -3805,8 +3805,8 @@
     ],
     "page": 29,
     "y": 524.6,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    }
   ],
@@ -3864,8 +3864,8 @@
     ],
     "page": 30,
     "y": 63.2,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -3879,8 +3879,8 @@
     ],
     "page": 30,
     "y": 113.2,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -3894,8 +3894,8 @@
     ],
     "page": 30,
     "y": 163.2,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    }
   ],
@@ -6275,8 +6275,8 @@
     ],
     "page": 47,
     "y": 650.1,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -6290,8 +6290,8 @@
     ],
     "page": 48,
     "y": 63.2,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -6320,8 +6320,8 @@
     ],
     "page": 48,
     "y": 163.2,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -6335,8 +6335,8 @@
     ],
     "page": 48,
     "y": 213.1,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    }
   ],
@@ -6448,9 +6448,9 @@
     "options": [],
     "page": 49,
     "y": 256.6,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 2,
@@ -6458,9 +6458,9 @@
     "options": [],
     "page": 49,
     "y": 275.9,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "False (it was built of stone)",
+    "key": "False (it was built of stone)",
+    "key_text": "False (it was built of stone)"
    },
    {
     "n": 3,
@@ -6468,9 +6468,9 @@
     "options": [],
     "page": 49,
     "y": 295.2,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -6478,9 +6478,9 @@
     "options": [],
     "page": 49,
     "y": 314.4,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 5,
@@ -6488,9 +6488,9 @@
     "options": [],
     "page": 49,
     "y": 348.8,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "False (it stayed",
+    "key": "False (it stayed",
+    "key_text": "False (it stayed"
    },
    {
     "n": 6,
@@ -6498,9 +6498,9 @@
     "options": [],
     "page": 49,
     "y": 383.2,
-    "key_raw": "Sunday morning",
-    "key": "Sunday morning",
-    "key_text": "Sunday morning"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 7,
@@ -6508,9 +6508,9 @@
     "options": [],
     "page": 49,
     "y": 402.5,
-    "key_raw": "a famous writer",
-    "key": "a famous writer",
-    "key_text": "a famous writer"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,

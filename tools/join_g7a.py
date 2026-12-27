@@ -75,7 +75,7 @@ def exam_parts(unit, keys=None, models=None):
             if any(out):
                 return out
         out = []
-        for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading'):
+        for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading', 'Text 2'):
             got = None
             for b in KEYS_G:
                 if b['unit'] == 'Welcome' and (b['section'] or '').strip() == 'Welcome Exam' \
@@ -143,6 +143,8 @@ def main():
             return merged or None
         return None
 
+    global EXAM_SEQ
+    EXAM_SEQ = {}
     covered = missed = 0
     report = []
     # an exercise whose heading line the reader could not read still sits in book order:
@@ -175,7 +177,12 @@ def main():
             # student could actually have picked. Numbering alone picks the first part with
             # the same numbers, which is how one section's answers landed on another's items.
             best, score = None, -1
-            for pt in parts:
+            # the k-th exam entry in a unit is the k-th printed part: a tie-break, so that two
+            # parts whose answers are bare letters ("1 b 2 c ...") do not both look like the
+            # same fit and hand the first entry the wrong one
+            seq_u = EXAM_SEQ.get(u, 0)
+            EXAM_SEQ[u] = seq_u + 1
+            for pi, pt in enumerate(parts):
                 sc = len(nums & set(pt.keys()))
                 if any(it.get('options') for it in e['items']):
                     fits = 0
@@ -187,6 +194,8 @@ def main():
                         if txt and option_fits(txt, it.get('options') or []):
                             fits += 1
                     sc += 4 * fits
+                if pi == seq_u:
+                    sc += 0.5
                 if sc > score:
                     best, score = pt, sc
             if best is not None and score > 0:
@@ -285,6 +294,24 @@ def main():
         if got: covered += got
         else: missed += len(e['items'])
         report.append((e['page'], u, sec[:18], (e.get('letter') or '-'), got, len(e['items'])))
+
+    # a choice entry whose answers name none of its own options was keyed from another
+    # section's answers. Leaving it unkeyed shows on the screen; keying it wrong tells a
+    # student their right answer is wrong. So the key is dropped and the gate counts it.
+    dropped = 0
+    for e in ex:
+        items = [it for it in e.get('items', []) if (it.get('options') or []) and it.get('key_text')]
+        if len(items) < 2 or len(items) != len([it for it in e.get('items', []) if it.get('options')]):
+            continue
+        fits = sum(1 for it in items if option_fits(it['key_text'], it['options']))
+        if fits == 0:
+            for it in e['items']:
+                it['key'] = None
+                it['key_text'] = None
+            e['noKeyBook'] = True
+            dropped += len(e['items'])
+    if dropped:
+        print('  dropped %d keys that named none of their options' % dropped)
 
     json.dump(ex, open('build/%s/items.keyed.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     tot = covered + missed

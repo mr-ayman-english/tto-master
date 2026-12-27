@@ -2454,7 +2454,7 @@
         "Does … will learn",
         "Will … to learn"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 4,
@@ -2465,7 +2465,7 @@
         "could to",
         "are could yesterday"
        ],
-       "key": 2
+       "key": 0
       },
       {
        "n": 5,
@@ -2476,7 +2476,7 @@
         "may to",
         "is maying"
        ],
-       "key": 1
+       "key": 0
       }
      ]
     },
@@ -2542,7 +2542,7 @@
         "get a degree",
         "retire"
        ],
-       "key": 1
+       "key": 0
       }
      ]
     },
@@ -3962,7 +3962,7 @@
         "biography",
         "poetry"
        ],
-       "key": 2
+       "key": 0
       },
       {
        "n": 2,
@@ -3973,7 +3973,7 @@
         "huge",
         "dark"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 3,
@@ -3995,7 +3995,7 @@
         "bigger than",
         "a peak"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 5,
@@ -4006,7 +4006,7 @@
         "league",
         "plan"
        ],
-       "key": 0
+       "key": 1
       }
      ]
     },
@@ -4184,39 +4184,44 @@
       {
        "n": 1,
        "stem": "The castle was built more than 800 years ago.",
-       "key": 2
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "The castle was built of glass and metal.",
-       "key": 1
+       "key": "False (it was built of stone)",
+       "key_text": "False (it was built of stone)"
       },
       {
        "n": 3,
        "stem": "Soldiers used the castle in the past.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "The storm damaged the castle about fifty years _______",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 5,
        "stem": "After the storm, the castle was opened again _______",
-       "key": 0
+       "key": "False (it stayed",
+       "key_text": "False (it stayed"
       },
       {
        "n": 6,
        "stem": "The roof was repaired by local builders.",
-       "key": "Sunday morning",
-       "key_text": "Sunday morning"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
        "stem": "Guides tell visitors interesting stories about the _______",
-       "key": "a famous writer",
-       "key_text": "a famous writer"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
