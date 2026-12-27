@@ -58,6 +58,14 @@ out-of-range gate.)
    separate two parts sharing a page is in items.raw.json but not in items.keyed.json, which is
    what the join reads for the finished book. Read the y from items.raw.json, or write the
    mapping down by hand.
+
+   Tried properly (print order by page then first item's y, which is in items.raw.json): it
+   fixed wrong answers - 9 -> 7, 16 -> 13 - and raised unkeyed ones, 15 -> 19 and 10 -> 15, for
+   a worse total. The reason is one layer deeper: the printed part rows themselves are wrong.
+   The exam's Listening row holds answers 1-9 and is missing 10, and its Vocabulary row holds a
+   stray 10, because a wrapped answer line lands on whichever label is nearest rather than in
+   the row it belongs to. Fix that assignment (row bands, not nearest label) and the print-order
+   mapping will pay off. That is the next thing to do, and it is the last one I know of.
 5. **A wrapped answer row** ("... · 3" then "True · 4 ...") is read only when the next line
    starts with a number. Lines continuing inside an open bracket are handled; the general case
    is not.

@@ -146,20 +146,8 @@ def main():
             return merged or None
         return None
 
-    global EXAM_SEQ, EXAM_RANK
-    EXAM_SEQ, EXAM_RANK = {}, {}
-    # the app's entries are not always in print order (a page can list Exam 3 before Exam 2),
-    # and the tie-break below hands out parts in print order, so rank each exam entry by the
-    # page it sits on rather than by the order it happens to appear in the list
-    _byunit = {}
-    for _e in ex:
-        _u = unit_of(_e['page'], _e.get('unit'))
-        if (_e.get('name') or '').strip() == 'Exam':
-            _byunit.setdefault(_u, []).append(_e)
-    for _u, _lst in _byunit.items():
-        _lst.sort(key=lambda z: (z['page'], z['items'][0]['n'] if z.get('items') else 0))
-        for _i, _e in enumerate(_lst):
-            EXAM_RANK[id(_e)] = _i
+    global EXAM_SEQ
+    EXAM_SEQ = {}
     covered = missed = 0
     report = []
     # an exercise whose heading line the reader could not read still sits in book order:
@@ -185,12 +173,10 @@ def main():
         if sec == 'Exam':
             parts = [p for p in exam_parts(u) if p]
             nums = {str(it['n']) for it in e['items']}
-            # choose the printed part whose numbering actually covers this entry's items,
-            # rather than trusting the order they happen to be printed in
-            # score a printed part by what it answers: a choice part names the words the
-            # entry offers as options, so the part that fits is the part whose answers the
-            # student could actually have picked. Numbering alone picks the first part with
-            # the same numbers, which is how one section's answers landed on another's items.
+            # the printed parts are always in the same order (Listening, Vocabulary, Grammar,
+            # Reading Text 1, Reading Text 2) and the entries are the same parts, so the k-th
+            # entry in print order takes the k-th part. Print order is page then the first
+            # item's y; the entry list itself is not in that order.
             best, score = None, -1
             # the k-th exam entry in a unit is the k-th printed part: a tie-break, so that two
             # parts whose answers are bare letters ("1 b 2 c ...") do not both look like the
