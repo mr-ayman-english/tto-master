@@ -316,11 +316,15 @@
       },
       {
        "n": 6,
-       "stem": "What is Hamed's team's match next weekend? Write a short answer."
+       "stem": "What is Hamed's team's match next weekend? Write a short answer.",
+       "key": "The final (a final match)",
+       "key_text": "The final (a final match)"
       },
       {
        "n": 7,
-       "stem": "Who is Laila going to paint a picture for?"
+       "stem": "Who is Laila going to paint a picture for?",
+       "key": "Her grandmother",
+       "key_text": "Her grandmother"
       }
      ],
      "audio": true,
@@ -1051,19 +1055,27 @@
       },
       {
        "n": 7,
-       "stem": "What is her first lesson today?"
+       "stem": "What is her first lesson today?",
+       "key": "English",
+       "key_text": "English"
       },
       {
        "n": 8,
-       "stem": "What sport does Yasmin play with her friends?"
+       "stem": "What sport does Yasmin play with her friends?",
+       "key": "Volleyball",
+       "key_text": "Volleyball"
       },
       {
        "n": 9,
-       "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______"
+       "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______",
+       "key": "Grade Five",
+       "key_text": "Grade Five"
       },
       {
        "n": 10,
-       "stem": "Where does her older sister study?"
+       "stem": "Where does her older sister study?",
+       "key": "In Muscat (at university in Muscat)",
+       "key_text": "In Muscat (at university in Muscat)"
       }
      ]
     },
@@ -1185,7 +1197,9 @@
       },
       {
        "n": 7,
-       "stem": "Next month, the club is going to cut down ten trees."
+       "stem": "Next month, the club is going to cut down ten trees.",
+       "key": "English",
+       "key_text": "English"
       }
      ]
     },
@@ -1278,7 +1292,9 @@
         "one hour",
         "three hours",
         "all day"
-       ]
+       ],
+       "key": "English",
+       "key_text": "English"
       },
       {
        "n": 8,
@@ -1288,7 +1304,9 @@
         "stormy",
         "clear and full of stars",
         "dark and foggy"
-       ]
+       ],
+       "key": "Volleyball",
+       "key_text": "Volleyball"
       }
      ]
     }

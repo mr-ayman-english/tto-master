@@ -47,7 +47,9 @@ def main():
         n = p['n']
         if n < a.lo or n > a.hi:
             continue
-        for ln in [l for l in p['lines'] if l['y'] < 660]:
+        # the footer sits at ~689; an answer run wraps onto a last line at ~664, so the
+        # cutoff has to clear the wrap without swallowing the page furniture
+        for ln in [l for l in p['lines'] if l['y'] < 676]:
             t = ln['text'].strip()
             m = SEC.match(t)
             if m:
@@ -75,11 +77,27 @@ def main():
                        'answers': split_answers(t)}
                 blocks.append(cur)
                 continue
-            # a wrapped continuation of the answers above
-            if cur is not None and re.match(r'^[\d(]', t):
-                more = split_answers(t)
-                if more:
-                    cur['answers'].update(more)
+            # a wrapped continuation of the answers above: it may start with a number, or
+            # pick up inside a bracket the line above left open ("False (gloves, seeds" /
+            # "and a water tank) 6. True")
+            if cur is not None:
+                last = list(cur['answers'].values())[-1] if cur['answers'] else ''
+                open_paren = last.count('(') > last.count(')')
+                starts_run = bool(re.match(r'^[\d(]', t))
+                picks_up = open_paren or (t[:1].islower() and bool(re.search(r'\d{1,2}\.\s', t)))
+                if starts_run or picks_up:
+                    # a second numbered text inside one run is its own part ("Text 2: 1. b ...")
+                    m2 = re.search(r'\bText\s+(\d)\s*:\s*', t)
+                    if m2:
+                        cur['answers'].update(split_answers(t[:m2.start()]))
+                        cur = {'page': n, 'unit': unit, 'section': section,
+                               'part': 'Text %s' % m2.group(1),
+                               'answers': split_answers(t[m2.end():])}
+                        blocks.append(cur)
+                        continue
+                    more = split_answers(t)
+                    if more:
+                        cur['answers'].update(more)
 
     json.dump(blocks, open('build/%s/keys.raw.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(b['answers']) for b in blocks)
