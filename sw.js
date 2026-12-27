@@ -24,10 +24,10 @@ self.addEventListener('activate', function (e) {
     self.clients.claim();
   })());
 });
-// Code and pages go to the network first so a new build actually arrives; pictures, audio and the
-// PDF come from the cache first so they work with no connection at all.
+// Code, pages and the workbook data go to the network first so a new build actually arrives;
+// pictures, audio and the PDF come from the cache first so they work with no connection at all.
 function isCode(url) {
-  return /\.(js|css|html)(\?|$)/.test(url) || url.indexOf('manifest.webmanifest') >= 0;
+  return /\.(js|css|html|json)(\?|$)/.test(url) || url.indexOf('manifest.webmanifest') >= 0;
 }
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
