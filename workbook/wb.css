@@ -140,16 +140,16 @@ html[dir="rtl"] .qimg.stemimg { text-align: left; }
 .balloon.bad{background:#FDEDEA;border:1px solid #F3C7BE}
 .balloon .ooka{display:block;font-weight:700;color:#1F6B4A;margin-bottom:4px}
 
-/* RULE: an image that is the question (or part of it) fills the card width; options go under it.
-   Nothing is capped by a fixed pixel height, and nothing shrinks to make the options fit. */
+/* RULE: never render an image larger than its own pixels - a blurry face is worse than a small one.
+   The question picture is centred at its native size, capped to the card. Picture options sit three to a row. */
 .qimg img,
 .qimg.pic img,
 .qimg.pic.word img,
 .qimg.line img,
-.qimg.nat img { width: 100%; max-width: 100%; height: auto; max-height: none; display: block; margin: 0 auto; }
-.opt.imgopt { flex: 1 1 100%; }
-.opt.imgopt img { width: 100%; max-width: 100%; height: auto; max-height: none; object-fit: contain; }
-.opts.grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.qimg.nat img { width: auto; max-width: 100%; height: auto; max-height: none; display: block; margin: 0 auto; }
+.opt.imgopt { flex: 1 1 30%; padding: 6px; }
+.opt.imgopt img { width: auto; max-width: 100%; max-height: 110px; height: auto; object-fit: contain; }
+.opts.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .qimg.stemimg img { height: auto; max-height: 22px; width: auto; }
 /* the printed word box stays visible while answering */
 .wordbox{position:sticky;top:0;z-index:5;background:#FFFDF7;border:1px solid #E3D9C6;border-radius:12px;

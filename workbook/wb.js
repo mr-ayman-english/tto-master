@@ -357,6 +357,14 @@
         if (oi === it.key) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10003;</span>');
         else if (oi === ans && !right) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10007;</span>');
       }
+      if (group.length) {
+        var gref = unitStudyTitle(ex);
+        var ghtml = right
+          ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
+          : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: <span dir="ltr" style="unicode-bidi:isolate">' + esc((it.options && it.options[it.key]) || '') + '</span>'
+            + (gref ? '<br>راجع: ' + esc(gref) : '') + '</div>';
+        group[0].parentNode.insertAdjacentHTML('afterend', ghtml);
+      }
     });
     var denom = (ex.type === 'typed' && scoredTotal) ? scoredTotal : ex.items.length;
     $('exres').innerHTML = '<span dir="ltr">' + score + ' / ' + denom + '</span>' +
