@@ -24,9 +24,12 @@ narrow it and say so in the commit.
 
 | book | items | keyed | unmarkable | wrong answer | coverage |
 |------|-------|-------|------------|--------------|----------|
-| g07s1c | 462 | 98% | 18 | 12 | 98% |
-| g07s2c | 358 | 96% | 16 | 26 | 96% |
-| g08s1c | 451 | 98% | 8 | 20 | 98% |
+| g07s1c | 462 | 98% | 15 | 9 | 98% |
+| g07s2c | 358 | 96% | 18 | 5 | 96% |
+| g08s1c | 451 | 98% | 10 | 16 | 98% |
+
+(Measured 2026-12-27 late. Semester 2 also has three matching-task items that fail the
+out-of-range gate.)
 
 ## What is still wrong, by shape
 
@@ -41,7 +44,15 @@ narrow it and say so in the commit.
 3. **The extra practice exams** print their own marking pages, which this pipeline does not
    read yet; keying them from the unit exam's parts is what produces the remaining wrong
    answers in exams.
-4. **A wrapped answer row** ("... · 3" then "True · 4 ...") is read only when the next line
+4. **Exam part assignment.** The printed exam has five parts and their lengths differ:
+   Listening 10, Vocabulary 5, Grammar 5, Reading Text 1 (7), Reading Text 2 (8). The app holds
+   them as five entries whose order in the list is not the print order (a page can list Exam 3
+   before Exam 2). Numbering overlap fits every part equally, so it is the wrong signal;
+   length plus page order is the right one. Tried ranking entries by page and it made two books
+   worse; the safe half that stayed is "+2 when a part answers exactly as many items as the
+   entry has". Doing this properly means writing down, per book, which printed part belongs to
+   which entry, from the printed page - not inferring it from geometry.
+5. **A wrapped answer row** ("... · 3" then "True · 4 ...") is read only when the next line
    starts with a number. Lines continuing inside an open bracket are handled; the general case
    is not.
 
