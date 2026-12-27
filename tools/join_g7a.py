@@ -102,7 +102,7 @@ def exam_parts(unit, keys=None, models=None):
                         got = r['answers']; break
                 out.append(got)
             if any(out):
-                return out
+                return _reading_parts([(r['label'], r['answers']) for r in MODELS_G['Welcome']], out)
         out = []
         for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading', 'Text 2'):
             got = None

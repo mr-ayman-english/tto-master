@@ -1198,7 +1198,7 @@
         "fifteen"
        ],
        "key": 1,
-       "key_text": "Ibri"
+       "key_text": "fourteen"
       },
       {
        "n": 2,
@@ -1209,7 +1209,7 @@
         "Sur"
        ],
        "key": 0,
-       "key_text": "three weeks ago"
+       "key_text": "Rustaq"
       },
       {
        "n": 3,
@@ -1219,8 +1219,8 @@
         "her uncle",
         "her teacher"
        ],
-       "key": 2,
-       "key_text": "sixteen"
+       "key": 1,
+       "key_text": "her uncle"
       },
       {
        "n": 4,
@@ -1231,7 +1231,7 @@
         "buildings"
        ],
        "key": 1,
-       "key_text": "a doctor"
+       "key_text": "birds"
       },
       {
        "n": 5,
@@ -1241,7 +1241,8 @@
         "Mondays",
         "Sundays"
        ],
-       "key": 2
+       "key": 0,
+       "key_text": "Fridays"
       },
       {
        "n": 6,
@@ -1251,8 +1252,8 @@
         "an eagle",
         "a falcon"
        ],
-       "key": "(because of) her father's new job",
-       "key_text": "(because of) her father's new job"
+       "key": 0,
+       "key_text": "a heron"
       },
       {
        "n": 7,
@@ -1262,8 +1263,8 @@
         "the school magazine",
         "a book"
        ],
-       "key": "a badminton",
-       "key_text": "a badminton"
+       "key": 1,
+       "key_text": "the school magazine"
       },
       {
        "n": 8,
@@ -1273,8 +1274,8 @@
         "a wildlife photographer",
         "a journalist"
        ],
-       "key": "nature",
-       "key_text": "nature"
+       "key": 1,
+       "key_text": "a wildlife photographer"
       }
      ]
     }

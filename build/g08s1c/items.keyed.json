@@ -1762,9 +1762,9 @@
     ],
     "page": 12,
     "y": 558.7,
-    "key_raw": "b (Ibri)",
+    "key_raw": "b (fourteen)",
     "key": 1,
-    "key_text": "Ibri"
+    "key_text": "fourteen"
    },
    {
     "n": 2,
@@ -1776,9 +1776,9 @@
     ],
     "page": 12,
     "y": 590.8,
-    "key_raw": "a (three weeks ago)",
+    "key_raw": "a (Rustaq)",
     "key": 0,
-    "key_text": "three weeks ago"
+    "key_text": "Rustaq"
    },
    {
     "n": 3,
@@ -1790,9 +1790,9 @@
     ],
     "page": 12,
     "y": 622.8,
-    "key_raw": "c (sixteen)",
-    "key": 2,
-    "key_text": "sixteen"
+    "key_raw": "b (her uncle)",
+    "key": 1,
+    "key_text": "her uncle"
    },
    {
     "n": 4,
@@ -1804,9 +1804,9 @@
     ],
     "page": 12,
     "y": 654.9,
-    "key_raw": "b (a doctor)",
+    "key_raw": "b (birds)",
     "key": 1,
-    "key_text": "a doctor"
+    "key_text": "birds"
    },
    {
     "n": 5,
@@ -1818,9 +1818,9 @@
     ],
     "page": 13,
     "y": 46.3,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "a (Fridays)",
+    "key": 0,
+    "key_text": "Fridays"
    },
    {
     "n": 6,
@@ -1832,9 +1832,9 @@
     ],
     "page": 13,
     "y": 78.3,
-    "key_raw": "(because of) her father's new job",
-    "key": "(because of) her father's new job",
-    "key_text": "(because of) her father's new job"
+    "key_raw": "a (a heron)",
+    "key": 0,
+    "key_text": "a heron"
    },
    {
     "n": 7,
@@ -1846,9 +1846,9 @@
     ],
     "page": 13,
     "y": 110.4,
-    "key_raw": "a badminton",
-    "key": "a badminton",
-    "key_text": "a badminton"
+    "key_raw": "b (the school magazine)",
+    "key": 1,
+    "key_text": "the school magazine"
    },
    {
     "n": 8,
@@ -1860,9 +1860,9 @@
     ],
     "page": 13,
     "y": 156.4,
-    "key_raw": "nature",
-    "key": "nature",
-    "key_text": "nature"
+    "key_raw": "b (a wildlife photographer)",
+    "key": 1,
+    "key_text": "a wildlife photographer"
    }
   ],
   "section": null,
