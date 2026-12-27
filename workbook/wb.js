@@ -295,6 +295,13 @@
   }
 
 
+
+  function balloonAnswer(v) {
+    var s = String(v == null ? '' : v);
+    if (/\.(png|jpe?g|gif|webp|svg)$/i.test(s)) return '<img class="bimg" src="' + esc(s) + '" alt="">';
+    return '<span dir="ltr" style="unicode-bidi:isolate">' + esc(s) + '</span>';
+  }
+
   function unitStudyTitle(ex) {
     var sec = (ex.title || '').toUpperCase();
     var key = /GRAMMAR/.test(sec) ? 'GRAMMAR' : /VOCABULARY/.test(sec) ? 'VOCAB' : /READING/.test(sec) ? 'READING' : '';
@@ -361,7 +368,7 @@
         var gref = unitStudyTitle(ex);
         var ghtml = right
           ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
-          : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: <span dir="ltr" style="unicode-bidi:isolate">' + esc((it.options && it.options[it.key]) || '') + '</span>'
+          : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: ' + balloonAnswer((it.options && it.options[it.key]) || '')
             + (gref ? '<br>راجع: ' + esc(gref) : '') + '</div>';
         group[0].parentNode.insertAdjacentHTML('afterend', ghtml);
       }

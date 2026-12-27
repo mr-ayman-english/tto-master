@@ -162,3 +162,5 @@ html[dir="rtl"] .qimg.stemimg { text-align: left; }
 .picgrid .qimg img{width:100%;max-width:100%;height:auto;max-height:none;display:block;margin:0 auto}
 .picgrid .q .stem{font-size:13px;margin-bottom:6px}
 .picgrid .opts.typed{margin-top:6px}
+
+.balloon .bimg{max-height:56px;max-width:130px;display:inline-block;vertical-align:middle;border-radius:6px;margin:0 6px}
