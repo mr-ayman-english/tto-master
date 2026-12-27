@@ -312,61 +312,111 @@
       "n": 1,
       "text": "",
       "page": 66,
-      "y": 224.8
+      "y": 224.8,
+      "options": [
+       "by",
+       "with",
+       "on"
+      ]
      },
      {
       "n": 2,
       "text": "",
       "page": 66,
-      "y": 259.9
+      "y": 259.9,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
      },
      {
       "n": 3,
       "text": "",
       "page": 66,
-      "y": 294.9
+      "y": 294.9,
+      "options": [
+       "with",
+       "between",
+       "under"
+      ]
      },
      {
       "n": 4,
       "text": "",
       "page": 66,
-      "y": 330.0
+      "y": 330.0,
+      "options": [
+       "see",
+       "sees",
+       "saw"
+      ]
      },
      {
       "n": 5,
       "text": "",
       "page": 66,
-      "y": 365.0
+      "y": 365.0,
+      "options": [
+       "very",
+       "much",
+       "many"
+      ]
      },
      {
       "n": 6,
       "text": "",
       "page": 66,
-      "y": 400.0
+      "y": 400.0,
+      "options": [
+       "eat",
+       "ate",
+       "eats"
+      ]
      },
      {
       "n": 7,
       "text": "",
       "page": 66,
-      "y": 435.1
+      "y": 435.1,
+      "options": [
+       "asked",
+       "asks",
+       "ask"
+      ]
      },
      {
       "n": 8,
       "text": "",
       "page": 66,
-      "y": 470.1
+      "y": 470.1,
+      "options": [
+       "answer",
+       "answered",
+       "answering"
+      ]
      },
      {
       "n": 9,
       "text": "",
       "page": 66,
-      "y": 505.2
+      "y": 505.2,
+      "options": [
+       "about",
+       "from",
+       "into"
+      ]
      },
      {
       "n": 10,
       "text": "",
       "page": 66,
-      "y": 540.2
+      "y": 540.2,
+      "options": [
+       "good",
+       "better",
+       "best"
+      ]
      }
     ],
     "lines": [
@@ -399,37 +449,7 @@
      "Omani ships",
      "(10)",
      "in the shop. It was the",
-     "school trip of the year.",
-     "by",
-     "with",
-     "on",
-     "in",
-     "at",
-     "on",
-     "with",
-     "between",
-     "under",
-     "see",
-     "sees",
-     "saw",
-     "very",
-     "much",
-     "many",
-     "eat",
-     "ate",
-     "eats",
-     "asked",
-     "asks",
-     "ask",
-     "answer",
-     "answered",
-     "answering",
-     "about",
-     "from",
-     "into",
-     "good",
-     "better",
-     "best"
+     "school trip of the year."
     ],
     "piccols": []
    },
@@ -930,61 +950,111 @@
       "n": 1,
       "text": "",
       "page": 79,
-      "y": 224.6
+      "y": 224.6,
+      "options": [
+       "from",
+       "of",
+       "at"
+      ]
      },
      {
       "n": 2,
       "text": "",
       "page": 79,
-      "y": 259.6
+      "y": 259.6,
+      "options": [
+       "about",
+       "with",
+       "for"
+      ]
      },
      {
       "n": 3,
       "text": "",
       "page": 79,
-      "y": 294.7
+      "y": 294.7,
+      "options": [
+       "ago",
+       "before",
+       "last"
+      ]
      },
      {
       "n": 4,
       "text": "",
       "page": 79,
-      "y": 329.7
+      "y": 329.7,
+      "options": [
+       "has",
+       "have",
+       "having"
+      ]
      },
      {
       "n": 5,
       "text": "",
       "page": 79,
-      "y": 364.8
+      "y": 364.8,
+      "options": [
+       "we",
+       "us",
+       "our"
+      ]
      },
      {
       "n": 6,
       "text": "",
       "page": 79,
-      "y": 399.8
+      "y": 399.8,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
      },
      {
       "n": 7,
       "text": "",
       "page": 79,
-      "y": 434.8
+      "y": 434.8,
+      "options": [
+       "is",
+       "are",
+       "be"
+      ]
      },
      {
       "n": 8,
       "text": "",
       "page": 79,
-      "y": 469.9
+      "y": 469.9,
+      "options": [
+       "good",
+       "best",
+       "better"
+      ]
      },
      {
       "n": 9,
       "text": "",
       "page": 79,
-      "y": 504.9
+      "y": 504.9,
+      "options": [
+       "get",
+       "gets",
+       "getting"
+      ]
      },
      {
       "n": 10,
       "text": "",
       "page": 79,
-      "y": 540.0
+      "y": 540.0,
+      "options": [
+       "we",
+       "us",
+       "our"
+      ]
      }
     ],
     "lines": [
@@ -1018,37 +1088,7 @@
      "the winners will",
      "a small prize. I hope",
      "film",
-     "wins, but all the films are great.",
-     "from",
-     "of",
-     "at",
-     "about",
-     "with",
-     "for",
-     "ago",
-     "before",
-     "last",
-     "has",
-     "have",
-     "having",
-     "we",
-     "us",
-     "our",
-     "in",
-     "at",
-     "on",
-     "is",
-     "are",
-     "be",
-     "good",
-     "best",
-     "better",
-     "get",
-     "gets",
-     "getting",
-     "we",
-     "us",
-     "our"
+     "wins, but all the films are great."
     ],
     "piccols": []
    },
@@ -1547,61 +1587,111 @@
       "n": 1,
       "text": "",
       "page": 91,
-      "y": 224.8
+      "y": 224.8,
+      "options": [
+       "of",
+       "for",
+       "with"
+      ]
      },
      {
       "n": 2,
       "text": "",
       "page": 91,
-      "y": 259.9
+      "y": 259.9,
+      "options": [
+       "but",
+       "so",
+       "or"
+      ]
      },
      {
       "n": 3,
       "text": "",
       "page": 91,
-      "y": 294.9
+      "y": 294.9,
+      "options": [
+       "every",
+       "all",
+       "any"
+      ]
      },
      {
       "n": 4,
       "text": "",
       "page": 91,
-      "y": 330.0
+      "y": 330.0,
+      "options": [
+       "still",
+       "yet",
+       "ever"
+      ]
      },
      {
       "n": 5,
       "text": "",
       "page": 91,
-      "y": 365.0
+      "y": 365.0,
+      "options": [
+       "it",
+       "its",
+       "it's"
+      ]
      },
      {
       "n": 6,
       "text": "",
       "page": 91,
-      "y": 400.0
+      "y": 400.0,
+      "options": [
+       "at",
+       "in",
+       "on"
+      ]
      },
      {
       "n": 7,
       "text": "",
       "page": 91,
-      "y": 435.1
+      "y": 435.1,
+      "options": [
+       "with",
+       "of",
+       "by"
+      ]
      },
      {
       "n": 8,
       "text": "",
       "page": 91,
-      "y": 470.1
+      "y": 470.1,
+      "options": [
+       "is",
+       "are",
+       "be"
+      ]
      },
      {
       "n": 9,
       "text": "",
       "page": 91,
-      "y": 505.2
+      "y": 505.2,
+      "options": [
+       "since",
+       "for",
+       "from"
+      ]
      },
      {
       "n": 10,
       "text": "",
       "page": 91,
-      "y": 540.2
+      "y": 540.2,
+      "options": [
+       "you",
+       "your",
+       "yours"
+      ]
      }
     ],
     "lines": [
@@ -1636,37 +1726,7 @@
      "many years.",
      "(10)",
      "Enjoy",
-     "time together.",
-     "of",
-     "for",
-     "with",
-     "but",
-     "so",
-     "or",
-     "every",
-     "all",
-     "any",
-     "still",
-     "yet",
-     "ever",
-     "it",
-     "its",
-     "it's",
-     "at",
-     "in",
-     "on",
-     "with",
-     "of",
-     "by",
-     "is",
-     "are",
-     "be",
-     "since",
-     "for",
-     "from",
-     "you",
-     "your",
-     "yours"
+     "time together."
     ],
     "piccols": []
    },
@@ -2161,61 +2221,111 @@
       "n": 1,
       "text": "",
       "page": 102,
-      "y": 224.8
+      "y": 224.8,
+      "options": [
+       "by",
+       "with",
+       "in"
+      ]
      },
      {
       "n": 2,
       "text": "",
       "page": 102,
-      "y": 259.9
+      "y": 259.9,
+      "options": [
+       "because",
+       "but",
+       "or"
+      ]
      },
      {
       "n": 3,
       "text": "",
       "page": 102,
-      "y": 294.9
+      "y": 294.9,
+      "options": [
+       "and",
+       "so",
+       "if"
+      ]
      },
      {
       "n": 4,
       "text": "",
       "page": 102,
-      "y": 330.0
+      "y": 330.0,
+      "options": [
+       "has",
+       "have",
+       "is"
+      ]
      },
      {
       "n": 5,
       "text": "",
       "page": 102,
-      "y": 365.0
+      "y": 365.0,
+      "options": [
+       "put",
+       "puts",
+       "putting"
+      ]
      },
      {
       "n": 6,
       "text": "",
       "page": 102,
-      "y": 400.0
+      "y": 400.0,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
      },
      {
       "n": 7,
       "text": "",
       "page": 102,
-      "y": 435.1
+      "y": 435.1,
+      "options": [
+       "go",
+       "goes",
+       "went"
+      ]
      },
      {
       "n": 8,
       "text": "",
       "page": 102,
-      "y": 470.1
+      "y": 470.1,
+      "options": [
+       "about",
+       "between",
+       "under"
+      ]
      },
      {
       "n": 9,
       "text": "",
       "page": 102,
-      "y": 505.2
+      "y": 505.2,
+      "options": [
+       "forward",
+       "after",
+       "for"
+      ]
      },
      {
       "n": 10,
       "text": "",
       "page": 102,
-      "y": 540.2
+      "y": 540.2,
+      "options": [
+       "will",
+       "would",
+       "is"
+      ]
      }
     ],
     "lines": [
@@ -2251,37 +2361,7 @@
      "to the green",
      "(10)",
      "mountains. I hope the weather",
-     "be sunny!",
-     "by",
-     "with",
-     "in",
-     "because",
-     "but",
-     "or",
-     "and",
-     "so",
-     "if",
-     "has",
-     "have",
-     "is",
-     "put",
-     "puts",
-     "putting",
-     "in",
-     "at",
-     "on",
-     "go",
-     "goes",
-     "went",
-     "about",
-     "between",
-     "under",
-     "forward",
-     "after",
-     "for",
-     "will",
-     "would",
-     "is"
+     "be sunny!"
     ],
     "piccols": []
    },
@@ -2783,61 +2863,111 @@
       "n": 1,
       "text": "",
       "page": 113,
-      "y": 224.8
+      "y": 224.8,
+      "options": [
+       "more",
+       "most",
+       "much"
+      ]
      },
      {
       "n": 2,
       "text": "",
       "page": 113,
-      "y": 259.9
+      "y": 259.9,
+      "options": [
+       "takes",
+       "take",
+       "taking"
+      ]
      },
      {
       "n": 3,
       "text": "",
       "page": 113,
-      "y": 294.9
+      "y": 294.9,
+      "options": [
+       "every",
+       "all",
+       "any"
+      ]
      },
      {
       "n": 4,
       "text": "",
       "page": 113,
-      "y": 330.0
+      "y": 330.0,
+      "options": [
+       "do",
+       "does",
+       "doing"
+      ]
      },
      {
       "n": 5,
       "text": "",
       "page": 113,
-      "y": 365.0
+      "y": 365.0,
+      "options": [
+       "we",
+       "us",
+       "our"
+      ]
      },
      {
       "n": 6,
       "text": "",
       "page": 113,
-      "y": 400.0
+      "y": 400.0,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
      },
      {
       "n": 7,
       "text": "",
       "page": 113,
-      "y": 435.1
+      "y": 435.1,
+      "options": [
+       "win",
+       "won",
+       "wins"
+      ]
      },
      {
       "n": 8,
       "text": "",
       "page": 113,
-      "y": 470.1
+      "y": 470.1,
+      "options": [
+       "to",
+       "for",
+       "of"
+      ]
      },
      {
       "n": 9,
       "text": "",
       "page": 113,
-      "y": 505.2
+      "y": 505.2,
+      "options": [
+       "can",
+       "cans",
+       "is can"
+      ]
      },
      {
       "n": 10,
       "text": "",
       "page": 113,
-      "y": 540.2
+      "y": 540.2,
+      "options": [
+       "for",
+       "to",
+       "with"
+      ]
      }
     ],
     "lines": [
@@ -2872,37 +3002,7 @@
      "be very hot.",
      "(10)",
      "Good luck",
-     "everyone!",
-     "more",
-     "most",
-     "much",
-     "takes",
-     "take",
-     "taking",
-     "every",
-     "all",
-     "any",
-     "do",
-     "does",
-     "doing",
-     "we",
-     "us",
-     "our",
-     "in",
-     "at",
-     "on",
-     "win",
-     "won",
-     "wins",
-     "to",
-     "for",
-     "of",
-     "can",
-     "cans",
-     "is can",
-     "for",
-     "to",
-     "with"
+     "everyone!"
     ],
     "piccols": []
    },

@@ -57,6 +57,14 @@ def main():
                 if t in ('A', 'B', 'C') and abs(ln['x0'] - 100) < 12 or t in ('A', 'B', 'C') and ln['x0'] < 460:
                     cur['piccols'].append({'label': t, 'x': ln['x0'], 'y': ln['y'], 'page': pg})
                     continue
+                # the grammar/vocabulary cloze prints its three options in a row of cells
+                # under each gap number (x ~ 48 / 203 / 358)
+                if cur['kind'] == 'grammar' and cur['items'] and len(t) < 40 and \
+                        any(abs(ln['x0'] - x) < 14 for x in (47.7, 202.7, 357.7)):
+                    it = cur['items'][-1]
+                    it.setdefault('options', [])
+                    it['options'].append(t)
+                    continue
                 cur['lines'].append(t)
         # a listening item's picture options sit between its question and the next question
         for sec in exam['sections']:
