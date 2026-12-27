@@ -834,9 +834,9 @@
     ],
     "page": 9,
     "y": 200.8,
-    "key_raw": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
-    "key": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
-    "key_text": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery"
+    "key_raw": "c (2009)",
+    "key": 2,
+    "key_text": "2009"
    },
    {
     "n": 6,
@@ -848,7 +848,9 @@
     ],
     "page": 9,
     "y": 232.9,
-    "key_raw": null
+    "key_raw": "a (local teenagers)",
+    "key": 0,
+    "key_text": "local teenagers"
    },
    {
     "n": 7,
@@ -860,7 +862,9 @@
     ],
     "page": 9,
     "y": 264.9,
-    "key_raw": null
+    "key_raw": "b (safe and quiet)",
+    "key": 1,
+    "key_text": "safe and quiet"
    },
    {
     "n": 8,
@@ -872,7 +876,9 @@
     ],
     "page": 9,
     "y": 297.0,
-    "key_raw": null
+    "key_raw": "c (an art gallery",
+    "key": "c (an art gallery",
+    "key_text": "c (an art gallery"
    }
   ],
   "section": 4,
@@ -912,7 +918,7 @@
   "body": [],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 8,
   "total": 8
  },
  {

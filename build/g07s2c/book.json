@@ -517,8 +517,8 @@
         "2019",
         "2009"
        ],
-       "key": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
-       "key_text": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery"
+       "key": 2,
+       "key_text": "2009"
       },
       {
        "n": 6,
@@ -527,7 +527,9 @@
         "local teenagers",
         "tour guides",
         "police officers"
-       ]
+       ],
+       "key": 0,
+       "key_text": "local teenagers"
       },
       {
        "n": 7,
@@ -536,7 +538,9 @@
         "a noisy and busy",
         "a safe and quiet",
         "a dark and empty"
-       ]
+       ],
+       "key": 1,
+       "key_text": "safe and quiet"
       },
       {
        "n": 8,
@@ -545,7 +549,9 @@
         "the Whitney Museum",
         "a railway station",
         "an art gallery and a"
-       ]
+       ],
+       "key": "c (an art gallery",
+       "key_text": "c (an art gallery"
       }
      ]
     },

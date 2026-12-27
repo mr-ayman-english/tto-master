@@ -87,7 +87,15 @@ def main():
             m_dangle = re.search(r'(?:^|[\s·])(\d{1,2})$', row.get('_last', '').strip())
             if m_dangle and not ANS.match(t):
                 kk = m_dangle.group(1)
-                row['answers'][kk] = (row['answers'].get(kk, '') + ' ' + t).strip(' ·')
+                joined = (row['answers'].get(kk, '') + ' ' + t).strip(' ·')
+                # once the bracket the answer opened is closed, whatever follows is the next
+                # answer ("... · 5 False (Dad has had" is answer 4 closed, then answer 5)
+                cut = joined.find(')', joined.find('('))
+                if cut > 0:
+                    row['answers'][kk] = joined[:cut + 1]
+                    row['answers'].update(parse_run(joined[cut + 1:]))
+                else:
+                    row['answers'][kk] = joined
             else:
                 row['answers'].update(parse_run(t))
             row['_last'] = t

@@ -115,7 +115,8 @@
    "1": "True",
    "2": "False (they went to the cinema on Sunday evening)",
    "3": "True",
-   "4": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
+   "4": "False (they aren't going out on Monday evening)",
+   "5": "False (Dad has had",
    "6": "True",
    "7": "False (they are flying home to"
   },
@@ -671,7 +672,8 @@
    "3": "True",
    "4": "False (at night)",
    "5": "True",
-   "6": "False (only a few thousand) · 7 True"
+   "6": "False (only a few thousand)",
+   "7": "True"
   },
   "_last": "False (only a few thousand) · 7 True",
   "_raw": "1 (7) 1 False (cold mountains) · 2 True · 3 True · 4 False (at night) · 5 True · 6 False (only a few thousand) · 7 True"

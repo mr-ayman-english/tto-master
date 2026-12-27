@@ -1826,12 +1826,14 @@
       {
        "n": 4,
        "stem": "The family went out on Monday evening.",
-       "key": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
-       "key_text": "False (they aren't going out on Monday evening) · 5 False (Dad has had"
+       "key": "False (they aren't going out on Monday evening)",
+       "key_text": "False (they aren't going out on Monday evening)"
       },
       {
        "n": 5,
-       "stem": "Dad bought the Opera House tickets in December."
+       "stem": "Dad bought the Opera House tickets in December.",
+       "key": "False (Dad has had",
+       "key_text": "False (Dad has had"
       },
       {
        "n": 6,
@@ -4168,41 +4170,44 @@
       {
        "n": 1,
        "stem": "The snow leopard lives in hot deserts.",
-       "key": 1
+       "key": "False (cold mountains)",
+       "key_text": "False (cold mountains)"
       },
       {
        "n": 2,
        "stem": "Its thick fur is grey and white.",
-       "key": 2,
-       "key_text": "pollen"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 3,
        "stem": "Its long tail helps it to balance when it climbs.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "Snow leopards hunt in the day.",
-       "key": 0,
-       "key_text": "hive"
+       "key": "False (at night)",
+       "key_text": "False (at night)"
       },
       {
        "n": 5,
        "stem": "They eat wild sheep and goats.",
-       "key": 2,
-       "key_text": "forty thousand"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 6,
        "stem": "There are millions of snow leopards in the wild.",
-       "key": 0,
-       "key_text": "one"
+       "key": "False (only a few thousand)",
+       "key_text": "False (only a few thousand)"
       },
       {
        "n": 7,
        "stem": "Baby snow leopards are called cubs.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       }
      ]
     }

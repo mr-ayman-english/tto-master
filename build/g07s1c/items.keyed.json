@@ -2695,9 +2695,9 @@
     "options": [],
     "page": 22,
     "y": 175.0,
-    "key_raw": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
-    "key": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
-    "key_text": "False (they aren't going out on Monday evening) · 5 False (Dad has had"
+    "key_raw": "False (they aren't going out on Monday evening)",
+    "key": "False (they aren't going out on Monday evening)",
+    "key_text": "False (they aren't going out on Monday evening)"
    },
    {
     "n": 5,
@@ -2705,7 +2705,9 @@
     "options": [],
     "page": 22,
     "y": 193.4,
-    "key_raw": null
+    "key_raw": "False (Dad has had",
+    "key": "False (Dad has had",
+    "key_text": "False (Dad has had"
    },
    {
     "n": 6,
@@ -2738,7 +2740,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 7,
   "total": 7
  },
  {
@@ -6130,9 +6132,9 @@
     "options": [],
     "page": 44,
     "y": 449.7,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "False (cold mountains)",
+    "key": "False (cold mountains)",
+    "key_text": "False (cold mountains)"
    },
    {
     "n": 2,
@@ -6140,9 +6142,9 @@
     "options": [],
     "page": 44,
     "y": 468.1,
-    "key_raw": "c (pollen)",
-    "key": 2,
-    "key_text": "pollen"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 3,
@@ -6150,9 +6152,9 @@
     "options": [],
     "page": 44,
     "y": 486.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -6160,9 +6162,9 @@
     "options": [],
     "page": 44,
     "y": 504.9,
-    "key_raw": "a (hive)",
-    "key": 0,
-    "key_text": "hive"
+    "key_raw": "False (at night)",
+    "key": "False (at night)",
+    "key_text": "False (at night)"
    },
    {
     "n": 5,
@@ -6170,9 +6172,9 @@
     "options": [],
     "page": 44,
     "y": 523.2,
-    "key_raw": "c (forty thousand)",
-    "key": 2,
-    "key_text": "forty thousand"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 6,
@@ -6180,9 +6182,9 @@
     "options": [],
     "page": 44,
     "y": 541.6,
-    "key_raw": "a (one)",
-    "key": 0,
-    "key_text": "one"
+    "key_raw": "False (only a few thousand)",
+    "key": "False (only a few thousand)",
+    "key_text": "False (only a few thousand)"
    },
    {
     "n": 7,
@@ -6190,9 +6192,9 @@
     "options": [],
     "page": 44,
     "y": 560.0,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,
