@@ -113,6 +113,21 @@ def gate_study_blocks(data):
                 bad.append((e['id'], (e.get('title') or '')[:50]))
     return bad
 
+def gate_audio(data, root):
+    """A listening exercise whose recording is not in the app is a screen with no sound."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if not e.get('audio'):
+                continue
+            path = e.get('audioUrl') or e.get('audioFile')
+            if not path:
+                bad.append((e['id'], e.get('page'), 'no recording attached'))
+                continue
+            if not os.path.exists(os.path.join(root, path)):
+                bad.append((e['id'], e.get('page'), path))
+    return bad
+
 def gate_coverage(data, raw_path):
     """Every section the book prints must have a screen. A section the reader found and the
     app does not show is content the student is missing, which no other gate can see."""
@@ -153,6 +168,7 @@ def main():
         ('answer key outside its options', gate_keys_in_range(data)),
         ('study screen with no blocks', gate_study_blocks(data)),
         ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),
+        ('listening exercise with no recording in the app', gate_audio(data, a.root)),
     ]
     failing = 0
     for name, bad in gates:
