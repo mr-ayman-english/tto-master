@@ -6130,9 +6130,9 @@
     "options": [],
     "page": 44,
     "y": 449.7,
-    "key_raw": "b (his school)",
+    "key_raw": "b",
     "key": 1,
-    "key_text": "his school"
+    "key_text": null
    },
    {
     "n": 2,
@@ -6140,9 +6140,9 @@
     "options": [],
     "page": 44,
     "y": 468.1,
-    "key_raw": "c (eight o'clock)",
+    "key_raw": "c (pollen)",
     "key": 2,
-    "key_text": "eight o'clock"
+    "key_text": "pollen"
    },
    {
     "n": 3,
@@ -6150,9 +6150,9 @@
     "options": [],
     "page": 44,
     "y": 486.5,
-    "key_raw": "a (Jumbo)",
-    "key": 0,
-    "key_text": "Jumbo"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 4,
@@ -6160,9 +6160,9 @@
     "options": [],
     "page": 44,
     "y": 504.9,
-    "key_raw": "c (eleven)",
-    "key": 2,
-    "key_text": "eleven"
+    "key_raw": "a (hive)",
+    "key": 0,
+    "key_text": "hive"
    },
    {
     "n": 5,
@@ -6170,9 +6170,9 @@
     "options": [],
     "page": 44,
     "y": 523.2,
-    "key_raw": "b (three",
-    "key": "b (three",
-    "key_text": "b (three"
+    "key_raw": "c (forty thousand)",
+    "key": 2,
+    "key_text": "forty thousand"
    },
    {
     "n": 6,
@@ -6180,9 +6180,9 @@
     "options": [],
     "page": 44,
     "y": 541.6,
-    "key_raw": "Four metres",
-    "key": "Four metres",
-    "key_text": "Four metres"
+    "key_raw": "a (one)",
+    "key": 0,
+    "key_text": "one"
    },
    {
     "n": 7,
@@ -6190,9 +6190,9 @@
     "options": [],
     "page": 44,
     "y": 560.0,
-    "key_raw": "Different",
-    "key": "Different",
-    "key_text": "Different"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    }
   ],
   "section": null,
@@ -6234,8 +6234,8 @@
     ],
     "page": 45,
     "y": 194.6,
-    "key_raw": "b (his school)",
-    "key": null,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6249,9 +6249,9 @@
     ],
     "page": 45,
     "y": 241.4,
-    "key_raw": "c (eight o'clock)",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (pollen)",
+    "key": 2,
+    "key_text": "pollen"
    },
    {
     "n": 3,
@@ -6264,8 +6264,8 @@
     ],
     "page": 45,
     "y": 288.2,
-    "key_raw": "a (Jumbo)",
-    "key": null,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6279,9 +6279,9 @@
     ],
     "page": 45,
     "y": 349.0,
-    "key_raw": "c (eleven)",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (hive)",
+    "key": 0,
+    "key_text": "hive"
    },
    {
     "n": 5,
@@ -6294,9 +6294,9 @@
     ],
     "page": 45,
     "y": 395.7,
-    "key_raw": "b (three",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (forty thousand)",
+    "key": 2,
+    "key_text": "forty thousand"
    },
    {
     "n": 6,
@@ -6309,9 +6309,9 @@
     ],
     "page": 45,
     "y": 442.5,
-    "key_raw": "Four metres",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (one)",
+    "key": 0,
+    "key_text": "one"
    },
    {
     "n": 7,
@@ -6324,8 +6324,8 @@
     ],
     "page": 45,
     "y": 489.3,
-    "key_raw": "Different",
-    "key": null,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6339,9 +6339,9 @@
     ],
     "page": 45,
     "y": 536.1,
-    "key_raw": "Near the lake",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (stay calm and quiet)",
+    "key": 2,
+    "key_text": "stay calm and quiet"
    }
   ],
   "section": null,
@@ -6365,8 +6365,7 @@
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
-  "total": 8,
-  "noKeyBook": true
+  "total": 8
  },
  {
   "page": 49,

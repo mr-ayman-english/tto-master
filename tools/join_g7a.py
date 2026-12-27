@@ -57,6 +57,35 @@ def option_fits(key_text, options):
 
 EXAM_ORDER = ['Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading Text 2']
 
+def _norm_lab(t):
+    return re.sub(r'\s+', ' ', re.sub(r'[—–-]', ' ', (t or '').lower())).strip()
+
+
+def _reading_parts(rows, out):
+    """Fill the two reading slots from the printed rows by their length.
+
+    A book prints both reading texts under the same label ("Exam — Reading Text"), one with
+    seven answers and one with eight, so the label cannot tell them apart; the number of
+    answers can.
+    """
+    used = {id(p) for p in out if p is not None}
+    for idx, want in ((3, 7), (4, 8)):
+        if idx < len(out) and out[idx] is not None:
+            continue
+        for lab, ans in rows:
+            if id(ans) in used or len(ans) != want:
+                continue
+            n = _norm_lab(lab)
+            if not (n.startswith('exam reading text') or n.startswith('reading text')):
+                continue
+            while len(out) <= idx:
+                out.append(None)
+            out[idx] = ans
+            used.add(id(ans))
+            break
+    return out
+
+
 def exam_parts(unit, keys=None, models=None):
     """The unit's exam answers, in the order the exam prints its parts."""
     if unit == 'Welcome':
@@ -94,7 +123,7 @@ def exam_parts(unit, keys=None, models=None):
             if lab.startswith('exam ' + want.lower()) or lab.startswith(want.lower() + ' ('):
                 got = r['answers']; break
         out.append(got)
-    return out
+    return _reading_parts([(r['label'], r['answers']) for r in MODELS_G.get(unit, [])], out)
 
 def main():
     ap = argparse.ArgumentParser()

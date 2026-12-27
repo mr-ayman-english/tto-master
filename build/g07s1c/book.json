@@ -4072,7 +4072,8 @@
         "seeds, fruit and new plants",
         "pollen",
         "juice"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -4082,7 +4083,9 @@
         "honey",
         "pollen",
         "water"
-       ]
+       ],
+       "key": 2,
+       "key_text": "pollen"
       },
       {
        "n": 3,
@@ -4092,7 +4095,8 @@
         "many fruits and vegetables grow",
         "bees frighten other insects",
         "bees eat the bad insects"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 4,
@@ -4102,7 +4106,9 @@
         "nest",
         "garden",
         "pond"
-       ]
+       ],
+       "key": 0,
+       "key_text": "hive"
       },
       {
        "n": 5,
@@ -4112,7 +4118,9 @@
         "four thousand",
         "forty thousand",
         "forty"
-       ]
+       ],
+       "key": 2,
+       "key_text": "forty thousand"
       },
       {
        "n": 6,
@@ -4122,7 +4130,9 @@
         "two",
         "three",
         "forty thousand"
-       ]
+       ],
+       "key": 0,
+       "key_text": "one"
       },
       {
        "n": 7,
@@ -4132,7 +4142,8 @@
         "is frightened",
         "visits a flower",
         "makes honey"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 8,
@@ -4142,11 +4153,11 @@
         "catch it",
         "stay calm and quiet",
         "give it food"
-       ]
+       ],
+       "key": 2,
+       "key_text": "stay calm and quiet"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "2.Exam4",
@@ -4160,44 +4171,41 @@
       {
        "n": 1,
        "stem": "The snow leopard lives in hot deserts.",
-       "key": 1,
-       "key_text": "his school"
+       "key": 1
       },
       {
        "n": 2,
        "stem": "Its thick fur is grey and white.",
        "key": 2,
-       "key_text": "eight o'clock"
+       "key_text": "pollen"
       },
       {
        "n": 3,
        "stem": "Its long tail helps it to balance when it climbs.",
-       "key": 0,
-       "key_text": "Jumbo"
+       "key": 1
       },
       {
        "n": 4,
        "stem": "Snow leopards hunt in the day.",
-       "key": 2,
-       "key_text": "eleven"
+       "key": 0,
+       "key_text": "hive"
       },
       {
        "n": 5,
        "stem": "They eat wild sheep and goats.",
-       "key": "b (three",
-       "key_text": "b (three"
+       "key": 2,
+       "key_text": "forty thousand"
       },
       {
        "n": 6,
        "stem": "There are millions of snow leopards in the wild.",
-       "key": "Four metres",
-       "key_text": "Four metres"
+       "key": 0,
+       "key_text": "one"
       },
       {
        "n": 7,
        "stem": "Baby snow leopards are called cubs.",
-       "key": "Different",
-       "key_text": "Different"
+       "key": 1
       }
      ]
     }

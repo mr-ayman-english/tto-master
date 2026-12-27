@@ -3816,44 +3816,44 @@
       {
        "n": 1,
        "stem": "Dana and Omar went rock climbing last Saturday.",
-       "key": 1,
-       "key_text": "his uncle"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "",
-       "key": 2,
-       "key_text": "horse riding"
+       "key": "False (she had only climbed indoors)",
+       "key_text": "False (she had only climbed indoors)"
       },
       {
        "n": 3,
        "stem": "The instructor checked their helmets and ropes.",
-       "key": 1,
-       "key_text": "second"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "Omar reached the top in ten minutes.",
-       "key": 1,
-       "key_text": "helmets and ropes"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 5,
        "stem": "Dana climbed to the top very quickly and easily.",
-       "key": 2,
-       "key_text": "it rained"
+       "key": "False",
+       "key_text": "False"
       },
       {
        "n": 6,
        "stem": "Omar waited for Dana at the bottom of the cliff.",
-       "key": "In the south",
-       "key_text": "In the south"
+       "key": "False (he waited at the",
+       "key_text": "False (he waited at the"
       },
       {
        "n": 7,
        "stem": "Dana felt proud at the end of the day.",
-       "key": "A bit nervous",
-       "key_text": "A bit nervous"
+       "key": "True",
+       "key_text": "True"
       }
      ],
      "passage": "A Day on the Cliffs Last Saturday, Dana and her older brother Omar went rock climbing on the cliffs above Blue Bay. Dana had climbed indoors many times, but she had never climbed on real rocks by the sea before, so she felt a little nervous. Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, and he reached the top in ten minutes. Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
@@ -5020,43 +5020,44 @@
       {
        "n": 1,
        "stem": "The night market opens every Thursday evening.",
-       "key": 1,
-       "key_text": "green"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "Everything in the market comes from other countries.",
-       "key": 2,
-       "key_text": "95"
+       "key": "False (nothing comes from far away)",
+       "key_text": "False (nothing comes from far away)"
       },
       {
        "n": 3,
        "stem": "The market is busiest at about eight o'clock.",
-       "key": 1,
-       "key_text": "half"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "People can pay with bank cards at the night market.",
-       "key": 0
+       "key": "False",
+       "key_text": "False"
       },
       {
        "n": 5,
        "stem": "Khalid sells new books at his stall.",
-       "key": 2,
-       "key_text": "85"
+       "key": "False (second-hand books)",
+       "key_text": "False (second-hand books)"
       },
       {
        "n": 6,
        "stem": "Khalid's books cost one rial each.",
-       "key": "three rials",
-       "key_text": "three rials"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
        "stem": "Khalid's stall is the most popular in the market.",
-       "key": "eighty-",
-       "key_text": "eighty-"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -5190,8 +5191,7 @@
         "once a year",
         "only online"
        ],
-       "key": 1,
-       "key_text": "green"
+       "key": 1
       },
       {
        "n": 2,
@@ -5202,8 +5202,7 @@
         "in their school bags",
         "at the market"
        ],
-       "key": 2,
-       "key_text": "95"
+       "key": 1
       },
       {
        "n": 3,
@@ -5214,8 +5213,7 @@
         "two hundred",
         "ten"
        ],
-       "key": 1,
-       "key_text": "half"
+       "key": 1
       },
       {
        "n": 4,
@@ -5226,7 +5224,7 @@
         "in the first week of the month",
         "on bikes"
        ],
-       "key": 0
+       "key": 2
       }
      ]
     }

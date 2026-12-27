@@ -5876,9 +5876,9 @@
     "options": [],
     "page": 41,
     "y": 637.3,
-    "key_raw": "b (his uncle)",
-    "key": 1,
-    "key_text": "his uncle"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 2,
@@ -5886,9 +5886,9 @@
     "options": [],
     "page": 41,
     "y": 655.7,
-    "key_raw": "c (horse riding)",
-    "key": 2,
-    "key_text": "horse riding"
+    "key_raw": "False (she had only climbed indoors)",
+    "key": "False (she had only climbed indoors)",
+    "key_text": "False (she had only climbed indoors)"
    },
    {
     "n": 3,
@@ -5896,9 +5896,9 @@
     "options": [],
     "page": 42,
     "y": 61.5,
-    "key_raw": "b (second)",
-    "key": 1,
-    "key_text": "second"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -5906,9 +5906,9 @@
     "options": [],
     "page": 42,
     "y": 79.9,
-    "key_raw": "b (helmets and ropes)",
-    "key": 1,
-    "key_text": "helmets and ropes"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 5,
@@ -5916,9 +5916,9 @@
     "options": [],
     "page": 42,
     "y": 98.3,
-    "key_raw": "c (it rained)",
-    "key": 2,
-    "key_text": "it rained"
+    "key_raw": "False",
+    "key": "False",
+    "key_text": "False"
    },
    {
     "n": 6,
@@ -5926,9 +5926,9 @@
     "options": [],
     "page": 42,
     "y": 116.7,
-    "key_raw": "In the south",
-    "key": "In the south",
-    "key_text": "In the south"
+    "key_raw": "False (he waited at the",
+    "key": "False (he waited at the",
+    "key_text": "False (he waited at the"
    },
    {
     "n": 7,
@@ -5936,9 +5936,9 @@
     "options": [],
     "page": 42,
     "y": 135.0,
-    "key_raw": "A bit nervous",
-    "key": "A bit nervous",
-    "key_text": "A bit nervous"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,
@@ -7922,9 +7922,9 @@
     "options": [],
     "page": 56,
     "y": 657.2,
-    "key_raw": "b (green)",
-    "key": 1,
-    "key_text": "green"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 2,
@@ -7932,9 +7932,9 @@
     "options": [],
     "page": 57,
     "y": 31.2,
-    "key_raw": "c (95)",
-    "key": 2,
-    "key_text": "95"
+    "key_raw": "False (nothing comes from far away)",
+    "key": "False (nothing comes from far away)",
+    "key_text": "False (nothing comes from far away)"
    },
    {
     "n": 3,
@@ -7942,9 +7942,9 @@
     "options": [],
     "page": 57,
     "y": 49.9,
-    "key_raw": "b (half)",
-    "key": 1,
-    "key_text": "half"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -7952,9 +7952,9 @@
     "options": [],
     "page": 57,
     "y": 68.5,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "False",
+    "key": "False",
+    "key_text": "False"
    },
    {
     "n": 5,
@@ -7962,9 +7962,9 @@
     "options": [],
     "page": 57,
     "y": 87.1,
-    "key_raw": "c (85)",
-    "key": 2,
-    "key_text": "85"
+    "key_raw": "False (second-hand books)",
+    "key": "False (second-hand books)",
+    "key_text": "False (second-hand books)"
    },
    {
     "n": 6,
@@ -7972,9 +7972,9 @@
     "options": [],
     "page": 57,
     "y": 105.7,
-    "key_raw": "three rials",
-    "key": "three rials",
-    "key_text": "three rials"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 7,
@@ -7982,9 +7982,9 @@
     "options": [],
     "page": 57,
     "y": 124.4,
-    "key_raw": "eighty-",
-    "key": "eighty-",
-    "key_text": "eighty-"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,
@@ -8027,9 +8027,9 @@
     ],
     "page": 57,
     "y": 470.5,
-    "key_raw": "b (green)",
+    "key_raw": "b",
     "key": 1,
-    "key_text": "green"
+    "key_text": null
    },
    {
     "n": 2,
@@ -8042,9 +8042,9 @@
     ],
     "page": 57,
     "y": 531.3,
-    "key_raw": "c (95)",
-    "key": 2,
-    "key_text": "95"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 3,
@@ -8057,9 +8057,9 @@
     ],
     "page": 57,
     "y": 578.1,
-    "key_raw": "b (half)",
+    "key_raw": "b",
     "key": 1,
-    "key_text": "half"
+    "key_text": null
    },
    {
     "n": 4,
@@ -8072,8 +8072,8 @@
     ],
     "page": 57,
     "y": 624.9,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    }
   ],
