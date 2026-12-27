@@ -2178,7 +2178,9 @@
       },
       {
        "n": 10,
-       "stem": "What is the new place for little children called?"
+       "stem": "What is the new place for little children called?",
+       "key": "a soft play centre",
+       "key_text": "a soft play centre"
       }
      ]
     },
@@ -2332,7 +2334,7 @@
         "sound editor",
         "camera operator"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 2,
@@ -2354,7 +2356,7 @@
         "make-up artist",
         "stunt performer"
        ],
-       "key": 0
+       "key": 2
       },
       {
        "n": 4,
@@ -2376,7 +2378,7 @@
         "January",
         "June"
        ],
-       "key": 1
+       "key": 2
       }
      ]
     },
@@ -3934,7 +3936,9 @@
       },
       {
        "n": 10,
-       "stem": "What did Tariq buy at the gift shop?"
+       "stem": "What did Tariq buy at the gift shop?",
+       "key": "A (small) toy panda",
+       "key_text": "A (small) toy panda"
       }
      ]
     },

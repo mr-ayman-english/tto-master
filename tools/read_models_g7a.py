@@ -70,10 +70,19 @@ def main():
                     answers.append((ln['y'], tail))
             elif ln['x0'] >= 120 and ANS.search(t):
                 answers.append((ln['y'], t))
+        last_row = None
         for y, t in answers:
             if not labels:
                 continue
-            row = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
+            # a line that begins mid-answer ("a hat and a camera · 10 a soft play centre")
+            # continues the row above it; it does not belong to the nearest label, which is how
+            # the exam's Listening row lost its tenth answer to the Vocabulary row below it
+            mid = (not ANS.match(t)) and t[:1].islower() and '·' in t
+            if mid and last_row is not None:
+                row = last_row
+            else:
+                row = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
+            last_row = row
             # a line that ended on its answer number ("... · 5") prints the answer below it
             m_dangle = re.search(r'(?:^|[\s·])(\d{1,2})$', row.get('_last', '').strip())
             if m_dangle and not ANS.match(t):

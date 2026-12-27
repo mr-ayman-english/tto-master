@@ -812,7 +812,8 @@
        "options": [
         "at nine o'clock every day."
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "backpacker"
       },
       {
        "n": 2,
@@ -820,8 +821,8 @@
        "options": [
         "is a return ticket to Fez?"
        ],
-       "key": 2,
-       "key_text": "didn't use to"
+       "key": 1,
+       "key_text": "tourist information centre"
       },
       {
        "n": 3,
@@ -829,8 +830,8 @@
        "options": [
         "to and from businesses in the city."
        ],
-       "key": 3,
-       "key_text": "leaves — timetable"
+       "key": 2,
+       "key_text": "luggage"
       },
       {
        "n": 4,
@@ -838,32 +839,25 @@
        "options": [
         "at half past nine tomorrow."
        ],
-       "key": "a (are visiting —",
-       "key_text": "a (are visiting —"
+       "key": 3
       },
       {
        "n": 5,
        "stem": "There didn't use to be _______",
-       "key": 1,
-       "key_text": "roundabout"
-      },
-      {
-       "n": 6,
-       "stem": "The museum opens _______",
-       "key": "coach",
+       "key": 3,
        "key_text": "coach"
       },
       {
+       "n": 6,
+       "stem": "The museum opens _______"
+      },
+      {
        "n": 7,
-       "stem": "I'm visiting my cousins _______",
-       "key": "luggage",
-       "key_text": "luggage"
+       "stem": "I'm visiting my cousins _______"
       },
       {
        "n": 8,
-       "stem": "Trains used to take things _______",
-       "key": "statue",
-       "key_text": "statue"
+       "stem": "Trains used to take things _______"
       }
      ]
     },
@@ -2029,9 +2023,7 @@
         "will to be",
         "am yesterday",
         "be will"
-       ],
-       "key": 0,
-       "key_text": "will be"
+       ]
       },
       {
        "n": 2,
@@ -2041,9 +2033,7 @@
         "will drop",
         "drop will to",
         "will dropping yesterday"
-       ],
-       "key": 1,
-       "key_text": "will drop"
+       ]
       },
       {
        "n": 3,
@@ -2053,9 +2043,7 @@
         "is being yesterday",
         "won't be",
         "be won't"
-       ],
-       "key": 2,
-       "key_text": "won't be"
+       ]
       },
       {
        "n": 4,
@@ -2065,9 +2053,7 @@
         "Will … goes",
         "Does … will go",
         "Will … to go"
-       ],
-       "key": 0,
-       "key_text": "Will … go"
+       ]
       },
       {
        "n": 5,
@@ -2077,38 +2063,32 @@
         "she will",
         "she does will",
         "will she"
-       ],
-       "key": "b (she",
-       "key_text": "b (she"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "5.Gramma2",
      "page": 25,
      "title": "Grammar B",
      "titleAr": "القواعد",
-     "marks": 5,
+     "marks": null,
      "type": "typed",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
-       "stem": "I'm not sure. I _______ study English or Maths at university.",
-       "key": "might/may/could",
-       "key_text": "might/may/could"
+       "stem": "I'm not sure. I _______ study English or Maths at university."
       },
       {
        "n": 2,
-       "stem": "He _______ start a business one day — or he might work for a company.",
-       "key": "could/might/may",
-       "key_text": "could/might/may"
+       "stem": "He _______ start a business one day — or he might work for a company."
       },
       {
        "n": 3,
-       "stem": "We _______ move to a house in the countryside.",
-       "key": "could/",
-       "key_text": "could/"
+       "stem": "We _______ move to a house in the countryside."
       },
       {
        "n": 4,
@@ -2118,7 +2098,9 @@
        "n": 5,
        "stem": "When I retire, I _______ sit by the sea with my family."
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "5.Gramma3",
@@ -2206,26 +2188,26 @@
       {
        "n": 1,
        "stem": "I will to be a game designer when I grow up.",
-       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+       "key": "a blog about robots doing our jobs",
+       "key_text": "a blog about robots doing our jobs"
       },
       {
        "n": 2,
        "stem": "She mights travel abroad next year.",
-       "key": "She might travel abroad next year. (mights — modals never",
-       "key_text": "She might travel abroad next year. (mights — modals never"
+       "key": "my opinion: we will always",
+       "key_text": "my opinion: we will always"
       },
       {
        "n": 3,
        "stem": "Will you comes to my party on Friday?",
-       "key": "Will you come to my party on Friday? (comes — base form",
-       "key_text": "Will you come to my party on Friday? (comes — base form"
+       "key": "reasons: robots have no feelings; teachers understand",
+       "key_text": "reasons: robots have no feelings; teachers understand"
       },
       {
        "n": 4,
        "stem": "He may is a diver one day.",
-       "key": "He may be a diver one day. (may is — base form be after",
-       "key_text": "He may be a diver one day. (may is — base form be after"
+       "key": "final idea:",
+       "key_text": "final idea:"
       },
       {
        "n": 5,
@@ -2235,7 +2217,9 @@
       },
       {
        "n": 6,
-       "stem": "I could finds a job in a big city."
+       "stem": "I could finds a job in a big city.",
+       "key": "I could find a job in a big city. (finds — base form after",
+       "key_text": "I could find a job in a big city. (finds — base form after"
       }
      ]
     },
@@ -2925,9 +2909,7 @@
         "attic",
         "farm",
         "office"
-       ],
-       "key": 0,
-       "key_text": "factory"
+       ]
       },
       {
        "n": 2,
@@ -2937,9 +2919,7 @@
         "attic",
         "machine",
         "feeling"
-       ],
-       "key": 1,
-       "key_text": "attic"
+       ]
       },
       {
        "n": 3,
@@ -2949,9 +2929,7 @@
         "doctor",
         "robot",
         "manager"
-       ],
-       "key": 0,
-       "key_text": "patient"
+       ]
       },
       {
        "n": 4,
@@ -2961,11 +2939,11 @@
         "Housework",
         "A degree",
         "A factory"
-       ],
-       "key": 0,
-       "key_text": "Artificial Intelligence"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     }
    ]
   },
@@ -3772,38 +3750,37 @@
       {
        "n": 1,
        "stem": "fantasy story · science fiction · horror story · recipe book _______",
-       "key": "recipe book — the others are story/fiction types",
-       "key_text": "recipe book — the others are story/fiction types"
+       "key": "steep",
+       "key_text": "steep"
       },
       {
        "n": 2,
        "stem": "tiny · huge · steep · solve _______",
-       "key": "solve — a verb;",
-       "key_text": "solve — a verb;"
+       "key": "was built",
+       "key_text": "was built"
       },
       {
        "n": 3,
        "stem": "peak · slope · foot )of a mountain( · tunnel _______",
-       "key": "tunnel — the others are parts of a",
-       "key_text": "tunnel — the others are parts of a"
+       "key": "are read",
+       "key_text": "are read"
       },
       {
        "n": 4,
        "stem": "climate · population · location · poetry _______",
-       "key": "poetry — the others are Geography topics for comparing",
-       "key_text": "poetry — the others are Geography topics for comparing"
+       "key": "said",
+       "key_text": "said"
       },
       {
        "n": 5,
        "stem": "was built · is visited · are taken · he reads _______",
-       "key": "he reads — active; the others are passive",
-       "key_text": "he reads — active; the others are passive"
+       "key": "clue",
+       "key_text": "clue"
       },
       {
        "n": 6,
        "stem": "bigger than · smaller than · the same as · was stolen _______",
-       "key": "was stolen — a",
-       "key_text": "was stolen — a"
+       "key": 1
       }
      ]
     },

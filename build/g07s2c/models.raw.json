@@ -131,8 +131,8 @@
    "4": "d (be — base",
    "5": "b (be)"
   },
-  "_last": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base",
-  "_raw": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base"
+  "_last": "form after used to) · 5 b (be)",
+  "_raw": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base form after used to) · 5 b (be)"
  },
  {
   "unit": "Unit 4",
@@ -169,18 +169,11 @@
   "answers": {
    "1": "b",
    "2": "c",
-   "3": "a"
-  },
-  "_last": "1 b · 2 c · 3 a",
-  "_raw": "1 b · 2 c · 3 a"
- },
- {
-  "unit": "Unit 4",
-  "label": "★ Challenge (matching halves)",
-  "page": 111,
-  "answers": {
+   "3": "a",
    "30": "a.m. — timetable, present simple)"
-  }
+  },
+  "_last": "city leaves at 9.30 a.m. — timetable, present simple) · 3–d (We are",
+  "_raw": "1 b · 2 c · 3 a city leaves at 9.30 a.m. — timetable, present simple) · 3–d (We are"
  },
  {
   "unit": "Unit 4",
@@ -429,77 +422,54 @@
   "label": "Grammar Ex. A",
   "page": 115,
   "answers": {
-   "1": "a (will be)",
-   "2": "b (will drop)",
-   "3": "c (won't be)",
-   "4": "a (Will … go)",
-   "5": "b (she"
-  },
-  "_last": "1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she",
-  "_raw": "1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she"
- },
- {
-  "unit": "Unit 5",
-  "label": "Grammar Ex. B",
-  "page": 115,
-  "answers": {
    "1": "might/may/could",
    "2": "could/might/may",
-   "3": "could/"
+   "3": "could/",
+   "4": "may/might/could",
+   "5": "might/may/could"
   },
-  "_last": "sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/",
-  "_raw": "sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/"
+  "_last": "might/may · 4 may/might/could · 5 might/may/could",
+  "_raw": "1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/ might/may · 4 may/might/could · 5 might/may/could"
  },
  {
   "unit": "Unit 5",
   "label": "Grammar Ex. C (offers of help)",
   "page": 115,
   "answers": {
-   "4": "may/might/could",
-   "5": "might/may/could",
    "1": "a",
    "2": "b",
    "3": "a"
   },
   "_last": "1 a · 2 b · 3 a",
-  "_raw": "might/may · 4 may/might/could · 5 might/may/could 1 a · 2 b · 3 a"
+  "_raw": "1 a · 2 b · 3 a"
  },
  {
   "unit": "Unit 5",
   "label": "★ Challenge (error-",
   "page": 115,
   "answers": {
-   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after"
-  },
-  "_last": "1 I will be a game designer when I grow up. (will to be ✗ — no to after",
-  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after"
- },
- {
-  "unit": "Unit 5",
-  "label": "spotting)",
-  "page": 115,
-  "answers": {
+   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after",
    "2": "She might travel abroad next year. (mights — modals never",
    "3": "Will you come to my party on Friday? (comes — base form",
    "4": "He may be a diver one day. (may is — base form be after",
-   "5": "They won't save money this year. (won't to save — no to after"
+   "5": "They won't save money this year. (won't to save — no to after",
+   "6": "I could find a job in a big city. (finds — base form after"
   },
-  "_last": "may) · 5 They won't save money this year. (won't to save — no to after",
-  "_raw": "will) · 2 She might travel abroad next year. (mights — modals never take -s) · 3 Will you come to my party on Friday? (comes — base form after will) · 4 He may be a diver one day. (may is — base form be after may) · 5 They won't save money this year. (won't to save — no to after"
+  "_last": "won't) · 6 I could find a job in a big city. (finds — base form after",
+  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after will) · 2 She might travel abroad next year. (mights — modals never take -s) · 3 Will you come to my party on Friday? (comes — base form after will) · 4 He may be a diver one day. (may is — base form be after may) · 5 They won't save money this year. (won't to save — no to after won't) · 6 I could find a job in a big city. (finds — base form after"
  },
  {
   "unit": "Unit 5",
   "label": "Writing — plan (sample)",
   "page": 115,
   "answers": {
-   "6": "I could find a job in a big city. (finds — base form after",
    "1": "a blog about robots doing our jobs",
    "2": "my opinion: we will always",
    "3": "reasons: robots have no feelings; teachers understand",
    "4": "final idea:"
   },
-  "_last": "1 a blog about robots doing our jobs · 2 my opinion: we will always",
-  "_raw": "won't) · 6 I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always"
+  "_last": "worried children; teachers teach kindness and teamwork · 4 final idea:",
+  "_raw": "1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea:"
  },
  {
   "unit": "Unit 5",
@@ -644,25 +614,12 @@
   "label": "Keep Practising F",
   "page": 116,
   "answers": {
-   "1": "a (factory)",
-   "2": "b (attic)",
-   "3": "a (patient)",
-   "4": "a (Artificial Intelligence)"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "Omar: When I grow up, I'll be a game designer. I love computers and drawing, and I think I'll design",
-  "page": 116,
-  "answers": {
    "1": "“Would you like a hand?”",
-   "2": "“I'll clean your desk for",
+   "2": "“I'll clean your desk for you.”",
    "3": "“Shall I open it for you?”",
-   "4": "“Would you like a hand with those",
+   "4": "“Would you like a hand with those books?”",
    "5": "“I'll clean the shelves.”"
-  },
-  "_last": "books?” · 5 “I'll clean the shelves.”",
-  "_raw": "sensible offers): 1 “Would you like a hand?” · 2 “I'll clean your desk for you.” · 3 “Shall I open it for you?” · 4 “Would you like a hand with those books?” · 5 “I'll clean the shelves.”"
+  }
  },
  {
   "unit": "Unit 5",
@@ -811,8 +768,8 @@
    "5": "The girls told us that they enjoyed poetry",
    "6": "Bayan told"
   },
-  "_last": "1 Tasneem said that she loved detective stories. · 2 The boys said that",
-  "_raw": "1 Tasneem said that she loved detective stories. · 2 The boys said that"
+  "_last": "stories. · 5 The girls told us that they enjoyed poetry. · 6 Bayan told",
+  "_raw": "1 Tasneem said that she loved detective stories. · 2 The boys said that they were reading a graphic novel. · 3 Aida told me that her favourite book was this/that classic novel. · 4 Malik said that he didn’t like horror stories. · 5 The girls told us that they enjoyed poetry. · 6 Bayan told"
  },
  {
   "unit": "Unit 6",
@@ -873,23 +830,14 @@
   "page": 119,
   "answers": {
    "1": "recipe book — the others are story/fiction types",
-   "2": "solve — a verb;"
-  },
-  "_last": "1 recipe book — the others are story/fiction types · 2 solve — a verb;",
-  "_raw": "1 recipe book — the others are story/fiction types · 2 solve — a verb;"
- },
- {
-  "unit": "Unit 6",
-  "label": "one out)",
-  "page": 119,
-  "answers": {
+   "2": "solve — a verb;",
    "3": "tunnel — the others are parts of a",
    "4": "poetry — the others are Geography topics for comparing",
    "5": "he reads — active; the others are passive",
    "6": "was stolen — a"
   },
   "_last": "places · 5 he reads — active; the others are passive · 6 was stolen — a",
-  "_raw": "the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a"
+  "_raw": "1 recipe book — the others are story/fiction types · 2 solve — a verb; the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a"
  },
  {
   "unit": "Unit 6",
@@ -1006,17 +954,17 @@
    "6": "a (glacier)",
    "7": "b (liked)",
    "8": "a (the same as)",
-   "9": "b (was"
+   "9": "b (was",
+   "10": "b (are enjoyed)"
   },
-  "_last": "printed) · 6 a (glacier) · 7 b (liked) · 8 a (the same as) · 9 b (was",
-  "_raw": "1 a (graphic novel) · 2 a (empty) · 3 b (were) · 4 b (is checked) · 5 b (was printed) · 6 a (glacier) · 7 b (liked) · 8 a (the same as) · 9 b (was"
+  "_last": "questioned) · 10 b (are enjoyed)",
+  "_raw": "1 a (graphic novel) · 2 a (empty) · 3 b (were) · 4 b (is checked) · 5 b (was printed) · 6 a (glacier) · 7 b (liked) · 8 a (the same as) · 9 b (was questioned) · 10 b (are enjoyed)"
  },
  {
   "unit": "Unit 6",
   "label": "Keep Practising 3",
   "page": 120,
   "answers": {
-   "10": "b (are enjoyed)",
    "1": "was stolen",
    "2": "are sold",
    "3": "told",
@@ -1025,7 +973,7 @@
    "6": "steep"
   },
   "_last": "1 was stolen · 2 are sold · 3 told · 4 biography · 5 glacier · 6 steep",
-  "_raw": "questioned) · 10 b (are enjoyed) 1 was stolen · 2 are sold · 3 told · 4 biography · 5 glacier · 6 steep"
+  "_raw": "1 was stolen · 2 are sold · 3 told · 4 biography · 5 glacier · 6 steep"
  },
  {
   "unit": "Unit 6",

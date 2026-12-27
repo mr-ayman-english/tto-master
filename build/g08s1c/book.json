@@ -1984,26 +1984,22 @@
       {
        "n": 1,
        "stem": "cyclone · tornado · drought · sandstorm _______",
-       "key": "drought (the others are wind/water events that happen suddenly; a",
-       "key_text": "drought (the others are wind/water events that happen suddenly; a"
+       "key": 1
       },
       {
        "n": 2,
        "stem": "recycle · plant trees · waste energy · save water _______",
-       "key": "waste energy (the others help the",
-       "key_text": "waste energy (the others help the"
+       "key": 2
       },
       {
        "n": 3,
        "stem": "volcano · flood · tsunami · jellyfish _______",
-       "key": "jellyfish (the others are natural disasters)",
-       "key_text": "jellyfish (the others are natural disasters)"
+       "key": 1
       },
       {
        "n": 4,
        "stem": "must · need to · shouldn't · yesterday _______",
-       "key": "yesterday (the",
-       "key_text": "yesterday (the"
+       "key": 2
       },
       {
        "n": 5,
@@ -2636,20 +2632,26 @@
       {
        "n": 2,
        "stem": "200 leopards → _______",
-       "key": "two",
-       "key_text": "two"
+       "key": "two hundred leopards",
+       "key_text": "two hundred leopards"
       },
       {
        "n": 3,
-       "stem": "1,500 students → _______"
+       "stem": "1,500 students → _______",
+       "key": "one thousand five hundred students",
+       "key_text": "one thousand five hundred students"
       },
       {
        "n": 4,
-       "stem": "63 bags → _______"
+       "stem": "63 bags → _______",
+       "key": "sixty-three bags",
+       "key_text": "sixty-three bags"
       },
       {
        "n": 5,
-       "stem": "2050 (the year) → _______"
+       "stem": "2050 (the year) → _______",
+       "key": "twenty fifty",
+       "key_text": "twenty fifty"
       }
      ]
     }
@@ -3803,7 +3805,9 @@
       },
       {
        "n": 10,
-       "stem": "What does Khalid want to try next year?"
+       "stem": "What does Khalid want to try next year?",
+       "key": "Diving",
+       "key_text": "Diving"
       }
      ]
     },

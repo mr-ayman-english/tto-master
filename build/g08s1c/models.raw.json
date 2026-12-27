@@ -473,33 +473,25 @@
   "label": "★ Challenge (odd",
   "page": 111,
   "answers": {
-   "1": "drought (the others are wind/water events that happen suddenly; a"
-  },
-  "_last": "1 drought (the others are wind/water events that happen suddenly; a",
-  "_raw": "1 drought (the others are wind/water events that happen suddenly; a"
- },
- {
-  "unit": "Unit 1",
-  "label": "one out)",
-  "page": 111,
-  "answers": {
+   "1": "drought (the others are wind/water events that happen suddenly; a",
    "2": "waste energy (the others help the",
    "3": "jellyfish (the others are natural disasters)",
-   "4": "yesterday (the"
+   "4": "yesterday (the",
+   "5": "habitat (the others are large numbers)"
   },
-  "_last": "planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the",
-  "_raw": "drought is a long dry period) · 2 waste energy (the others help the planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the"
+  "_last": "others are modal verbs) · 5 habitat (the others are large numbers)",
+  "_raw": "1 drought (the others are wind/water events that happen suddenly; a drought is a long dry period) · 2 waste energy (the others help the planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the others are modal verbs) · 5 habitat (the others are large numbers)"
  },
  {
   "unit": "Unit 1",
   "label": "Unit Quiz",
   "page": 111,
   "answers": {
-   "5": "b",
    "1": "b",
    "2": "c",
    "3": "b",
    "4": "c",
+   "5": "b",
    "6": "sandstorm (accept: cyclone/storm)",
    "7": "because",
    "8": "must",
@@ -507,7 +499,7 @@
    "10": "plant"
   },
   "_last": "8 must · 9 waste · 10 plant",
-  "_raw": "others are modal verbs) · 5 habitat (the others are large numbers) 1 b · 2 c · 3 b · 4 c · 5 b · 6 sandstorm (accept: cyclone/storm) · 7 because · 8 must · 9 waste · 10 plant"
+  "_raw": "1 b · 2 c · 3 b · 4 c · 5 b · 6 sandstorm (accept: cyclone/storm) · 7 because · 8 must · 9 waste · 10 plant"
  },
  {
   "unit": "Unit 1",
@@ -614,7 +606,10 @@
   "page": 112,
   "answers": {
    "1": "eight million tonnes",
-   "2": "two"
+   "2": "two hundred leopards",
+   "3": "one thousand five hundred students",
+   "4": "sixty-three bags",
+   "5": "twenty fifty"
   }
  },
  {
@@ -622,17 +617,17 @@
   "label": "Exam Reading Text 2",
   "page": 112,
   "answers": {
+   "1": "a",
+   "2": "b",
    "3": "a",
    "4": "b",
    "5": "b",
-   "1": "a",
-   "2": "b",
    "6": "b",
    "7": "b",
    "8": "b"
   },
   "_last": " 1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b",
-  "_raw": "hundred leopards · 3 one thousand five hundred students · 4 sixty-three bags · 5 twenty fifty  1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b"
+  "_raw": "1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b"
  },
  {
   "unit": "Unit 1",
@@ -842,8 +837,8 @@
    "4": "I'd rather",
    "5": "Would you prefer"
   },
-  "_last": "1 Would you rather · 2 I'd prefer to · 3 I think we should · 4 I'd rather",
-  "_raw": "1 Would you rather · 2 I'd prefer to · 3 I think we should · 4 I'd rather"
+  "_last": "watch · 5 Would you prefer",
+  "_raw": "1 Would you rather · 2 I'd prefer to · 3 I think we should · 4 I'd rather watch · 5 Would you prefer"
  },
  {
   "unit": "Unit 2",
@@ -854,24 +849,24 @@
    "2": "She enjoyed herself at the",
    "3": "After we had eaten lunch, we went caving",
    "4": "They",
-   "5": "Before the trip, I had"
+   "5": "Before the trip, I had",
+   "6": "We looked at ourselves in the photo of"
   },
-  "_last": "taught themselves to dive last summer. · 5 Before the trip, I had",
-  "_raw": "1 I hurt myself when I fell off my bike. · 2 She enjoyed herself at the adventure park. · 3 After we had eaten lunch, we went caving. · 4 They taught themselves to dive last summer. · 5 Before the trip, I had"
+  "_last": "packed my bag yesterday. · 6 We looked at ourselves in the photo of",
+  "_raw": "1 I hurt myself when I fell off my bike. · 2 She enjoyed herself at the adventure park. · 3 After we had eaten lunch, we went caving. · 4 They taught themselves to dive last summer. · 5 Before the trip, I had packed my bag yesterday. · 6 We looked at ourselves in the photo of"
  },
  {
   "unit": "Unit 2",
   "label": "Grammar Ex. F",
   "page": 115,
   "answers": {
-   "6": "We looked at ourselves in the photo of",
    "1": "Would you rather go diving or go caving? → I'd",
    "2": "Would you rather watch the sunrise or the sunset?",
    "3": "Would you rather camp in a wood or",
    "4": "Would you rather try"
   },
   "_last": "beside a bay? → I'd rather camp beside a bay. · 4 Would you rather try",
-  "_raw": "packed my bag yesterday. · 6 We looked at ourselves in the photo of Sample answers: 1 Would you rather go diving or go caving? → I'd rather go diving. · 2 Would you rather watch the sunrise or the sunset? → I'd rather watch the sunset. · 3 Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay. · 4 Would you rather try"
+  "_raw": "Sample answers: 1 Would you rather go diving or go caving? → I'd rather go diving. · 2 Would you rather watch the sunrise or the sunset? → I'd rather watch the sunset. · 3 Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay. · 4 Would you rather try"
  },
  {
   "unit": "Unit 2",
@@ -915,17 +910,17 @@
    "6": "In the south",
    "7": "A bit nervous",
    "8": "Gentle and slow",
-   "9": "A"
+   "9": "A",
+   "10": "Diving"
   },
-  "_last": "· 5 c (it rained) · 6 In the south · 7 A bit nervous · 8 Gentle and slow · 9 A",
-  "_raw": "1 b (his uncle) · 2 c (horse riding) · 3 b (second) · 4 b (helmets and ropes) · 5 c (it rained) · 6 In the south · 7 A bit nervous · 8 Gentle and slow · 9 A"
+  "_last": "small museum · 10 Diving",
+  "_raw": "1 b (his uncle) · 2 c (horse riding) · 3 b (second) · 4 b (helmets and ropes) · 5 c (it rained) · 6 In the south · 7 A bit nervous · 8 Gentle and slow · 9 A small museum · 10 Diving"
  },
  {
   "unit": "Unit 2",
   "label": "Vocabulary (5)",
   "page": 117,
   "answers": {
-   "10": "Diving",
    "1": "a (helmet)",
    "2": "b (valley)",
    "3": "b (paragliding)",
@@ -933,7 +928,7 @@
    "5": "b"
   },
   "_last": "1 a (helmet) · 2 b (valley) · 3 b (paragliding) · 4 a (expert) · 5 b",
-  "_raw": "small museum · 10 Diving 1 a (helmet) · 2 b (valley) · 3 b (paragliding) · 4 a (expert) · 5 b"
+  "_raw": "1 a (helmet) · 2 b (valley) · 3 b (paragliding) · 4 a (expert) · 5 b"
  },
  {
   "unit": "Unit 2",
@@ -958,37 +953,29 @@
    "3": "True",
    "4": "True",
    "5": "False",
-   "6": "False (he waited at the"
+   "6": "False (he waited at the",
+   "7": "True"
   },
-  "_last": "(she climbed slowly; her hands were shaking) · 6 False (he waited at the",
-  "_raw": "1 (7) 1 True · 2 False (she had only climbed indoors) · 3 True · 4 True · 5 False (she climbed slowly; her hands were shaking) · 6 False (he waited at the"
+  "_last": "top) · 7 True",
+  "_raw": "1 (7) 1 True · 2 False (she had only climbed indoors) · 3 True · 4 True · 5 False (she climbed slowly; her hands were shaking) · 6 False (he waited at the top) · 7 True"
  },
  {
   "unit": "Unit 2",
   "label": "Reading Text",
   "page": 117,
   "answers": {
-   "7": "d (their bike)",
    "2": "c (the UK)",
    "1": "b",
    "3": "a (puck)",
    "4": "b (fifteen minutes)",
    "5": "b (China)",
    "6": "c",
-   "8": "a (1893)"
-  },
-  "_last": "(nine metres) · 7 d (their bike) · 8 a (1893)",
-  "_raw": "top) · 7 True  2 (8) 1 b · 2 c (the UK) · 3 a (puck) · 4 b (fifteen minutes) · 5 b (China) · 6 c (nine metres) · 7 d (their bike) · 8 a (1893)"
- },
- {
-  "unit": "Unit 2",
-  "label": "Writing (15)",
-  "page": 117,
-  "answers": {
+   "7": "d (their bike)",
+   "8": "a (1893)",
    "00": "words"
   },
   "_last": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
-  "_raw": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+  "_raw": "2 (8) 1 b · 2 c (the UK) · 3 a (puck) · 4 b (fifteen minutes) · 5 b (China) · 6 c (nine metres) · 7 d (their bike) · 8 a (1893) used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
  },
  {
   "unit": "Unit 2",
@@ -1157,8 +1144,8 @@
    "6": "True",
    "7": "True"
   },
-  "_last": "1 True · 2 False (the present is for her mother) · 3 False (she won't have",
-  "_raw": "1 True · 2 False (the present is for her mother) · 3 False (she won't have"
+  "_last": "shopping) · 6 True · 7 True",
+  "_raw": "1 True · 2 False (the present is for her mother) · 3 False (she won't have time unless she goes next weekend) · 4 True · 5 False (she loves shopping) · 6 True · 7 True"
  },
  {
   "unit": "Unit 3",

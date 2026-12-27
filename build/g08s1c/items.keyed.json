@@ -3007,9 +3007,9 @@
     "options": [],
     "page": 22,
     "y": 85.3,
-    "key_raw": "drought (the others are wind/water events that happen suddenly; a",
-    "key": "drought (the others are wind/water events that happen suddenly; a",
-    "key_text": "drought (the others are wind/water events that happen suddenly; a"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -3017,9 +3017,9 @@
     "options": [],
     "page": 22,
     "y": 101.9,
-    "key_raw": "waste energy (the others help the",
-    "key": "waste energy (the others help the",
-    "key_text": "waste energy (the others help the"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 3,
@@ -3027,9 +3027,9 @@
     "options": [],
     "page": 22,
     "y": 118.5,
-    "key_raw": "jellyfish (the others are natural disasters)",
-    "key": "jellyfish (the others are natural disasters)",
-    "key_text": "jellyfish (the others are natural disasters)"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 4,
@@ -3037,9 +3037,9 @@
     "options": [],
     "page": 22,
     "y": 135.1,
-    "key_raw": "yesterday (the",
-    "key": "yesterday (the",
-    "key_text": "yesterday (the"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 5,
@@ -3987,9 +3987,9 @@
     "options": [],
     "page": 29,
     "y": 468.3,
-    "key_raw": "two",
-    "key": "two",
-    "key_text": "two"
+    "key_raw": "two hundred leopards",
+    "key": "two hundred leopards",
+    "key_text": "two hundred leopards"
    },
    {
     "n": 3,
@@ -3997,7 +3997,9 @@
     "options": [],
     "page": 29,
     "y": 484.9,
-    "key_raw": null
+    "key_raw": "one thousand five hundred students",
+    "key": "one thousand five hundred students",
+    "key_text": "one thousand five hundred students"
    },
    {
     "n": 4,
@@ -4005,7 +4007,9 @@
     "options": [],
     "page": 29,
     "y": 501.5,
-    "key_raw": null
+    "key_raw": "sixty-three bags",
+    "key": "sixty-three bags",
+    "key_text": "sixty-three bags"
    },
    {
     "n": 5,
@@ -4013,7 +4017,9 @@
     "options": [],
     "page": 29,
     "y": 518.1,
-    "key_raw": null
+    "key_raw": "twenty fifty",
+    "key": "twenty fifty",
+    "key_text": "twenty fifty"
    }
   ],
   "section": null,
@@ -4021,7 +4027,7 @@
   "unit": 1,
   "letter": "D",
   "numbered_ok": true,
-  "keyed": 2,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -5703,7 +5709,9 @@
     "options": [],
     "page": 40,
     "y": 605.8,
-    "key_raw": null
+    "key_raw": "Diving",
+    "key": "Diving",
+    "key_text": "Diving"
    }
   ],
   "section": null,
@@ -5720,7 +5728,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 9,
+  "keyed": 10,
   "total": 10
  },
  {
