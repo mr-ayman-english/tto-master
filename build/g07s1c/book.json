@@ -157,6 +157,14 @@
        "key": "rucksack",
        "key_text": "rucksack"
       }
+     ],
+     "wordbox": [
+      "magazine",
+      "entertainment",
+      "season",
+      "gloves",
+      "pepper",
+      "rucksack"
      ]
     },
     {
@@ -223,7 +231,8 @@
        "key": 0,
        "key_text": "join"
       }
-     ]
+     ],
+     "passage": "Huda is twelve years old and she lives (1) ______ a small town near the sea. She walks to school (2) ______ her sister every morning. Her favourite subject is English (3) ______ she loves stories. Last summer, she (4) ______ camping with her family for the first time. This year, she is going to (5) ______ the school reading club."
     },
     {
      "id": "W.Listen1",
@@ -434,7 +443,7 @@
       },
       {
        "n": 6,
-       "stem": "According to her profile, Emily does not usually wear her long coat because",
+       "stem": "According to her profile, Emily does not usually wear her long coat because _______",
        "options": [
         "it is too old",
         "it is not cold enough in Oman",
@@ -808,7 +817,8 @@
        "key": 0,
        "key_text": "learn"
       }
-     ]
+     ],
+     "passage": "Part A — For each item, shade in the bubble 1. “______ are you learning English?” — “Because I love languages.” 2. Put a ______ on the cut on your finger. Part B — Read the passage and choose the correct word for each gap. Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next"
     },
     {
      "id": "W.Exam1",
@@ -1361,7 +1371,8 @@
        "key": 1,
        "key_text": "stunt performers"
       }
-     ]
+     ],
+     "passage": "Last Saturday, my family went to a new (1) ______ in our city. First, we watched a funny show. A (2) ______ told jokes and everybody laughed. Then my little sister played in the (3) ______ while Mum and Dad had coffee. In the afternoon, we visited the (4) ______ and looked at beautiful paintings. My favourite part was the evening show at the circus. The (5) ______ did dangerous jumps, and the audience clapped and clapped. It was the best day of the summer!"
     },
     {
      "id": "1.Vocabu4",
@@ -2653,7 +2664,7 @@
       },
       {
        "n": 2,
-       "stem": "A camel can travel for many days without water because of the fat in its",
+       "stem": "A camel can travel for many days without water because of the fat in its _______",
        "options": [
         "scales",
         "horns",
@@ -2806,7 +2817,8 @@
        "key": 2,
        "key_text": "hides"
       }
-     ]
+     ],
+     "passage": "The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until"
     },
     {
      "id": "2.Listen1",
@@ -3890,7 +3902,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "The document with your photo that you need to travel to another country is",
+       "stem": "The document with your photo that you need to travel to another country is _______",
        "options": [
         "passport",
         "guidebook",
@@ -4054,7 +4066,8 @@
        "key": 0,
        "key_text": "can't wait"
       }
-     ]
+     ],
+     "passage": "Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this"
     },
     {
      "id": "3.Vocabu4",
@@ -4575,28 +4588,28 @@
      "items": [
       {
        "n": 1,
-       "stem": "I'm going to pack my suitcase tonight",
+       "stem": "I'm going to pack my suitcase tonight _______",
        "options": [
         "at half past nine tomorrow morning."
        ]
       },
       {
        "n": 2,
-       "stem": "Watch out! You are going to",
+       "stem": "Watch out! You are going to _______",
        "options": [
         "the summer holidays!"
        ]
       },
       {
        "n": 3,
-       "stem": "The train to Sohar leaves",
+       "stem": "The train to Sohar leaves _______",
        "options": [
         "drop your passport!"
        ]
       },
       {
        "n": 4,
-       "stem": "I promise I will",
+       "stem": "I promise I will _______",
        "options": [
         "because our trip starts early tomorrow."
        ]
@@ -4688,7 +4701,8 @@
        "n": 10,
        "stem": ""
       }
-     ]
+     ],
+     "passage": "Answer all questions. For each item, shade in the bubble correct option. (10 marks)"
     },
     {
      "id": "3.UnitQu2",

@@ -25,6 +25,7 @@ HEAD = [
     ('mock',    re.compile(r'^MOCK EXAM\s+(\d+)\b(.*)$')),
     ('end',     re.compile(r'^\[\s*End of (Unit|Welcome) Exam\s*\]')),
 ]
+WORD = re.compile(r'^W\s*O\s*R\s*D\s*B\s*A\s*N\s*K\b\s*(.*)$')
 ITEM = re.compile(r'^(\d{1,2})[.)]\s+(.*)$')
 NUMONLY = re.compile(r'^(\d{1,2})[.)]$')
 OPT = re.compile(r'^([a-d])[.)]\s+(.*)$')
@@ -107,6 +108,25 @@ def main():
                 cur['items'].append(it)
                 i += 1
                 continue
+            m = WORD.match(t.replace(' ', ' '))
+            if m and cur is not None:
+                cur['wordbox'] = [w.strip() for w in re.split(r'[·;]', m.group(1)) if w.strip()]
+                i += 1
+                continue
+            # text between a heading and its first numbered item is the exercise's passage;
+            # it is only kept when the items turn out to have no stems of their own (a cloze),
+            # so an instruction line is not mistaken for a reading text
+            if cur is not None and not cur['items'] and len(t) > 12 \
+                    and not t.startswith(('Example', 'a.', 'b.', 'c.', 'd.')):
+                cur.setdefault('pre', [])
+                cur['pre'].append(t)
+                i += 1
+                continue
+            if cur is not None and not cur['items']:
+                cur.setdefault('body', [])
+                cur['body'].append(t)
+                i += 1
+                continue
             m = OPT.match(t)
             if m and cur is not None and cur['items']:
                 cur['items'][-1]['options'].append(blankify(m.group(2).strip()))
@@ -119,12 +139,32 @@ def main():
     for ex in out:
         for it in ex['items']:
             st = it['stem'].strip()
-            if st and not it['options'] and '_' not in st and not st.endswith(('.', '?', '!', ':')):
+            if st and '_' not in st and not st.endswith(('.', '?', '!', ':')):
                 it['stem'] = st + ' _______'
     # items keep their number order; report gaps rather than padding them
     for ex in out:
         nums = [it['n'] for it in ex['items']]
         ex['numbered_ok'] = nums == list(range(1, len(nums) + 1)) and len(nums) > 0
+        if not ex.get('passage') and ex.get('pre') and any(not (it['stem'] or '').strip() for it in ex['items']):
+            ex['passage'] = ' '.join(ex['pre'])
+        if ex.get('body'):
+            ex['body'] = [b for b in ex['body'] if len(b) > 2]
+        if ex.get('passage'):
+            pg = ' '.join(ex['passage']) if isinstance(ex['passage'], list) else ex['passage']
+            pg = re.sub(r'\)(\d{1,2})\(', r'(\1)', pg)      # ")1(" -> "(1)"
+            ex['passage'] = pg
+    bypage = {p['n']: p['lines'] for p in pages}
+    for ex in out:
+        if ex.get('passage') or not any(not (it['stem'] or '').strip() for it in ex['items']):
+            continue
+        same = [it['y'] for it in ex['items'] if it.get('page') == ex['page']]
+        if not same:
+            continue
+        first_y = min(same)
+        above = [l['text'] for l in bypage.get(ex['page'], []) if l['y'] < first_y and len(l['text']) > 40]
+        if above:
+            ex['passage'] = re.sub(r'\)(\d{1,2})\(', r'(\1)', ' '.join(above[-8:]))
+
     json.dump(out, open('build/%s/items.raw.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(e['items']) for e in out)
     print('%s: %d headings, %d items -> build/%s/items.raw.json' % (a.book, len(out), tot, a.book))

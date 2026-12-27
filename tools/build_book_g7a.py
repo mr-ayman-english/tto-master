@@ -54,6 +54,10 @@ def main():
             'shape': re.sub(r'\W+', '-', sec.lower()),
             'items': [],
         }
+        if e.get('wordbox'):
+            ex['wordbox'] = e['wordbox']
+        if e.get('passage'):
+            ex['passage'] = e['passage']
         if sec == 'Listening':
             ex['audio'] = True
         for it in e['items']:

@@ -51,6 +51,8 @@ def gate_no_stem(data):
         for e in u['exercises']:
             if e.get('type') == 'study':
                 continue
+            if e.get('passage') or e.get('wordbox'):
+                continue
             for it in e.get('items', []):
                 if (it.get('stem') or '').strip() or it.get('img') or it.get('audio'):
                     continue
@@ -111,11 +113,33 @@ def gate_study_blocks(data):
                 bad.append((e['id'], (e.get('title') or '')[:50]))
     return bad
 
+def gate_coverage(data, raw_path):
+    """Every section the book prints must have a screen. A section the reader found and the
+    app does not show is content the student is missing, which no other gate can see."""
+    if not raw_path or not os.path.exists(raw_path):
+        return []
+    raw = json.load(open(raw_path))
+    printed = [(e['page'], (e.get('heading') or '').strip()) for e in raw]
+    shown = set()
+    for u in data['units']:
+        for e in u['exercises']:
+            shown.add((e.get('page'), (e.get('title') or '').strip()))
+            shown.add((e.get('page'), (e.get('heading') or '').strip()))
+    missing = []
+    for pg, head in printed:
+        if not head:
+            continue
+        if any(p == pg and (h in head or head in h) for p, h in shown):
+            continue
+        missing.append((pg, head[:60]))
+    return missing
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--book', required=True)
     ap.add_argument('--data')
     ap.add_argument('--root', default='.')
+    ap.add_argument('--raw', help='build/<book>/items.raw.json, for the coverage gate')
     a = ap.parse_args()
     path = a.data or ('workbook/data/%s.json' % a.book)
     data = json.load(open(path))
@@ -128,6 +152,7 @@ def main():
         ('picture that resolves to no file', gate_pictures(data, a.root)),
         ('answer key outside its options', gate_keys_in_range(data)),
         ('study screen with no blocks', gate_study_blocks(data)),
+        ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),
     ]
     failing = 0
     for name, bad in gates:

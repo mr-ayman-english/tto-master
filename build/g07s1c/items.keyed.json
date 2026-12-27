@@ -7,6 +7,10 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": null,
+  "pre": [
+   "ةيلوألا تافاعسإلا ةبيقح camping",
+   "ةسنكملاب ةداجسلا سنكي swimming"
+  ],
   "numbered_ok": false
  },
  {
@@ -223,6 +227,14 @@
   "name": "Vocabulary Exercises",
   "unit": null,
   "letter": "B",
+  "wordbox": [
+   "magazine",
+   "entertainment",
+   "season",
+   "gloves",
+   "pepper",
+   "rucksack"
+  ],
   "numbered_ok": true,
   "keyed": 6,
   "total": 6
@@ -307,7 +319,15 @@
   "name": "Vocabulary Exercises",
   "unit": null,
   "letter": "C",
+  "pre": [
+   "Huda is twelve years old and she lives )1( ______ a small town near",
+   "the sea. She walks to school )2( ______ her sister every morning. Her",
+   "favourite subject is English )3( ______ she loves stories. Last summer,",
+   "she )4( ______ camping with her family for the first time. This year,",
+   "she is going to )5( ______ the school reading club."
+  ],
   "numbered_ok": true,
+  "passage": "Huda is twelve years old and she lives (1) ______ a small town near the sea. She walks to school (2) ______ her sister every morning. Her favourite subject is English (3) ______ she loves stories. Last summer, she (4) ______ camping with her family for the first time. This year, she is going to (5) ______ the school reading club.",
   "keyed": 5,
   "total": 5
  },
@@ -319,6 +339,9 @@
   "section": 3,
   "name": "Listening",
   "unit": null,
+  "pre": [
+   "Two new recordings. Listen carefully — you will hear each recording twice. (Practice listening — exam-"
+  ],
   "numbered_ok": false
  },
  {
@@ -409,6 +432,10 @@
   "name": "Listening",
   "unit": null,
   "letter": "1",
+  "pre": [
+   "Four students introduce themselves. Complete the table, then choose the correct",
+   "Comes from Favourite subject / thing"
+  ],
   "numbered_ok": true,
   "keyed": 7,
   "total": 7
@@ -509,6 +536,10 @@
   "name": "Listening",
   "unit": null,
   "letter": "2",
+  "pre": [
+   "Laila and Hamed talk about their weekend and their favourite things. Choose the",
+   "correct answer, then answer the questions."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 7
@@ -595,7 +626,7 @@
    },
    {
     "n": 6,
-    "stem": "According to her profile, Emily does not usually wear her long coat because",
+    "stem": "According to her profile, Emily does not usually wear her long coat because _______",
     "options": [
      "it is too old",
      "it is not cold enough in Oman",
@@ -642,6 +673,11 @@
   "section": 4,
   "name": "Reading",
   "unit": null,
+  "pre": [
+   "Read the WOW! Magazine welcome pages in your Student's Book (printed pp. 10–12) — the welcome",
+   "page, the readers' comments and the Team “About Us” page — then choose the correct answer. The text",
+   "is in your Student's Book; it is not reprinted here."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
@@ -655,6 +691,11 @@
   "section": 5,
   "name": "Grammar",
   "unit": null,
+  "pre": [
+   "ناك ثدحل رمتسملا يضاملاو ،تهتنا ثادحأل طيسبلا يضاملاو ،تاداعلل طيسبلا عراضملا :ةعيرس ةعجارم",
+   "عم — تارارقلاو ططخلل going to و will ـب لبقتسملاو ،نآلا لبق تثدح براجتل ماتلا عراضملاو ،ا يراج ً",
+   ".Who / What / Where / When / Why / How / How old / How many :ماهفتسالا تاودأ"
+  ],
   "numbered_ok": false
  },
  {
@@ -964,6 +1005,9 @@
   "section": null,
   "name": "Challenge",
   "unit": null,
+  "pre": [
+   "Find the English word hidden in each row of letters. The first one is done for you."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
@@ -977,6 +1021,17 @@
   "section": 6,
   "name": "Speaking",
   "unit": null,
+  "pre": [
+   "Work with a partner. Introduce yourself and ask about your",
+   "Smile, say your name clearly,",
+   "and add ONE interesting fact —",
+   "a hobby, a favourite food, or a",
+   "Hello! I'm … / Hi, I'm … It's nice to meet you. · Great to meet you. ·",
+   "Hello, I'm … I'm pleased to meet you, too.",
+   "Ask: What's your name? How old are you? Where do you",
+   "come from? What's your favourite subject / sport / food? What do you like doing in your free",
+   "Then introduce your partner to the class: “This is … She is twelve and she comes from … Her"
+  ],
   "numbered_ok": false
  },
  {
@@ -987,6 +1042,11 @@
   "section": 7,
   "name": "Writing",
   "unit": null,
+  "pre": [
+   "Write a paragraph about yourself and your favourites. Write about: your name, age and where",
+   "you come from · what you look like and what you like wearing · your family · your favourite",
+   "subject, food and free-time activities · one thing you want to do this year. Your writing should"
+  ],
   "numbered_ok": false
  },
  {
@@ -1073,6 +1133,10 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": null,
+  "pre": [
+   "Part A — For each item, shade in the bubble",
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -1155,6 +1219,7 @@
   "letter": null,
   "unit": null,
   "numbered_ok": true,
+  "passage": "Part A — For each item, shade in the bubble 1. “______ are you learning English?” — “Because I love languages.” 2. Put a ______ on the cut on your finger. Part B — Read the passage and choose the correct word for each gap. Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next",
   "keyed": 5,
   "total": 5
  },
@@ -1659,6 +1724,16 @@
   "section": null,
   "name": "Entertainment",
   "unit": 1,
+  "pre": [
+   "Student's Book pp. 14–39 · Learning Club 1 (pp. 92–95) · Grade 7A English",
+   "In this unit you will… learn words for jobs and places in entertainment; use the present",
+   "perfect with since and for and the present continuous for future arrangements; listen",
+   "to a stunt performer, a ticket-office conversation and friends arranging a visit; read a diary",
+   "about a holiday in Muscat; buy tickets; talk about a show you have seen; and write an",
+   "advert for an entertainment event. The Learning Club adds months, seasons and energy",
+   "words with need / doesn't need. Pacing: about 8 sessions. Words in bold in the table are",
+   "the exam-core words — learn them first."
+  ],
   "numbered_ok": false
  },
  {
@@ -1669,6 +1744,17 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 1,
+  "pre": [
+   "جايكملا نا ن ّ ف camera operator",
+   "ةن ّيللا باعلألا زكرم science museum",
+   "داعبألا ةيثالث امنيس art gallery",
+   "ديلجلا ىلع ج لزتلا ةبلح theme park",
+   "Months and seasons: in Oman, the hottest months are in summer",
+   "(June, July, August). Many shows and festivals happen in winter,",
+   "Places of entertainment need",
+   "when the weather is cooler.",
+   "different kinds of energy. A"
+  ],
   "numbered_ok": false
  },
  {
@@ -1679,6 +1765,10 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "pre": [
+   "cinema needs light, sound and",
+   "electricity. A street parade"
+  ],
   "numbered_ok": false
  },
  {
@@ -1766,6 +1856,9 @@
   "name": "Vocabulary Exercises",
   "unit": 1,
   "letter": "A",
+  "pre": [
+   "doesn't need electricity — it"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -1830,6 +1923,10 @@
   "name": "Vocabulary Exercises",
   "unit": 1,
   "letter": "B",
+  "wordbox": [],
+  "pre": [
+   "theme park · science museum · audience · tickets · season"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -1919,7 +2016,17 @@
   "name": "Vocabulary Exercises",
   "unit": 1,
   "letter": "C",
+  "pre": [
+   "Last Saturday, my family went to a new (1) ______ in our city. First, we",
+   "watched a funny show. A (2) ______ told jokes and everybody laughed.",
+   "Then my little sister played in the (3) ______ while Mum and Dad had",
+   "coffee. In the afternoon, we visited the (4) ______ and looked at",
+   "beautiful paintings. My favourite part was the evening show at the",
+   "circus. The (5) ______ did dangerous jumps, and the audience clapped",
+   "and clapped. It was the best day of the summer!"
+  ],
   "numbered_ok": true,
+  "passage": "Last Saturday, my family went to a new (1) ______ in our city. First, we watched a funny show. A (2) ______ told jokes and everybody laughed. Then my little sister played in the (3) ______ while Mum and Dad had coffee. In the afternoon, we visited the (4) ______ and looked at beautiful paintings. My favourite part was the evening show at the circus. The (5) ______ did dangerous jumps, and the audience clapped and clapped. It was the best day of the summer!",
   "keyed": 5,
   "total": 5
  },
@@ -2085,6 +2192,10 @@
   "name": "Listening",
   "unit": 1,
   "letter": "1",
+  "pre": [
+   "You are going to hear an interview with a stunt performer",
+   "about his job. Listen, and shade in the bubble"
+  ],
   "numbered_ok": false,
   "keyed": 4,
   "total": 4
@@ -2166,6 +2277,11 @@
   "name": "Listening",
   "unit": 1,
   "letter": "2",
+  "pre": [
+   "You are going to hear a conversation at a ticket office. A",
+   "woman is buying tickets for a show. Listen, and shade in",
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -2242,6 +2358,11 @@
   "name": "Listening",
   "unit": 1,
   "letter": "3",
+  "pre": [
+   "You are going to hear two friends arranging to visit an",
+   "entertainment place. Listen, and shade in the bubble",
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -2323,6 +2444,11 @@
   "section": 4,
   "name": "Reading",
   "unit": 1,
+  "pre": [
+   "Read the diary “My Muscat diary” in your Student's Book, printed pages",
+   "20–21 (Book Club, Lesson 4). Then complete the task. Are the statements",
+   "True or False? Circle True or False."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 6,
@@ -2412,6 +2538,12 @@
   "section": 5,
   "name": "Grammar",
   "unit": 1,
+  "pre": [
+   "since 2020 / since September / since) ةيادب ةطقن + for: sinceو since عم ماتلا عراضملا",
+   "رمتسملا عراضملا امأ .(for nine years / for a long time) ةينمز ةدم + forو ،)I was eight",
+   "on Saturday: I'mو tomorrowو tonight لثم تاملك عم ةدكؤملا ةيلبقتسملا تابيترتلل مدختس ُيف",
+   "A. Present perfect with since and for — choose the correct answer."
+  ],
   "numbered_ok": true,
   "letter": "A",
   "keyed": 5,
@@ -2666,6 +2798,10 @@
   "section": null,
   "name": "Challenge",
   "unit": 1,
+  "pre": [
+   "Odd one out. In each group, three words belong together. Circle the word",
+   "that does NOT belong, and be ready to say why."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 2,
@@ -2679,6 +2815,14 @@
   "section": 6,
   "name": "Speaking",
   "unit": 1,
+  "pre": [
+   "Work in pairs. Talk about a performance or show you have seen. Then design a small poster",
+   "for a performance and present it to the class. Use this model language:",
+   "“Last winter, I saw a show at ______. It was about ______. The performers were",
+   "______. My favourite part was ______. I have wanted to see it since ______. Next",
+   "month, I am seeing ______ with my friends.”",
+   "At the ticket office, practise the panel: Can I have two tickets, please? · One adult and one child. · How"
+  ],
   "numbered_ok": false
  },
  {
@@ -2689,6 +2833,14 @@
   "section": 7,
   "name": "Writing",
   "unit": 1,
+  "pre": [
+   "How to write an advert: use a big, exciting title; say what the event is, where and when it",
+   "happens, and the ticket prices; use exciting adjectives (amazing, fantastic, new) and",
+   "commands (Come and see… · Don't miss… · Book today!).",
+   "Write an advert for an entertainment place or event in your town. Write",
+   "about: the name of the place or event · what visitors can see and do · the",
+   "day and time · ticket prices. Your writing should be clear and organised."
+  ],
   "numbered_ok": false
  },
  {
@@ -2904,6 +3056,13 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "pre": [
+   "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
+   "You are going to hear a radio interview with a theme park",
+   "manager. Listen. Questions 1–5: for each item, shade in the",
+   "next to the correct option. Questions 6–10: For",
+   "each question, write a short answer (not more than FOUR"
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 10,
@@ -3416,6 +3575,10 @@
   "name": "Extra",
   "unit": 1,
   "letter": "B",
+  "wordbox": [],
+  "pre": [
+   "since · stage · December · electricity · audience"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -3646,6 +3809,16 @@
   "name": "Extra",
   "unit": 1,
   "letter": "F",
+  "wordbox": [],
+  "pre": [
+   "tickets · adults · much · start · rials",
+   "Customer: Can I have four (1) ______ , please?",
+   "Assistant: For (2) ______ or children?",
+   "Customer: Two adults and two children. How (3) ______ is that?",
+   "Assistant: That's ten (4) ______ , please.",
+   "Customer: What time does the show (5) ______ ?",
+   "Assistant: At six o'clock. Enjoy the show!"
+  ],
   "numbered_ok": false
  },
  {
@@ -3723,6 +3896,14 @@
   "name": "Extra",
   "unit": 1,
   "letter": "G",
+  "pre": [
+   "The Friday Puppet Festival",
+   "Every Friday afternoon, the old theatre in our town holds a puppet",
+   "festival. The puppeteer, Mr Salem, has performed there since 2015.",
+   "This week, he is performing a new show about a brave sailor. Children",
+   "arrive at four o'clock, and the show starts at half past four. Tickets",
+   "cost one rial for children and two rials for adults."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -3735,6 +3916,15 @@
   "section": null,
   "name": "Awesome animals",
   "unit": 2,
+  "pre": [
+   "Student's Book pp. 40–65 · Grade 7A English",
+   "In this unit you will… learn words for parts of animals' bodies and what animals do; use",
+   "may, might, could, can't and must for deduction and the first conditional; listen to a",
+   "guessing game, a wildlife park visit and a radio programme about national animals; read",
+   "information texts about amazing animals; talk about your favourite animal; say what you",
+   "like and don't like; and write your own information text about an animal. Pacing: about 8",
+   "sessions. Words in bold in the table are the exam-core words — learn them first."
+  ],
   "numbered_ok": false
  },
  {
@@ -3745,6 +3935,13 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 2,
+  "pre": [
+   "ودوموك نينت national animal",
+   "Animal groups: a mammal has fur and gives milk to its babies (a camel, a lion) · a bird has",
+   "feathers, wings and a beak, and lays eggs (a duck) · a reptile has scales (a snake, a lizard) ·",
+   "an insect has six legs and antennae (a bee, a butterfly) · a fish has fins and scales. Animals",
+   "with a backbone are vertebrates; animals without one are invertebrates."
+  ],
   "numbered_ok": false
  },
  {
@@ -3779,7 +3976,7 @@
    },
    {
     "n": 2,
-    "stem": "A camel can travel for many days without water because of the fat in its",
+    "stem": "A camel can travel for many days without water because of the fat in its _______",
     "options": [
      "scales",
      "horns",
@@ -3842,6 +4039,9 @@
   "name": "Vocabulary Exercises",
   "unit": 2,
   "letter": "A",
+  "pre": [
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -3906,6 +4106,9 @@
   "name": "Vocabulary Exercises",
   "unit": 2,
   "letter": "B",
+  "pre": [
+   "whiskers · claws · flippers · scales · horns"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -3990,7 +4193,17 @@
   "name": "Vocabulary Exercises",
   "unit": 2,
   "letter": "C",
+  "pre": [
+   "The hedgehog is a small, cute animal with sharp (1) ______ all over its",
+   "back. When a fox comes near, the hedgehog (2) ______ into a tight",
+   "ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at",
+   "night it walks through gardens and (3) ______ in the ground with its",
+   "small paws, looking for insects to eat. A hedgehog cannot run fast, so",
+   "it cannot (4) ______ from a big animal — its spines are its only",
+   "protection. In cold weather, it (5) ______ under leaves and sleeps until"
+  ],
   "numbered_ok": true,
+  "passage": "The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until",
   "keyed": 5,
   "total": 5
  },
@@ -4002,6 +4215,9 @@
   "section": 3,
   "name": "Listening",
   "unit": 2,
+  "pre": [
+   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —"
+  ],
   "numbered_ok": false
  },
  {
@@ -4087,6 +4303,9 @@
   "name": "Listening",
   "unit": 2,
   "letter": "1",
+  "pre": [
+   "For each item, shade in the bubble"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -4164,6 +4383,11 @@
   "name": "Listening",
   "unit": 2,
   "letter": "2",
+  "pre": [
+   "Questions 1–3: for each item, shade in the bubble",
+   "the correct option. Questions 4–5: For each question, write a",
+   "short answer (not more than FOUR WORDS or a NUMBER)."
+  ],
   "numbered_ok": true,
   "keyed": 4,
   "total": 5
@@ -4253,6 +4477,9 @@
   "name": "Listening",
   "unit": 2,
   "letter": "3",
+  "pre": [
+   "For each item, shade in the bubble"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -4386,6 +4613,12 @@
   "section": 4,
   "name": "Reading",
   "unit": 2,
+  "pre": [
+   "Read the two information texts — about the giant prickly stick insect and the mata mata turtle — on",
+   "pages 54–55 of your Student's Book again, then answer. (The texts are in your course book — they are",
+   "For each item, shade in the bubble",
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
@@ -4399,6 +4632,16 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "pre": [
+   "ءيشلا نأ ّ نيدكأتم هبش نوكن امدنع mustو ،نيدكأتم نوكن ال امدنع couldو mayو might مدختسن",
+   "مث ،طيسب عراضم + If :يهف ىلوألا ةيطرشلا ا مأ ّ .حيحص ريغ ه ن ّ أ نيدكأتم نوكن امدنع can'tو ،حيحص",
+   ".لبقتسملا يف ثدحي دق ءيشل — لعفلا + will",
+   "Modals of deduction: not sure → may / might / could (It might be a bird. It could have fur.) ·",
+   "almost sure it is true → must (It has spines. It must be a hedgehog.) · almost sure it is NOT",
+   "true → can't (It can't be a bear. Bears don't live here.) · First conditional: If + present simple,",
+   "will + verb — If you come with us, you'll see the lemurs. If it rains, the ducks will be happy. If",
+   "we don't protect the oryx, it will die."
+  ],
   "numbered_ok": false
  },
  {
@@ -4486,6 +4729,9 @@
   "name": "Grammar",
   "unit": 2,
   "letter": "A",
+  "pre": [
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -4792,6 +5038,9 @@
   "name": "Grammar",
   "unit": 2,
   "letter": "F",
+  "pre": [
+   "it for yourself with a phrase from the panel."
+  ],
   "numbered_ok": true,
   "keyed": 3,
   "total": 4
@@ -4875,6 +5124,10 @@
   "section": null,
   "name": "Challenge",
   "unit": 2,
+  "pre": [
+   "Each sentence contains ONE mistake — in a modal of deduction or in the",
+   "first conditional. Find it and write the corrected sentence."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 6,
@@ -4888,6 +5141,25 @@
   "section": 6,
   "name": "Speaking",
   "unit": 2,
+  "pre": [
+   "Work in pairs. Talk about your favourite animal, like the WOW! Team. Tell your partner:",
+   "(a) What is it? (b) What does it look like — its body parts, colour and size? (c) Where does it",
+   "live and what does it eat? (d) Why do you like it? Use the likes panel to react to your",
+   "My favourite animal is the … · It has … and it can … · It lives in … and it eats … · I'm crazy about it because",
+   "… · Do you like …? · I find them really interesting. · I can't stand …!",
+   "Model dialogue — favourite animals:",
+   "A: What's your favourite animal, Mariam?",
+   "clever and friendly” is always",
+   "B: I'm crazy about sea turtles. They have",
+   "stronger than the phrase alone.",
+   "beautiful shells and strong flippers, and they",
+   "can swim for very long distances.",
+   "A: I find them really interesting, too. Do you like jellyfish?",
+   "B: No, I don't like them at all. They can sting you! What about you —",
+   "A: I quite like frogs, and I don't mind spiders. But I can't stand",
+   "Extra practice: play the guessing game from Listening 1 with your partner. Describe an animal with",
+   "clues — It might be… / It can't be… / It must be… — and let your partner guess."
+  ],
   "numbered_ok": false
  },
  {
@@ -4898,6 +5170,15 @@
   "section": 7,
   "name": "Writing",
   "unit": 2,
+  "pre": [
+   "Write an information text (about 100 words) about an animal of your",
+   "choice. First complete a fact file, then turn it into full sentences. Your",
+   "writing should be clear and organised.",
+   "How to write an information text: use all the information from your fact file (Name · Type · Home ·",
+   "Food · Size · Body · Family · Interesting facts) · write full sentences — no abbreviations · add",
+   "adjectives to make your text interesting (this unusual reptile…) · order the information clearly ·",
+   "remember it's (= it is / it has) and its (possession): It uses its long nose to breathe."
+  ],
   "numbered_ok": false
  },
  {
@@ -5034,6 +5315,10 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 2,
+  "pre": [
+   "Answer all questions. For each item, shade in the bubble",
+   "correct option. (10 marks)"
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 10,
@@ -5557,6 +5842,14 @@
   "section": null,
   "name": "Travel",
   "unit": 3,
+  "pre": [
+   "Student's Book pp. 66–91 · Grade 7A English",
+   "In this block you will… learn the words for holiday equipment and transport verbs; use",
+   "going to and will to talk about the future; use the present simple for the future with",
+   "timetables; learn how to say how you feel about the future; read an email about a school",
+   "trip; and write an email to a friend about travel plans. Pacing: about 8 sessions. Words",
+   "in bold in the table are the exam-core words — learn them first."
+  ],
   "numbered_ok": false
  },
  {
@@ -5567,6 +5860,14 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 3,
+  "pre": [
+   "هرفس ةبيقح مزحي go on a journey",
+   ")ةلفاح وأ راطق( عيرس adventure",
+   "Before you travel: pack your suitcase the night before! Put your passport, ticket and",
+   "money in a safe place. In your washbag you need a toothbrush, toothpaste, shampoo and",
+   "soap. Take a charger for your phone, a raincoat or an umbrella for wet days, and flip-",
+   "flops and a pillow for sunny days and long journeys. A guidebook helps you explore a"
+  ],
   "numbered_ok": false
  },
  {
@@ -5586,7 +5887,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "The document with your photo that you need to travel to another country is",
+    "stem": "The document with your photo that you need to travel to another country is _______",
     "options": [
      "passport",
      "guidebook",
@@ -5664,6 +5965,9 @@
   "name": "Vocabulary Exercises",
   "unit": 3,
   "letter": "A",
+  "pre": [
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -5728,6 +6032,9 @@
   "name": "Vocabulary Exercises",
   "unit": 3,
   "letter": "B",
+  "pre": [
+   "charger · umbrella · medicine · flip-flops · suitcase"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -5812,7 +6119,16 @@
   "name": "Vocabulary Exercises",
   "unit": 3,
   "letter": "C",
+  "pre": [
+   "Next week, Huda is going on a school trip to the mountains. First, she",
+   "is going to )1( ______ her suitcase with warm clothes. The weather will",
+   "be cold and wet, so she will take a )2( ______ and an umbrella. On",
+   "Monday, the class is going to )3( ______ a bus at the school gate at",
+   "seven o'clock. In the mountains, they are going to )4( ______ old",
+   "villages and a famous fort. Huda is very excited: “I )5( ______ for this"
+  ],
   "numbered_ok": true,
+  "passage": "Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this",
   "keyed": 5,
   "total": 5
  },
@@ -5913,6 +6229,9 @@
   "section": 3,
   "name": "Listening",
   "unit": 3,
+  "pre": [
+   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —"
+  ],
   "numbered_ok": false
  },
  {
@@ -5990,6 +6309,11 @@
   "name": "Listening",
   "unit": 3,
   "letter": "1",
+  "pre": [
+   "Questions 1–3: for each item, shade in the bubble",
+   "the correct option. Questions 4–5: For each question, write a",
+   "short answer (not more than FOUR WORDS or a NUMBER)."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6079,6 +6403,9 @@
   "name": "Listening",
   "unit": 3,
   "letter": "2",
+  "pre": [
+   "For each item, shade in the bubble"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6143,6 +6470,11 @@
   "name": "Listening",
   "unit": 3,
   "letter": "3",
+  "pre": [
+   "Complete the notes. For each question, write a short answer",
+   "(not more than FOUR WORDS or a NUMBER).",
+   "Notes — the girls' summer trip"
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6216,6 +6548,11 @@
   "section": 4,
   "name": "Reading",
   "unit": 3,
+  "pre": [
+   "Read the email about the school trip to Bahla in Lesson 8 of your Student's Book (printed page 80) again,",
+   "then answer. (The text is in your course book — it is not reprinted here.)",
+   "Are the statements True or False? Write True or False."
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 2,
@@ -6229,6 +6566,14 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "pre": [
+   "مدختسنو .ةدعاسم ضرع وأ دعو وأ نآلا هذختن رارقل willو ،لبق نم اهانر رق ّ ططخل going to مدختسن",
+   ".تارئاطلاو تاراطقلا ديعاوم لثم ةتباثلا ديعاوملاو لوادجلا عم لبقتسملل طيسبلا عراضملا",
+   "going to — a plan we decided before now: I'm going to take a guidebook. · We aren't going",
+   "to swim in the sea. · will — we decide now, a promise or an offer: I'll take a small bag, too. ·",
+   "I won't be late, I promise. · I'll help you with your suitcase. · Present simple for the future",
+   "— timetables and fixed times: The train leaves in 15 minutes. · What time does the flight"
+  ],
   "numbered_ok": false
  },
  {
@@ -6316,6 +6661,9 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "A",
+  "pre": [
+   "next to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6380,6 +6728,9 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "B",
+  "pre": [
+   "and the verbs in brackets."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6444,6 +6795,10 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "C",
+  "pre": [
+   "leaves school 4.30 p.m. arrives Bahla 6.30 p.m.",
+   "Flight to Salalah takes off 8.00 a.m."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6498,6 +6853,9 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "D",
+  "pre": [
+   "I can't wait for · I'm excited about · I'm worried about · I'm really looking forward to it"
+  ],
   "numbered_ok": true,
   "keyed": 4,
   "total": 4
@@ -6573,7 +6931,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "I'm going to pack my suitcase tonight",
+    "stem": "I'm going to pack my suitcase tonight _______",
     "options": [
      "at half past nine tomorrow morning."
     ],
@@ -6583,7 +6941,7 @@
    },
    {
     "n": 2,
-    "stem": "Watch out! You are going to",
+    "stem": "Watch out! You are going to _______",
     "options": [
      "the summer holidays!"
     ],
@@ -6593,7 +6951,7 @@
    },
    {
     "n": 3,
-    "stem": "The train to Sohar leaves",
+    "stem": "The train to Sohar leaves _______",
     "options": [
      "drop your passport!"
     ],
@@ -6603,7 +6961,7 @@
    },
    {
     "n": 4,
-    "stem": "I promise I will",
+    "stem": "I promise I will _______",
     "options": [
      "because our trip starts early tomorrow."
     ],
@@ -6647,6 +7005,10 @@
   "section": null,
   "name": "Challenge",
   "unit": 3,
+  "pre": [
+   "Match each sentence beginning )1–8( with its correct ending )a–h(. Each",
+   "ending is used once. How many perfect future sentences can you make?"
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 0,
@@ -6660,6 +7022,25 @@
   "section": 6,
   "name": "Speaking",
   "unit": 3,
+  "pre": [
+   "Work in pairs. (a) Talk about a journey you have made: Where did you go? How did you",
+   "travel? What did you take with you? What was the best part? (b) A railway map project:",
+   "choose a famous railway with your group. Say where it starts and finishes, how long the",
+   "journey is, and what you can see on the way. (c) Feelings: tell your partner about a future",
+   "trip using the panel phrases.",
+   "Useful language: We travelled by … · The train leaves at … and arrives at … · I'm going to take … · I can't",
+   "wait for … · I'm excited about … · I'm a bit worried about …",
+   "Extra practice: retell Listening 3 (the Salalah trip) to a partner in",
+   "your own words. Change one detail — the day, the time or the",
+   "Sound interested when you talk",
+   "place — and let your partner spot the change.",
+   "about a journey! Say the times",
+   "clearly — leaves at half past",
+   "nine, arrives at eleven — and",
+   "add one feeling: I'm really",
+   "looking forward to it! Then",
+   "other people will be interested,"
+  ],
   "numbered_ok": false
  },
  {
@@ -6670,6 +7051,15 @@
   "section": 7,
   "name": "Writing",
   "unit": 3,
+  "pre": [
+   "Write an email to your friend (at least 100 words). Tell your friend",
+   "about a trip you are going to take: where you are going to go, how you are",
+   "going to travel, when you leave and arrive, what you are going to take in",
+   "your suitcase, and what you are going to do there. Say how you feel about",
+   "the trip. Start with Hi + your friend's name, divide your email into",
+   "paragraphs, and finish with See you soon or Bye for now + your name. Your",
+   "writing should be clear and organised."
+  ],
   "numbered_ok": false
  },
  {
@@ -6764,7 +7154,12 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 3,
+  "pre": [
+   "Answer all questions. For each item, shade in the bubble",
+   "correct option. (10 marks)"
+  ],
   "numbered_ok": false,
+  "passage": "Answer all questions. For each item, shade in the bubble correct option. (10 marks)",
   "letter": null,
   "keyed": 5,
   "total": 6
