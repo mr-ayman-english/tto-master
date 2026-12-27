@@ -37,3 +37,15 @@ under `build/<book>/`, so a stage can be re-run alone.
 
 The print PDFs are not in the repo for every book; `tools/books.json` records where each one comes
 from (channel Drive file id). `extract_text.py --pdf <path>` takes a local copy.
+
+## Where the pipeline stands (27 Dec 2026)
+
+- Stage 1 (`extract_text.py`) works: g07s2 -> `build/g07s2/pages.json`, 146 pages.
+- Stage 1b (`extract_boxes.py`) works: word boxes rebuilt into lines, which is what keeps a two-column
+  a) b) c) d) list from being interleaved. g07s2 -> `build/g07s2/lines.json`.
+- Stage 2 (`find_exercises.py`) is v1: it finds the `A.`/`B.`/`C.` grammar sections, their numbered
+  items and their printed options (g07s2: 26 headings, 80 items, 4 options each where the book
+  prints four). It does NOT yet find the other heading families in this book: `8 Unit Quiz`,
+  `UNIT 4`, the listening sections, `[ End of Unit Exam ]` and the mock exams at the back.
+  Extending the heading set is the next job, and each new family needs its printed page checked
+  by eye before it is trusted.

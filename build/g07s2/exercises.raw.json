@@ -1,0 +1,915 @@
+[
+ {
+  "page": 9,
+  "heading": "A. used to — choose the correct answer.",
+  "y": 474.3,
+  "items": [
+   {
+    "n": 1,
+    "stem": "When I was little, I _______ play in the street after school.",
+    "options": [
+     "used to",
+     "use to",
+     "am used",
+     "uses to"
+    ],
+    "y": 491.3
+   },
+   {
+    "n": 2,
+    "stem": "People _______ have mobile phones in 1950.",
+    "options": [
+     "didn't used to",
+     "don't use to",
+     "didn't use to",
+     "not use to"
+    ],
+    "y": 538.1
+   },
+   {
+    "n": 3,
+    "stem": "_______ you use to live in a village?",
+    "options": [
+     "Do",
+     "Did",
+     "Does",
+     "Were"
+    ],
+    "y": 584.9
+   },
+   {
+    "n": 4,
+    "stem": "My dad used to _______ a tour guide in the capital city.",
+    "options": [
+     "was",
+     "is",
+     "being",
+     "be"
+    ],
+    "y": 631.7
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "heading": "B. Present continuous for future plans — choose the correct answer.",
+  "y": 75.8,
+  "items": [
+   {
+    "n": 1,
+    "stem": "We _______ a treasure hunt in the city tomorrow.",
+    "options": [
+     "does",
+     "are doing",
+     "is doing",
+     "doing"
+    ],
+    "y": 92.8
+   },
+   {
+    "n": 2,
+    "stem": "She _______ her cousins in Nizwa this weekend.",
+    "options": [
+     "visit",
+     "are visiting",
+     "is visiting",
+     "visiting"
+    ],
+    "y": 139.6
+   },
+   {
+    "n": 3,
+    "stem": "I _______ late tonight; I have an early test tomorrow.",
+    "options": [
+     "is not staying",
+     "not staying",
+     "don't staying",
+     "am not staying"
+    ],
+    "y": 186.4
+   },
+   {
+    "n": 4,
+    "stem": "What _______ on Friday afternoon?",
+    "options": [
+     "are you doing",
+     "do you does",
+     "is you doing",
+     "you are do"
+    ],
+    "y": 233.2
+   },
+   {
+    "n": 5,
+    "stem": "They _______ to Muscat by coach next week.",
+    "options": [
+     "travels",
+     "is travelling",
+     "are travelling",
+     "travel yesterday"
+    ],
+    "y": 279.9
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "heading": "C. Present simple for timetables — choose the correct answer.",
+  "y": 326.8,
+  "items": [
+   {
+    "n": 1,
+    "stem": "The train _______ at 7.30 every morning.",
+    "options": [
+     "is leave",
+     "leaves",
+     "leaving",
+     "leave yesterday"
+    ],
+    "y": 343.8
+   },
+   {
+    "n": 2,
+    "stem": "The museum _______ at nine o'clock every day.",
+    "options": [
+     "are opening",
+     "opening",
+     "open",
+     "opens"
+    ],
+    "y": 390.6
+   },
+   {
+    "n": 3,
+    "stem": "The bank _______ open on Fridays.",
+    "options": [
+     "don't",
+     "doesn't",
+     "not",
+     "aren't"
+    ],
+    "y": 437.4
+   },
+   {
+    "n": 4,
+    "stem": "What time _______ the film start?",
+    "options": [
+     "do",
+     "is",
+     "does",
+     "are"
+    ],
+    "y": 484.2
+   },
+   {
+    "n": 5,
+    "stem": "Our first lesson _______ at eight o'clock.",
+    "options": [
+     "starts",
+     "is start",
+     "starting",
+     "start"
+    ],
+    "y": 531.0
+   }
+  ]
+ },
+ {
+  "page": 10,
+  "heading": "D. Asking for travel information — choose the best question or answer.",
+  "y": 641.3,
+  "items": [
+   {
+    "n": 1,
+    "stem": "You want to know the price of a return ticket to Fez.",
+    "options": [],
+    "y": 658.3
+   }
+  ]
+ },
+ {
+  "page": 17,
+  "heading": "Extra A. Choose the correct answer.",
+  "y": 646.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ travels cheaply with a big bag on his or her back.",
+    "options": [],
+    "y": 661.0
+   }
+  ]
+ },
+ {
+  "page": 18,
+  "heading": "Extra B. Choose the correct answer.",
+  "y": 245.3,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A place where you can see old and interesting things is a _______.",
+    "options": [
+     "museum",
+     "platform",
+     "tent",
+     "traffic jam"
+    ],
+    "y": 260.1
+   },
+   {
+    "n": 2,
+    "stem": "You wait on the _______ for your train.",
+    "options": [
+     "tow truck",
+     "platform",
+     "countryside",
+     "luggage"
+    ],
+    "y": 306.8
+   },
+   {
+    "n": 3,
+    "stem": "A _______ ticket is for going to a place and coming back.",
+    "options": [
+     "single",
+     "direct",
+     "return",
+     "cheap"
+    ],
+    "y": 353.6
+   },
+   {
+    "n": 4,
+    "stem": "A _______ takes away cars that cannot move.",
+    "options": [
+     "tow truck",
+     "tram",
+     "gate",
+     "coach"
+    ],
+    "y": 400.4
+   },
+   {
+    "n": 5,
+    "stem": "The quiet green land outside the city is the _______.",
+    "options": [
+     "market",
+     "countryside",
+     "vehicle",
+     "statue"
+    ],
+    "y": 447.2
+   },
+   {
+    "n": 6,
+    "stem": "After a long walk, you can sit and _______ in the park.",
+    "options": [
+     "relax",
+     "arrive",
+     "cross",
+     "carry"
+    ],
+    "y": 494.0
+   },
+   {
+    "n": 7,
+    "stem": "A _______ is a comfortable place to stay in a city, with rooms for tourists.",
+    "options": [
+     "tent",
+     "hotel",
+     "gate",
+     "pavement"
+    ],
+    "y": 540.8
+   }
+  ]
+ },
+ {
+  "page": 25,
+  "heading": "A. will for predictions — choose the correct answer.",
+  "y": 278.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm sure. I ______ a teacher when I grow up.",
+    "options": [
+     "will be",
+     "will to be",
+     "am yesterday",
+     "be will"
+    ],
+    "y": 295.2
+   },
+   {
+    "n": 2,
+    "stem": "Watch out! You ______ your books.",
+    "options": [
+     "will drops",
+     "will drop",
+     "drop will to",
+     "will dropping yesterday"
+    ],
+    "y": 342.0
+   },
+   {
+    "n": 3,
+    "stem": "He loves football, but he ______ a professional footballer. He never practises.",
+    "options": [
+     "will be",
+     "is being yesterday",
+     "won't be",
+     "be won't"
+    ],
+    "y": 388.8
+   },
+   {
+    "n": 4,
+    "stem": "______ you ______ to university next year?",
+    "options": [
+     "Will … go",
+     "Will … goes",
+     "Does … will go",
+     "Will … to go"
+    ],
+    "y": 435.6
+   },
+   {
+    "n": 5,
+    "stem": "“Will she find a job soon?” — “Yes, ______.”",
+    "options": [
+     "she wills",
+     "she will",
+     "she does will",
+     "will she"
+    ],
+    "y": 482.4
+   }
+  ]
+ },
+ {
+  "page": 25,
+  "heading": "B. Complete the sentences with might, may or could (more than one answer is",
+  "y": 529.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm not sure. I ______ study English or Maths at university.",
+    "options": [],
+    "y": 559.6
+   },
+   {
+    "n": 2,
+    "stem": "He ______ start a business one day — or he might work for a company.",
+    "options": [],
+    "y": 576.2
+   },
+   {
+    "n": 3,
+    "stem": "We ______ move to a house in the countryside.",
+    "options": [],
+    "y": 592.8
+   },
+   {
+    "n": 4,
+    "stem": "She ______ learn French or Chinese. She just doesn't know.",
+    "options": [],
+    "y": 609.3
+   },
+   {
+    "n": 5,
+    "stem": "When I retire, I ______ sit by the sea with my family.",
+    "options": [],
+    "y": 625.9
+   }
+  ]
+ },
+ {
+  "page": 26,
+  "heading": "C. Offers of help — choose the best answer for each situation.",
+  "y": 61.5,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Your friend is carrying six heavy books. You want to offer help.",
+    "options": [
+     "Would you like a hand?",
+     "I disagree!",
+     "I'm not sure."
+    ],
+    "y": 78.5
+   },
+   {
+    "n": 2,
+    "stem": "Your classmate says, “Shall I open the window for you?” You want to accept.",
+    "options": [
+     "No, I won't.",
+     "That would be great!",
+     "Will you be a dentist?"
+    ],
+    "y": 124.6
+   },
+   {
+    "n": 3,
+    "stem": "You see your teacher with a big box. Make an offer with I'll.",
+    "options": [
+     "I'll carry it for you.",
+     "I might yesterday.",
+     "It will rains."
+    ],
+    "y": 170.6
+   }
+  ]
+ },
+ {
+  "page": 33,
+  "heading": "Extra A. Choose the correct answer.",
+  "y": 265.8,
+  "items": [
+   {
+    "n": 1,
+    "stem": "A ______ takes photographs and writes for a newspaper.",
+    "options": [
+     "journalist",
+     "builder",
+     "astronaut",
+     "chef"
+    ],
+    "y": 280.5
+   },
+   {
+    "n": 2,
+    "stem": "An ______ travels into space.",
+    "options": [
+     "actor",
+     "astronaut",
+     "musician",
+     "diver"
+    ],
+    "y": 330.5
+   },
+   {
+    "n": 3,
+    "stem": "A party for an important life event is a ______.",
+    "options": [
+     "celebration",
+     "degree",
+     "blog",
+     "hand"
+    ],
+    "y": 380.5
+   },
+   {
+    "n": 4,
+    "stem": "Your personal journal on the internet is a ______.",
+    "options": [
+     "blog",
+     "business",
+     "shelf",
+     "clinic"
+    ],
+    "y": 430.4
+   },
+   {
+    "n": 5,
+    "stem": "A ______ works in a library and helps you find books.",
+    "options": [
+     "librarian",
+     "scientist",
+     "artist",
+     "manager"
+    ],
+    "y": 480.4
+   }
+  ]
+ },
+ {
+  "page": 33,
+  "heading": "Extra B. Complete each sentence with will, won't, might, may or could.",
+  "y": 528.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm sure the bus ______ be here at seven. It always is.",
+    "options": [],
+    "y": 543.0
+   },
+   {
+    "n": 2,
+    "stem": "She ______ not come to the party. She feels ill. )not sure(",
+    "options": [],
+    "y": 561.0
+   },
+   {
+    "n": 3,
+    "stem": "One day, people ______ live on the Moon. )possible(",
+    "options": [],
+    "y": 579.0
+   },
+   {
+    "n": 4,
+    "stem": "He promises he ______ help you tomorrow. )sure(",
+    "options": [],
+    "y": 597.0
+   },
+   {
+    "n": 5,
+    "stem": "We ______ watch a film tonight, or we may read. )not sure(",
+    "options": [],
+    "y": 615.0
+   }
+  ]
+ },
+ {
+  "page": 33,
+  "heading": "Extra C. Make offers of help. Complete each offer.",
+  "y": 630.9,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Your mum is carrying heavy shopping bags. → “Would you like ______?”",
+    "options": [],
+    "y": 645.7
+   }
+  ]
+ },
+ {
+  "page": 34,
+  "heading": "Extra D. Choose the correct answer.",
+  "y": 99.4,
+  "items": [
+   {
+    "n": 1,
+    "stem": "The person in charge of a company or a team is the ______.",
+    "options": [
+     "manager",
+     "diver",
+     "actor",
+     "chef"
+    ],
+    "y": 114.1
+   },
+   {
+    "n": 2,
+    "stem": "Happy, sad and worried are examples of ______.",
+    "options": [
+     "feelings",
+     "housework",
+     "degrees",
+     "businesses"
+    ],
+    "y": 164.1
+   },
+   {
+    "n": 3,
+    "stem": "A ______ studies the world and does experiments.",
+    "options": [
+     "scientist",
+     "hairdresser",
+     "librarian",
+     "professional footballer"
+    ],
+    "y": 214.0
+   }
+  ]
+ },
+ {
+  "page": 34,
+  "heading": "Extra E. Complete each sentence with will, might, may or could.",
+  "y": 261.9,
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm sure we ______ finish the poster today. We have lots of time.",
+    "options": [],
+    "y": 276.6
+   },
+   {
+    "n": 2,
+    "stem": "He ______ be late. The bus is slow this morning. )not sure(",
+    "options": [],
+    "y": 294.6
+   },
+   {
+    "n": 3,
+    "stem": "One day, robots ______ do all the housework in our homes. )possible(",
+    "options": [],
+    "y": 312.7
+   }
+  ]
+ },
+ {
+  "page": 34,
+  "heading": "Extra F. Choose the correct answer.",
+  "y": 328.6,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Robots make cars in a _______.",
+    "options": [
+     "factory",
+     "attic",
+     "farm",
+     "office"
+    ],
+    "y": 343.3
+   },
+   {
+    "n": 2,
+    "stem": "The room under the roof of a house is the _______.",
+    "options": [
+     "decision",
+     "attic",
+     "machine",
+     "feeling"
+    ],
+    "y": 393.3
+   },
+   {
+    "n": 3,
+    "stem": "A person who is ill and is looked after in a hospital is a _______.",
+    "options": [
+     "patient",
+     "doctor",
+     "robot",
+     "manager"
+    ],
+    "y": 443.2
+   },
+   {
+    "n": 4,
+    "stem": "_______ means machines that can think like people.",
+    "options": [
+     "Artificial Intelligence",
+     "Housework",
+     "A degree",
+     "A factory"
+    ],
+    "y": 493.2
+   }
+  ]
+ },
+ {
+  "page": 42,
+  "heading": "A. Rewrite the sentences as reported speech.",
+  "y": 185.6,
+  "items": [
+   {
+    "n": 1,
+    "stem": "“I love detective stories,” said Tasneem.",
+    "options": [],
+    "y": 202.7
+   },
+   {
+    "n": 2,
+    "stem": "“We are reading a graphic novel,” the boys said.",
+    "options": [],
+    "y": 235.8
+   },
+   {
+    "n": 3,
+    "stem": "“My favourite book is this classic novel,” Aida told me.",
+    "options": [],
+    "y": 269.0
+   },
+   {
+    "n": 4,
+    "stem": "“I don’t like horror stories,” Malik said.",
+    "options": [],
+    "y": 302.2
+   },
+   {
+    "n": 5,
+    "stem": "“We enjoy poetry,” the girls told us.",
+    "options": [],
+    "y": 335.4
+   },
+   {
+    "n": 6,
+    "stem": "“Your story is really funny,” Bayan told Marwa.",
+    "options": [],
+    "y": 368.6
+   }
+  ]
+ },
+ {
+  "page": 42,
+  "heading": "B. Reported speech — choose the correct answer.",
+  "y": 401.9,
+  "items": [
+   {
+    "n": 1,
+    "stem": "He said, “I am tired.” → He said that ______ was tired.",
+    "options": [
+     "I",
+     "he",
+     "she",
+     "we"
+    ],
+    "y": 418.9
+   },
+   {
+    "n": 2,
+    "stem": "“We like mysteries,” they said. → They said that they ______ mysteries.",
+    "options": [
+     "like",
+     "likes",
+     "liked",
+     "liking"
+    ],
+    "y": 465.7
+   },
+   {
+    "n": 3,
+    "stem": "Aida said, “My parents want to visit England.” → Aida said that ______",
+    "options": [
+     "my",
+     "her",
+     "his",
+     "their"
+    ],
+    "y": 512.5
+   },
+   {
+    "n": 4,
+    "stem": "“I don’t feel well,” she told me. → She told me that she ______ well.",
+    "options": [
+     "doesn’t feel",
+     "not feel",
+     "didn’t feel",
+     "isn’t feel"
+    ],
+    "y": 573.2
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "heading": "C. Complete the sentences with the Present or Past simple passive of the verb in",
+  "y": 98.0,
+  "items": [
+   {
+    "n": 1,
+    "stem": "Stone ______ )use( to build the castle.",
+    "options": [],
+    "y": 128.4
+   },
+   {
+    "n": 2,
+    "stem": "Photos ______ )take( by visitors every day.",
+    "options": [],
+    "y": 145.0
+   },
+   {
+    "n": 3,
+    "stem": "The castle ______ )damage( during the war.",
+    "options": [],
+    "y": 161.6
+   },
+   {
+    "n": 4,
+    "stem": "Thousands of novels ______ )buy( every month.",
+    "options": [],
+    "y": 178.2
+   },
+   {
+    "n": 5,
+    "stem": "The tower ______ )build( hundreds of years ago.",
+    "options": [],
+    "y": 194.8
+   },
+   {
+    "n": 6,
+    "stem": "The paintings ______ )enjoy( by tourists today.",
+    "options": [],
+    "y": 211.4
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "heading": "D. The passive — choose the correct answer.",
+  "y": 228.0,
+  "items": [
+   {
+    "n": 1,
+    "stem": "The story ______ by a young writer last year.",
+    "options": [
+     "writes",
+     "wrote",
+     "was written",
+     "is write"
+    ],
+    "y": 245.1
+   },
+   {
+    "n": 2,
+    "stem": "English ______ in many countries.",
+    "options": [
+     "speaks",
+     "is spoken",
+     "spoke",
+     "speaking"
+    ],
+    "y": 291.8
+   },
+   {
+    "n": 3,
+    "stem": "The secret room ______ only on Fridays.",
+    "options": [
+     "opens",
+     "is opened",
+     "open",
+     "opening"
+    ],
+    "y": 338.6
+   },
+   {
+    "n": 4,
+    "stem": "The old bridge ______ in 1900.",
+    "options": [
+     "is built",
+     "builds",
+     "was built",
+     "build"
+    ],
+    "y": 385.4
+   }
+  ]
+ },
+ {
+  "page": 43,
+  "heading": "E. Panel practice — choose the best reply.",
+  "y": 496.2,
+  "items": [
+   {
+    "n": 1,
+    "stem": "“Detective stories are better than films.” — The best way to AGREE is:",
+    "options": [
+     "I totally agree.",
+     "I don’t think so.",
+     "What a shame!",
+     "Hold on."
+    ],
+    "y": 513.2
+   },
+   {
+    "n": 2,
+    "stem": "“Poetry is boring.” — The best way to DISAGREE politely is:",
+    "options": [
+     "Absolutely!",
+     "That’s so true.",
+     "I totally disagree.",
+     "You’re right."
+    ],
+    "y": 560.0
+   },
+   {
+    "n": 3,
+    "stem": "Which sentence makes a SUGGESTION?",
+    "options": [
+     "Shall we visit the castle on Friday?",
+     "I disagree.",
+     "That’s true.",
+     "Hold on."
+    ],
+    "y": 606.8
+   }
+  ]
+ },
+ {
+  "page": 111,
+  "heading": "★ Challenge 1–e (People used to travel by horse and carriage) · 2–g (The bus for the",
+  "y": 436.3,
+  "items": []
+ },
+ {
+  "page": 111,
+  "heading": "Unit Quiz 1 b · 2 c (didn't use to) · 3 d (leaves — timetable) · 4 a (are visiting —",
+  "y": 487.6,
+  "items": []
+ },
+ {
+  "page": 115,
+  "heading": "★ Challenge (error- 1 I will be a game designer when I grow up. (will to be ✗ — no to after",
+  "y": 409.6,
+  "items": []
+ },
+ {
+  "page": 115,
+  "heading": "Unit Quiz 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept:",
+  "y": 559.2,
+  "items": []
+ },
+ {
+  "page": 119,
+  "heading": "★ Challenge (odd 1 recipe book — the others are story/fiction types · 2 solve — a verb;",
+  "y": 488.3,
+  "items": []
+ },
+ {
+  "page": 119,
+  "heading": "Unit Quiz Vocabulary: 1 a · 2 b · 3 b · 4 c · 5 a · Grammar & Reading: 6 b · 7 b · 8 b ·",
+  "y": 551.5,
+  "items": []
+ }
+]
