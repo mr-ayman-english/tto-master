@@ -29,9 +29,29 @@ self.addEventListener('activate', function (e) {
 function isCode(url) {
   return /\.(js|css|html|json)(\?|$)/.test(url) || url.indexOf('manifest.webmanifest') >= 0;
 }
+
+// PDF.js asks for byte ranges. A cached whole file has to answer with a real 206,
+// or the reader adds the chunks together, sees a file twice its size and refuses to open it.
+async function rangeResponse(req) {
+  const cached = await caches.match(req.url.split('?')[0], {ignoreSearch: true});
+  if (!cached) return fetch(req);
+  const buf = await cached.arrayBuffer();
+  const m = /bytes=(\d+)-(\d*)/.exec(req.headers.get('range') || '');
+  if (!m) return cached;
+  let start = parseInt(m[1], 10);
+  let end = m[2] ? parseInt(m[2], 10) : buf.byteLength - 1;
+  if (end >= buf.byteLength) end = buf.byteLength - 1;
+  return new Response(buf.slice(start, end + 1), {
+    status: 206, statusText: 'Partial Content',
+    headers: {'Content-Type': 'application/pdf', 'Accept-Ranges': 'bytes',
+      'Content-Range': 'bytes ' + start + '-' + end + '/' + buf.byteLength,
+      'Content-Length': String(end - start + 1)}
+  });
+}
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
   const url = e.request.url;
+  if (e.request.headers.get('range')) { e.respondWith(rangeResponse(e.request)); return; }
   if (isCode(url)) {
     e.respondWith(fetch(e.request).then(function (resp) {
       const copy = resp.clone();
