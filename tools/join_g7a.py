@@ -39,6 +39,18 @@ EXAM_ORDER = ['Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading T
 def exam_parts(unit, keys=None, models=None):
     """The unit's exam answers, in the order the exam prints its parts."""
     if unit == 'Welcome':
+        # a book that prints the Welcome exam keys in its table rather than a section
+        if MODELS_G.get('Welcome'):
+            out = []
+            for want in ('Exam Listening', 'Exam Vocabulary', 'Exam Grammar',
+                         'Exam Reading Text 1', 'Exam Reading Text 2', 'Exam Reading'):
+                got = None
+                for r in MODELS_G['Welcome']:
+                    if r['label'].lower().startswith(want.lower()):
+                        got = r['answers']; break
+                out.append(got)
+            if any(out):
+                return out
         out = []
         for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading'):
             got = None
@@ -144,6 +156,20 @@ def main():
                 ans = ksec.get(('Welcome', 'Unit Quiz', 'Part A'))
             elif sec == 'Exam':
                 ans = None      # welcome exam is split into parts by skill; handled later
+            if ans is None and u == 'Welcome':
+                # a book that prints its Welcome keys in the same table as the units
+                if sec == 'Vocabulary Exercises' and letter:
+                    ans = from_models(u, 'Vocabulary Ex. %s' % letter)
+                elif sec == 'Grammar' and letter:
+                    ans = from_models(u, 'Grammar Ex. %s' % letter)
+                elif sec == 'Listening' and letter:
+                    ans = from_models(u, 'Listening %s' % letter)
+                elif sec == 'Reading':
+                    ans = from_models(u, 'Reading')
+                elif sec == 'Challenge':
+                    ans = from_models(u, '★ Challenge')
+                elif sec == 'Unit Quiz':
+                    ans = from_models(u, 'Unit Quiz')
         else:
             if sec == 'Vocabulary Exercises' and letter:
                 ans = from_models(u, 'Vocabulary Ex. %s' % letter)
@@ -158,7 +184,9 @@ def main():
             elif sec == 'Unit Quiz':
                 ans = from_models(u, 'Unit Quiz')
             elif sec == 'Extra' and letter:
-                ans = from_models(u, 'Keep Practising %s' % letter)
+                ans = (from_models(u, 'Keep Practising %s' % letter)
+                       or from_models(u, 'Extra %s' % letter)
+                       or from_models(u, 'Keep Practising'))
 
         got = 0
         for it in e['items']:
