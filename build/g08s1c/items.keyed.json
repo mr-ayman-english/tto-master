@@ -1478,9 +1478,9 @@
     ],
     "page": 11,
     "y": 272.1,
-    "key_raw": "b (Ibri)",
-    "key": 1,
-    "key_text": "Ibri"
+    "key_raw": "a (How)",
+    "key": 0,
+    "key_text": "How"
    },
    {
     "n": 2,
@@ -1492,9 +1492,9 @@
     ],
     "page": 11,
     "y": 304.1,
-    "key_raw": "a (three weeks ago)",
+    "key_raw": "a (sport)",
     "key": 0,
-    "key_text": "three weeks ago"
+    "key_text": "sport"
    },
    {
     "n": 3,
@@ -1506,9 +1506,9 @@
     ],
     "page": 11,
     "y": 336.2,
-    "key_raw": "c (sixteen)",
-    "key": 2,
-    "key_text": "sixteen"
+    "key_raw": "a (clothes)",
+    "key": 0,
+    "key_text": "clothes"
    },
    {
     "n": 4,
@@ -1520,9 +1520,9 @@
     ],
     "page": 11,
     "y": 368.3,
-    "key_raw": "b (a doctor)",
-    "key": 1,
-    "key_text": "a doctor"
+    "key_raw": "a (magazine)",
+    "key": 0,
+    "key_text": "magazine"
    },
    {
     "n": 5,
@@ -1534,9 +1534,9 @@
     ],
     "page": 11,
     "y": 400.3,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "a (nervous)",
+    "key": 0,
+    "key_text": "nervous"
    }
   ],
   "section": 8,

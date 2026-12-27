@@ -1484,9 +1484,9 @@
     ],
     "page": 11,
     "y": 565.8,
-    "key_raw": "b (Nizwa)",
-    "key": 1,
-    "key_text": "Nizwa"
+    "key_raw": "a (compass)",
+    "key": 0,
+    "key_text": "compass"
    },
    {
     "n": 2,
@@ -1499,9 +1499,9 @@
     ],
     "page": 11,
     "y": 612.5,
-    "key_raw": "b (twelve)",
+    "key_raw": "b (chop)",
     "key": 1,
-    "key_text": "twelve"
+    "key_text": "chop"
    },
    {
     "n": 3,
@@ -1514,9 +1514,9 @@
     ],
     "page": 11,
     "y": 659.3,
-    "key_raw": "c (Seven Three)",
-    "key": 2,
-    "key_text": "Seven Three"
+    "key_raw": "a (sweatshirt)",
+    "key": 0,
+    "key_text": "sweatshirt"
    },
    {
     "n": 4,
@@ -1529,9 +1529,9 @@
     ],
     "page": 12,
     "y": 61.0,
-    "key_raw": "c (art)",
-    "key": 2,
-    "key_text": "art"
+    "key_raw": "b (Sweep)",
+    "key": 1,
+    "key_text": "Sweep"
    },
    {
     "n": 5,
@@ -1544,9 +1544,9 @@
     ],
     "page": 12,
     "y": 107.8,
-    "key_raw": "a (reading)",
-    "key": 0,
-    "key_text": "reading"
+    "key_raw": "c (colourful)",
+    "key": 2,
+    "key_text": "colourful"
    }
   ],
   "section": 8,
@@ -1573,9 +1573,9 @@
     ],
     "page": 12,
     "y": 192.1,
-    "key_raw": "b (Nizwa)",
-    "key": 1,
-    "key_text": "Nizwa"
+    "key_raw": "a (hurt)",
+    "key": 0,
+    "key_text": "hurt"
    },
    {
     "n": 2,
@@ -1588,9 +1588,9 @@
     ],
     "page": 12,
     "y": 238.9,
-    "key_raw": "b (twelve)",
+    "key_raw": "b (have been)",
     "key": 1,
-    "key_text": "twelve"
+    "key_text": "have been"
    },
    {
     "n": 3,
@@ -1603,9 +1603,9 @@
     ],
     "page": 12,
     "y": 285.7,
-    "key_raw": "c (Seven Three)",
-    "key": 2,
-    "key_text": "Seven Three"
+    "key_raw": "b (are going to)",
+    "key": 1,
+    "key_text": "are going to"
    },
    {
     "n": 4,
@@ -1618,9 +1618,9 @@
     ],
     "page": 12,
     "y": 332.5,
-    "key_raw": "c (art)",
-    "key": 2,
-    "key_text": "art"
+    "key_raw": "a (When / What time)",
+    "key": 0,
+    "key_text": "When / What time"
    },
    {
     "n": 5,
@@ -1633,9 +1633,9 @@
     ],
     "page": 12,
     "y": 379.3,
-    "key_raw": "a (reading)",
+    "key_raw": "a",
     "key": 0,
-    "key_text": "reading"
+    "key_text": null
    }
   ],
   "section": 8,

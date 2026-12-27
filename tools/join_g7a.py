@@ -34,6 +34,27 @@ def clean(v):
         return m.group(1), 'abcd'.index(m.group(1)), None
     return None, None, v.strip()
 
+
+def _toks(s):
+    s = (s or '').lower()
+    s = re.sub(r'^[a-d]\s*\(', '', s.strip())
+    s = re.sub(r'\([^)]*$', '', s)
+    s = re.sub(r'[—–-].*$', '', s)
+    s = re.sub(r'[^a-z0-9 ]', ' ', s)
+    return set(w for w in s.split() if w not in ('a', 'an', 'the'))
+
+
+def option_fits(key_text, options):
+    """Does this printed answer name one of the options the student is offered?"""
+    k = _toks(key_text)
+    if not k:
+        return False
+    for o in options:
+        ot = _toks(o)
+        if ot and len(k & ot) / float(min(len(k), len(ot))) >= 0.6:
+            return True
+    return False
+
 EXAM_ORDER = ['Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading Text 2']
 
 def exam_parts(unit, keys=None, models=None):
@@ -149,9 +170,23 @@ def main():
             nums = {str(it['n']) for it in e['items']}
             # choose the printed part whose numbering actually covers this entry's items,
             # rather than trusting the order they happen to be printed in
+            # score a printed part by what it answers: a choice part names the words the
+            # entry offers as options, so the part that fits is the part whose answers the
+            # student could actually have picked. Numbering alone picks the first part with
+            # the same numbers, which is how one section's answers landed on another's items.
             best, score = None, -1
             for pt in parts:
                 sc = len(nums & set(pt.keys()))
+                if any(it.get('options') for it in e['items']):
+                    fits = 0
+                    for it in e['items']:
+                        v = pt.get(str(it['n']))
+                        if not v:
+                            continue
+                        _l, _i, txt = clean(v)
+                        if txt and option_fits(txt, it.get('options') or []):
+                            fits += 1
+                    sc += 4 * fits
                 if sc > score:
                     best, score = pt, sc
             if best is not None and score > 0:

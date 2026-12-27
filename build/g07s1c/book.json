@@ -930,8 +930,8 @@
         "stove",
         "mat"
        ],
-       "key": 1,
-       "key_text": "Nizwa"
+       "key": 0,
+       "key_text": "compass"
       },
       {
        "n": 2,
@@ -943,7 +943,7 @@
         "taste"
        ],
        "key": 1,
-       "key_text": "twelve"
+       "key_text": "chop"
       },
       {
        "n": 3,
@@ -954,8 +954,8 @@
         "bandage",
         "pepper"
        ],
-       "key": 2,
-       "key_text": "Seven Three"
+       "key": 0,
+       "key_text": "sweatshirt"
       },
       {
        "n": 4,
@@ -966,8 +966,8 @@
         "Fry",
         "Chop"
        ],
-       "key": 2,
-       "key_text": "art"
+       "key": 1,
+       "key_text": "Sweep"
       },
       {
        "n": 5,
@@ -978,8 +978,8 @@
         "colourful",
         "empty"
        ],
-       "key": 0,
-       "key_text": "reading"
+       "key": 2,
+       "key_text": "colourful"
       }
      ]
     },
@@ -1097,8 +1097,8 @@
         "hurting now",
         "has hurt yesterday"
        ],
-       "key": 1,
-       "key_text": "Nizwa"
+       "key": 0,
+       "key_text": "hurt"
       },
       {
        "n": 2,
@@ -1110,7 +1110,7 @@
         "was yesterday"
        ],
        "key": 1,
-       "key_text": "twelve"
+       "key_text": "have been"
       },
       {
        "n": 3,
@@ -1121,8 +1121,8 @@
         "goes",
         "did"
        ],
-       "key": 2,
-       "key_text": "Seven Three"
+       "key": 1,
+       "key_text": "are going to"
       },
       {
        "n": 4,
@@ -1133,8 +1133,8 @@
         "Why",
         "How many"
        ],
-       "key": 2,
-       "key_text": "art"
+       "key": 0,
+       "key_text": "When / What time"
       },
       {
        "n": 5,
@@ -1145,8 +1145,7 @@
         "isn't yesterday",
         "hasn't yesterday"
        ],
-       "key": 0,
-       "key_text": "reading"
+       "key": 0
       }
      ]
     },

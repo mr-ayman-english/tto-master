@@ -1011,8 +1011,8 @@
         "What",
         "Who"
        ],
-       "key": 1,
-       "key_text": "Ibri"
+       "key": 0,
+       "key_text": "How"
       },
       {
        "n": 2,
@@ -1023,7 +1023,7 @@
         "timetable"
        ],
        "key": 0,
-       "key_text": "three weeks ago"
+       "key_text": "sport"
       },
       {
        "n": 3,
@@ -1033,8 +1033,8 @@
         "maps",
         "poems"
        ],
-       "key": 2,
-       "key_text": "sixteen"
+       "key": 0,
+       "key_text": "clothes"
       },
       {
        "n": 4,
@@ -1044,8 +1044,8 @@
         "backpack",
         "ruler"
        ],
-       "key": 1,
-       "key_text": "a doctor"
+       "key": 0,
+       "key_text": "magazine"
       },
       {
        "n": 5,
@@ -1055,7 +1055,8 @@
         "stormy",
         "curly"
        ],
-       "key": 2
+       "key": 0,
+       "key_text": "nervous"
       }
      ]
     },

@@ -1080,7 +1080,8 @@
         "uses to",
         "used to"
        ],
-       "key": 1
+       "key": 3,
+       "key_text": "used to"
       },
       {
        "n": 2,
@@ -1091,7 +1092,8 @@
         "Does",
         "Were"
        ],
-       "key": 2
+       "key": 1,
+       "key_text": "Did"
       },
       {
        "n": 3,
@@ -1102,7 +1104,8 @@
         "opening",
         "open"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "opens — timetable"
       },
       {
        "n": 4,
@@ -1113,7 +1116,8 @@
         "are having",
         "have yesterday"
        ],
-       "key": 0
+       "key": "c (are having —",
+       "key_text": "c (are having —"
       },
       {
        "n": 5,
@@ -1124,7 +1128,8 @@
         "are",
         "be"
        ],
-       "key": 2
+       "key": 3,
+       "key_text": "be"
       }
      ]
     },
@@ -1146,7 +1151,8 @@
         "backpacker",
         "teenager"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "tour guide"
       },
       {
        "n": 2,
@@ -1157,7 +1163,8 @@
         "accommodation",
         "pavements"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "accommodation"
       },
       {
        "n": 3,
@@ -1168,7 +1175,8 @@
         "crossroads",
         "roundabouts"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "traffic lights"
       },
       {
        "n": 4,
@@ -1190,7 +1198,8 @@
         "monument",
         "coach"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "monument"
       }
      ]
     },
@@ -4110,7 +4119,8 @@
         "like",
         "liking"
        ],
-       "key": 2
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
@@ -4121,7 +4131,8 @@
         "is built",
         "was built"
        ],
-       "key": 1
+       "key": "False (it was built of stone)",
+       "key_text": "False (it was built of stone)"
       },
       {
        "n": 3,
@@ -4132,7 +4143,8 @@
         "are read",
         "readed"
        ],
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
@@ -4143,7 +4155,8 @@
         "be",
         "are"
        ],
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 5,
@@ -4154,7 +4167,8 @@
         "enjoyed",
         "enjoying"
        ],
-       "key": 0
+       "key": "False (it stayed",
+       "key_text": "False (it stayed"
       }
      ]
     },
