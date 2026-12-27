@@ -1172,9 +1172,9 @@
     ],
     "page": 10,
     "y": 247.3,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "b (Why)",
+    "key": 1,
+    "key_text": "Why"
    },
    {
     "n": 2,
@@ -1187,9 +1187,9 @@
     ],
     "page": 10,
     "y": 294.0,
-    "key_raw": "b (loves)",
+    "key_raw": "b (bandage)",
     "key": 1,
-    "key_text": "loves"
+    "key_text": "bandage"
    },
    {
     "n": 3,
@@ -1202,9 +1202,9 @@
     ],
     "page": 10,
     "y": 340.8,
-    "key_raw": "b (saw)",
+    "key_raw": "b (plays)",
     "key": 1,
-    "key_text": "saw"
+    "key_text": "plays"
    },
    {
     "n": 4,
@@ -1217,9 +1217,9 @@
     ],
     "page": 10,
     "y": 387.6,
-    "key_raw": "b (is reading)",
-    "key": 1,
-    "key_text": "is reading"
+    "key_raw": "c (slept)",
+    "key": 2,
+    "key_text": "slept"
    },
    {
     "n": 5,
@@ -1232,9 +1232,9 @@
     ],
     "page": 10,
     "y": 434.4,
-    "key_raw": "a (learn)",
-    "key": 0,
-    "key_text": "learn"
+    "key_raw": "b (have finished)",
+    "key": 1,
+    "key_text": "have finished"
    }
   ],
   "section": 8,

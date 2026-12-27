@@ -860,7 +860,8 @@
         "Who",
         "Where"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "Why"
       },
       {
        "n": 2,
@@ -872,7 +873,7 @@
         "gloves"
        ],
        "key": 1,
-       "key_text": "loves"
+       "key_text": "bandage"
       },
       {
        "n": 3,
@@ -884,7 +885,7 @@
         "playing"
        ],
        "key": 1,
-       "key_text": "saw"
+       "key_text": "plays"
       },
       {
        "n": 4,
@@ -895,8 +896,8 @@
         "slept",
         "sleeping now"
        ],
-       "key": 1,
-       "key_text": "is reading"
+       "key": 2,
+       "key_text": "slept"
       },
       {
        "n": 5,
@@ -907,8 +908,8 @@
         "finishes",
         "finishing"
        ],
-       "key": 0,
-       "key_text": "learn"
+       "key": 1,
+       "key_text": "have finished"
       }
      ]
     },

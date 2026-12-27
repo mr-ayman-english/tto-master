@@ -69,6 +69,15 @@ def main():
                 cur = {'page': n, 'unit': unit, 'section': section,
                        'part': re.sub(r'\s+', ' ', m.group(1)), 'answers': split_answers(m.group(2))}
                 blocks.append(cur)
+                # a second part can start on the same line ("Part A: 1 b ... Part B (cloze): 1 a
+                # ..."); without this its answers are parsed into Part A and overwrite its own
+                m2 = re.search(r'\bPart\s+([A-D])\s*(?:\([^)]*\))?\s*:\s*', m.group(2))
+                if m2:
+                    cur['answers'] = split_answers(m.group(2)[:m2.start()])
+                    cur = {'page': n, 'unit': unit, 'section': section,
+                           'part': 'Part %s' % m2.group(1),
+                           'answers': split_answers(m.group(2)[m2.end():])}
+                    blocks.append(cur)
                 continue
             # a bare answer run under a section heading (★ Challenge prints its answers
             # with no "part:" prefix at all)

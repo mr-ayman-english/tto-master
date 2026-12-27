@@ -146,8 +146,8 @@ def main():
             return merged or None
         return None
 
-    global EXAM_SEQ
-    EXAM_SEQ = {}
+    global EXAM_SEQ, QUIZ_SEQ, QUIZ_QI
+    EXAM_SEQ, QUIZ_SEQ, QUIZ_QI = {}, {}, {}
     covered = missed = 0
     report = []
     # an exercise whose heading line the reader could not read still sits in book order:
@@ -235,7 +235,12 @@ def main():
             elif sec == 'Challenge':
                 ans = ksec.get(('Welcome', '★ Challenge', '★ Challenge'))
             elif sec == 'Unit Quiz':
-                ans = ksec.get(('Welcome', 'Unit Quiz', 'Part A'))
+                # the quiz prints its parts A, B, C; the app holds one entry per part, so the
+                # k-th entry takes the k-th printed part. The index is taken once, here, and
+                # reused by the table fallback below.
+                QUIZ_QI[u] = QUIZ_SEQ.get(u, 0)
+                QUIZ_SEQ[u] = QUIZ_QI[u] + 1
+                ans = ksec.get(('Welcome', 'Unit Quiz', 'Part %s' % 'ABCD'[QUIZ_QI[u]]))
             elif sec == 'Exam':
                 ans = None      # welcome exam is split into parts by skill; handled later
             if ans is None and u == 'Welcome':
@@ -251,7 +256,14 @@ def main():
                 elif sec == 'Challenge':
                     ans = from_models(u, '★ Challenge')
                 elif sec == 'Unit Quiz':
-                    ans = from_models(u, 'Unit Quiz')
+                    # the quiz's parts are separate rows in the table ("Unit Quiz A",
+                    # "Unit Quiz B (cloze)"); an "extra" row belongs to the extra practice,
+                    # not to the quiz, so it is skipped
+                    _rows = [r for r in mrow.get(u, [])
+                             if 'unit quiz' in norm_label(r['label'])
+                             and 'extra' not in r['label'].lower()]
+                    _qi = QUIZ_QI.get(u, 0)
+                    ans = _rows[_qi]['answers'] if _qi < len(_rows) else from_models(u, 'Unit Quiz')
         else:
             if sec == 'Vocabulary Exercises' and letter:
                 ans = from_models(u, 'Vocabulary Ex. %s' % letter)

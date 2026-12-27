@@ -946,9 +946,7 @@
         "buy",
         "bought",
         "buys"
-       ],
-       "key": 0,
-       "key_text": "How"
+       ]
       },
       {
        "n": 2,
@@ -957,9 +955,7 @@
         "Where",
         "Who",
         "Why"
-       ],
-       "key": 1,
-       "key_text": "started"
+       ]
       },
       {
        "n": 3,
@@ -968,9 +964,7 @@
         "watches",
         "was watching",
         "watch"
-       ],
-       "key": 0,
-       "key_text": "timetable"
+       ]
       },
       {
        "n": 4,
@@ -979,9 +973,7 @@
         "collect",
         "collecting",
         "collects"
-       ],
-       "key": 1,
-       "key_text": "have lived"
+       ]
       },
       {
        "n": 5,
@@ -990,8 +982,7 @@
         "wants",
         "yesterday",
         "went"
-       ],
-       "key": 1
+       ]
       }
      ],
      "wordbox": [
@@ -1000,7 +991,9 @@
       "design",
       "planet",
       "hobby"
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "W.Exam4",
