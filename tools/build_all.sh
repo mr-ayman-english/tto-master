@@ -1,7 +1,8 @@
 #!/bin/sh
 # Rebuild a built book end to end, from the PDF-derived line boxes to the gated book.json.
 #
-#   sh tools/build_all.sh g07s1c
+#   sh tools/build_all.sh g07s1c              # from the committed line boxes
+#   sh tools/build_all.sh g07s1c --from-pdf "Grade 7A ... .pdf"   # from the book itself
 #
 # The page ranges are per book and are part of the recipe: the content pages end where the
 # answer models begin, and running the item reader past that point reads the answer tables as
@@ -15,6 +16,12 @@ case "$b" in
   g08s1c) CONTENT_TO=57;  KEY_FROM=111; KEY_TO=119; MODELS_FROM=107; MODELS_TO=141 ;;
   *) echo "unknown book $b: add its page ranges to tools/build_all.sh"; exit 2 ;;
 esac
+if [ "$2" = "--from-pdf" ]; then
+  PDF="$3"
+  [ -n "$PDF" ] || { echo "usage: sh tools/build_all.sh <book> --from-pdf <file.pdf>"; exit 2; }
+  python3 tools/extract_text.py --book "$b" --pdf "$PDF"
+  python3 tools/extract_boxes.py --book "$b" --pdf "$PDF"
+fi
 TB="--tables build/$b/tables.json"
 [ -f "build/$b/tables.json" ] || TB=""
 python3 tools/extract_items.py --book "$b" --to "$CONTENT_TO"
