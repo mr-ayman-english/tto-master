@@ -90,7 +90,7 @@ body.flon #lib{padding-top:46px}
   });
   navigator.serviceWorker.register('sw.js').then(function(){
     if (window.caches) {
-      caches.open('tto-g07s1-v1').then(function(c){ return c.keys(); }).then(function(k){
+      caches.open('tto-g07s1-v2').then(function(c){ return c.keys(); }).then(function(k){
         if (k.length && k.length < TOTAL) show(k.length);
       }).catch(function(){});
     }
