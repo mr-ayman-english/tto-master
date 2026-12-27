@@ -1,0 +1,4798 @@
+{
+ "book": "g07s2",
+ "units": [
+  {
+   "id": "u4",
+   "name": "الوحدة 4",
+   "nameEn": "Unit 4",
+   "exercises": [
+    {
+     "id": "4.8",
+     "page": 6,
+     "title": "LISTENING 1 (Items 1-5) fetal] (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What does the speaker have?",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "What are they going to see first?",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "What is the problem?",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "Where is the speaker waiting?",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "Who came to the village?",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "4.9",
+     "page": 7,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Mrs Aisha has lived in Muscat all her life.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "She used to go to school by bus. @)",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "People used to buy things in the old market.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "She does not like the new hospitals.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "She misses the quiet evenings. @",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "4.12",
+     "page": 8,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "My grandfather ___ live in a small village, but now he lives in the city.",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "We __ have a car, so we walked everywhere.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "__ people use to travel by camel in your town?",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "The train for Salalah ___ at 8.30 tomorrow morning.",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "|__ my cousins at the airport tomorrow. We have arranged it.",
+       "key": "B"
+      },
+      {
+       "n": 6,
+       "stem": "There __ be a big market here, but now it is a car park.",
+       "key": "C"
+      },
+      {
+       "n": 7,
+       "stem": "What time ___ the shops open on Friday?",
+       "key": "A"
+      },
+      {
+       "n": 8,
+       "stem": "She __ eat fish, but now she loves it.",
+       "key": "B"
+      },
+      {
+       "n": 9,
+       "stem": "Next week we __ a coach tour of the city.",
+       "key": "C"
+      },
+      {
+       "n": 10,
+       "stem": "The film ___ at seven o'clock tonight.",
+       "key": "A"
+      }
+     ]
+    },
+    {
+     "id": "4.13",
+     "page": 9,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Children __ play in the street, but now it is too busy.",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "My parents ___ to the mosque by car; they walked.",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "Tonight we ___ dinner at a restaurant near the beach.",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "The coach __ from the tourist information centre at ten.",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "__ you use to live in Sohar?",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "I can't come at six. 1__ my aunt at the station.",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "The old market ___ be very noisy.",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "When does the next bus to the airport __?",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "He __ any friends in the city, but now he has many.",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "4.14",
+     "page": 9,
+     "title": "GRAMMAR: Write the correct form (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "used to travel",
+      "didn't use to like",
+      "leaves",
+      "are visiting",
+      "Did you use to live",
+      "close"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Fifty years ago, people ___ (travel) by donkey.",
+       "key": "used to travel"
+      },
+      {
+       "n": 2,
+       "stem": "| ___ (not like) vegetables when I was small.",
+       "key": "didn't use to like"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "leaves"
+      },
+      {
+       "n": 4,
+       "stem": "We ___ (visit) the old fort on Friday, We have booked a guide.",
+       "key": "are visiting"
+      },
+      {
+       "n": 5,
+       "stem": "___ you ___ (live) near the sea?",
+       "key": "Did you use to live"
+      },
+      {
+       "n": 6,
+       "stem": "The shops ___ (close) at ten tonight.",
+       "key": "close"
+      }
+     ]
+    },
+    {
+     "id": "4.17",
+     "page": 11,
+     "title": "READING 2 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "False",
+      "True",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The garden is on the ground floor of a building.",
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "The place used to be a car park.",
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "The neighbours worked on the garden every weekend.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "The garden has no water.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The garden closes at sunset.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "4.25",
+     "page": 14,
+     "title": "VOCABULARY: Complete the sentences (Items 1-10) (10 marks)",
+     "shape": "vocab-complete",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "taxi",
+      "neighbourhood",
+      "lorry",
+      "roundabout",
+      "coach",
+      "road sign",
+      "railway station",
+      "traffic lights",
+      "crossroads",
+      "traffic jam"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We took a ___ from the hotel to the airport.",
+       "key": "taxi"
+      },
+      {
+       "n": 2,
+       "stem": "My __ has a school, a mosque and a small shop.",
+       "key": "neighbourhood"
+      },
+      {
+       "n": 3,
+       "stem": "___ carried the furniture to the new house,",
+       "key": "lorry"
+      },
+      {
+       "n": 4,
+       "stem": "Turn right at the ___ and go straight on.",
+       "key": "roundabout"
+      },
+      {
+       "n": 5,
+       "stem": "The ___ takes the tourists to the old fort.",
+       "key": "coach"
+      },
+      {
+       "n": 6,
+       "stem": "The __ shows that the speed limit is 60.",
+       "key": "road sign"
+      },
+      {
+       "n": 7,
+       "stem": "The train arrives at the ___at half past three.",
+       "key": "railway station"
+      },
+      {
+       "n": 8,
+       "stem": "Stop when the ___ are red.",
+       "key": "traffic lights"
+      },
+      {
+       "n": 9,
+       "stem": "There is a shop at the __ where two roads meet.",
+       "key": "crossroads"
+      },
+      {
+       "n": 10,
+       "stem": "I was late because of the ___ on the main road.",
+       "key": "traffic jam"
+      }
+     ]
+    },
+    {
+     "id": "4.26",
+     "page": 14,
+     "title": "VOCABULARY: Odd one out (Items 1-8) (8 marks)",
+     "shape": "odd-one-out",
+     "marks": 8,
+     "want": 8,
+     "_rawkeys": [
+      "taxi",
+      "coach",
+      "lorry",
+      "tour guide",
+      "accommodation",
+      "statue",
+      "traffic jam",
+      "tourist information centre"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "taxi"
+      },
+      {
+       "n": 2,
+       "stem": "statue",
+       "key": "coach"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "lorry"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "tour guide"
+      },
+      {
+       "n": 5,
+       "stem": "roundabout",
+       "key": "accommodation"
+      },
+      {
+       "n": 6,
+       "stem": "fire engine",
+       "key": "statue"
+      },
+      {
+       "n": 7,
+       "stem": "neighbourhood",
+       "key": "traffic jam"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "tourist information centre"
+      }
+     ]
+    },
+    {
+     "id": "4.29",
+     "page": 16,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Long ago, there ___ be a market in this street.",
+       "key": "C"
+      },
+      {
+       "n": 2,
+       "stem": "The bus __ at 6.20 tomorrow morning.",
+       "key": "A"
+      },
+      {
+       "n": 3,
+       "stem": "We ___a taxi to the airport tonight. I have called one.",
+       "key": "B"
+      },
+      {
+       "n": 4,
+       "stem": "He __ like the city, but now he loves it.",
+       "key": "C"
+      },
+      {
+       "n": 5,
+       "stem": "___ your grandparents use to live here?",
+       "key": "A"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "key": "B"
+      },
+      {
+       "n": 7,
+       "stem": "1__ my uncle at the railway station at five.",
+       "key": "C"
+      },
+      {
+       "n": 8,
+       "stem": "There __ be many cars on this road, but now there are lots.",
+       "key": "A"
+      },
+      {
+       "n": 9,
+       "stem": "We __ the old market on Thursday, Dad has the tickets.",
+       "key": "B"
+      },
+      {
+       "n": 10,
+       "stem": "What time ___ the tourist information centre close?",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "4.30",
+     "page": 16,
+     "title": "GRAMMAR: Rewrite the sentences (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "used to be",
+      "didn't use to have",
+      "leaves",
+      "are having",
+      "Did your father use to work",
+      "open"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "My town __ (be) very small, but now it is big.",
+       "key": "used to be"
+      },
+      {
+       "n": 2,
+       "stem": "People __ (not have) mobile phones fifty years ago.",
+       "key": "didn't use to have"
+      },
+      {
+       "n": 3,
+       "stem": "The coach __ (leave) at 8.40 tomorrow.",
+       "key": "leaves"
+      },
+      {
+       "n": 4,
+       "stem": "We __ (have) a picnic at the fountain on Friday, It is arranged.",
+       "key": "are having"
+      },
+      {
+       "n": 5,
+       "stem": "__ your father ___ (work) in the capital?",
+       "key": "Did your father use to work"
+      },
+      {
+       "n": 6,
+       "stem": "The shops ___ (open) at nine on Sundays.",
+       "key": "open"
+      }
+     ]
+    },
+    {
+     "id": "4.32",
+     "page": 17,
+     "title": "READING 5 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "False",
+      "True",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The class went to the old city on Friday.",
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "The trip by coach took about an hour.",
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "Mr Salim met the class at the clock tower.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "The class had lunch near a restaurant by the sea.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The students got back to school at six o'clock.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "4.33",
+     "page": 18,
+     "title": "READING 6 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "C",
+      "A",
+      "B",
+      "E",
+      "D"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please keep your tickets until the end of the | A. You can walk there, so you don't need a taxi. journey. Ask at the desk for a map.",
+       "key": "C"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "A"
+      },
+      {
+       "n": 3,
+       "stem": "There used to be a bridge here, but it was C. An officer may ask to see them at any time. taken away. D. The first bus is at 6.00 am and the last one is at",
+       "key": "B"
+      },
+      {
+       "n": 4,
+       "stem": "The statue in the square is very old. 11.00 pm.",
+       "key": "E"
+      },
+      {
+       "n": 5,
+       "stem": "Buses to the airport leave every half an E. Tourists often stand next to it and take hour. pictures, F. Tomorrow we are going to the beach with our cousins. More practice: Unit 4 Extra exercises for the words and grammar of Unit 4. Do them before the Unit Test.",
+       "key": "D"
+      }
+     ]
+    },
+    {
+     "id": "4.34",
+     "page": 18,
+     "title": "Match the word with the meaning",
+     "shape": "matching",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "F",
+      "H",
+      "B",
+      "A",
+      "C",
+      "G",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "roundabout > A. a person who shows tourists around a place",
+       "key": "F"
+      },
+      {
+       "n": 3,
+       "stem": "luggage = C. a place where two roads meet and cross",
+       "key": "H"
+      },
+      {
+       "n": 4,
+       "stem": "tour guide >= D. a figure of a person or animal made of stone or metal",
+       "key": "B"
+      },
+      {
+       "n": 6,
+       "stem": "fountain = F. a circular place where roads meet and cars go round",
+       "key": "A"
+      },
+      {
+       "n": 8,
+       "stem": "fire engine * H. the path at the side of a road for people who walk",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "4.35",
+     "page": 19,
+     "title": "Vocabulary: city life",
+     "shape": "picword",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "capital city",
+      "traffic jam",
+      "tourist information centre",
+      "accommodation",
+      "luggage",
+      "coach. Extra word: monument"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Muscat is the of",
+       "key": "capital city"
+      },
+      {
+       "n": 2,
+       "stem": "We were late because there was a big on the road.",
+       "key": "traffic jam"
+      },
+      {
+       "n": 3,
+       "stem": "Ask at the for a free map of the city.",
+       "key": "tourist information centre"
+      },
+      {
+       "n": 4,
+       "stem": "The hotel is good for families.",
+       "key": "accommodation"
+      },
+      {
+       "n": 5,
+       "stem": "Please carry your to the car.",
+       "key": "luggage"
+      },
+      {
+       "n": 6,
+       "stem": "The students travelled to the museum by 5",
+       "key": "coach. Extra word: monument"
+      }
+     ]
+    },
+    {
+     "id": "4.39",
+     "page": 20,
+     "title": "Words in action Look and write the word",
+     "shape": "picture-write",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "tourist information centre",
+      "accommodation",
+      "backpacker",
+      "tourist",
+      "neighbourhood",
+      "crossroads",
+      "roundabout",
+      "traffic jam"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 4,
+       "stem": "Used to: complete the sentences",
+       "key": "tourist information centre"
+      },
+      {
+       "n": 1,
+       "stem": "My grandfather in a small village, but now he lives in the city.",
+       "key": "accommodation"
+      },
+      {
+       "n": 2,
+       "stem": "People by camel, but now they go by car.",
+       "key": "backpacker"
+      },
+      {
+       "n": 3,
+       "stem": "We a big shopping centre, but now there are three.",
+       "key": "tourist"
+      },
+      {
+       "n": 4,
+       "stem": "1 to school by bus, but now I walk.",
+       "key": "neighbourhood"
+      },
+      {
+       "n": 5,
+       "stem": "The city centre so noisy. It was quiet and calm.",
+       "key": "crossroads"
+      },
+      {
+       "n": 6,
+       "stem": "Children football in the street, but now there is a park.",
+       "key": "roundabout"
+      }
+     ]
+    },
+    {
+     "id": "4.41",
+     "page": 21,
+     "title": "Grammar: put the words in order",
+     "shape": "grammar-typed",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "This road used to be small",
+      "We didn't use to have cars",
+      "We are going to the museum tomorrow",
+      "The train leaves at nine o'clock",
+      "Are you meeting her at the station?",
+      "Where did you use to live?"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "(to / used / This / be / a / road / small)",
+       "key": "This road used to be small"
+      },
+      {
+       "n": 2,
+       "stem": "(use / didn't / We / to / cars / have)",
+       "key": "We didn't use to have cars"
+      },
+      {
+       "n": 3,
+       "stem": "(are / We / going / tomorrow / the / to / museum)",
+       "key": "We are going to the museum tomorrow"
+      },
+      {
+       "n": 4,
+       "stem": "(leaves / The / at / train / nine / o'clock)",
+       "key": "The train leaves at nine o'clock"
+      },
+      {
+       "n": 5,
+       "stem": "(meeting / Are / you / her / station / at / the)",
+       "key": "Are you meeting her at the station?"
+      },
+      {
+       "n": 6,
+       "stem": "(used / Where / you / to / live / did)",
+       "key": "Where did you use to live?"
+      }
+     ]
+    },
+    {
+     "id": "4.46",
+     "page": 23,
+     "title": "Vocabulary: travel and tourism",
+     "shape": "picword",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "crossroads",
+      "statue",
+      "road sign",
+      "lorry",
+      "tourist",
+      "fountain. Extra word: backpacker"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Turn left at the and you will see the bank.",
+       "key": "crossroads"
+      },
+      {
+       "n": 2,
+       "stem": "The in the park is made of bronze.",
+       "key": "statue"
+      },
+      {
+       "n": 3,
+       "stem": "Read the before you turn.",
+       "key": "road sign"
+      },
+      {
+       "n": 4,
+       "stem": "was carrying fruit to the market.",
+       "key": "lorry"
+      },
+      {
+       "n": 5,
+       "stem": "Every wants to see the old fort.",
+       "key": "tourist"
+      },
+      {
+       "n": 6,
+       "stem": "Children play near the in the summer.",
+       "key": "fountain. Extra word: backpacker"
+      }
+     ]
+    },
+    {
+     "id": "4.48",
+     "page": 24,
+     "title": "VOCABULARY (Items 1-5) (5 marks)",
+     "shape": "picword",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "img": "workbook/img/g07s2/4_48_c1.png",
+       "options": [
+        "statue",
+        "capital city",
+        "fountain",
+        "accommodation",
+        "roundabout"
+       ],
+       "key": 3,
+       "stem": ""
+      },
+      {
+       "n": 2,
+       "img": "workbook/img/g07s2/4_48_c2.png",
+       "options": [
+        "statue",
+        "capital city",
+        "fountain",
+        "accommodation",
+        "roundabout"
+       ],
+       "key": 1,
+       "stem": ""
+      },
+      {
+       "n": 3,
+       "img": "workbook/img/g07s2/4_48_c3.png",
+       "options": [
+        "statue",
+        "capital city",
+        "fountain",
+        "accommodation",
+        "roundabout"
+       ],
+       "key": 4,
+       "stem": ""
+      },
+      {
+       "n": 4,
+       "img": "workbook/img/g07s2/4_48_c4.png",
+       "options": [
+        "statue",
+        "capital city",
+        "fountain",
+        "accommodation",
+        "roundabout"
+       ],
+       "key": 2,
+       "stem": ""
+      },
+      {
+       "n": 5,
+       "img": "workbook/img/g07s2/4_48_c5.png",
+       "options": [
+        "statue",
+        "capital city",
+        "fountain",
+        "accommodation",
+        "roundabout"
+       ],
+       "key": 0,
+       "stem": ""
+      }
+     ],
+     "noKey": false,
+     "_authored": true
+    },
+    {
+     "id": "4.50",
+     "page": 24,
+     "title": "GRAMMAR (Items 1-5) (5 marks)",
+     "shape": "grammar-typed",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "didn't use to",
+      "is meeting",
+      "leaves",
+      "used to",
+      "am having"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "When I was young, we ____ have a car",
+       "key": "didn't use to"
+      },
+      {
+       "n": 2,
+       "stem": "She __ her cousin at the airport at five",
+       "key": "is meeting"
+      },
+      {
+       "n": 3,
+       "stem": "The tourist bus ___ at eight thirty every day",
+       "key": "leaves"
+      },
+      {
+       "n": 4,
+       "stem": "My grandmother __ walk to the market every day",
+       "key": "used to"
+      },
+      {
+       "n": 5,
+       "stem": "I___a party on Friday. Would you like to come?",
+       "key": "am having"
+      }
+     ]
+    },
+    {
+     "id": "4.54",
+     "page": 27,
+     "title": "LISTENING 1 (Items 1-5) (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How far is the tourist information centre?",
+       "options": [
+        "workbook/img/g07s2/4_54_1_c1.png",
+        "workbook/img/g07s2/4_54_1_c2.png",
+        "workbook/img/g07s2/4_54_1_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Why is the bus late?",
+       "options": [
+        "workbook/img/g07s2/4_54_2_c1.png",
+        "workbook/img/g07s2/4_54_2_c2.png",
+        "workbook/img/g07s2/4_54_2_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "What did the place use to be?",
+       "options": [
+        "workbook/img/g07s2/4_54_3_c1.png",
+        "workbook/img/g07s2/4_54_3_c2.png",
+        "workbook/img/g07s2/4_54_3_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "How is Dana going to Nizwa?",
+       "options": [
+        "workbook/img/g07s2/4_54_4_c1.png",
+        "workbook/img/g07s2/4_54_4_c2.png",
+        "workbook/img/g07s2/4_54_4_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Where is the swimming pool?",
+       "options": [
+        "workbook/img/g07s2/4_54_5_c1.png",
+        "workbook/img/g07s2/4_54_5_c2.png",
+        "workbook/img/g07s2/4_54_5_c3.png"
+       ],
+       "key": 2
+      }
+     ],
+     "noKey": false,
+     "optionsType": "image",
+     "_authored": true
+    },
+    {
+     "id": "4.56",
+     "page": 28,
+     "title": "GRAMMAR & VOCABULARY (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "4.58",
+     "page": 30,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "More than three hundred years old",
+      "On camels and donkeys",
+      "The goat market",
+      "Next to the market",
+      "Almost fifty thousand"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "How old is the market in Nizwa?",
+       "key": "More than three hundred years old"
+      },
+      {
+       "n": 7,
+       "stem": "How did the traders use to arrive in the past?",
+       "key": "On camels and donkeys"
+      },
+      {
+       "n": 8,
+       "stem": "What is the most famous part of the market?",
+       "key": "The goat market"
+      },
+      {
+       "n": 9,
+       "stem": "Where is the fort?",
+       "key": "Next to the market"
+      },
+      {
+       "n": 10,
+       "stem": "How many tourists visited Nizwa last year?",
+       "key": "Almost fifty thousand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "name": "الوحدة 5",
+   "nameEn": "Unit 5",
+   "exercises": [
+    {
+     "id": "5.6",
+     "page": 36,
+     "title": "VOCABULARY: Complete the sentences (Items 1-10) (10 marks)",
+     "shape": "vocab-complete",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "hairdresser",
+      "manager",
+      "dentist",
+      "game designer",
+      "inventor",
+      "architect",
+      "novelist",
+      "journalist",
+      "diver",
+      "professional footballer"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "My __ cut my hair very carefully.",
+       "key": "hairdresser"
+      },
+      {
+       "n": 2,
+       "stem": "The __ of the shop is responsible for all the workers.",
+       "key": "manager"
+      },
+      {
+       "n": 3,
+       "stem": "A___ looks at your teeth and tells you how to keep them healthy.",
+       "key": "dentist"
+      },
+      {
+       "n": 4,
+       "stem": "A__ makes computer games for children and adults.",
+       "key": "game designer"
+      },
+      {
+       "n": 5,
+       "stem": "An__ thinks of a new machine that nobody has made before.",
+       "key": "inventor"
+      },
+      {
+       "n": 6,
+       "stem": "An___ draws plans for houses and tall buildings.",
+       "key": "architect"
+      },
+      {
+       "n": 7,
+       "stem": "A__ writes long stories that people read as books.",
+       "key": "novelist"
+      },
+      {
+       "n": 8,
+       "stem": "A___ writes articles for newspapers and websites.",
+       "key": "journalist"
+      },
+      {
+       "n": 9,
+       "stem": "A__ swims under the sea with special equipment.",
+       "key": "diver"
+      },
+      {
+       "n": 10,
+       "stem": "A___ plays for a team and gets paid to play.",
+       "key": "professional footballer"
+      }
+     ]
+    },
+    {
+     "id": "5.8",
+     "page": 37,
+     "title": "LISTENING 1 (Items 1-5) (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What will the speaker be?",
+       "options": [
+        "workbook/img/g07s2/5_8_1_c1.png",
+        "workbook/img/g07s2/5_8_1_c2.png",
+        "workbook/img/g07s2/5_8_1_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Who is showing a new game?",
+       "options": [
+        "workbook/img/g07s2/5_8_2_c1.png",
+        "workbook/img/g07s2/5_8_2_c2.png",
+        "workbook/img/g07s2/5_8_2_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "What is the brother making?",
+       "options": [
+        "workbook/img/g07s2/5_8_3_c1.png",
+        "workbook/img/g07s2/5_8_3_c2.png",
+        "workbook/img/g07s2/5_8_3_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "Who will the speaker interview?",
+       "options": [
+        "workbook/img/g07s2/5_8_4_c1.png",
+        "workbook/img/g07s2/5_8_4_c2.png",
+        "workbook/img/g07s2/5_8_4_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "What is the uncle going to do next year?",
+       "options": [
+        "workbook/img/g07s2/5_8_5_c1.png",
+        "workbook/img/g07s2/5_8_5_c2.png",
+        "workbook/img/g07s2/5_8_5_c3.png"
+       ],
+       "key": 1
+      }
+     ],
+     "noKey": false,
+     "optionsType": "image",
+     "_authored": true
+    },
+    {
+     "id": "5.9",
+     "page": 38,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Ahmed is sixteen.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "He wants to be a doctor.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "He might study abroad for a year.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "He thinks robots will be doctors.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "He wants to save money first.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "5.12",
+     "page": 39,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "| think you __ a good manager one day.",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "I don't think robots __ every job.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "___ people live on Mars in the future?",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "Don't worry. |__ help you with your homework.",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "It__ rain tomorrow, so take an umbrella.",
+       "key": "B"
+      },
+      {
+       "n": 6,
+       "stem": "My sister__ become a dentist. She isn't sure yet.",
+       "key": "C"
+      },
+      {
+       "n": 7,
+       "stem": "In 2050, cars ___ fly. Maybe, but I'm not sure.",
+       "key": "A"
+      },
+      {
+       "n": 8,
+       "stem": "Dad is tired. He ___ come to the party.",
+       "key": "B"
+      },
+      {
+       "n": 9,
+       "stem": "Tomorrow __ sunny and hot. I'm sure.",
+       "key": "C"
+      },
+      {
+       "n": 10,
+       "stem": "We __ travel abroad next summer, but we haven't decided.",
+       "key": "A"
+      }
+     ]
+    },
+    {
+     "id": "5.13",
+     "page": 40,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I'm sure the exam ___ easy.",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "She ___ become an architect. It's one of her ideas.",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "People __ use paper money in the future.",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "I___ go to the cinema tonight. I'm not sure.",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "Do you think scientists ___ a cure for the disease?",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "He __ pass the test if he doesn't study,",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "In the future, we ___ live on the Moon, It's possible.",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "I don't think it cold tomorrow.",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "They __ move house next year. It is possible.",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "What do you think ___ in ten years?",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "5.14",
+     "page": 40,
+     "title": "GRAMMAR: Write the correct form (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "will be",
+      "will need",
+      "might go",
+      "won't do",
+      "might get",
+      "will win"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I think you __ (be) a great journalist.",
+       "key": "will be"
+      },
+      {
+       "n": 2,
+       "stem": "I'm sure we ___ (need) umbrellas tomorrow. The forecast says heavy rain.",
+       "key": "will need"
+      },
+      {
+       "n": 3,
+       "stem": "We __ (go) abroad this summer. We haven't decided yet.",
+       "key": "might go"
+      },
+      {
+       "n": 4,
+       "stem": "Robots ___ (do) all the housework. I don't think so.",
+       "key": "won't do"
+      },
+      {
+       "n": 5,
+       "stem": "She ___ (get) a degree in medicine. She's not sure.",
+       "key": "might get"
+      },
+      {
+       "n": 6,
+       "stem": "I don't think the new inventor ___ (win) the prize.",
+       "key": "will win"
+      }
+     ]
+    },
+    {
+     "id": "5.16",
+     "page": 41,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please sit here. I'm going to wash your hair first, and then",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "She works all day on a computer, She draws the will love.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "He wears a special suit and a mask and goes down into",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "After he finished his degree, he looked in the newspaper bank.",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Hamad is eleven. Every morning he gets up early, puts on books.",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "5.25",
+     "page": 45,
+     "title": "VOCABULARY: Complete the sentences (Items 1-10) (10 marks)",
+     "shape": "vocab-complete",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "save money",
+      "find a job",
+      "be born",
+      "get a degree",
+      "retire",
+      "travel abroad",
+      "go to school",
+      "learn a new language",
+      "grow up",
+      "start a business"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I want to___ so that I can buy a car one day.",
+       "key": "save money"
+      },
+      {
+       "n": 2,
+       "stem": "After university, Salim will ___ in a bank.",
+       "key": "find a job"
+      },
+      {
+       "n": 3,
+       "stem": "My little brother will __ in June. We are waiting for him,",
+       "key": "be born"
+      },
+      {
+       "n": 4,
+       "stem": "She studied for four years to___ in medicine.",
+       "key": "get a degree"
+      },
+      {
+       "n": 5,
+       "stem": "My uncle will ___ at sixty and spend more time with his family.",
+       "key": "retire"
+      },
+      {
+       "n": 6,
+       "stem": "We might ___ and visit Turkey this summer.",
+       "key": "travel abroad"
+      },
+      {
+       "n": 7,
+       "stem": "Children usually ___ at the age of six.",
+       "key": "go to school"
+      },
+      {
+       "n": 8,
+       "stem": "I'd like to___ because I want to speak French with my cousin.",
+       "key": "learn a new language"
+      },
+      {
+       "n": 9,
+       "stem": "When! ___, I want to be an inventor.",
+       "key": "grow up"
+      },
+      {
+       "n": 10,
+       "stem": "He has a good idea and he will ___ next year.",
+       "key": "start a business"
+      }
+     ]
+    },
+    {
+     "id": "5.26",
+     "page": 45,
+     "title": "VOCABULARY: Odd one out (Items 1-8) (8 marks)",
+     "shape": "odd-one-out",
+     "marks": 8,
+     "want": 8,
+     "_rawkeys": [
+      "retire",
+      "find a job",
+      "move house",
+      "game designer",
+      "hairdresser",
+      "go to school",
+      "travel abroad",
+      "learn a new language"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "dentist",
+       "key": "retire"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "find a job"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "move house"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "game designer"
+      },
+      {
+       "n": 5,
+       "stem": "save money",
+       "key": "hairdresser"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "key": "go to school"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "key": "travel abroad"
+      },
+      {
+       "n": 8,
+       "stem": "graphic designer language",
+       "key": "learn a new language"
+      }
+     ]
+    },
+    {
+     "id": "5.30",
+     "page": 47,
+     "title": "GRAMMAR: Rewrite the sentences (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "will be",
+      "might not come",
+      "will be",
+      "might travel",
+      "Will people live",
+      "might start"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I'm sure he ___ (be) a famous footballer.",
+       "key": "will be"
+      },
+      {
+       "n": 2,
+       "stem": "She ___ (come) to the party. She is very busy.",
+       "key": "might not come"
+      },
+      {
+       "n": 3,
+       "stem": "I don't think the film ___ (be) very good.",
+       "key": "will be"
+      },
+      {
+       "n": 4,
+       "stem": "We __ (travel) abroad this year. We haven't decided yet.",
+       "key": "might travel"
+      },
+      {
+       "n": 5,
+       "stem": "___ people ___ (live) on Mars?",
+       "key": "Will people live"
+      },
+      {
+       "n": 6,
+       "stem": "My brother ___ (start) a business. It is possible.",
+       "key": "might start"
+      }
+     ]
+    },
+    {
+     "id": "5.32",
+     "page": 48,
+     "title": "READING 5 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "False"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The careers day was on a Wednesday.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Mrs Fatma is an architect.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Mr Said said that cities will be greener in the future.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "The game designer showed the students a drawing.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The writer is sure about his future job,",
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "5.35",
+     "page": 50,
+     "title": "Vocabulary: life events",
+     "shape": "picword",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "save money",
+      "grow up",
+      "retire",
+      "find a job",
+      "move house",
+      "start a business. Extra word: learn a new language"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Every month I to buy a bicycle.",
+       "key": "save money"
+      },
+      {
+       "n": 2,
+       "stem": "When I, want to be a doctor.",
+       "key": "grow up"
+      },
+      {
+       "n": 3,
+       "stem": "My father will next year and stay at home.",
+       "key": "retire"
+      },
+      {
+       "n": 4,
+       "stem": "After university, she wants to in a big company.",
+       "key": "find a job"
+      },
+      {
+       "n": 5,
+       "stem": "We will because our flat is too small.",
+       "key": "move house"
+      },
+      {
+       "n": 6,
+       "stem": "Salim wants to and open a small shop.",
+       "key": "start a business. Extra word: learn a new language"
+      }
+     ]
+    },
+    {
+     "id": "5.39",
+     "page": 51,
+     "title": "Words in action Look and write the word",
+     "shape": "picture-write",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "be born",
+      "grow up",
+      "go to school",
+      "go to university",
+      "find a job",
+      "learn a new language",
+      "travel abroad",
+      "journalist"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 5,
+       "stem": "Will for predictions: complete the sentences",
+       "key": "be born"
+      },
+      {
+       "n": 1,
+       "stem": "I think people electric cars in 2050.",
+       "key": "grow up"
+      },
+      {
+       "n": 2,
+       "stem": "I don't think we paper money in the future.",
+       "key": "go to school"
+      },
+      {
+       "n": 3,
+       "stem": "The weather hot tomorrow. I'm sure.",
+       "key": "go to university"
+      },
+      {
+       "n": 4,
+       "stem": "I'm sure people longer in the future.",
+       "key": "find a job"
+      },
+      {
+       "n": 5,
+       "stem": "I'm sure you a great manager.",
+       "key": "learn a new language"
+      },
+      {
+       "n": 6,
+       "stem": "In the future, we any teachers. (I don't think so.)",
+       "key": "travel abroad"
+      }
+     ]
+    },
+    {
+     "id": "5.41",
+     "page": 52,
+     "title": "Grammar: put the words in order",
+     "shape": "grammar-typed",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "I think I will be an architect",
+      "It might rain tomorrow",
+      "Will people live on Mars?",
+      "I don't think robots will be teachers",
+      "We could travel to the Moon",
+      "She may become a dentist"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "(will / think / 1 / be / an / architect / I)",
+       "key": "I think I will be an architect"
+      },
+      {
+       "n": 2,
+       "stem": "(might / rain / tomorrow / It)",
+       "key": "It might rain tomorrow"
+      },
+      {
+       "n": 3,
+       "stem": "(people / on / Mars / Will / live)",
+       "key": "Will people live on Mars?"
+      },
+      {
+       "n": 4,
+       "stem": "(think / won't / robots / I / don't / teachers / be)",
+       "key": "I don't think robots will be teachers"
+      },
+      {
+       "n": 5,
+       "stem": "(could / travel / We / the / to / Moon)",
+       "key": "We could travel to the Moon"
+      },
+      {
+       "n": 6,
+       "stem": "(become / may / She / a / dentist)",
+       "key": "She may become a dentist"
+      }
+     ]
+    },
+    {
+     "id": "5.44",
+     "page": 53,
+     "title": "Reading: answer the questions",
+     "shape": "reading",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "Sixteen",
+      "Medicine",
+      "His future job",
+      "That all jobs will use computers",
+      "Yes, he does"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How old is Maha?",
+       "key": "Sixteen"
+      },
+      {
+       "n": 2,
+       "stem": "What will she study?",
+       "key": "Medicine"
+      },
+      {
+       "n": 3,
+       "stem": "What is the writer not sure about?",
+       "key": "His future job"
+      },
+      {
+       "n": 4,
+       "stem": "What does their father think about jobs in the future?",
+       "key": "That all jobs will use computers"
+      },
+      {
+       "n": 5,
+       "stem": "Does the writer agree with Maha?",
+       "key": "Yes, he does"
+      }
+     ]
+    },
+    {
+     "id": "5.46",
+     "page": 54,
+     "title": "Vocabulary: jobs",
+     "shape": "picword",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "inventor",
+      "dentist",
+      "manager",
+      "diver",
+      "novelist",
+      "hairdresser. Extra word: journalist"
+     ],
+     "_first": 2,
+     "type": "typed",
+     "items": [
+      {
+       "n": 2,
+       "stem": "My looks at my teeth every six months,",
+       "key": "inventor"
+      },
+      {
+       "n": 3,
+       "stem": "The of the hotel talks to all the workers.",
+       "key": "dentist"
+      },
+      {
+       "n": 4,
+       "stem": "A goes down into the sea to look at fish.",
+       "key": "manager"
+      },
+      {
+       "n": 5,
+       "stem": "A famous wrote the book I'm reading.",
+       "key": "diver"
+      },
+      {
+       "n": 6,
+       "stem": "My mother goes to a every month.",
+       "key": "novelist"
+      }
+     ]
+    },
+    {
+     "id": "5.48",
+     "page": 55,
+     "title": "VOCABULARY (Items 1-5) (5 marks)",
+     "shape": "picword",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "img": "workbook/img/g07s2/5_48_c1.png",
+       "options": [
+        "find a job",
+        "travel abroad",
+        "be born",
+        "get a degree",
+        "grow up"
+       ],
+       "key": 2,
+       "stem": ""
+      },
+      {
+       "n": 2,
+       "img": "workbook/img/g07s2/5_48_c2.png",
+       "options": [
+        "find a job",
+        "travel abroad",
+        "be born",
+        "get a degree",
+        "grow up"
+       ],
+       "key": 4,
+       "stem": ""
+      },
+      {
+       "n": 3,
+       "img": "workbook/img/g07s2/5_48_c3.png",
+       "options": [
+        "find a job",
+        "travel abroad",
+        "be born",
+        "get a degree",
+        "grow up"
+       ],
+       "key": 0,
+       "stem": ""
+      },
+      {
+       "n": 4,
+       "img": "workbook/img/g07s2/5_48_c4.png",
+       "options": [
+        "find a job",
+        "travel abroad",
+        "be born",
+        "get a degree",
+        "grow up"
+       ],
+       "key": 3,
+       "stem": ""
+      },
+      {
+       "n": 5,
+       "img": "workbook/img/g07s2/5_48_c5.png",
+       "options": [
+        "find a job",
+        "travel abroad",
+        "be born",
+        "get a degree",
+        "grow up"
+       ],
+       "key": 1,
+       "stem": ""
+      }
+     ],
+     "noKey": false,
+     "_authored": true
+    },
+    {
+     "id": "5.50",
+     "page": 55,
+     "title": "GRAMMAR (Items 1-5) (5 marks)",
+     "shape": "grammar-typed",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "might",
+      "might not",
+      "could",
+      "will be",
+      "will we"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Look at the sky! It___ rain soon",
+       "key": "might"
+      },
+      {
+       "n": 2,
+       "stem": "I__ go to the party. I'm too tired",
+       "key": "might not"
+      },
+      {
+       "n": 3,
+       "stem": "People __ live on the Moon one day. (could",
+       "key": "could"
+      },
+      {
+       "n": 4,
+       "stem": "I'm sure that she __ a wonderful teacher",
+       "key": "will be"
+      },
+      {
+       "n": 5,
+       "stem": "In ten years, ___ drive cars by ourselves?",
+       "key": "will we"
+      }
+     ]
+    },
+    {
+     "id": "5.52",
+     "page": 56,
+     "title": "READING 5 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False (a hairdresser did)",
+      "True",
+      "False (it might be dangerous)",
+      "True"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The jobs fair was in the school hall.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "A dentist cut the students’ hair.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The architect talked about a bridge.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "The diver said that his job is never dangerous.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The students want a jobs fair every year.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "5.54",
+     "page": 58,
+     "title": "LISTENING 1 (Items 1-5) (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What might Sara become?",
+       "options": [
+        "workbook/img/g07s2/5_54_1_c1.png",
+        "workbook/img/g07s2/5_54_1_c2.png",
+        "workbook/img/g07s2/5_54_1_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 2,
+       "stem": "When should the boy come?",
+       "options": [
+        "workbook/img/g07s2/5_54_2_c1.png",
+        "workbook/img/g07s2/5_54_2_c2.png",
+        "workbook/img/g07s2/5_54_2_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "What will Grandpa do after he retires?",
+       "options": [
+        "workbook/img/g07s2/5_54_3_c1.png",
+        "workbook/img/g07s2/5_54_3_c2.png",
+        "workbook/img/g07s2/5_54_3_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "What will robots do, in the speaker's opinion?",
+       "options": [
+        "workbook/img/g07s2/5_54_4_c1.png",
+        "workbook/img/g07s2/5_54_4_c2.png",
+        "workbook/img/g07s2/5_54_4_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "What will Salim do on Saturday?",
+       "options": [
+        "workbook/img/g07s2/5_54_5_c1.png",
+        "workbook/img/g07s2/5_54_5_c2.png",
+        "workbook/img/g07s2/5_54_5_c3.png"
+       ],
+       "key": 0
+      }
+     ],
+     "noKey": false,
+     "optionsType": "image",
+     "_authored": true
+    },
+    {
+     "id": "5.56",
+     "page": 59,
+     "title": "GRAMMAR & VOCABULARY (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 2,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 3,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 4,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 5,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 6,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 7,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 8,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 9,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 10,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "5.57",
+     "page": 60,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please sit in this chair. I will wash your hair first, and",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "She works on a computer all day. She draws the will love.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "He wears a special suit and a mask, and he goes deep into",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "After he finished his degree, he looked online and in the",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Hamad is eleven. Every morning he puts on his uniform,",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "5.58",
+     "page": 61,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "Near Sohar",
+      "A small boat (from plastic bottles)",
+      "The sun's energy",
+      "It was clever and could help farmers",
+      "Engineering"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Where does",
+       "key": "Near Sohar"
+      },
+      {
+       "n": 7,
+       "stem": "What did",
+       "key": "A small boat"
+      },
+      {
+       "n": 8,
+       "stem": "What energy does the machine use?",
+       "key": "The sun's energy"
+      },
+      {
+       "n": 9,
+       "stem": "What did the judges think about his idea?",
+       "key": "It was clever and could help farmers"
+      },
+      {
+       "n": 10,
+       "stem": "What does",
+       "key": "Engineering"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "name": "الوحدة 6",
+   "nameEn": "Unit 6",
+   "exercises": [
+    {
+     "id": "6.8",
+     "page": 68,
+     "title": "LISTENING 1 (Items 1-5) estate la (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What is the speaker's favourite kind of book?",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "What did the speaker learn by heart?",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "What did the speaker read last night?",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "What kind of film did the speaker watch?",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "What did the speaker borrow?",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "6.9",
+     "page": 69,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Noor has won the school reading prize.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "She read twenty books this year.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "Her favourite book is a mystery story.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "The Detective Game was written by a teacher from Muscat.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "She advises students to read only on Fridays.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "6.12",
+     "page": 70,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She said that she ___ detective stories.",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "He said that he ___ a book at that moment.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "Rice __ in many countries in Asia.",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "This book __ in 1999 by a famous writer.",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "They said that they ___ in Salalah.",
+       "key": "B"
+      },
+      {
+       "n": 6,
+       "stem": "Many books ___ in this library every year.",
+       "key": "C"
+      },
+      {
+       "n": 7,
+       "stem": "The mystery ___ by a young detective.",
+       "key": "A"
+      },
+      {
+       "n": 8,
+       "stem": "Mum said that she ___ help me with my homework.",
+       "key": "B"
+      },
+      {
+       "n": 9,
+       "stem": "Coffee __ in",
+       "key": "C"
+      },
+      {
+       "n": 10,
+       "stem": "The old castle ___ in the 17 century.",
+       "key": "A"
+      }
+     ]
+    },
+    {
+     "id": "6.13",
+     "page": 71,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He said that he ___ tired.",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "The letters___ in the old box.",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "Fruit __ in the market every morning.",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "My teacher said that the exam ___ easy.",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "The statue ____ by a famous artist.",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "Many books ___ every year by readers.",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "She said that she __ a new book.",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "This film __ in",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "Bread __ in the oven.",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "They said that they ___ come to the party.",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "6.14",
+     "page": 71,
+     "title": "GRAMMAR: Write the correct form (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "was written",
+      "are grown",
+      "liked",
+      "were caught",
+      "was",
+      "is spoken"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The book __ (write) in 1950.",
+       "key": "was written"
+      },
+      {
+       "n": 2,
+       "stem": "Dates __ (grow) in",
+       "key": "are grown"
+      },
+      {
+       "n": 3,
+       "stem": "‘I like poetry,’ said Maha. -> Maha said that she ___ poetry,",
+       "key": "liked"
+      },
+      {
+       "n": 4,
+       "stem": "The thieves ___ (catch) by the police last night.",
+       "key": "were caught"
+      },
+      {
+       "n": 5,
+       "stem": "‘I am tired,’ said Salim. -> Salim said that he ___ tired.",
+       "key": "was"
+      },
+      {
+       "n": 6,
+       "stem": "English __ (speak) in many countries.",
+       "key": "is spoken"
+      }
+     ]
+    },
+    {
+     "id": "6.17",
+     "page": 73,
+     "title": "READING 2 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "True",
+      "False",
+      "False",
+      "False"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "was a rich city in the desert of Arabia.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Frankincense was sold to people in many countries.",
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "Nobody knows what happened to .",
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "The old roads were found under the sea.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The mystery of is completely solved today.",
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "6.25",
+     "page": 76,
+     "title": "VOCABULARY: Complete the sentences (Items 1-10) (10 marks)",
+     "shape": "vocab-complete",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "tiny",
+      "dark",
+      "empty",
+      "steep",
+      "strange",
+      "gorgeous",
+      "terrible",
+      "secret",
+      "huge",
+      "bright"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The ant was so ___ that I could hardly see it.",
+       "key": "tiny"
+      },
+      {
+       "n": 2,
+       "stem": "I couldn't see anything in the ___ room,",
+       "key": "dark"
+      },
+      {
+       "n": 3,
+       "stem": "The box was __. There was nothing inside it.",
+       "key": "empty"
+      },
+      {
+       "n": 4,
+       "stem": "The road up the mountain is very ___, so we walked slowly.",
+       "key": "steep"
+      },
+      {
+       "n": 5,
+       "stem": "She heard a ___ noise in the night and woke up.",
+       "key": "strange"
+      },
+      {
+       "n": 6,
+       "stem": "The view from the top of the mountain was __. We took many photos.",
+       "key": "gorgeous"
+      },
+      {
+       "n": 7,
+       "stem": "We ___ day. It rained and the car broke down.",
+       "key": "terrible"
+      },
+      {
+       "n": 8,
+       "stem": "The pirates hid the map in a __ place that nobody knew.",
+       "key": "secret"
+      },
+      {
+       "n": 9,
+       "stem": "The __ elephant walked slowly through the village.",
+       "key": "huge"
+      },
+      {
+       "n": 10,
+       "stem": "The ___ light from the lamp showed the whole room.",
+       "key": "bright"
+      }
+     ]
+    },
+    {
+     "id": "6.26",
+     "page": 76,
+     "title": "VOCABULARY: Odd one out (Items 1-8) (8 marks)",
+     "shape": "odd-one-out",
+     "marks": 8,
+     "want": 8,
+     "_rawkeys": [
+      "gorgeous",
+      "recipe book",
+      "steep",
+      "biography",
+      "charming",
+      "poetry",
+      "empty",
+      "drama"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "gorgeous"
+      },
+      {
+       "n": 2,
+       "stem": "tiny",
+       "key": "recipe book"
+      },
+      {
+       "n": 3,
+       "stem": "mystery story",
+       "key": "steep"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "biography"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "charming"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "key": "poetry"
+      },
+      {
+       "n": 7,
+       "stem": "adventure story",
+       "key": "empty"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "drama"
+      }
+     ]
+    },
+    {
+     "id": "6.28",
+     "page": 77,
+     "title": "LISTENING 3 (Items 1-5) (5 marks)",
+     "shape": "listen",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What was the brother reading?",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "What is the old building in the story? : Ref",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "What will the class have tomorrow?",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "Who solved the case?",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "What did the speaker buy last year?",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "6.29",
+     "page": 78,
+     "title": "GRAMMAR (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She said that she ___ poetry.",
+       "key": "C"
+      },
+      {
+       "n": 2,
+       "stem": "Coffee ____ in",
+       "key": "A"
+      },
+      {
+       "n": 3,
+       "stem": "The thief ___ by the police last night.",
+       "key": "B"
+      },
+      {
+       "n": 4,
+       "stem": "He said that he ___ a book.",
+       "key": "C"
+      },
+      {
+       "n": 5,
+       "stem": "Bread __ in the oven every morning.",
+       "key": "A"
+      },
+      {
+       "n": 6,
+       "stem": "The map __ secret box.",
+       "key": "B"
+      },
+      {
+       "n": 7,
+       "stem": "They said that they ___ tired.",
+       "key": "C"
+      },
+      {
+       "n": 8,
+       "stem": "This book __ by a famous writer.",
+       "key": "A"
+      },
+      {
+       "n": 9,
+       "stem": "Mum said that she ___ visit us next week.",
+       "key": "B"
+      },
+      {
+       "n": 10,
+       "stem": "The windows ___ every Friday.",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "6.30",
+     "page": 78,
+     "title": "GRAMMAR: Rewrite the sentences (Items 1-6) (6 marks)",
+     "shape": "grammar-typed",
+     "marks": 6,
+     "want": 6,
+     "_rawkeys": [
+      "was built",
+      "are borrowed",
+      "was",
+      "were found",
+      "would",
+      "are sold Mr. Ayman Mamdoh 98877937 Team Together Oman 7B Grade 7 | Semester 2 149 Unit",
+      "tasks inside the unit: 6.1 to 6.53 (continued)"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The old castle ___ (build) in 1650.",
+       "key": "was built"
+      },
+      {
+       "n": 2,
+       "stem": "Many books __ (borrow) from the library every day.",
+       "key": "are borrowed"
+      },
+      {
+       "n": 3,
+       "stem": "‘I'm hungry,’ said Ali. -> Ali said that he ___ hungry.",
+       "key": "was"
+      },
+      {
+       "n": 4,
+       "stem": "The letters (find) in the attic last week.",
+       "key": "were found"
+      },
+      {
+       "n": 5,
+       "stem": "‘I will call you,’ said Dad. -> Dad said that he ___ call me.",
+       "key": "would"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "key": "are sold Mr. Ayman Mamdoh 98877937 Team Together Oman 7B Grade 7 | Semester 2 149 Unit"
+      }
+     ]
+    },
+    {
+     "id": "6.39",
+     "page": 82,
+     "title": "Words in action Look and write the word",
+     "shape": "picture-write",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "fantasy story",
+      "adventure story",
+      "poetry",
+      "horror story",
+      "detective story",
+      "recipe book",
+      "graphic novel",
+      "biography"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Reported speech: complete the sentences",
+       "key": "fantasy story"
+      },
+      {
+       "n": 1,
+       "stem": "‘I like poetry,’ said Ali. -> Ali said that he poetry.",
+       "key": "adventure story"
+      },
+      {
+       "n": 2,
+       "stem": "‘I am reading a book,' said Mona. -> Mona said that she a book.",
+       "key": "poetry"
+      },
+      {
+       "n": 3,
+       "stem": "‘We live in Salalah,’ they said. -> They said that they in Salalah.",
+       "key": "horror story"
+      },
+      {
+       "n": 4,
+       "stem": "‘I will help you,’ said Dad. -> Dad said that he help me.",
+       "key": "detective story"
+      },
+      {
+       "n": 5,
+       "stem": "‘I love adventure stories,’ said Sara. -> Sara said that she adventure stories.",
+       "key": "recipe book"
+      },
+      {
+       "n": 6,
+       "stem": "‘The library is open,' said Hamad. -> Hamad said that the library open.",
+       "key": "graphic novel"
+      }
+     ]
+    },
+    {
+     "id": "6.41",
+     "page": 83,
+     "title": "Grammar: put the words in order",
+     "shape": "grammar-typed",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "The book was written in 1950",
+      "Dates are grown in Oman",
+      "She said that she liked poetry",
+      "The mystery was solved by a detective",
+      "He said that he was reading",
+      "Many books are borrowed every day"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "(was / The / written / in / book / 1950)",
+       "key": "The book was written in 1950"
+      },
+      {
+       "n": 2,
+       "stem": "(grown / Dates /",
+       "key": "Dates are grown in Oman"
+      },
+      {
+       "n": 3,
+       "stem": "(said / she / liked / that / She / poetry)",
+       "key": "She said that she liked poetry"
+      },
+      {
+       "n": 4,
+       "stem": "(by / The / was / solved / mystery / a / detective)",
+       "key": "The mystery was solved by a detective"
+      },
+      {
+       "n": 5,
+       "stem": "(he / said / that / was / He / reading)",
+       "key": "He said that he was reading"
+      },
+      {
+       "n": 6,
+       "stem": "(are / Many / borrowed / books / every / day)",
+       "key": "Many books are borrowed every day"
+      }
+     ]
+    },
+    {
+     "id": "6.42",
+     "page": 83,
+     "title": "GRAMMAR (Items 1-5) (5 marks)",
+     "shape": "grammar-typed",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "was written",
+      "was writing",
+      "are made",
+      "would",
+      "were taken"
+     ],
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The book __ by a young writer",
+       "options": [
+        "was written",
+        "wrote",
+        "is wrote"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "He said that he__ a story",
+       "options": [
+        "was writing",
+        "is writing",
+        "writes"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "Cars __ in this factory every day",
+       "options": [
+        "are made",
+        "make",
+        "was made"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "She said that she ___ come tomorrow",
+       "options": [
+        "would",
+        "will",
+        "is"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "The jewels ___ from the museum last night",
+       "options": [
+        "were taken",
+        ") are taken",
+        ") took"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "6.44",
+     "page": 84,
+     "title": "Reading: answer the questions",
+     "shape": "reading",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "Every spring",
+      "The mayor",
+      "A graphic novel about a robot",
+      "Write another book about the desert",
+      "A biography of a famous explorer"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "When is the book fair held?",
+       "key": "Every spring"
+      },
+      {
+       "n": 2,
+       "stem": "Who opened the fair this year?",
+       "key": "The mayor"
+      },
+      {
+       "n": 3,
+       "stem": "What did the cousin buy?",
+       "key": "A graphic novel about a robot"
+      },
+      {
+       "n": 4,
+       "stem": "What did the writer say she would do next year?",
+       "key": "Write another book about the desert"
+      },
+      {
+       "n": 5,
+       "stem": "What did the writer of the text buy?",
+       "key": "A biography of a famous explorer"
+      }
+     ]
+    },
+    {
+     "id": "6.46",
+     "page": 85,
+     "title": "Vocabulary: books",
+     "shape": "picword",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "biography",
+      "recipe book",
+      "detective story",
+      "drama",
+      "classic novel",
+      "horror story. Extra word: poetry"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "about the life of a famous scientist.",
+       "key": "biography"
+      },
+      {
+       "n": 2,
+       "stem": "She is reading a because she wants to cook a new dish.",
+       "key": "recipe book"
+      },
+      {
+       "n": 3,
+       "stem": "He loves a because he likes to follow clues.",
+       "key": "detective story"
+      },
+      {
+       "n": 4,
+       "stem": "We will perform a on the school stage.",
+       "key": "drama"
+      },
+      {
+       "n": 5,
+       "stem": "A is an old book that people still read today.",
+       "key": "classic novel"
+      },
+      {
+       "n": 6,
+       "stem": "I don't like a because I'm afraid of the dark.",
+       "key": "horror story. Extra word: poetry"
+      }
+     ]
+    },
+    {
+     "id": "6.48",
+     "page": 86,
+     "title": "VOCABULARY (Items 1-5) (5 marks)",
+     "shape": "picword",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "img": "workbook/img/g07s2/6_48_c1.png",
+       "options": [
+        "terrible",
+        "strange",
+        "secret",
+        "dark",
+        "gorgeous"
+       ],
+       "key": 3,
+       "stem": ""
+      },
+      {
+       "n": 2,
+       "img": "workbook/img/g07s2/6_48_c2.png",
+       "options": [
+        "terrible",
+        "strange",
+        "secret",
+        "dark",
+        "gorgeous"
+       ],
+       "key": 1,
+       "stem": ""
+      },
+      {
+       "n": 3,
+       "img": "workbook/img/g07s2/6_48_c3.png",
+       "options": [
+        "terrible",
+        "strange",
+        "secret",
+        "dark",
+        "gorgeous"
+       ],
+       "key": 4,
+       "stem": ""
+      },
+      {
+       "n": 4,
+       "img": "workbook/img/g07s2/6_48_c4.png",
+       "options": [
+        "terrible",
+        "strange",
+        "secret",
+        "dark",
+        "gorgeous"
+       ],
+       "key": 2,
+       "stem": ""
+      },
+      {
+       "n": 5,
+       "img": "workbook/img/g07s2/6_48_c5.png",
+       "options": [
+        "terrible",
+        "strange",
+        "secret",
+        "dark",
+        "gorgeous"
+       ],
+       "key": 0,
+       "stem": ""
+      }
+     ],
+     "noKey": false,
+     "_authored": true
+    },
+    {
+     "id": "6.50",
+     "page": 86,
+     "title": "GRAMMAR (Items 1-5) (5 marks)",
+     "shape": "grammar-typed",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "was solved",
+      "had read",
+      "is grown",
+      "was",
+      "are told"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The mystery __ by the detective last week",
+       "key": "was solved"
+      },
+      {
+       "n": 2,
+       "stem": "She said that she __ a charming story",
+       "key": "had read"
+      },
+      {
+       "n": 3,
+       "stem": "Coffee ___ in",
+       "key": "is grown"
+      },
+      {
+       "n": 4,
+       "stem": "They said that the library __ closed.",
+       "key": "was"
+      },
+      {
+       "n": 5,
+       "stem": "Many stories ___ about the lost city",
+       "key": "are told"
+      }
+     ]
+    },
+    {
+     "id": "6.52",
+     "page": 87,
+     "title": "READING 5 (Items 1-5) (5 marks)",
+     "shape": "reading-tf",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False (it was in a biography of a diver)",
+      "True",
+      "True",
+      "False (a book of poetry)"
+     ],
+     "_first": 1,
+     "type": "tf",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The game was played in the school library.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "The key was hidden in a recipe book.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Noor found the key.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "The teacher said that she would give a prize.",
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "The group won a drama book.",
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "6.54",
+     "page": 89,
+     "title": "LISTENING 1 (Items 1-5) (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What does the girl find in the story?",
+       "options": [
+        "workbook/img/g07s2/6_54_1_c1.png",
+        "workbook/img/g07s2/6_54_1_c2.png",
+        "workbook/img/g07s2/6_54_1_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "What does the boy want to choose?",
+       "options": [
+        "workbook/img/g07s2/6_54_2_c1.png",
+        "workbook/img/g07s2/6_54_2_c2.png",
+        "workbook/img/g07s2/6_54_2_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Who wrote the book?",
+       "options": [
+        "workbook/img/g07s2/6_54_3_c1.png",
+        "workbook/img/g07s2/6_54_3_c2.png",
+        "workbook/img/g07s2/6_54_3_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "Why is Hamad laughing?",
+       "options": [
+        "workbook/img/g07s2/6_54_4_c1.png",
+        "workbook/img/g07s2/6_54_4_c2.png",
+        "workbook/img/g07s2/6_54_4_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "Where was the recipe book bought?",
+       "options": [
+        "workbook/img/g07s2/6_54_5_c1.png",
+        "workbook/img/g07s2/6_54_5_c2.png",
+        "workbook/img/g07s2/6_54_5_c3.png"
+       ],
+       "key": 1
+      }
+     ],
+     "noKey": false,
+     "optionsType": "image",
+     "_authored": true
+    },
+    {
+     "id": "6.55",
+     "page": 90,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The new library was opened last month.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "The library was built in a new shopping centre.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "Stories are read to small children on Saturday mornings.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "Members can borrow ten books at a time.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "A reading challenge will be organised this summer.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "6.58",
+     "page": 92,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "An old golden bowl",
+      "A young detective (Mr Khalid)",
+      "A noise",
+      "A child",
+      "Under a tree in the garden"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "What was missing from the museum?",
+       "key": "An old golden bowl"
+      },
+      {
+       "n": 7,
+       "stem": "Who was sent to the museum?",
+       "key": "A young detective"
+      },
+      {
+       "n": 8,
+       "stem": "What did the guard hear at midnight?",
+       "key": "A noise"
+      },
+      {
+       "n": 9,
+       "stem": "Who found the bowl?",
+       "key": "A child"
+      },
+      {
+       "n": 10,
+       "stem": "Where was the bowl hidden?",
+       "key": "Under a tree in the garden"
+      }
+     ]
+    },
+    {
+     "id": "6.40",
+     "page": 150,
+     "title": "1 liked 2 was reading 3 lived 4 would 5 loved 6 was.",
+     "shape": "reading-tf",
+     "marks": null,
+     "want": null,
+     "_rawkeys": [
+      "liked",
+      "was reading",
+      "lived",
+      "would",
+      "loved",
+      "was"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "41 1 The book was written in 1950. 2 Dates are grown in",
+       "key": "liked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE1",
+   "name": "الوحدة E1",
+   "nameEn": "Unit E1",
+   "exercises": [
+    {
+     "id": "E1.1",
+     "page": 106,
+     "title": "LISTENING 1 (Items 1-5) (5 marks)",
+     "shape": "listen-pictures",
+     "marks": 5,
+     "want": 5,
+     "_first": 1,
+     "type": "textchoice",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the railway station?",
+       "options": [
+        "workbook/img/g07s2/E1_1_1_c1.png",
+        "workbook/img/g07s2/E1_1_1_c2.png",
+        "workbook/img/g07s2/E1_1_1_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "What did the park use to be?",
+       "options": [
+        "workbook/img/g07s2/E1_1_2_c1.png",
+        "workbook/img/g07s2/E1_1_2_c2.png",
+        "workbook/img/g07s2/E1_1_2_c3.png"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "What does the tourist need?",
+       "options": [
+        "workbook/img/g07s2/E1_1_3_c1.png",
+        "workbook/img/g07s2/E1_1_3_c2.png",
+        "workbook/img/g07s2/E1_1_3_c3.png"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "What time does the coach leave?",
+       "options": [
+        "workbook/img/g07s2/E1_1_4_c1.png",
+        "workbook/img/g07s2/E1_1_4_c2.png",
+        "workbook/img/g07s2/E1_1_4_c3.png"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Why was Huda late?",
+       "options": [
+        "workbook/img/g07s2/E1_1_5_c1.png",
+        "workbook/img/g07s2/E1_1_5_c2.png",
+        "workbook/img/g07s2/E1_1_5_c3.png"
+       ],
+       "key": 2
+      }
+     ],
+     "noKey": false,
+     "optionsType": "image",
+     "_authored": true
+    },
+    {
+     "id": "E1.2",
+     "page": 107,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The city was a fishing village three hundred years ago.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "The first hospital was opened before the first school.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "The airport was opened in 1990.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "The museum is in a new building.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "The museum is closed on Fridays.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "E1.3",
+     "page": 107,
+     "title": "GRAMMAR & VOCABULARY (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "E1.4",
+     "page": 108,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please stand behind the yellow line. The long train for the",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "A tall man is standing in the middle of the square. He him.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "Turn left here and go past the post office. Don't forget to",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "We were afraid when the loud siren came down the road.",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Ali is very happy. He bought a ticket for a famous place",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "E1.5",
+     "page": 109,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "In a small village in Dhofar",
+      "By bus",
+      "He got lost",
+      "A policeman",
+      "The public library"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Where did Salim live before?",
+       "key": "In a small village in Dhofar"
+      },
+      {
+       "n": 7,
+       "stem": "How did he go to school?",
+       "key": "By bus"
+      },
+      {
+       "n": 8,
+       "stem": "What happened at the roundabout?",
+       "key": "He got lost"
+      },
+      {
+       "n": 9,
+       "stem": "Who helped him?",
+       "key": "A policeman"
+      },
+      {
+       "n": 10,
+       "stem": "What is his favourite place now?",
+       "key": "The public library"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE2",
+   "name": "الوحدة E2",
+   "nameEn": "Unit E2",
+   "exercises": [
+    {
+     "id": "E2.3",
+     "page": 113,
+     "title": "GRAMMAR & VOCABULARY (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 2,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 3,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 4,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 5,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 6,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 7,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 8,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 9,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 10,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "E2.5",
+     "page": 115,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "In Sohar",
+      "A report about water problems",
+      "From a solar panel",
+      "That it might help small farms",
+      "Engineering"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Where does Rashid live?",
+       "key": "In Sohar"
+      },
+      {
+       "n": 7,
+       "stem": "What did he see on the news?",
+       "key": "A report about water problems"
+      },
+      {
+       "n": 8,
+       "stem": "How does the machine get its energy?",
+       "key": "From a solar panel"
+      },
+      {
+       "n": 9,
+       "stem": "What did one of the judges say?",
+       "key": "That it might help small farms"
+      },
+      {
+       "n": 10,
+       "stem": "What will Rashid study at university?",
+       "key": "Engineering"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE3",
+   "name": "الوحدة E3",
+   "nameEn": "Unit E3",
+   "exercises": [
+    {
+     "id": "E3.1",
+     "page": 118,
+     "title": "LISTENING Items 1-5) (5 marks)",
+     "shape": "listen",
+     "marks": 5,
+     "want": null,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What kind of book is it?",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "What does Mum need?",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "How does Hamad feel about the story?",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "What is the castle now?",
+       "key": "A"
+      },
+      {
+       "n": 5,
+       "stem": "What should students choose?",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "E3.4",
+     "page": 120,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The pages of this book show how to cook rice and fish.",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "The lines of this book are short, and the last words of the stars,",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "It was a dark night. A man with a torch looked at the were gone.",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "The hero of this book rides a dragon and fights a wizard",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "You can read a thousand books here for free. Please be",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "E3.5",
+     "page": 121,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "Every year in March",
+      "Writers and publishers",
+      "A biography of a famous explorer",
+      "That she was writing a mystery story for children",
+      "Visit the fair again"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "When is the book fair held?",
+       "key": "Every year in March"
+      },
+      {
+       "n": 7,
+       "stem": "Who was invited from all over the Arab world?",
+       "key": "Writers and publishers"
+      },
+      {
+       "n": 8,
+       "stem": "What did Hamad's father buy?",
+       "key": "A biography of a famous explorer"
+      },
+      {
+       "n": 9,
+       "stem": "What did the young writer say?",
+       "key": "That she was writing a mystery story for children"
+      },
+      {
+       "n": 10,
+       "stem": "What will Hamad do next year?",
+       "key": "Visit the fair again"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE4",
+   "name": "الوحدة E4",
+   "nameEn": "Unit E4",
+   "exercises": [
+    {
+     "id": "E4.1",
+     "page": 124,
+     "title": "LISTENING Items 1-5) (5 marks)",
+     "shape": "listen",
+     "marks": 5,
+     "want": null,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where does the bus to the airport leave from?",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "Where did children use to play?",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "What does Maryam want to be?",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "When does the centre open on Saturday?",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "What does Dad think about living on the Moon?",
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "id": "E4.2",
+     "page": 125,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "In the past, many cities were small.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "Experts say that cars will never be electric.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "Many people will work from home in the future.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "Doctors and teachers will not be needed.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "The speaker advises people to keep learning.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "E4.3",
+     "page": 125,
+     "title": "GRAMMAR & VOCABULARY (Items 1-10) (10 marks)",
+     "shape": "grammar-typed",
+     "marks": 10,
+     "want": 10,
+     "_rawkeys": [
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B",
+      "C",
+      "A",
+      "B"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 2,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 3,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 4,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 5,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 6,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 7,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      },
+      {
+       "n": 8,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "C"
+      },
+      {
+       "n": 9,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "A"
+      },
+      {
+       "n": 10,
+       "stem": "اختر الكلمة المختلفة",
+       "key": "B"
+      }
+     ]
+    },
+    {
+     "id": "E4.5",
+     "page": 127,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "In a small village in the mountains",
+      "Water from a well",
+      "A nurse",
+      "Thirty-five years",
+      "A doctor"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Where was Amal's grandmother born?",
+       "key": "In a small village in the mountains"
+      },
+      {
+       "n": 7,
+       "stem": "What did she use to carry every morning?",
+       "key": "Water from a well"
+      },
+      {
+       "n": 8,
+       "stem": "What did she dream of becoming?",
+       "key": "A nurse"
+      },
+      {
+       "n": 9,
+       "stem": "How long did she work in the hospital?",
+       "key": "Thirty-five years"
+      },
+      {
+       "n": 10,
+       "stem": "What does she hope Amal will become?",
+       "key": "A doctor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE5",
+   "name": "الوحدة E5",
+   "nameEn": "Unit E5",
+   "exercises": [
+    {
+     "id": "E5.4",
+     "page": 132,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please check the ingredients before you start. You need dish.",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "The hero walks through a dark forest, and a wizard in a heads.",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "He looks at the footprints on the floor and writes down museum last night.",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "Next year, she will finish her degree, and then she will",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "He wears a mask and a special suit and swims deep",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "E5.5",
+     "page": 133,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "For many years",
+      "A torch and a camera",
+      "A young woman",
+      "A tiny door under the stairs",
+      "A museum"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "How long has the house been empty?",
+       "key": "For many years"
+      },
+      {
+       "n": 7,
+       "stem": "What did the boys take with them?",
+       "key": "A torch and a camera"
+      },
+      {
+       "n": 8,
+       "stem": "Who wrote the letters?",
+       "key": "A young woman"
+      },
+      {
+       "n": 9,
+       "stem": "What did the key open?",
+       "key": "A tiny door under the stairs"
+      },
+      {
+       "n": 10,
+       "stem": "What will the house be next year?",
+       "key": "A museum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uE6",
+   "name": "الوحدة E6",
+   "nameEn": "Unit E6",
+   "exercises": [
+    {
+     "id": "E6.2",
+     "page": 137,
+     "title": "LISTENING 2 (Items 6-10) (5 marks)",
+     "shape": "listen-textoptions",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "True",
+      "False",
+      "True",
+      "False",
+      "True"
+     ],
+     "_first": 6,
+     "type": "tf",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The castle was built in 1700.",
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "The castle was never repaired.",
+       "key": 1
+      },
+      {
+       "n": 8,
+       "stem": "The museum has some old books and poems.",
+       "key": 0
+      },
+      {
+       "n": 9,
+       "stem": "The group will have lunch inside the tower.",
+       "key": 1
+      },
+      {
+       "n": 10,
+       "stem": "The coach will leave at four o'clock.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "E6.4",
+     "page": 138,
+     "title": "READING 1 (Items 1-5) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "_first": 1,
+     "type": "typed",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Please keep your passports and tickets with you. Your big",
+       "key": "A"
+      },
+      {
+       "n": 2,
+       "stem": "She cuts hair every day in her small shop, and many",
+       "key": "B"
+      },
+      {
+       "n": 3,
+       "stem": "The words of this book are in short lines, and they",
+       "key": "C"
+      },
+      {
+       "n": 4,
+       "stem": "in a red lorry came very fast, and the lights turned",
+       "key": "D"
+      },
+      {
+       "n": 5,
+       "stem": "He walks from room to room with a torch and a notebook, tonight.",
+       "key": "E"
+      }
+     ]
+    },
+    {
+     "id": "E6.5",
+     "page": 139,
+     "title": "READING 2 (Items 6-10) (5 marks)",
+     "shape": "reading",
+     "marks": 5,
+     "want": 5,
+     "_rawkeys": [
+      "Frankincense",
+      "Pictures taken from space",
+      "To a small place in Dhofar",
+      "A fort, broken bowls and old coins",
+      "That it might be somewhere else, under the sand"
+     ],
+     "_first": 6,
+     "type": "typed",
+     "items": [
+      {
+       "n": 6,
+       "stem": "What was sold in ?",
+       "key": "Frankincense"
+      },
+      {
+       "n": 7,
+       "stem": "What was used to find the old roads?",
+       "key": "Pictures taken from space"
+      },
+      {
+       "n": 8,
+       "stem": "Where did the paths lead?",
+       "key": "To a small place in Dhofar"
+      },
+      {
+       "n": 9,
+       "stem": "What did the scientists find when they dug?",
+       "key": "A fort, broken bowls and old coins"
+      },
+      {
+       "n": 10,
+       "stem": "What do some experts think about the real city?",
+       "key": "That it might be somewhere else, under the sand"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

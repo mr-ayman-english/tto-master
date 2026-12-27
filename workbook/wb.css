@@ -1,0 +1,164 @@
+/* Interactive workbook */
+#wbhome, #wbex { position: fixed; inset: 0; display: none; flex-direction: column; background: #F3EDE6; z-index: 40; }
+#wbhome.on, #wbex.on { display: flex; }
+.wbhead {
+  background: linear-gradient(160deg, #7A1526 0%, #5A0E1C 100%); color: #fff;
+  padding: 12px 12px; display: flex; align-items: center; gap: 10px; border-bottom: 3px solid #D4AF37;
+}
+.wbhead .ico { color: #fff; font-size: 24px; background: transparent; border: 0; padding: 6px 10px; }
+.wbhead .hdr { flex: 1; min-width: 0; }
+.wbhead .t { font-size: 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
+.wbhead .s { font-size: 12px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wbbody { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 14px 12px 90px; }
+
+.unithead { font-size: 15px; font-weight: 700; color: #6B1220; margin: 14px 4px 8px; }
+.excard {
+  display: flex; align-items: center; gap: 10px; width: 100%; text-align: right;
+  background: #fff; border: 0; border-radius: 13px; padding: 13px 13px; margin-bottom: 9px;
+  box-shadow: 0 1px 3px rgba(60,30,20,.12); border-right: 5px solid #6B1220; font-family: inherit;
+}
+.excard:active { background: #FBF5F0; }
+.excard .num {
+  min-width: 44px; height: 44px; border-radius: 11px; background: #F7E9E4; color: #6B1220;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px;
+  font-family: system-ui, Roboto, sans-serif;
+}
+.excard .mid { flex: 1; }
+.excard .n1 { display: block; font-size: 15px; font-weight: 700; color: #2A1712; }
+.excard .n2 { display: block; font-size: 12.5px; color: #8C7A72; margin-top: 3px; }
+.excard .score { font-size: 12.5px; font-weight: 700; color: #2E7D32; white-space: nowrap; }
+.excard .score.todo { color: #9A857B; font-weight: 400; }
+
+/* exercise */
+.exbar { position: absolute; left: 0; right: 0; bottom: 0; background: #141118; padding: 10px 12px;
+  display: flex; gap: 10px; align-items: center; border-top: 1px solid rgba(212,175,55,.35); }
+.exbar .btn { flex: 1; min-height: 46px; border-radius: 11px; border: 1px solid #4A3238; background: #33262B;
+  color: #fff; font-family: inherit; font-size: 15px; font-weight: 700; }
+.exbar .btn.go { background: #6B1220; border-color: #8E2135; }
+.exbar .btn:disabled { opacity: .45; }
+.exbar .res { color: #E8D9A8; font-size: 14px; font-weight: 700; padding: 0 6px; white-space: nowrap; }
+
+.q { background: #fff; border-radius: 13px; padding: 12px 13px; margin-bottom: 11px; box-shadow: 0 1px 3px rgba(60,30,20,.1); }
+.q .stem { font-size: 15px; line-height: 1.55; color: #241A17; display: flex; gap: 8px; }
+.q .n { color: #6B1220; font-weight: 700; font-family: system-ui, Roboto, sans-serif; min-width: 18px; }
+.opts { display: flex; flex-direction: column; gap: 7px; margin-top: 10px; }
+.opt {
+  display: flex; align-items: center; gap: 9px; text-align: right; width: 100%;
+  background: #FBF7F3; border: 1.5px solid #E7DCD2; border-radius: 10px; padding: 10px 11px;
+  font-family: inherit; font-size: 14.5px; color: #2A1712; min-height: 44px;
+}
+.opt .bub { width: 19px; height: 19px; border-radius: 50%; border: 2px solid #B9A79C; flex: none; }
+.opt.sel { border-color: #6B1220; background: #F7E9E4; }
+.opt.sel .bub { border-color: #6B1220; background: #6B1220; box-shadow: inset 0 0 0 3px #F7E9E4; }
+.opt.right { border-color: #2E7D32; background: #EDF7ED; }
+.opt.right .bub { border-color: #2E7D32; background: #2E7D32; box-shadow: inset 0 0 0 3px #EDF7ED; }
+.opt.wrong { border-color: #C62828; background: #FDECEC; }
+.opt.wrong .bub { border-color: #C62828; background: #C62828; box-shadow: inset 0 0 0 3px #FDECEC; }
+.opt .mark { margin-inline-start: auto; font-weight: 700; }
+.opt.right .mark { color: #2E7D32; }
+.opt.wrong .mark { color: #C62828; }
+
+.passage { background: #fff; border-radius: 13px; padding: 13px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(60,30,20,.1); }
+.passage h4 { margin: 0 0 8px; font-size: 15px; color: #6B1220; }
+.passage p { margin: 0; font-size: 14.5px; line-height: 1.75; color: #241A17; white-space: pre-wrap; }
+
+.audiobar { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 13px; padding: 12px;
+  margin-bottom: 12px; box-shadow: 0 1px 3px rgba(60,30,20,.1); }
+.audiobar .play { width: 48px; height: 48px; border-radius: 50%; border: 0; background: #6B1220; color: #fff; font-size: 19px; }
+.audiobar .lbl { flex: 1; font-size: 13.5px; color: #6B5A52; }
+.audiobar .tm { font-family: system-ui, Roboto, sans-serif; font-size: 12.5px; color: #8C7A72; }
+
+.wr .prompt { font-size: 15px; line-height: 1.7; margin-bottom: 10px; }
+.wr .plan { margin: 0 0 12px; padding-inline-start: 18px; color: #4A3B34; font-size: 14px; line-height: 1.8; }
+.wr textarea { width: 100%; min-height: 150px; border-radius: 12px; border: 1.5px solid #E7DCD2; padding: 11px;
+  font-family: inherit; font-size: 15px; line-height: 1.8; background: #fff; resize: vertical; }
+.wr .wc { font-size: 12.5px; color: #8C7A72; margin-top: 6px; }
+.helper { margin-top: 12px; background: #FFFCF6; border: 1px solid #EFE2C8; border-radius: 12px; padding: 12px; }
+.helper h5 { margin: 0 0 8px; font-size: 14px; color: #6B1220; }
+.helper ol, .helper ul { margin: 0; padding-inline-start: 18px; font-size: 14px; line-height: 1.9; color: #3A2C26; }
+.helper li { margin-bottom: 2px; }
+.opennote { margin-top: 10px; font-size: 12.5px; color: #96735F; background: #F7E9E4; padding: 8px 11px; border-radius: 9px; }
+.done-note { text-align: center; color: #2E7D32; font-weight: 700; font-size: 14px; margin: 6px 0 0; }
+.wbhead .ico.txt { font-size: 13px; font-weight: 700; background: rgba(255,255,255,.13); border-radius: 9px; padding: 8px 10px; }
+.qimg { margin-top: 9px; text-align: center; }
+.qimg img { max-width: 62%; max-height: 150px; border-radius: 8px; }
+.opts.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.opt.imgopt { flex-direction: column; padding: 6px; gap: 4px; }
+.opt.imgopt img { width: 100%; height: 74px; object-fit: contain; }
+.opt.imgopt .bub { width: 15px; height: 15px; }
+
+.opts.grid { direction: ltr; }
+
+.unithead.sub { font-size: 13px; color: #8C5A4A; margin: 10px 4px 6px; font-weight: 600; }
+
+.opts.typed { display: block; }
+.tin { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 2px solid #E0D3CB; border-radius: 12px;
+  font-size: 16px; background: #fff; color: #2B211E; }
+.tin:focus { outline: none; border-color: #8C1D2C; }
+.tin.right { border-color: #2E7D4F; background: #F1F8F3; }
+.tin.wrong { border-color: #B03A2E; background: #FDF2F0; }
+.ansnote { font-size: 13px; margin: 6px 2px 0; color: #6B5A52; }
+.ansnote.ok { color: #2E7D4F; font-weight: 600; }
+.ansnote.bad { color: #B03A2E; }
+
+.shownnote { display: block; font-size: 11px; color: #8C7A72; margin-top: 2px; }
+
+.qimg img { width: 100%; height: auto; display: block; }
+
+.qimg.line img { max-width: 100%; max-height: none; width: 100%; }
+.qimg.pic { padding: 4px 0; }
+.qimg.pic img { max-width: 58%; max-height: 190px; width: auto; height: auto; display: inline-block; border: 1px solid #e6e0d6; border-radius: 10px; }
+.qimg.pic.word img { border: 0; background: transparent; max-height: 120px; max-width: 46%; }
+
+/* letter-match tables: long texts once at the top, letter chips per item */
+.passage p { white-space: pre-line; }
+.opts.letters { flex-direction: row; flex-wrap: wrap; gap: 8px; direction: ltr; justify-content: flex-start; }
+.opt.lopt { width: 48px; min-height: 48px; padding: 0; justify-content: center;
+  font-weight: 700; font-size: 16px; border-radius: 12px; font-family: system-ui, Roboto, sans-serif; }
+
+.qimg.nat { text-align: center; }
+.qimg.nat img { width: auto; max-width: 100%; max-height: none; display: inline-block; }
+
+/* sentence lines cut from the printed page: one text size inside an exercise.
+   The crops are normalised to a 50 px ink height, so a fixed display height keeps
+   every item of the exercise at the same size and the number comes from the crop. */
+.qimg.stemimg img { height: 18px; width: auto; max-width: 100%; display: inline-block; }
+.qimg.stemimg { text-align: left; }
+html[dir="rtl"] .qimg.stemimg { text-align: left; }
+
+/* exam certificate */
+.cert{border:2px solid #C9A227;border-radius:16px;padding:18px 16px;margin:14px 0;text-align:center;
+  background:linear-gradient(180deg,#FFFDF3,#FFF6DA)}
+.cert-t{font-weight:700;color:#8C5A4A;font-size:15px;letter-spacing:.5px}
+.cert-x{margin-top:8px;font-size:14px;color:#3A2A24}
+.cert-m{font-size:44px;font-weight:800;color:#1F6B4A;margin:8px 0;direction:ltr}
+.cert-o{font-size:15px;color:#8C5A4A;margin-top:4px}
+.cert-b{font-size:12px;color:#8A7A72;margin-top:10px}
+/* practice balloon */
+.balloon{margin-top:8px;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.6}
+.balloon.ok{background:#EAF7EF;border:1px solid #BFE3CC}
+.balloon.bad{background:#FDEDEA;border:1px solid #F3C7BE}
+.balloon .ooka{display:block;font-weight:700;color:#1F6B4A;margin-bottom:4px}
+
+/* RULE: an image that is the question (or part of it) fills the card width; options go under it.
+   Nothing is capped by a fixed pixel height, and nothing shrinks to make the options fit. */
+.qimg img,
+.qimg.pic img,
+.qimg.pic.word img,
+.qimg.line img,
+.qimg.nat img { width: 100%; max-width: 100%; height: auto; max-height: none; display: block; margin: 0 auto; }
+.opt.imgopt { flex: 1 1 100%; }
+.opt.imgopt img { width: 100%; max-width: 100%; height: auto; max-height: none; object-fit: contain; }
+.opts.grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.qimg.stemimg img { height: auto; max-height: 22px; width: auto; }
+/* the printed word box stays visible while answering */
+.wordbox{position:sticky;top:0;z-index:5;background:#FFFDF7;border:1px solid #E3D9C6;border-radius:12px;
+  padding:8px 10px;margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.wordbox span{background:#F3EAD8;border-radius:8px;padding:3px 8px;white-space:nowrap}
+
+/* picture questions: two per row, each as wide as its cell; the answer sits under the picture */
+.picgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.picgrid .q{background:#FFFDF7;border:1px solid #EFE7D8;border-radius:12px;padding:8px}
+.picgrid .qimg img{width:100%;max-width:100%;height:auto;max-height:none;display:block;margin:0 auto}
+.picgrid .q .stem{font-size:13px;margin-bottom:6px}
+.picgrid .opts.typed{margin-top:6px}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#6B1220">
+<title>TTO Master</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="workbook/wb.css">
+<style>
+.firstload{position:fixed;top:0;left:0;right:0;z-index:99;background:#6B1220;color:#fff;
+ padding:8px 10px;display:flex;align-items:center;gap:8px;font-size:13px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.firstload.hidden{display:none}
+.firstload .fltxt{flex:0 0 auto}
+.firstload .flbar{flex:1 1 auto;height:6px;background:rgba(255,255,255,.25);border-radius:3px;overflow:hidden}
+.firstload .flbar i{display:block;height:100%;width:0;background:#F5C542;transition:width .2s}
+.firstload button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;
+ border-radius:6px;padding:3px 8px;font-size:12px;font-family:inherit}
+</style>
+</head>
+<body>
+
+<div id="firstload" class="firstload hidden" dir="rtl">
+  <div class="fltxt"><b id="flpct">0%</b> <span id="flmsg">جارٍ تحضير الكتاب للعمل بدون إنترنت</span></div>
+  <div class="flbar"><i id="flfill"></i></div>
+  <button id="flhide">إخفاء</button>
+</div>
+
+<div id="lib" class="screen">
+  <header class="libhead">
+    <div class="brand">TTO Master</div>
+    <div class="brandsub">مذكرات اللغة الإنجليزية &middot; أ. أيمن ممدوح</div>
+  </header>
+  <main id="liblist"></main>
+  <footer id="libfoot" class="libfoot"></footer>
+</div>
+
+<div id="reader" class="screen hidden">
+  <div id="topbar" class="bar top">
+    <button id="btnback" class="ico" aria-label="رجوع">&#8594;</button>
+    <div id="rtitle" class="rtitle">&nbsp;</div>
+    <div id="pageno" class="pageno">&nbsp;</div>
+    <button id="zoomout" class="ico sm" aria-label="تصغير">&minus;</button>
+    <button id="zoomin" class="ico sm" aria-label="تكبير">+</button>
+  </div>
+
+  <div id="scroll"><div id="pages"></div></div>
+
+  <div id="loading" class="loading">
+    <div class="spinner"></div>
+    <div id="loadtxt">جارٍ فتح الكتاب&hellip;</div>
+  </div>
+
+  <div id="bottombar" class="bar bottom">
+    <button id="btnprev" class="b">السابق</button>
+    <div class="jumpwrap">
+      <input id="jump" type="number" min="1" inputmode="numeric" placeholder="صفحة">
+      <button id="btngo" class="b small">انتقال</button>
+    </div>
+    <button id="btnnext" class="b">التالي</button>
+  </div>
+</div>
+
+<script src="pdfjs/pdf.js"></script>
+<script src="books.js"></script>
+<script src="workbook/wb.js"></script>
+<script src="app.js"></script>
+
+<script>
+(function(){
+  var TOTAL = 435, MB = 38;
+  var bar = document.getElementById('firstload'), pct = document.getElementById('flpct'),
+      fill = document.getElementById('flfill'), msg = document.getElementById('flmsg');
+  document.getElementById('flhide').onclick = function(){ bar.classList.add('hidden'); };
+  function show(done){
+    bar.classList.remove('hidden');
+    var p = Math.min(100, Math.round(done * 100 / TOTAL));
+    pct.textContent = p + '%';
+    fill.style.width = p + '%';
+    msg.textContent = 'جارٍ تحضير الكتاب للعمل بدون إنترنت — ' + Math.max(0, Math.round(MB * (1 - done / TOTAL))) + ' ميجابايت متبقية';
+  }
+  if (!('serviceWorker' in navigator)) { return; }
+  navigator.serviceWorker.addEventListener('message', function(e){
+    var d = e.data || {};
+    if (d.type === 'progress') { show(d.done); if (d.done >= d.total) setTimeout(function(){ bar.classList.add('hidden'); }, 1200); }
+  });
+  navigator.serviceWorker.register('sw.js').then(function(){
+    if (window.caches) {
+      caches.open('tto-g07s1-v1').then(function(c){ return c.keys(); }).then(function(k){
+        if (k.length && k.length < TOTAL) show(k.length);
+      }).catch(function(){});
+    }
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
