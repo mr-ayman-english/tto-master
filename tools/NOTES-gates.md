@@ -52,6 +52,12 @@ out-of-range gate.)
    worse; the safe half that stayed is "+2 when a part answers exactly as many items as the
    entry has". Doing this properly means writing down, per book, which printed part belongs to
    which entry, from the printed page - not inferring it from geometry.
+
+   Two dead ends, recorded so they are not repeated: ranking entries by page and the first
+   item's number changes nothing (every part starts at 1), and the y coordinate that would
+   separate two parts sharing a page is in items.raw.json but not in items.keyed.json, which is
+   what the join reads for the finished book. Read the y from items.raw.json, or write the
+   mapping down by hand.
 5. **A wrapped answer row** ("... · 3" then "True · 4 ...") is read only when the next line
    starts with a number. Lines continuing inside an open bracket are handled; the general case
    is not.
