@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var LS = window.localStorage;
-  var state = { book: null, data: null, ex: null, answers: {}, checked: false, last: 'home' };
+  var state = { book: null, data: null, ex: null, answers: {}, marked: {}, checked: false, last: 'home' };
   var homeEl, exEl;
 
   function $(id) { return document.getElementById(id); }
@@ -90,6 +90,7 @@
   function openExercise(ex) {
     state.ex = ex;
     state.answers = {};
+    state.marked = {};
     state.checked = false;
     state.last = 'ex';
     homeEl.classList.remove('on');
@@ -163,10 +164,12 @@
       opts[i].onclick = function () {
         if (state.checked) return;
         var qi = +this.getAttribute('data-i'), oi = +this.getAttribute('data-o');
+        if (state.marked[qi]) return;
         state.answers[qi] = oi;
         var group = exEl.querySelectorAll('.opt[data-i="' + qi + '"]');
         for (var k = 0; k < group.length; k++) group[k].classList.remove('sel');
         this.classList.add('sel');
+        markItem(qi);
         updateProgress();
       };
     }
@@ -175,9 +178,15 @@
       tins[t].oninput = function () {
         if (state.checked) return;
         var qi = +this.getAttribute('data-i');
+        if (state.marked[qi]) return;
         var v = this.value.trim();
         if (v) state.answers[qi] = this.value; else delete state.answers[qi];
         updateProgress();
+      };
+      tins[t].onchange = function () { var qi = +this.getAttribute('data-i'); markItem(qi); updateProgress(); };
+      tins[t].onblur = function () { var qi = +this.getAttribute('data-i'); markItem(qi); updateProgress(); };
+      tins[t].onkeydown = function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); var qi = +this.getAttribute('data-i'); markItem(qi); updateProgress(); this.blur(); }
       };
     }
     if (ex.audio) wireAudio(ex);
@@ -236,10 +245,12 @@
 
   function updateProgress() {
     if (state.ex.noKey) return;
-    var total = state.ex.items.length, answered = Object.keys(state.answers).length;
-    $('exres').innerHTML = '<span dir="ltr">' + answered + ' / ' + total + '</span>';
-    $('exCheck').disabled = isExam(state.ex) ? false : answered < total;
-    if (answered === total && !state.checked) check();
+    var total = state.ex.items.length;
+    var markedCount = Object.keys(state.marked).length, rightCount = 0;
+    for (var mk in state.marked) { if (state.marked[mk] === 'right') rightCount++; }
+    var answered = Object.keys(state.answers).length;
+    $('exres').innerHTML = '<span dir="ltr">' + (markedCount ? rightCount : answered) + ' / ' + total + '</span>';
+    $('exCheck').disabled = isExam(state.ex) ? false : markedCount < total;
   }
 
   var OOKA_LINES = ['Well done!', 'Great job!', 'That is right!', 'Nice work!', 'Exactly!', 'Keep it up!'];
@@ -319,74 +330,81 @@
     return '';
   }
 
-  function check() {
-    var ex = state.ex, score = 0;
-    if (isExam(ex)) return;              // exams never correct while answering
-    if (ex.noKey) return;
-    state.checked = true;
-    var scoredTotal = 0, shownCount = 0;
-    ex.items.forEach(function (it, idx) {
-      var ans = state.answers[idx];
-      if (ex.type === 'typed') {
-        var inp = exEl.querySelector('.tin[data-i="' + idx + '"]');
-        var acc = Array.isArray(it.key) ? it.key : [it.key];
-        var norm = function (t) { return String(t == null ? '' : t).toLowerCase().replace(/[\u2019']/g, "'").replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim(); };
-        var mine = norm(ans);
-        var ok = false;
-        for (var q = 0; q < acc.length; q++) { if (norm(acc[q]) === mine && mine) { ok = true; break; } }
-        if (it.uncertain) {
-          shownCount++;
-          if (inp) inp.classList.add('shown');
-          if (inp) inp.insertAdjacentHTML('afterend', it.noanswer
+  function markItem(idx) {
+    var ex = state.ex;
+    if (!ex || isExam(ex) || ex.noKey) return;
+    if (state.marked[idx]) return;
+    var it = ex.items[idx], ans = state.answers[idx];
+    if (ans === undefined || ans === null || ans === '') return;
+    if (ex.type === 'typed') {
+      var inp = exEl.querySelector('.tin[data-i="' + idx + '"]');
+      var acc = Array.isArray(it.key) ? it.key : [it.key];
+      var norm = function (v) { return String(v == null ? '' : v).toLowerCase().replace(/[\u2019']/g, "'").replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim(); };
+      var mine = norm(ans), ok = false;
+      for (var q = 0; q < acc.length; q++) { if (norm(acc[q]) === mine && mine) { ok = true; break; } }
+      if (it.uncertain) {
+        state.marked[idx] = 'shown';
+        if (inp) {
+          inp.classList.add('shown');
+          inp.insertAdjacentHTML('afterend', it.noanswer
             ? '<div class="ansnote" dir="auto">مش بيتصحح — مفيش إجابة في مفتاح الكتاب</div>'
             : '<div class="ansnote" dir="auto">الإجابة: <span dir="ltr" style="unicode-bidi:isolate">' + esc(acc[0] || '') + '</span></div>');
-          return;
-        }
-        scoredTotal++;
-        if (ok) score++;
-        if (inp) { inp.classList.add(ok ? 'right' : 'wrong'); inp.readOnly = true; }
-        if (inp) {
-          var ref = unitStudyTitle(ex);
-          var html = ok
-            ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
-            : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: <span dir="ltr" style="unicode-bidi:isolate">' + esc(acc[0] || '') + '</span>'
-              + (ref ? '<br>راجع: ' + esc(ref) : '') + '</div>';
-          inp.insertAdjacentHTML('afterend', html);
         }
         return;
       }
-      var group = exEl.querySelectorAll('.opt[data-i="' + idx + '"]');
-      var right = ans === it.key;
-      if (right) score++;
-      for (var k = 0; k < group.length; k++) {
-        var oi = +group[k].getAttribute('data-o');
-        if (oi === it.key) group[k].classList.add('right');
-        if (oi === ans && !right) group[k].classList.add('wrong');
-        group[k].classList.remove('sel');
-        if (oi === it.key) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10003;</span>');
-        else if (oi === ans && !right) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10007;</span>');
-      }
-      if (group.length) {
-        var gref = unitStudyTitle(ex);
-        var ghtml = right
+      state.marked[idx] = ok ? 'right' : 'wrong';
+      if (inp) { inp.classList.add(ok ? 'right' : 'wrong'); inp.readOnly = true; }
+      if (inp) {
+        var ref = unitStudyTitle(ex);
+        var html = ok
           ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
-          : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: ' + balloonAnswer((it.options && it.options[it.key]) || '')
-            + (gref ? '<br>راجع: ' + esc(gref) : '') + '</div>';
-        group[0].parentNode.insertAdjacentHTML('afterend', ghtml);
+          : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: <span dir="ltr" style="unicode-bidi:isolate">' + esc(acc[0] || '') + '</span>'
+            + (ref ? '<br>راجع: ' + esc(ref) : '') + '</div>';
+        inp.insertAdjacentHTML('afterend', html);
       }
+      return;
+    }
+    var group = exEl.querySelectorAll('.opt[data-i="' + idx + '"]');
+    if (!group.length) return;
+    var right = ans === it.key;
+    state.marked[idx] = right ? 'right' : 'wrong';
+    for (var k = 0; k < group.length; k++) {
+      var oi = +group[k].getAttribute('data-o');
+      if (oi === it.key) group[k].classList.add('right');
+      if (oi === ans && !right) group[k].classList.add('wrong');
+      group[k].classList.remove('sel');
+      if (oi === it.key) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10003;</span>');
+      else if (oi === ans && !right) group[k].insertAdjacentHTML('beforeend', '<span class="mark">&#10007;</span>');
+    }
+    var gref = unitStudyTitle(ex);
+    var ghtml = right
+      ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
+      : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: ' + balloonAnswer((it.options && it.options[it.key]) || '') + (gref ? '<br>راجع: ' + esc(gref) : '') + '</div>';
+    group[0].parentNode.insertAdjacentHTML('afterend', ghtml);
+  }
+
+  function check() {
+    var ex = state.ex;
+    if (isExam(ex)) return;
+    if (ex.noKey) return;
+    ex.items.forEach(function (it, idx) { markItem(idx); });
+    state.checked = true;
+    var total = ex.items.length, score = 0, shownCount = 0;
+    ex.items.forEach(function (it, idx) {
+      var r = state.marked[idx];
+      if (r === 'shown') shownCount++;
+      else if (r === 'right') score++;
     });
-    var denom = (ex.type === 'typed' && scoredTotal) ? scoredTotal : ex.items.length;
-    $('exres').innerHTML = '<span dir="ltr">' + score + ' / ' + denom + '</span>' +
+    $('exres').innerHTML = '<span dir="ltr">' + score + ' / ' + total + '</span>' +
       (shownCount ? '<span class="shownnote">' + shownCount + ' بيتعرض إجابته</span>' : '');
     $('exCheck').disabled = true;
     $('exCheck').textContent = 'النتيجة';
-    try { LS.setItem(doneKey(ex.id), JSON.stringify({ score: score, total: denom, t: Date.now() })); } catch (e) {}
+    try { LS.setItem(doneKey(ex.id), JSON.stringify({ score: score, total: total, t: Date.now() })); } catch (e) {}
     exEl.querySelector('#exBody').insertAdjacentHTML('beforeend',
       '<p class="done-note" dir="auto">' + (shownCount
-        ? ('اتصحح ' + score + ' من ' + denom + '، و' + shownCount + ' بيتعرض إجابته.')
-        : (score === denom ? 'ممتاز! كل الإجابات صحيحة.' : 'راجع الإجابات الخاطئة بالأحمر.')) + '</p>');
+        ? ('اتصحح ' + score + ' من ' + total + '، و' + shownCount + ' بيتعرض إجابته.')
+        : (score === total ? 'ممتاز! كل الإجابات صحيحة.' : 'راجع الإجابات الخاطئة بالأحمر.')) + '</p>');
   }
-
 
   function renderStudy(ex) {
     var head = '<div class="wbhead"><button class="ico" id="exBack">&#8594;</button>' +
