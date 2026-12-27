@@ -76,6 +76,8 @@ def gate_unkeyed(data):
         for e in u['exercises']:
             if e.get('type') in ('study', 'open') or not e.get('items'):
                 continue
+            if e.get('noKeyBook'):
+                continue          # the book prints no answer for this section
             for it in e.get('items', []):
                 if it.get('key') is None and not (it.get('key_text') or '').strip():
                     bad.append((e['id'], it['n'], (it.get('stem') or '')[:40]))

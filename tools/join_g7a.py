@@ -126,12 +126,20 @@ def main():
         if u == 'Welcome' and e['page'] >= 11 and sec == 'Unit Quiz':
             sec = e['name'] = 'Exam'
         if sec == 'Exam':
-            parts = exam_parts(u)
-            k = (u, 'Exam')
-            i = seq.get(k, 0)
-            seq[k] = i + 1
-            if i < len(parts):
-                ans = parts[i]
+            parts = [p for p in exam_parts(u) if p]
+            nums = {str(it['n']) for it in e['items']}
+            # choose the printed part whose numbering actually covers this entry's items,
+            # rather than trusting the order they happen to be printed in
+            best, score = None, -1
+            for pt in parts:
+                sc = len(nums & set(pt.keys()))
+                if sc > score:
+                    best, score = pt, sc
+            if best is not None and score > 0:
+                parts.remove(best)
+                ans = best
+            else:
+                ans = None
             got = 0
             for it in e['items']:
                 v = (ans or {}).get(str(it['n']))
@@ -208,6 +216,9 @@ def main():
             got += 1
         e['keyed'] = got
         e['total'] = len(e['items'])
+        if got == 0 and ans is None:
+            # the book prints no answer row for this section at all
+            e['noKeyBook'] = True
         if got: covered += got
         else: missed += len(e['items'])
         report.append((e['page'], u, sec[:18], (e.get('letter') or '-'), got, len(e['items'])))

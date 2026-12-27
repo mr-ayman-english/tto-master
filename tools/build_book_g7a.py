@@ -82,6 +82,8 @@ def main():
             ex['items'].append(row)
         if not any('key' in r for r in ex['items']):
             ex['noKey'] = True
+        if e.get('noKeyBook'):
+            ex['noKeyBook'] = True
         if unit not in units:
             units[unit] = {'id': unit_code(unit), 'title': unit, 'titleAr': UNIT_NAME[unit], 'exercises': []}
             order.append(unit)

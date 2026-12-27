@@ -9,8 +9,7 @@
    "3": "b (puppeteer)",
    "4": "a (planetarium)",
    "5": "c"
-  },
-  "raw": "1 a (clown) · 2 b (aquarium) · 3 b (puppeteer) · 4 a (planetarium) · 5 c (costume designer)"
+  }
  },
  {
   "unit": "Unit 1",
@@ -22,8 +21,7 @@
    "3": "theme park",
    "4": "science museum",
    "5": "season"
-  },
-  "raw": "1 tickets · 2 audience · 3 theme park · 4 science museum · 5 season"
+  }
  },
  {
   "unit": "Unit 1",
@@ -35,8 +33,7 @@
    "3": "c (soft play centre)",
    "4": "a (art",
    "5": "b (stunt performers)"
-  },
-  "raw": "1 a (theme park) · 2 b (comedian) · 3 c (soft play centre) · 4 a (art"
+  }
  },
  {
   "unit": "Unit 1",
@@ -48,8 +45,7 @@
    "3": "b (light)",
    "4": "c (October)",
    "5": "a"
-  },
-  "raw": "1 b (camera operator) · 2 a (ice rink) · 3 b (light) · 4 c (October) · 5 a"
+  }
  },
  {
   "unit": "Unit 1",
@@ -61,8 +57,7 @@
    "3": "a",
    "4": "c",
    "5": "a"
-  },
-  "raw": "1 b · 2 b · 3 a · 4 c · 5 a"
+  }
  },
  {
   "unit": "Unit 1",
@@ -74,8 +69,7 @@
    "3": "b",
    "4": "b",
    "5": "c"
-  },
-  "raw": "1 b · 2 c · 3 b · 4 b · 5 c"
+  }
  },
  {
   "unit": "Unit 1",
@@ -87,8 +81,7 @@
    "3": "b",
    "4": "b",
    "5": "a"
-  },
-  "raw": "1 a · 2 b · 3 b · 4 b · 5 a"
+  }
  },
  {
   "unit": "Unit 1",
@@ -101,8 +94,7 @@
    "5": "False (Dad has had",
    "6": "True",
    "7": "False (they are flying home to"
-  },
-  "raw": "1 True · 2 False (they went to the cinema on Sunday evening) · 3 True · 4 False (they aren't going out on Monday evening) · 5 False (Dad has had the tickets since September) · 6 True · 7 False (they are flying home to Khasab)"
+  }
  },
  {
   "unit": "Unit 1",
@@ -114,8 +106,7 @@
    "3": "b (since)",
    "4": "c (for)",
    "5": "a (for)"
-  },
-  "raw": "1 b (since) · 2 b (for) · 3 b (since) · 4 c (for) · 5 a (for)"
+  }
  },
  {
   "unit": "Unit 1",
@@ -127,8 +118,7 @@
    "3": "for",
    "4": "for",
    "5": "since"
-  },
-  "raw": "1 since · 2 since · 3 for · 4 for · 5 since"
+  }
  },
  {
   "unit": "Unit 1",
@@ -140,8 +130,7 @@
    "3": "a (aren't going)",
    "4": "b (is",
    "5": "a (Are … going)"
-  },
-  "raw": "1 a (are visiting) · 2 a (am meeting) · 3 a (aren't going) · 4 b (is performing) · 5 a (Are … going)"
+  }
  },
  {
   "unit": "Unit 1",
@@ -151,8 +140,7 @@
    "1": "a",
    "2": "b",
    "3": "b"
-  },
-  "raw": "1 a · 2 b · 3 b"
+  }
  },
  {
   "unit": "Unit 1",
@@ -161,8 +149,7 @@
   "answers": {
    "1": "planetarium (the others are people with entertainment jobs)",
    "2": "writer"
-  },
-  "raw": "1 planetarium (the others are people with entertainment jobs) · 2 writer"
+  }
  },
  {
   "unit": "Unit 1",
@@ -171,8 +158,7 @@
   "answers": {
    "3": "winter (the others are",
    "4": "ticket (the others are kinds of energy)"
-  },
-  "raw": "(the others are places of entertainment) · 3 winter (the others are months; winter is a season) · 4 ticket (the others are kinds of energy) · 5 because (the others are time words)"
+  }
  },
  {
   "unit": "Unit 1",
@@ -188,8 +174,7 @@
    "7": "for",
    "8": "is visiting",
    "9": "needs"
-  },
-  "raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't"
+  }
  },
  {
   "unit": "Unit 1",
@@ -204,23 +189,21 @@
    "6": "(evening shows with) clowns and puppeteers",
    "7": "(at) ten (o'clock at night)",
    "8": "children under five",
-   "9": "comfortable shoes,",
-   "10": "a soft play centre"
-  },
-  "raw": "1 b · 2 a · 3 b · 4 a · 5 b · 6 (evening shows with) clowns and puppeteers · 7 (at) ten (o'clock at night) · 8 children under five · 9 comfortable shoes, a hat and a camera · 10 a soft play centre"
+   "9": "comfortable shoes,"
+  }
  },
  {
   "unit": "Unit 1",
   "label": "Exam Vocabulary",
   "page": 127,
   "answers": {
+   "10": "a soft play centre",
    "1": "a",
    "2": "b",
    "3": "c",
    "4": "a",
    "5": "c"
-  },
-  "raw": "1 a · 2 b · 3 c · 4 a · 5 c"
+  }
  },
  {
   "unit": "Unit 1",
@@ -232,8 +215,7 @@
    "3": "a",
    "4": "a",
    "5": "b"
-  },
-  "raw": "1 b · 2 b · 3 a · 4 a · 5 b"
+  }
  },
  {
   "unit": "Unit 1",
@@ -243,52 +225,26 @@
    "5": "True",
    "6": "False (two robots danced)",
    "7": "True"
-  },
-  "raw": "the planets) · 5 True · 6 False (two robots danced) · 7 True"
- },
- {
-  "unit": "Unit 1",
-  "label": "Keep Practising A",
-  "page": 127,
-  "answers": {
-   "1": "a (animator)",
-   "2": "b (since)",
-   "3": "a (am meeting)",
-   "4": "a (bowling)",
-   "5": "a (before)"
   }
  },
  {
   "unit": "Unit 1",
-  "label": "Keep Practising B",
+  "label": "Keep Practising",
   "page": 127,
   "answers": {
    "1": "stage",
    "2": "since",
    "3": "December",
-   "4": "audience",
-   "5": "electricity"
+   "4": "audience"
   }
  },
  {
   "unit": "Unit 1",
-  "label": "Keep Practising C",
-  "page": 127,
-  "answers": {
-   "1": "for",
-   "2": "are flying",
-   "3": "since",
-   "4": "is performing",
-   "5": "for"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Keep Practising D",
+  "label": "Keep Practising C–D",
   "page": 127,
   "answers": {
    "1": "May",
-   "2": "November",
+   "2": "are flying",
    "3": "March",
    "4": "summer",
    "5": "December"
@@ -296,19 +252,7 @@
  },
  {
   "unit": "Unit 1",
-  "label": "Keep Practising E",
-  "page": 128,
-  "answers": {
-   "1": "a (presenter)",
-   "2": "a (are going)",
-   "3": "b (since)",
-   "4": "c (3D cinema)",
-   "5": "a (costume designer)"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Keep Practising F",
+  "label": "Keep Practising E–F",
   "page": 128,
   "answers": {
    "1": "tickets",
@@ -328,8 +272,7 @@
    "3": "b",
    "4": "b",
    "5": "a"
-  },
-  "raw": "G: 1 a · 2 b · 3 b · 4 b · 5 a"
+  }
  },
  {
   "unit": "Unit 2",
@@ -341,8 +284,7 @@
    "3": "a (sting)",
    "4": "d (fin)",
    "5": "b (roar)"
-  },
-  "raw": "1 b (beak) · 2 c (hump) · 3 a (sting) · 4 d (fin) · 5 b (roar)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -354,8 +296,7 @@
    "3": "horns",
    "4": "scales",
    "5": "whiskers"
-  },
-  "raw": "1 flippers · 2 claws · 3 horns · 4 scales · 5 whiskers"
+  }
  },
  {
   "unit": "Unit 2",
@@ -367,8 +308,7 @@
    "3": "a (digs)",
    "4": "b (run away)",
    "5": "c (hides)"
-  },
-  "raw": "1 b (spines) · 2 c (curls up) · 3 a (digs) · 4 b (run away) · 5 c (hides)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -380,8 +320,7 @@
    "3": "a (cannot fly)",
    "4": "c (beak)",
    "5": "b (on one leg)"
-  },
-  "raw": "1 b (flamingo) · 2 c (pink) · 3 a (cannot fly) · 4 c (beak) · 5 b (on one leg)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -392,8 +331,7 @@
    "2": "c (fifty centimetres)",
    "3": "c (in the late afternoon)",
    "5": "The penguins (penguins)"
-  },
-  "raw": "1 b (nine o'clock) · 2 c (fifty centimetres) · 3 c (in the late afternoon) · 4 At half past eleven · 5 The penguins (penguins)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -405,8 +343,7 @@
    "3": "c (nine metres)",
    "4": "b (orange fur with",
    "5": "c (go a long time without water)"
-  },
-  "raw": "1 c (beaver) · 2 a (in rivers) · 3 c (nine metres) · 4 b (orange fur with black stripes) · 5 c (go a long time without water)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -418,24 +355,22 @@
    "3": "b (20 centimetres)",
    "4": "c (leaves)",
    "5": "b (vertebrate reptile)",
-   "6": "c (lakes, ponds and rivers in",
-   "7": "c (15 kilograms)",
-   "8": "b (breathe)"
-  },
-  "raw": "1 d (invertebrate insect) · 2 b (forests in Australia) · 3 b (20 centimetres) · 4 c (leaves) · 5 b (vertebrate reptile) · 6 c (lakes, ponds and rivers in South America) · 7 c (15 kilograms) · 8 b (breathe)"
+   "6": "c (lakes, ponds and rivers in"
+  }
  },
  {
   "unit": "Unit 2",
   "label": "Grammar Ex. A",
   "page": 131,
   "answers": {
+   "7": "c (15 kilograms)",
+   "8": "b (breathe)",
    "1": "b (might)",
    "2": "a (must)",
    "3": "c (can't)",
    "4": "d (could)",
    "5": "b (must)"
-  },
-  "raw": "1 b (might) · 2 a (must) · 3 c (can't) · 4 d (could) · 5 b (must)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -447,8 +382,7 @@
    "3": "can't",
    "4": "might / may / could",
    "5": "must"
-  },
-  "raw": "1 must · 2 could / might / may · 3 can't · 4 might / may / could · 5 must"
+  }
  },
  {
   "unit": "Unit 2",
@@ -460,8 +394,7 @@
    "3": "don't protect / will die",
    "4": "will be /",
    "5": "touch / will hurt"
-  },
-  "raw": "1 come / will see · 2 rains / will be · 3 don't protect / will die · 4 will be / roars · 5 touch / will hurt"
+  }
  },
  {
   "unit": "Unit 2",
@@ -472,8 +405,7 @@
    "2": "…you will see the",
    "3": "…it will hunt the smaller animals",
    "5": "…they will die out. (Accept any"
-  },
-  "raw": "Sample answers: 1 …bees will come to our garden. · 2 …you will see the animals eating their breakfast. · 3 …it will hunt the smaller animals. · 4 …I will run away / I will call for help. · 5 …they will die out. (Accept any logical ending with will + verb.)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -485,8 +417,7 @@
    "3": "crazy about",
    "4": "not keen on",
    "5": "at all"
-  },
-  "raw": "1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all"
+  }
  },
  {
   "unit": "Unit 2",
@@ -497,21 +428,19 @@
    "2": "It can't be a",
    "3": "If you come with us, you'll see the oryx",
    "4": "If it rains tomorrow, we'll stay at home",
-   "5": "It might be a baby panda",
-   "6": "If a bee stings you, it will hurt"
-  },
-  "raw": "1 It must be a bird. Look — it has a beak and wings! · 2 It can't be a fish. Fish don't live in trees. · 3 If you come with us, you'll see the oryx. · 4 If it rains tomorrow, we'll stay at home. · 5 It might be a baby panda. · 6 If a bee stings you, it will hurt."
+   "5": "It might be a baby panda"
+  }
  },
  {
   "unit": "Unit 2",
   "label": "Grammar Ex. F",
   "page": 131,
   "answers": {
+   "6": "If a bee stings you, it will hurt",
    "1": "Do you like butterflies? → I'm crazy about them!",
    "3": "Do you like cats? →",
    "4": "Do you like bees? → I don't mind them — they help"
-  },
-  "raw": "Sample answers: 1 Do you like butterflies? → I'm crazy about them! · 2 Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? → I quite like them. · 4 Do you like bees? → I don't mind them — they help plants grow. (Accept any correct question + a panel phrase.)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -528,8 +457,7 @@
    "8": "might / may / could",
    "9": "rains",
    "10": "I can't stand them"
-  },
-  "raw": "1 a · 2 b · 3 b · 4 b · 5 a · 6 curls · 7 roar · 8 might / may / could · 9 rains · 10 I can't stand them."
+  }
  },
  {
   "unit": "Unit 2",
@@ -544,23 +472,21 @@
    "6": "Four metres",
    "7": "Different",
    "8": "Near the lake",
-   "9": "(It was)",
-   "10": "A (small) toy panda"
-  },
-  "raw": "1 b (his school) · 2 c (eight o'clock) · 3 a (Jumbo) · 4 c (eleven) · 5 b (three metres) · 6 Four metres · 7 Different · 8 Near the lake · 9 (It was) sleeping · 10 A (small) toy panda"
+   "9": "(It was)"
+  }
  },
  {
   "unit": "Unit 2",
   "label": "Vocabulary (5)",
   "page": 133,
   "answers": {
+   "10": "A (small) toy panda",
    "1": "a (horns)",
    "2": "b (fin)",
    "3": "c (spines)",
    "4": "b (flew away)",
    "5": "a (flippers)"
-  },
-  "raw": "1 a (horns) · 2 b (fin) · 3 c (spines) · 4 b (flew away) · 5 a (flippers)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -572,8 +498,7 @@
    "3": "might / may / could",
    "4": "will drink",
    "5": "must"
-  },
-  "raw": "1 can't · 2 drop · 3 might / may / could · 4 will drink · 5 must"
+  }
  },
  {
   "unit": "Unit 2",
@@ -586,8 +511,7 @@
    "4": "False (at night)",
    "5": "True",
    "7": "True"
-  },
-  "raw": "1 False (cold mountains) · 2 True · 3 True · 4 False (at night) · 5 True · 6 False (only a few thousand) · 7 True"
+  }
  },
  {
   "unit": "Unit 2",
@@ -602,8 +526,7 @@
    "6": "a (one)",
    "7": "b",
    "8": "c (stay calm and quiet)"
-  },
-  "raw": "1 b · 2 c (pollen) · 3 b · 4 a (hive) · 5 c (forty thousand) · 6 a (one) · 7 b (frightened) · 8 c (stay calm and quiet)"
+  }
  },
  {
   "unit": "Unit 2",
@@ -611,8 +534,7 @@
   "page": 133,
   "answers": {
    "00": "words"
-  },
-  "raw": "Marking guide: use of ALL fact-file information in full sentences 5 · organisation & clear order 3 · unit vocabulary & adjectives 4 · grammar & it's / its used correctly 2 · spelling & punctuation 1. Full marks need at least 100 words."
+  }
  },
  {
   "unit": "Unit 3",
@@ -624,8 +546,7 @@
    "3": "b (takes off)",
    "4": "a (get on)",
    "5": "c"
-  },
-  "raw": "1 a (passport) · 2 b (washbag) · 3 b (takes off) · 4 a (get on) · 5 c (toothbrush)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -637,8 +558,7 @@
    "3": "flip-flops",
    "4": "umbrella",
    "5": "suitcase"
-  },
-  "raw": "1 medicine · 2 charger · 3 flip-flops · 4 umbrella · 5 suitcase"
+  }
  },
  {
   "unit": "Unit 3",
@@ -650,8 +570,7 @@
    "3": "b (catch)",
    "4": "a (explore)",
    "5": "a (can't wait)"
-  },
-  "raw": "1 a (pack) · 2 a (raincoat) · 3 b (catch) · 4 a (explore) · 5 a (can't wait)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -663,8 +582,7 @@
    "3": "c (arrives)",
    "4": "a (leave)",
    "5": "b (shampoo"
-  },
-  "raw": "1 a (guidebook) · 2 b (pillow) · 3 c (arrives) · 4 a (leave) · 5 b (shampoo and soap)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -676,8 +594,7 @@
    "3": "c",
    "4": "an app",
    "5": "half past seven (7.30)"
-  },
-  "raw": "1 b · 2 a · 3 c · 4 an app · 5 half past seven (7.30)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -689,8 +606,7 @@
    "3": "c (seven)",
    "4": "b (half past two)",
    "5": "a (in"
-  },
-  "raw": "1 b (three) · 2 b (eleven o'clock) · 3 c (seven) · 4 b (half past two) · 5 a (in ten minutes)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -702,8 +618,7 @@
    "3": "it is too rough (in",
    "4": "five (days)",
    "5": "half past six (6.30)"
-  },
-  "raw": "1 twenty to ten (9.40) · 2 the (beautiful) waterfalls · 3 it is too rough (in July) · 4 five (days) · 5 half past six (6.30)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -712,8 +627,7 @@
   "answers": {
    "1": "True",
    "2": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
-  },
-  "raw": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3"
+  }
  },
  {
   "unit": "Unit 3",
@@ -725,8 +639,7 @@
    "6": "True",
    "7": "False (the",
    "9": "a.m. and arrives at school at about 11 a.m.)"
-  },
-  "raw": "True · 4 False (the pool is brand-new) · 5 True · 6 True · 7 False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -738,8 +651,7 @@
    "3": "b (will",
    "4": "c (is going to rain — black clouds)",
    "5": "a (won't be"
-  },
-  "raw": "1 a (are going to fly — plan + tickets) · 2 a (are going to lose) · 3 b (will help — offer now) · 4 c (is going to rain — black clouds) · 5 a (won't be — promise)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -751,8 +663,7 @@
    "3": "isn't going to take",
    "4": "Are … going to",
    "5": "will download"
-  },
-  "raw": "1 are going to fly · 2 will buy · 3 isn't going to take · 4 Are … going to pack · 5 will download"
+  }
  },
  {
   "unit": "Unit 3",
@@ -764,8 +675,7 @@
    "3": "does … leave",
    "4": "takes off",
    "5": "do … land"
-  },
-  "raw": "1 leaves · 2 arrives · 3 does … leave · 4 takes off · 5 do … land"
+  }
  },
  {
   "unit": "Unit 3",
@@ -776,8 +686,7 @@
    "2": "I'm excited about",
    "3": "I'm worried about",
    "4": "I'm really"
-  },
-  "raw": "1 I can't wait for · 2 I'm excited about · 3 I'm worried about · 4 I'm really"
+  }
  },
  {
   "unit": "Unit 3",
@@ -789,8 +698,7 @@
    "3": "will phone",
    "4": "are going to travel",
    "5": "does"
-  },
-  "raw": "1 is going to take · 2 leaves · 3 will phone · 4 are going to travel · 5 does … arrive"
+  }
  },
  {
   "unit": "Unit 3",
@@ -806,8 +714,7 @@
    "7": "seat",
    "8": "charger",
    "9": "umbrella"
-  },
-  "raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 passport · 7 seat · 8 charger · 9 umbrella · 10 explore"
+  }
  },
  {
   "unit": "Unit 3",
@@ -824,8 +731,7 @@
    "8": "eighteen rials",
    "9": "the old souq",
    "10": "four o'clock (4 p.m.)"
-  },
-  "raw": "1 a · 2 c · 3 b · 4 c · 5 b · 6 half past six (6.30) · 7 a pillow · 8 eighteen rials · 9 the old souq · 10 four o'clock (4 p.m.)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -837,8 +743,7 @@
    "3": "c (suitcase)",
    "4": "a (catch)",
    "5": "b"
-  },
-  "raw": "1 a (passport) · 2 b (takes off) · 3 c (suitcase) · 4 a (catch) · 5 b (toothbrush)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -850,23 +755,7 @@
    "3": "lands",
    "4": "will help",
    "5": "does …"
-  },
-  "raw": "1 are going to visit · 2 are going to drop · 3 lands · 4 will help · 5 does … leave"
- },
- {
-  "unit": "Unit 3",
-  "label": "Reading Text 1 (7)",
-  "page": 137,
-  "answers": {
-   "1": "False (they travelled by coach)",
-   "2": "True",
-   "3": "True",
-   "4": "False (Lina read the",
-   "5": "True",
-   "6": "True",
-   "7": "False (they visited a"
-  },
-  "raw": "1 False (they travelled by coach) · 2 True · 3 True · 4 False (Lina read the guidebook; Omar slept) · 5 True · 6 True · 7 False (they visited a museum because it rained)"
+  }
  },
  {
   "unit": "Unit 3",
@@ -881,8 +770,7 @@
    "6": "c",
    "7": "a",
    "8": "b"
-  },
-  "raw": "1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b"
+  }
  },
  {
   "unit": "Unit 3",
@@ -890,7 +778,6 @@
   "page": 138,
   "answers": {
    "00": "words"
-  },
-  "raw": "Marking guide: content — all of Hana's questions answered 5 · organisation (email opening/closing, paragraphs) 3 · future forms (going to for plans, present simple for times) 4 · unit vocabulary (travel words) 2 · spelling & punctuation 1. Full marks need at least 100 words and a correct informal email layout."
+  }
  }
 ]
