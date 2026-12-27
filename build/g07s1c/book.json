@@ -2461,7 +2461,7 @@
         "seven",
         "nine"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 3,
@@ -2471,7 +2471,7 @@
         "farmer",
         "cat"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 4,
@@ -2498,8 +2498,7 @@
         "farmer",
         "cat"
        ],
-       "key": "(evening shows with) clowns and puppeteers",
-       "key_text": "(evening shows with) clowns and puppeteers"
+       "key": 0
       },
       {
        "n": 7,
@@ -2509,8 +2508,7 @@
         "camera operator",
         "sound editor"
        ],
-       "key": "(at) ten (o'clock at night)",
-       "key_text": "(at) ten (o'clock at night)"
+       "key": 2
       },
       {
        "n": 8,
@@ -2519,8 +2517,7 @@
         "five",
         "seven"
        ],
-       "key": "children under five",
-       "key_text": "children under five"
+       "key": 1
       }
      ]
     },

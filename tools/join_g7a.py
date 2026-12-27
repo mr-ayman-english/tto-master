@@ -222,8 +222,10 @@ def main():
                     sc += 4 * fits
                 # a part that answers exactly as many items as the entry has is the part for
                 # it: the printed parts have distinct lengths (10, 5, 5, 7, 8)
+                # an exact length match outranks an accidental option match: a part that
+                # prints as many answers as the entry has items is the part for that entry
                 if len(pt) == len(e['items']):
-                    sc += 2
+                    sc += 6
                 if pi == seq_u:
                     sc += 0.5
                 if sc > score:

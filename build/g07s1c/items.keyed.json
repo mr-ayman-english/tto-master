@@ -3696,8 +3696,8 @@
     ],
     "page": 28,
     "y": 289.1,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -3710,8 +3710,8 @@
     ],
     "page": 28,
     "y": 323.5,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -3749,9 +3749,9 @@
     ],
     "page": 28,
     "y": 426.6,
-    "key_raw": "(evening shows with) clowns and puppeteers",
-    "key": "(evening shows with) clowns and puppeteers",
-    "key_text": "(evening shows with) clowns and puppeteers"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 7,
@@ -3763,9 +3763,9 @@
     ],
     "page": 28,
     "y": 460.9,
-    "key_raw": "(at) ten (o'clock at night)",
-    "key": "(at) ten (o'clock at night)",
-    "key_text": "(at) ten (o'clock at night)"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 8,
@@ -3776,9 +3776,9 @@
     ],
     "page": 28,
     "y": 510.9,
-    "key_raw": "children under five",
-    "key": "children under five",
-    "key_text": "children under five"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    }
   ],
   "section": null,
