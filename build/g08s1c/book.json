@@ -280,7 +280,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null,
+     "audioUrl": "audio/g08s1/W.Listen2.mp3",
      "noKey": true
     },
     {
@@ -328,7 +328,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null,
+     "audioUrl": "audio/g08s1/W.Listen1.mp3",
      "noKey": true
     },
     {
@@ -1428,7 +1428,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/1.Listen3.mp3"
     },
     {
      "id": "1.Listen1",
@@ -1487,7 +1487,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/1.Listen1.mp3"
     },
     {
      "id": "1.Listen2",
@@ -1540,7 +1540,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/1.Listen2.mp3"
     },
     {
      "id": "1.Gramma1",
@@ -2733,7 +2733,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/2.Listen1.mp3"
     },
     {
      "id": "2.Readin1",
@@ -2900,7 +2900,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/2.Listen2.mp3"
     },
     {
      "id": "2.Listen3",
@@ -2971,7 +2971,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/2.Listen3.mp3"
     },
     {
      "id": "2.Gramma1",
@@ -4128,7 +4128,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/3.Listen1.mp3"
     },
     {
      "id": "3.Listen2",
@@ -4186,7 +4186,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/3.Listen2.mp3"
     },
     {
      "id": "3.Listen3",
@@ -4254,7 +4254,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": null
+     "audioUrl": "audio/g08s1/3.Listen3.mp3"
     },
     {
      "id": "3.Readin1",
@@ -5104,7 +5104,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+     "audioUrl": "audio/g08s1/E1.Listen1.mp3"
     },
     {
      "id": "E1.Listening2",
@@ -5159,7 +5159,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+     "audioUrl": "audio/g08s1/E1.Listen2.mp3"
     },
     {
      "id": "E1.GrammarVocab",
@@ -5423,7 +5423,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+     "audioUrl": "audio/g08s1/E2.Listen1.mp3"
     },
     {
      "id": "E2.Listening2",
@@ -5478,7 +5478,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+     "audioUrl": "audio/g08s1/E2.Listen2.mp3"
     },
     {
      "id": "E2.GrammarVocab",
@@ -5745,7 +5745,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+     "audioUrl": "audio/g08s1/E3.Listen1.mp3"
     },
     {
      "id": "E3.Listening2",
@@ -5800,7 +5800,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+     "audioUrl": "audio/g08s1/E3.Listen2.mp3"
     },
     {
      "id": "E3.GrammarVocab",
@@ -6064,7 +6064,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+     "audioUrl": "audio/g08s1/E4.Listen1.mp3"
     },
     {
      "id": "E4.Listening2",
@@ -6119,7 +6119,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+     "audioUrl": "audio/g08s1/E4.Listen2.mp3"
     },
     {
      "id": "E4.GrammarVocab",
@@ -6381,7 +6381,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+     "audioUrl": "audio/g08s1/E5.Listen1.mp3"
     },
     {
      "id": "E5.Listening2",
@@ -6436,7 +6436,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+     "audioUrl": "audio/g08s1/E5.Listen2.mp3"
     },
     {
      "id": "E5.GrammarVocab",

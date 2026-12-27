@@ -19,6 +19,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--book', required=True)
     ap.add_argument('--out', required=True)
+    ap.add_argument('--audio-dir', default='audio/g07s1', help='where this book recordings live')
     a = ap.parse_args()
     exams = json.load(open('build/%s/exams.raw.json' % a.book))
     keys = {e['exam']: {s['name']: s['answers'] for s in e['sections']}
@@ -66,7 +67,7 @@ def main():
                    'shape': re.sub(r'\W+', '-', name.lower()), 'items': []}
             if name.startswith('Listening'):
                 num = '1' if name.endswith('1') else '2'
-                p = 'audio/g07s1/E%d.Listen%s.mp3' % (n, num)
+                p = '%s/E%d.Listen%s.mp3' % (a.audio_dir, n, num)
                 row['audio'] = True
                 row['audioUrl'] = p if os.path.exists(p) else None
             if name == 'Grammar/Vocab':
