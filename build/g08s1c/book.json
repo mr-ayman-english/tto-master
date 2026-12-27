@@ -1478,7 +1478,9 @@
       },
       {
        "n": 5,
-       "stem": "The weather centre sent a _______ about the coming cyclone."
+       "stem": "The weather centre sent a _______ about the coming cyclone.",
+       "key": "warning",
+       "key_text": "warning"
       }
      ]
     },
@@ -3871,20 +3873,20 @@
       {
        "n": 1,
        "stem": "She hurt _______ (reflexive) when she fell off her horse. 2. We",
-       "key": 1,
-       "key_text": "his uncle"
+       "key": "herself",
+       "key_text": "herself"
       },
       {
        "n": 3,
        "stem": "After he _______ (finish) the race, he drank some water. 4. The",
-       "key": 1,
-       "key_text": "second"
+       "key": "had finished",
+       "key_text": "had finished"
       },
       {
        "n": 5,
        "stem": "“Would you rather go diving?” — “I'd rather _______ (go) caving.”",
-       "key": 2,
-       "key_text": "it rained"
+       "key": "go",
+       "key_text": "go"
       }
      ]
     },
@@ -4748,7 +4750,9 @@
       },
       {
        "n": 5,
-       "stem": "If they _______ (save) every week, they _______ (have) enough"
+       "stem": "If they _______ (save) every week, they _______ (have) enough",
+       "key": "save · will have",
+       "key_text": "save · will have"
       }
      ]
     },
@@ -4904,7 +4908,9 @@
       },
       {
        "n": 10,
-       "stem": ""
+       "stem": "",
+       "key": "refund",
+       "key_text": "refund"
       }
      ],
      "passage": "Answer all questions. (10 marks)"

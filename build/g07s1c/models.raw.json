@@ -212,10 +212,11 @@
    "6": "presenter",
    "7": "for",
    "8": "is visiting",
-   "9": "needs"
+   "9": "needs",
+   "10": "doesn't"
   },
-  "_last": "1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10",
-  "_raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10"
+  "_last": "doesn't",
+  "_raw": "because (the others are time words) 1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't"
  },
  {
   "unit": "Unit 1",
@@ -557,7 +558,7 @@
    "5": "at all"
   },
   "_last": "1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all",
-  "_raw": "1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all"
+  "_raw": "logical ending with will + verb.) 1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all"
  },
  {
   "unit": "Unit 2",
@@ -846,8 +847,8 @@
    "4": "a (leave)",
    "5": "b (shampoo"
   },
-  "_last": "1 a (guidebook) · 2 b (pillow) · 3 c (arrives) · 4 a (leave) · 5 b (shampoo",
-  "_raw": "1 a (guidebook) · 2 b (pillow) · 3 c (arrives) · 4 a (leave) · 5 b (shampoo"
+  "_last": "and soap)",
+  "_raw": "1 a (guidebook) · 2 b (pillow) · 3 c (arrives) · 4 a (leave) · 5 b (shampoo and soap)"
  },
  {
   "unit": "Unit 3",
@@ -874,8 +875,8 @@
    "4": "b (half past two)",
    "5": "a (in"
   },
-  "_last": "1 b (three) · 2 b (eleven o'clock) · 3 c (seven) · 4 b (half past two) · 5 a (in",
-  "_raw": "1 b (three) · 2 b (eleven o'clock) · 3 c (seven) · 4 b (half past two) · 5 a (in"
+  "_last": "ten minutes)",
+  "_raw": "1 b (three) · 2 b (eleven o'clock) · 3 c (seven) · 4 b (half past two) · 5 a (in ten minutes)"
  },
  {
   "unit": "Unit 3",
@@ -989,10 +990,11 @@
    "6": "passport",
    "7": "seat",
    "8": "charger",
-   "9": "umbrella"
+   "9": "umbrella",
+   "10": "explore"
   },
-  "_last": "1 a · 2 b · 3 a · 4 b · 5 c · 6 passport · 7 seat · 8 charger · 9 umbrella · 10",
-  "_raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 passport · 7 seat · 8 charger · 9 umbrella · 10"
+  "_last": "explore",
+  "_raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 passport · 7 seat · 8 charger · 9 umbrella · 10 explore"
  },
  {
   "unit": "Unit 3",

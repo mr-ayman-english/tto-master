@@ -19,6 +19,15 @@ WELCOME = re.compile(r'^Welcome\s*[—:-].*Answer Models', re.I)
 TRANS = re.compile(r'^(Listening transcript|Model writing|Examiner notes)', re.I)
 ANS = re.compile(r'(\d{1,2})\s+([^·]+)')
 
+def _carries_on(collected):
+    if not collected:
+        return False
+    last = collected[-1][1].strip()
+    if re.search(r'(?:^|[\s·])\d{1,2}$', last):
+        return True
+    return last.count('(') > last.count(')')
+
+
 def parse_run(text):
     out = {}
     for m in ANS.finditer(text):
@@ -68,7 +77,10 @@ def main():
                 labels.append((ln['y'], row))
                 if tail and ANS.search(tail):
                     answers.append((ln['y'], tail))
-            elif ln['x0'] >= 120 and ANS.search(t):
+            elif ln['x0'] >= 120 and (ANS.search(t) or _carries_on(answers)):
+                # a line that continues the answer above it does not start with a number
+                # ("explore" under "... · 10"), so it is taken while the line above is
+                # still waiting for its answer
                 answers.append((ln['y'], t))
         last_row = None
         for y, t in answers:

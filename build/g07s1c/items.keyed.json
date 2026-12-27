@@ -7823,7 +7823,9 @@
     "options": [],
     "page": 57,
     "y": 268.7,
-    "key_raw": null
+    "key_raw": "explore",
+    "key": "explore",
+    "key_text": "explore"
    }
   ],
   "section": 8,
@@ -7839,7 +7841,7 @@
   "numbered_ok": false,
   "passage": "Answer all questions. For each item, shade in the bubble correct option. (10 marks)",
   "letter": null,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {
