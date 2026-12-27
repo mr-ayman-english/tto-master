@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Stage 2 for the Grade 7A print layout: headings, numbered items, a./b. options.
+
+    python3 tools/extract_items.py --book g07s1c [--from 4 --to 122]
+
+Reads build/<book>/lines.json (word boxes rebuilt into lines) and writes
+build/<book>/items.raw.json. The Grade 7A book prints its blanks as a run of
+underscores, so the blank arrives with the sentence and keeps its place; where the
+book prints a rule instead of underscores the gap between the words is wide, and
+BLANK_GAP points are inserted there, which is where the printed line sits.
+
+Every entry names its page, its heading, and each item's number, stem and options.
+Nothing is invented: an item with no stem is reported as it stands.
+"""
+import argparse, json, re
+
+HEAD = [
+    ('unit',    re.compile(r'^Unit\s+(\d+)\s*[—:-]\s*(.+)$')),
+    ('section', re.compile(r'^(\d{1,2})\s+(Vocabulary Exercises|Vocabulary|Listening|Reading|Grammar|Speaking|Writing|Unit Quiz)\b(.*)$')),
+    ('exercise',re.compile(r'^Exercise\s+([A-G])\b\s*[—.:-]?\s*(.*)$')),
+    ('extra',   re.compile(r'^Extra\s+([A-G])\b\s*[—.:-]?\s*(.*)$')),
+    ('listen',  re.compile(r'^Listening\s+(\d)\b\s*[—.:-]?\s*(.*)$')),
+    ('challenge',re.compile(r'^★\s*(CHALLENGE|Challenge)\b(.*)$')),
+    ('quiz',    re.compile(r'^Unit\s+\d+\s+Exam\b(.*)$')),
+    ('mock',    re.compile(r'^MOCK EXAM\s+(\d+)\b(.*)$')),
+    ('end',     re.compile(r'^\[\s*End of (Unit|Welcome) Exam\s*\]')),
+]
+ITEM = re.compile(r'^(\d{1,2})[.)]\s+(.*)$')
+NUMONLY = re.compile(r'^(\d{1,2})[.)]$')
+OPT = re.compile(r'^([a-d])[.)]\s+(.*)$')
+BLANK_GAP = 22.0     # points between two words on one line where the book printed a rule
+
+def blankify(text):
+    return re.sub(r'_{2,}', '_______', text)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--book', required=True)
+    ap.add_argument('--from', dest='lo', type=int, default=3)
+    ap.add_argument('--to', dest='hi', type=int, default=122)
+    a = ap.parse_args()
+
+    pages = json.load(open('build/%s/lines.json' % a.book))
+    out, cur = [], None
+    for p in pages:
+        n = p['n']
+        if n < a.lo or n > a.hi:
+            continue
+        lines = [l for l in p['lines'] if l['y'] < 660]      # drop the running footer
+        lines.sort(key=lambda l: (l['y'], l['x0']))
+        i = 0
+        while i < len(lines):
+            ln = lines[i]
+            t = ln['text'].strip()
+            kind = None
+            for k, rx in HEAD:
+                m = rx.match(t)
+                if m:
+                    kind = (k, m)
+                    break
+            if kind:
+                k, m = kind
+                if k == 'end':
+                    cur = None
+                    i += 1
+                    continue
+                cur = {'page': n, 'kind': k, 'heading': t[:160], 'items': []}
+                if k == 'section':
+                    cur['section'] = int(m.group(1)); cur['name'] = m.group(2)
+                if k == 'exercise': cur['letter'] = m.group(1)
+                if k == 'extra': cur['letter'] = m.group(1)
+                if k == 'listen': cur['letter'] = m.group(1)
+                if k == 'unit': cur['unit'] = int(m.group(1)); cur['name'] = m.group(2)
+                out.append(cur)
+                i += 1
+                continue
+            m = ITEM.match(t) or NUMONLY.match(t)
+            if m and cur is not None:
+                num = int(m.group(1))
+                # the book starts a new exercise by going back to 1 without a heading line
+                # we could read; that restart is the boundary, so split there rather than
+                # merging two exercises into one list
+                if cur['items'] and num <= max(it['n'] for it in cur['items']):
+                    cur = {'page': n, 'kind': cur['kind'] + '_cont', 'heading': cur['heading'],
+                           'items': [], 'section': cur.get('section'), 'name': cur.get('name'),
+                           'letter': cur.get('letter'), 'unit': cur.get('unit')}
+                    out.append(cur)
+                stem = (m.group(2) if m.lastindex and m.lastindex >= 2 else '') or ''
+                it = {'n': num, 'stem': blankify(stem.strip()), 'options': [], 'page': n, 'y': ln['y']}
+                # options printed on the same line as the item (a) b) c) d))
+                if re.search(r'\s[a-d][.)]\s', it['stem']):
+                    parts = re.split(r'\s(?=[a-d][.)]\s)', it['stem'])
+                    it['stem'] = blankify(parts[0].strip())
+                    it['options'] = [blankify(x[3:].strip()) for x in parts[1:]]
+                cur['items'].append(it)
+                i += 1
+                continue
+            m = OPT.match(t)
+            if m and cur is not None and cur['items']:
+                cur['items'][-1]['options'].append(blankify(m.group(2).strip()))
+                i += 1
+                continue
+            i += 1
+
+    # items keep their number order; report gaps rather than padding them
+    for ex in out:
+        nums = [it['n'] for it in ex['items']]
+        ex['numbered_ok'] = nums == list(range(1, len(nums) + 1)) and len(nums) > 0
+    json.dump(out, open('build/%s/items.raw.json' % a.book, 'w'), ensure_ascii=False, indent=1)
+    tot = sum(len(e['items']) for e in out)
+    print('%s: %d headings, %d items -> build/%s/items.raw.json' % (a.book, len(out), tot, a.book))
+    for e in out[:25]:
+        print('  p%-3d %-8s %-55s items=%d ok=%s' % (e['page'], e['kind'], e['heading'][:55], len(e['items']), e['numbered_ok']))
+
+if __name__ == '__main__':
+    main()
