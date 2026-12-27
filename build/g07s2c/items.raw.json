@@ -1054,65 +1054,137 @@
     "n": 1,
     "stem": "People used to travel _______",
     "options": [
-     "at nine o'clock every day."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
-    "y": 258.2
+    "y": 258.2,
+    "matching": true
    },
    {
     "n": 2,
     "stem": "The bus for the city _______",
     "options": [
-     "is a return ticket to Fez?"
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
-    "y": 270.7
+    "y": 270.7,
+    "matching": true
    },
    {
     "n": 3,
     "stem": "We are meeting at the station _______",
     "options": [
-     "to and from businesses in the city."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
-    "y": 283.1
+    "y": 283.1,
+    "matching": true
    },
    {
     "n": 4,
     "stem": "Excuse me, how much _______",
     "options": [
-     "at half past nine tomorrow."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
-    "y": 295.6
+    "y": 295.6,
+    "matching": true
    },
    {
     "n": 5,
     "stem": "There didn't use to be _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
-    "y": 308.0
+    "y": 308.0,
+    "matching": true
    },
    {
     "n": 6,
     "stem": "The museum opens _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
-    "y": 320.5
+    "y": 320.5,
+    "matching": true
    },
    {
     "n": 7,
     "stem": "I'm visiting my cousins _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
-    "y": 332.9
+    "y": 332.9,
+    "matching": true
    },
    {
     "n": 8,
     "stem": "Trains used to take things _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
-    "y": 345.4
+    "y": 345.4,
+    "matching": true
    }
   ],
   "section": null,

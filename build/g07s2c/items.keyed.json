@@ -874,9 +874,9 @@
     ],
     "page": 9,
     "y": 297.0,
-    "key_raw": "c (an art gallery",
-    "key": "c (an art gallery",
-    "key_text": "c (an art gallery"
+    "key_raw": "c (an art gallery and a shopping mall)",
+    "key": 2,
+    "key_text": "an art gallery and a shopping mall"
    }
   ],
   "section": 4,
@@ -980,9 +980,9 @@
     ],
     "page": 9,
     "y": 631.7,
-    "key_raw": "d (be — base",
-    "key": "d (be — base",
-    "key_text": "d (be — base"
+    "key_raw": "d (be — base form after used to)",
+    "key": 3,
+    "key_text": "be — base form after used to"
    },
    {
     "n": 5,
@@ -1259,89 +1259,161 @@
     "n": 1,
     "stem": "People used to travel _______",
     "options": [
-     "at nine o'clock every day."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
     "y": 258.2,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "matching": true,
+    "key_raw": "e (People used to travel by horse and carriage)",
+    "key": 4,
+    "key_text": "People used to travel by horse and carriage"
    },
    {
     "n": 2,
     "stem": "The bus for the city _______",
     "options": [
-     "is a return ticket to Fez?"
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
     "y": 270.7,
-    "key_raw": "c (didn't use to)",
-    "key": 2,
-    "key_text": "didn't use to"
+    "matching": true,
+    "key_raw": "g (The bus for the city leaves at 9.30 a.m. — timetable, present simple)",
+    "key": 6,
+    "key_text": "The bus for the city leaves at 9.30 a.m. — timetable, present simple"
    },
    {
     "n": 3,
     "stem": "We are meeting at the station _______",
     "options": [
-     "to and from businesses in the city."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
     "y": 283.1,
-    "key_raw": "d (leaves — timetable)",
+    "matching": true,
+    "key_raw": "d (We are meeting at the station at half past nine tomorrow — arrangement, present continuous)",
     "key": 3,
-    "key_text": "leaves — timetable"
+    "key_text": "We are meeting at the station at half past nine tomorrow — arrangement, present continuous"
    },
    {
     "n": 4,
     "stem": "Excuse me, how much _______",
     "options": [
-     "at half past nine tomorrow."
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
     ],
     "page": 11,
     "y": 295.6,
-    "key_raw": "a (are visiting —",
-    "key": "a (are visiting —",
-    "key_text": "a (are visiting —"
+    "matching": true,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 5,
     "stem": "There didn't use to be _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
     "y": 308.0,
-    "key_raw": "b (roundabout)",
-    "key": 1,
-    "key_text": "roundabout"
+    "matching": true,
+    "key_raw": "f",
+    "key": 5,
+    "key_text": null
    },
    {
     "n": 6,
     "stem": "The museum opens _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
     "y": 320.5,
-    "key_raw": "coach",
-    "key": "coach",
-    "key_text": "coach"
+    "matching": true,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 7,
     "stem": "I'm visiting my cousins _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
     "y": 332.9,
-    "key_raw": "luggage",
-    "key": "luggage",
-    "key_text": "luggage"
+    "matching": true,
+    "key_raw": "h",
+    "key": 7,
+    "key_text": null
    },
    {
     "n": 8,
     "stem": "Trains used to take things _______",
-    "options": [],
+    "options": [
+     "at nine o'clock every day.",
+     "is a return ticket to Fez?",
+     "to and from businesses in the city.",
+     "at half past nine tomorrow.",
+     "by horse and carriage.",
+     "any traffic lights in our village.",
+     "leaves at 9.30 a.m.",
+     "this weekend."
+    ],
     "page": 11,
     "y": 345.4,
-    "key_raw": "statue",
-    "key": "statue",
-    "key_text": "statue"
+    "matching": true,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": null,
@@ -1459,9 +1531,9 @@
     ],
     "page": 13,
     "y": 75.7,
-    "key_raw": "a (are visiting —",
-    "key": "a (are visiting —",
-    "key_text": "a (are visiting —"
+    "key_raw": "a (are visiting — plan)",
+    "key": 0,
+    "key_text": "are visiting — plan"
    },
    {
     "n": 5,
@@ -1792,9 +1864,9 @@
     ],
     "page": 14,
     "y": 627.4,
-    "key_raw": "c (are having —",
-    "key": "c (are having —",
-    "key_text": "c (are having —"
+    "key_raw": "c (are having — plan)",
+    "key": 2,
+    "key_text": "are having — plan"
    },
    {
     "n": 5,
@@ -3076,9 +3148,9 @@
     "options": [],
     "page": 25,
     "y": 82.2,
-    "key_raw": "False (Budoor thinks robots will take SOME of",
-    "key": "False (Budoor thinks robots will take SOME of",
-    "key_text": "False (Budoor thinks robots will take SOME of"
+    "key_raw": "False (Budoor thinks robots will take SOME of our jobs, not all)",
+    "key": "False (Budoor thinks robots will take SOME of our jobs, not all)",
+    "key_text": "False (Budoor thinks robots will take SOME of our jobs, not all)"
    },
    {
     "n": 5,
@@ -3159,9 +3231,9 @@
     ],
     "page": 25,
     "y": 295.2,
-    "key_raw": "a (will be)",
-    "key": 0,
-    "key_text": "will be"
+    "key_raw": "might/may/could",
+    "key": "might/may/could",
+    "key_text": "might/may/could"
    },
    {
     "n": 2,
@@ -3174,9 +3246,9 @@
     ],
     "page": 25,
     "y": 342.0,
-    "key_raw": "b (will drop)",
-    "key": 1,
-    "key_text": "will drop"
+    "key_raw": "could/might/may",
+    "key": "could/might/may",
+    "key_text": "could/might/may"
    },
    {
     "n": 3,
@@ -3189,9 +3261,9 @@
     ],
     "page": 25,
     "y": 388.8,
-    "key_raw": "c (won't be)",
-    "key": 2,
-    "key_text": "won't be"
+    "key_raw": "could/",
+    "key": "could/",
+    "key_text": "could/"
    },
    {
     "n": 4,
@@ -3219,9 +3291,9 @@
     ],
     "page": 25,
     "y": 482.4,
-    "key_raw": "b (she",
-    "key": "b (she",
-    "key_text": "b (she"
+    "key_raw": "b (she sure” prediction)",
+    "key": 1,
+    "key_text": "she sure” prediction"
    }
   ],
   "section": 5,
@@ -3252,9 +3324,7 @@
     "options": [],
     "page": 25,
     "y": 559.6,
-    "key_raw": "might/may/could",
-    "key": "might/may/could",
-    "key_text": "might/may/could"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -3262,9 +3332,7 @@
     "options": [],
     "page": 25,
     "y": 576.2,
-    "key_raw": "could/might/may",
-    "key": "could/might/may",
-    "key_text": "could/might/may"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -3272,9 +3340,7 @@
     "options": [],
     "page": 25,
     "y": 592.8,
-    "key_raw": "could/",
-    "key": "could/",
-    "key_text": "could/"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -3298,8 +3364,9 @@
   "letter": "B",
   "unit": 5,
   "numbered_ok": true,
-  "keyed": 3,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 26,
@@ -3368,9 +3435,9 @@
     "options": [],
     "page": 26,
     "y": 260.1,
-    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
    },
    {
     "n": 2,
@@ -3378,9 +3445,9 @@
     "options": [],
     "page": 26,
     "y": 276.7,
-    "key_raw": "She might travel abroad next year. (mights — modals never",
-    "key": "She might travel abroad next year. (mights — modals never",
-    "key_text": "She might travel abroad next year. (mights — modals never"
+    "key_raw": "She might travel abroad next year. (mights — modals never ✗ take -s)",
+    "key": "She might travel abroad next year. (mights — modals never ✗ take -s)",
+    "key_text": "She might travel abroad next year. (mights — modals never ✗ take -s)"
    },
    {
     "n": 3,
@@ -3388,9 +3455,9 @@
     "options": [],
     "page": 26,
     "y": 293.3,
-    "key_raw": "Will you come to my party on Friday? (comes — base form",
-    "key": "Will you come to my party on Friday? (comes — base form",
-    "key_text": "Will you come to my party on Friday? (comes — base form"
+    "key_raw": "Will you come to my party on Friday? (comes — base form after will)",
+    "key": "Will you come to my party on Friday? (comes — base form after will)",
+    "key_text": "Will you come to my party on Friday? (comes — base form after will)"
    },
    {
     "n": 4,
@@ -3398,9 +3465,9 @@
     "options": [],
     "page": 26,
     "y": 309.9,
-    "key_raw": "He may be a diver one day. (may is — base form be after",
-    "key": "He may be a diver one day. (may is — base form be after",
-    "key_text": "He may be a diver one day. (may is — base form be after"
+    "key_raw": "He may be a diver one day. (may is — base form be after may)",
+    "key": "He may be a diver one day. (may is — base form be after may)",
+    "key_text": "He may be a diver one day. (may is — base form be after may)"
    },
    {
     "n": 5,
@@ -3408,9 +3475,9 @@
     "options": [],
     "page": 26,
     "y": 326.5,
-    "key_raw": "They won't save money this year. (won't to save — no to after",
-    "key": "They won't save money this year. (won't to save — no to after",
-    "key_text": "They won't save money this year. (won't to save — no to after"
+    "key_raw": "They won't save money this year. (won't to save — no to after won't)",
+    "key": "They won't save money this year. (won't to save — no to after won't)",
+    "key_text": "They won't save money this year. (won't to save — no to after won't)"
    },
    {
     "n": 6,
@@ -3418,7 +3485,9 @@
     "options": [],
     "page": 26,
     "y": 343.1,
-    "key_raw": null
+    "key_raw": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)",
+    "key": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)",
+    "key_text": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)"
    }
   ],
   "section": null,
@@ -3430,7 +3499,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {
@@ -3537,9 +3606,7 @@
     ],
     "page": 28,
     "y": 115.9,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 2,
@@ -3552,9 +3619,7 @@
     ],
     "page": 28,
     "y": 162.7,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 3,
@@ -3567,9 +3632,7 @@
     ],
     "page": 28,
     "y": 209.5,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 4,
@@ -3582,9 +3645,7 @@
     ],
     "page": 28,
     "y": 256.3,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 5,
@@ -3597,9 +3658,7 @@
     ],
     "page": 28,
     "y": 303.1,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    }
   ],
   "section": 8,
@@ -3607,8 +3666,9 @@
   "unit": 5,
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 28,
@@ -5932,9 +5992,7 @@
     "options": [],
     "page": 44,
     "y": 319.5,
-    "key_raw": "tunnel — the others are parts of a",
-    "key": "tunnel — the others are parts of a",
-    "key_text": "tunnel — the others are parts of a"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -5942,9 +6000,7 @@
     "options": [],
     "page": 44,
     "y": 336.1,
-    "key_raw": "poetry — the others are Geography topics for comparing",
-    "key": "poetry — the others are Geography topics for comparing",
-    "key_text": "poetry — the others are Geography topics for comparing"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -5952,9 +6008,7 @@
     "options": [],
     "page": 44,
     "y": 352.7,
-    "key_raw": "he reads — active; the others are passive",
-    "key": "he reads — active; the others are passive",
-    "key_text": "he reads — active; the others are passive"
+    "key_raw": null
    },
    {
     "n": 6,
@@ -5962,9 +6016,7 @@
     "options": [],
     "page": 44,
     "y": 369.3,
-    "key_raw": "was stolen — a",
-    "key": "was stolen — a",
-    "key_text": "was stolen — a"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -5978,7 +6030,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 2,
   "total": 6
  },
  {
@@ -6478,9 +6530,9 @@
     ],
     "page": 48,
     "y": 528.3,
-    "key_raw": "False (it stayed",
-    "key": "False (it stayed",
-    "key_text": "False (it stayed"
+    "key_raw": "False (it stayed closed for a few years)",
+    "key": "False (it stayed closed for a few years)",
+    "key_text": "False (it stayed closed for a few years)"
    }
   ],
   "section": null,
@@ -6542,9 +6594,9 @@
     "options": [],
     "page": 49,
     "y": 348.8,
-    "key_raw": "False (it stayed",
-    "key": "False (it stayed",
-    "key_text": "False (it stayed"
+    "key_raw": "False (it stayed closed for a few years)",
+    "key": "False (it stayed closed for a few years)",
+    "key_text": "False (it stayed closed for a few years)"
    },
    {
     "n": 6,

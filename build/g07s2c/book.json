@@ -548,8 +548,8 @@
         "a railway station",
         "an art gallery and a"
        ],
-       "key": "c (an art gallery",
-       "key_text": "c (an art gallery"
+       "key": 2,
+       "key_text": "an art gallery and a shopping mall"
       }
      ]
     },
@@ -606,8 +606,8 @@
         "being",
         "be"
        ],
-       "key": "d (be — base",
-       "key_text": "d (be — base"
+       "key": 3,
+       "key_text": "be — base form after used to"
       },
       {
        "n": 5,
@@ -814,60 +814,124 @@
        "n": 1,
        "stem": "People used to travel _______",
        "options": [
-        "at nine o'clock every day."
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
        ],
-       "key": 1
+       "key": 4,
+       "key_text": "People used to travel by horse and carriage"
       },
       {
        "n": 2,
        "stem": "The bus for the city _______",
        "options": [
-        "is a return ticket to Fez?"
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
        ],
-       "key": 2,
-       "key_text": "didn't use to"
+       "key": 6,
+       "key_text": "The bus for the city leaves at 9.30 a.m. — timetable, present simple"
       },
       {
        "n": 3,
        "stem": "We are meeting at the station _______",
        "options": [
-        "to and from businesses in the city."
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
        ],
        "key": 3,
-       "key_text": "leaves — timetable"
+       "key_text": "We are meeting at the station at half past nine tomorrow — arrangement, present continuous"
       },
       {
        "n": 4,
        "stem": "Excuse me, how much _______",
        "options": [
-        "at half past nine tomorrow."
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
        ],
-       "key": "a (are visiting —",
-       "key_text": "a (are visiting —"
+       "key": 1
       },
       {
        "n": 5,
        "stem": "There didn't use to be _______",
-       "key": 1,
-       "key_text": "roundabout"
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 5
       },
       {
        "n": 6,
        "stem": "The museum opens _______",
-       "key": "coach",
-       "key_text": "coach"
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 0
       },
       {
        "n": 7,
        "stem": "I'm visiting my cousins _______",
-       "key": "luggage",
-       "key_text": "luggage"
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 7
       },
       {
        "n": 8,
        "stem": "Trains used to take things _______",
-       "key": "statue",
-       "key_text": "statue"
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 2
       }
      ]
     },
@@ -956,8 +1020,8 @@
         "visit yesterday",
         "is visiting"
        ],
-       "key": "a (are visiting —",
-       "key_text": "a (are visiting —"
+       "key": 0,
+       "key_text": "are visiting — plan"
       },
       {
        "n": 5,
@@ -1116,8 +1180,8 @@
         "are having",
         "have yesterday"
        ],
-       "key": "c (are having —",
-       "key_text": "c (are having —"
+       "key": 2,
+       "key_text": "are having — plan"
       },
       {
        "n": 5,
@@ -1995,8 +2059,8 @@
       {
        "n": 4,
        "stem": "Budoor thinks robots will take all of our jobs.",
-       "key": "False (Budoor thinks robots will take SOME of",
-       "key_text": "False (Budoor thinks robots will take SOME of"
+       "key": "False (Budoor thinks robots will take SOME of our jobs, not all)",
+       "key_text": "False (Budoor thinks robots will take SOME of our jobs, not all)"
       },
       {
        "n": 5,
@@ -2034,8 +2098,8 @@
         "am yesterday",
         "be will"
        ],
-       "key": 0,
-       "key_text": "will be"
+       "key": "might/may/could",
+       "key_text": "might/may/could"
       },
       {
        "n": 2,
@@ -2046,8 +2110,8 @@
         "drop will to",
         "will dropping yesterday"
        ],
-       "key": 1,
-       "key_text": "will drop"
+       "key": "could/might/may",
+       "key_text": "could/might/may"
       },
       {
        "n": 3,
@@ -2058,8 +2122,8 @@
         "won't be",
         "be won't"
        ],
-       "key": 2,
-       "key_text": "won't be"
+       "key": "could/",
+       "key_text": "could/"
       },
       {
        "n": 4,
@@ -2082,8 +2146,8 @@
         "she does will",
         "will she"
        ],
-       "key": "b (she",
-       "key_text": "b (she"
+       "key": 1,
+       "key_text": "she sure” prediction"
       }
      ]
     },
@@ -2092,27 +2156,21 @@
      "page": 25,
      "title": "Grammar B",
      "titleAr": "القواعد",
-     "marks": 5,
+     "marks": null,
      "type": "typed",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
-       "stem": "I'm not sure. I _______ study English or Maths at university.",
-       "key": "might/may/could",
-       "key_text": "might/may/could"
+       "stem": "I'm not sure. I _______ study English or Maths at university."
       },
       {
        "n": 2,
-       "stem": "He _______ start a business one day — or he might work for a company.",
-       "key": "could/might/may",
-       "key_text": "could/might/may"
+       "stem": "He _______ start a business one day — or he might work for a company."
       },
       {
        "n": 3,
-       "stem": "We _______ move to a house in the countryside.",
-       "key": "could/",
-       "key_text": "could/"
+       "stem": "We _______ move to a house in the countryside."
       },
       {
        "n": 4,
@@ -2122,7 +2180,9 @@
        "n": 5,
        "stem": "When I retire, I _______ sit by the sea with my family."
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "5.Gramma3",
@@ -2210,36 +2270,38 @@
       {
        "n": 1,
        "stem": "I will to be a game designer when I grow up.",
-       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
       },
       {
        "n": 2,
        "stem": "She mights travel abroad next year.",
-       "key": "She might travel abroad next year. (mights — modals never",
-       "key_text": "She might travel abroad next year. (mights — modals never"
+       "key": "She might travel abroad next year. (mights — modals never ✗ take -s)",
+       "key_text": "She might travel abroad next year. (mights — modals never ✗ take -s)"
       },
       {
        "n": 3,
        "stem": "Will you comes to my party on Friday?",
-       "key": "Will you come to my party on Friday? (comes — base form",
-       "key_text": "Will you come to my party on Friday? (comes — base form"
+       "key": "Will you come to my party on Friday? (comes — base form after will)",
+       "key_text": "Will you come to my party on Friday? (comes — base form after will)"
       },
       {
        "n": 4,
        "stem": "He may is a diver one day.",
-       "key": "He may be a diver one day. (may is — base form be after",
-       "key_text": "He may be a diver one day. (may is — base form be after"
+       "key": "He may be a diver one day. (may is — base form be after may)",
+       "key_text": "He may be a diver one day. (may is — base form be after may)"
       },
       {
        "n": 5,
        "stem": "They won't to save money this year.",
-       "key": "They won't save money this year. (won't to save — no to after",
-       "key_text": "They won't save money this year. (won't to save — no to after"
+       "key": "They won't save money this year. (won't to save — no to after won't)",
+       "key_text": "They won't save money this year. (won't to save — no to after won't)"
       },
       {
        "n": 6,
-       "stem": "I could finds a job in a big city."
+       "stem": "I could finds a job in a big city.",
+       "key": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)",
+       "key_text": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)"
       }
      ]
     },
@@ -2353,7 +2415,7 @@
      "page": 28,
      "title": "Unit Quiz",
      "titleAr": "اختبار الوحدة",
-     "marks": 5,
+     "marks": null,
      "type": "choice",
      "shape": "unit-quiz",
      "items": [
@@ -2365,8 +2427,7 @@
         "hairdresser",
         "diver",
         "librarian"
-       ],
-       "key": 0
+       ]
       },
       {
        "n": 2,
@@ -2376,8 +2437,7 @@
         "will help",
         "help will to",
         "will helping yesterday"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 3,
@@ -2387,8 +2447,7 @@
         "mights",
         "might to",
         "is might yesterday"
-       ],
-       "key": 0
+       ]
       },
       {
        "n": 4,
@@ -2398,8 +2457,7 @@
         "retire",
         "go to school",
         "get a degree"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 5,
@@ -2409,10 +2467,11 @@
         "That would be great!",
         "I was born in Oman.",
         "She might."
-       ],
-       "key": 1
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "5.Exam3",
@@ -3778,27 +3837,19 @@
       },
       {
        "n": 3,
-       "stem": "peak · slope · foot )of a mountain( · tunnel _______",
-       "key": "tunnel — the others are parts of a",
-       "key_text": "tunnel — the others are parts of a"
+       "stem": "peak · slope · foot )of a mountain( · tunnel _______"
       },
       {
        "n": 4,
-       "stem": "climate · population · location · poetry _______",
-       "key": "poetry — the others are Geography topics for comparing",
-       "key_text": "poetry — the others are Geography topics for comparing"
+       "stem": "climate · population · location · poetry _______"
       },
       {
        "n": 5,
-       "stem": "was built · is visited · are taken · he reads _______",
-       "key": "he reads — active; the others are passive",
-       "key_text": "he reads — active; the others are passive"
+       "stem": "was built · is visited · are taken · he reads _______"
       },
       {
        "n": 6,
-       "stem": "bigger than · smaller than · the same as · was stolen _______",
-       "key": "was stolen — a",
-       "key_text": "was stolen — a"
+       "stem": "bigger than · smaller than · the same as · was stolen _______"
       }
      ]
     },
@@ -4167,8 +4218,8 @@
         "enjoyed",
         "enjoying"
        ],
-       "key": "False (it stayed",
-       "key_text": "False (it stayed"
+       "key": "False (it stayed closed for a few years)",
+       "key_text": "False (it stayed closed for a few years)"
       }
      ]
     },
@@ -4208,8 +4259,8 @@
       {
        "n": 5,
        "stem": "After the storm, the castle was opened again _______",
-       "key": "False (it stayed",
-       "key_text": "False (it stayed"
+       "key": "False (it stayed closed for a few years)",
+       "key_text": "False (it stayed closed for a few years)"
       },
       {
        "n": 6,

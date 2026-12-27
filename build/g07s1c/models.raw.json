@@ -31,7 +31,7 @@
    "1": "a (theme park)",
    "2": "b (comedian)",
    "3": "c (soft play centre)",
-   "4": "a (art",
+   "4": "a (art gallery)",
    "5": "b (stunt performers)"
   }
  },
@@ -91,9 +91,9 @@
    "1": "True",
    "2": "False (they went to the cinema on Sunday evening)",
    "3": "True",
-   "5": "False (Dad has had",
+   "5": "False (Dad has had the tickets since September)",
    "6": "True",
-   "7": "False (they are flying home to"
+   "7": "False (they are flying home to Khasab)"
   }
  },
  {
@@ -128,7 +128,7 @@
    "1": "a (are visiting)",
    "2": "a (am meeting)",
    "3": "a (aren't going)",
-   "4": "b (is",
+   "4": "b (is performing)",
    "5": "a (Are … going)"
   }
  },
@@ -156,7 +156,7 @@
   "label": "one out)",
   "page": 127,
   "answers": {
-   "3": "winter (the others are",
+   "3": "winter (the others are months; winter is a season)",
    "4": "ticket (the others are kinds of energy)"
   }
  },
@@ -341,7 +341,7 @@
    "1": "c (beaver)",
    "2": "a (in rivers)",
    "3": "c (nine metres)",
-   "4": "b (orange fur with",
+   "4": "b (orange fur with black stripes)",
    "5": "c (go a long time without water)"
   }
  },
@@ -355,7 +355,9 @@
    "3": "b (20 centimetres)",
    "4": "c (leaves)",
    "5": "b (vertebrate reptile)",
-   "6": "c (lakes, ponds and rivers in"
+   "6": "c (lakes, ponds and rivers in South America)",
+   "7": "c (15 kilograms)",
+   "8": "b (breathe)"
   }
  },
  {
@@ -363,8 +365,6 @@
   "label": "Grammar Ex. A",
   "page": 131,
   "answers": {
-   "7": "c (15 kilograms)",
-   "8": "b (breathe)",
    "1": "b (might)",
    "2": "a (must)",
    "3": "c (can't)",
@@ -404,7 +404,7 @@
    "1": "…bees will come to our garden",
    "2": "…you will see the",
    "3": "…it will hunt the smaller animals",
-   "5": "…they will die out. (Accept any"
+   "5": "…they will die out. (Accept any logical ending with will + verb.)"
   }
  },
  {
@@ -468,7 +468,7 @@
    "2": "c (eight o'clock)",
    "3": "a (Jumbo)",
    "4": "c (eleven)",
-   "5": "b (three",
+   "5": "b (three metres)",
    "6": "Four metres",
    "7": "Different",
    "8": "Near the lake",
@@ -529,14 +529,6 @@
   }
  },
  {
-  "unit": "Unit 2",
-  "label": "Writing (15)",
-  "page": 133,
-  "answers": {
-   "00": "words"
-  }
- },
- {
   "unit": "Unit 3",
   "label": "Vocabulary Ex. A",
   "page": 135,
@@ -581,7 +573,7 @@
    "2": "b (pillow)",
    "3": "c (arrives)",
    "4": "a (leave)",
-   "5": "b (shampoo"
+   "5": "b (shampoo and soap)"
   }
  },
  {
@@ -605,7 +597,7 @@
    "2": "b (eleven o'clock)",
    "3": "c (seven)",
    "4": "b (half past two)",
-   "5": "a (in"
+   "5": "a (in ten minutes)"
   }
  },
  {
@@ -615,7 +607,7 @@
   "answers": {
    "1": "twenty to ten (9.40)",
    "2": "the (beautiful) waterfalls",
-   "3": "it is too rough (in",
+   "3": "it is too rough (in July)",
    "4": "five (days)",
    "5": "half past six (6.30)"
   }
@@ -630,8 +622,7 @@
    "4": "False (the pool is brand-new)",
    "5": "True",
    "6": "True",
-   "7": "False (the",
-   "9": "a.m. and arrives at school at about 11 a.m.)"
+   "7": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)"
   }
  },
  {
@@ -641,9 +632,9 @@
   "answers": {
    "1": "a (are going to fly — plan + tickets)",
    "2": "a (are going to lose)",
-   "3": "b (will",
+   "3": "b (will help — offer now)",
    "4": "c (is going to rain — black clouds)",
-   "5": "a (won't be"
+   "5": "a (won't be — promise)"
   }
  },
  {
@@ -691,6 +682,21 @@
    "3": "will phone",
    "4": "are going to travel",
    "5": "does"
+  }
+ },
+ {
+  "unit": "Unit 3",
+  "label": "★ Challenge",
+  "page": 135,
+  "answers": {
+   "1": "d",
+   "2": "c",
+   "3": "a",
+   "4": "h",
+   "5": "g",
+   "6": "f",
+   "7": "b",
+   "8": "e. Own sentences: accept any"
   }
  },
  {
@@ -763,14 +769,6 @@
    "6": "c",
    "7": "a",
    "8": "b"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "Writing (15)",
-  "page": 138,
-  "answers": {
-   "00": "words"
   }
  }
 ]

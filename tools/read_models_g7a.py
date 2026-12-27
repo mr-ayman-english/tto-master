@@ -17,7 +17,17 @@ import argparse, json, re
 UNIT = re.compile(r'^Unit\s+(\d+)\s*[—:-]\s*(.+?)\s*:\s*Answer Models')
 WELCOME = re.compile(r'^Welcome\s*[—:-].*Answer Models', re.I)
 TRANS = re.compile(r'^(Listening transcript|Model writing|Examiner notes)', re.I)
-ANS = re.compile(r'(\d{1,2})\s+([^·]+)')
+# a matching task prints its answers as pairs with a dash ("1–e · 2–g"); everything else
+# separates the number from its answer with a space. The dash form is not allowed to swallow
+# a number inside an answer ("at 4.30"), so the separator must follow the number at once.
+ANS = re.compile(r'(?:^|[\s·])(\d{1,2})(?:\s*[–—-]\s*|\s+)([^·]+)')
+
+def _open_paren(collected):
+    if not collected:
+        return False
+    t = ' '.join(x[1] for x in collected[-2:])
+    return t.count('(') > t.count(')')
+
 
 def parse_run(text):
     out = {}
@@ -62,17 +72,44 @@ def main():
                 row = {'unit': unit, 'label': re.sub(r'\s+', ' ', t), 'page': n, 'answers': {}}
                 rows.append(row)
                 labels.append((ln['y'], row))
-            elif ln['x0'] >= 120 and ANS.search(t):
+            elif ln['x0'] >= 120 and (ANS.search(t) or _open_paren(answers)):
+                # an answer that wraps does not start with a number ("city leaves at 9.30 a.m.
+                # — timetable ...) · 3–d (We are"), so it is taken while the run above it is
+                # still inside a bracket
                 answers.append((ln['y'], t))
+        last_row = None
         for y, t in answers:
             if not labels:
                 continue
-            row = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
+            cont = last_row is not None and list(last_row['answers'].values()) and \
+                list(last_row['answers'].values())[-1].count('(') > \
+                list(last_row['answers'].values())[-1].count(')')
+            # a wrapped continuation belongs to the row its answer started in, not to whichever
+            # label happens to sit nearest the line
+            row = last_row if cont else min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
+            last_row = row
+            vals = list(row['answers'].values())
+            if vals and vals[-1].count('(') > vals[-1].count(')'):
+                k = list(row['answers'])[-1]
+                joined = (row['answers'][k] + ' ' + t).strip(' ·')
+                # once the bracket closes, anything after it is a new answer
+                cut = joined.find(')', joined.find('('))
+                if cut > 0:
+                    row['answers'][k] = joined[:cut + 1]
+                    rest = joined[cut + 1:]
+                    row['answers'].update(parse_run(rest))
+                else:
+                    row['answers'][k] = joined
+                continue
             row['answers'].update(parse_run(t))
 
     # a label that wraps ("(cloze)", "(odd one out)") belongs to the row above it
     merged = []
     for r in rows:
+        prev_open = bool(merged) and merged[-1]['unit'] == r['unit'] and \
+            merged[-1]['label'].count('(') > merged[-1]['label'].count(')')
+        # a wrapped label's tail is short ("one out)", "×7)", "pp. 10–12)"); anything longer is
+        # the next section, and merging it would swallow that section's answers
         if re.match(r'^[(×)]|^pp\.', r['label']) and merged and merged[-1]['unit'] == r['unit']:
             merged[-1]['label'] = (merged[-1]['label'] + ' ' + r['label']).strip()
             merged[-1]['answers'].update(r['answers'])

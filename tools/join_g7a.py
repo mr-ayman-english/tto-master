@@ -20,18 +20,21 @@ def unit_of(page, stamped=None):
     if page < 49: return 'Unit 2'
     return 'Unit 3'
 
+LETTERS = 'abcdefgh'      # a matching task prints its endings a-h
+
+
 def letter_index(v):
-    m = re.match(r'^([a-d])\b', v.strip())
-    return 'abcd'.index(m.group(1)) if m else None
+    m = re.match(r'^([a-h])\b', v.strip())
+    return LETTERS.index(m.group(1)) if m else None
 
 def clean(v):
     """'b (Where)' -> ('b', 1, 'Where'); 'magazine' -> (None, None, 'magazine')"""
-    m = re.match(r'^([a-d])\s*\((.*)\)\s*$', v.strip())
+    m = re.match(r'^([a-h])\s*\((.*)\)\s*$', v.strip())
     if m:
-        return m.group(1), 'abcd'.index(m.group(1)), m.group(2)
-    m = re.match(r'^([a-d])\b\s*(.*)$', v.strip())
+        return m.group(1), LETTERS.index(m.group(1)), m.group(2)
+    m = re.match(r'^([a-h])\b\s*(.*)$', v.strip())
     if m and not m.group(2):
-        return m.group(1), 'abcd'.index(m.group(1)), None
+        return m.group(1), LETTERS.index(m.group(1)), None
     return None, None, v.strip()
 
 
@@ -126,9 +129,10 @@ def main():
             merged, rows_u = {}, mrow.get(unit, [])
             for i, r in enumerate(rows_u):
                 if 'challenge' in norm_label(r['label']):
+                    # a wrapped label ("★ Challenge (odd" / "one out)") is already one row;
+                    # taking the next row as its tail pulled the following section's answers
+                    # over the challenge's own
                     merged.update(r['answers'])
-                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
-                        merged.update(rows_u[i + 1]['answers'])
             return merged or None
         for r in mrow.get(unit, []):
             if norm_label(r['label']).startswith(w):
@@ -139,10 +143,10 @@ def main():
             merged, rows_u = {}, mrow.get(unit, [])
             for i, r in enumerate(rows_u):
                 if 'challenge' in norm_label(r['label']):
+                    # a wrapped label ("★ Challenge (odd" / "one out)") is already one row;
+                    # taking the next row as its tail pulled the following section's answers
+                    # over the challenge's own
                     merged.update(r['answers'])
-                    # the label's tail ("one out)") prints as the next row with no digits
-                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
-                        merged.update(rows_u[i + 1]['answers'])
             return merged or None
         return None
 

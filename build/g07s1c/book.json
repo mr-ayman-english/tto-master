@@ -1378,8 +1378,8 @@
         "safari park",
         "stage"
        ],
-       "key": "a (art",
-       "key_text": "a (art"
+       "key": 0,
+       "key_text": "art gallery"
       },
       {
        "n": 5,
@@ -1829,8 +1829,8 @@
       {
        "n": 5,
        "stem": "Dad bought the Opera House tickets in December.",
-       "key": "False (Dad has had",
-       "key_text": "False (Dad has had"
+       "key": "False (Dad has had the tickets since September)",
+       "key_text": "False (Dad has had the tickets since September)"
       },
       {
        "n": 6,
@@ -1841,8 +1841,8 @@
       {
        "n": 7,
        "stem": "The family is flying home to Salalah.",
-       "key": "False (they are flying home to",
-       "key_text": "False (they are flying home to"
+       "key": "False (they are flying home to Khasab)",
+       "key_text": "False (they are flying home to Khasab)"
       }
      ]
     },
@@ -1971,8 +1971,8 @@
         "perform last week",
         "performs yesterday"
        ],
-       "key": "b (is",
-       "key_text": "b (is"
+       "key": 1,
+       "key_text": "is performing"
       },
       {
        "n": 5,
@@ -2049,15 +2049,11 @@
       },
       {
        "n": 3,
-       "stem": "January · March · winter · June _______",
-       "key": "winter (the others are",
-       "key_text": "winter (the others are"
+       "stem": "January · March · winter · June _______"
       },
       {
        "n": 4,
-       "stem": "sound · light · heat · ticket _______",
-       "key": "ticket (the others are kinds of energy)",
-       "key_text": "ticket (the others are kinds of energy)"
+       "stem": "sound · light · heat · ticket _______"
       },
       {
        "n": 5,
@@ -3207,8 +3203,8 @@
         "lakes, ponds and rivers in South",
         "deserts in South America"
        ],
-       "key": "c (lakes, ponds and rivers in",
-       "key_text": "c (lakes, ponds and rivers in"
+       "key": 2,
+       "key_text": "lakes, ponds and rivers in South America"
       },
       {
        "n": 7,
@@ -3218,7 +3214,9 @@
         "45 centimetres",
         "15 kilograms",
         "450 kilograms"
-       ]
+       ],
+       "key": 2,
+       "key_text": "15 kilograms"
       },
       {
        "n": 8,
@@ -3228,7 +3226,9 @@
         "breathe",
         "smell flowers",
         "dig in the sand"
-       ]
+       ],
+       "key": 1,
+       "key_text": "breathe"
       }
      ]
     },
@@ -3345,8 +3345,8 @@
         "grey fur",
         "brown fur with spots"
        ],
-       "key": "b (orange fur with",
-       "key_text": "b (orange fur with"
+       "key": 1,
+       "key_text": "orange fur with black stripes"
       },
       {
        "n": 5,
@@ -3567,8 +3567,8 @@
       {
        "n": 5,
        "stem": "If we don't look after wild animals, they _______ .",
-       "key": "…they will die out. (Accept any",
-       "key_text": "…they will die out. (Accept any"
+       "key": "…they will die out. (Accept any logical ending with will + verb.)",
+       "key_text": "…they will die out. (Accept any logical ending with will + verb.)"
       }
      ]
     },
@@ -3658,8 +3658,8 @@
       {
        "n": 1,
        "stem": "It mustn't be a bird. Look — it has a beak and wings!",
-       "key": "Do you like butterflies? → I'm crazy about them!",
-       "key_text": "Do you like butterflies? → I'm crazy about them!"
+       "key": "It must be a bird. Look — it has a beak and wings!",
+       "key_text": "It must be a bird. Look — it has a beak and wings!"
       },
       {
        "n": 2,
@@ -3670,14 +3670,14 @@
       {
        "n": 3,
        "stem": "If you will come with us, you'll see the oryx.",
-       "key": "Do you like cats? →",
-       "key_text": "Do you like cats? →"
+       "key": "If you come with us, you'll see the oryx",
+       "key_text": "If you come with us, you'll see the oryx"
       },
       {
        "n": 4,
        "stem": "If it rains tomorrow, we stay at home.",
-       "key": "Do you like bees? → I don't mind them — they help",
-       "key_text": "Do you like bees? → I don't mind them — they help"
+       "key": "If it rains tomorrow, we'll stay at home",
+       "key_text": "If it rains tomorrow, we'll stay at home"
       },
       {
        "n": 5,
@@ -3687,9 +3687,7 @@
       },
       {
        "n": 6,
-       "stem": "If a bee sting you, it will hurt.",
-       "key": "If a bee stings you, it will hurt",
-       "key_text": "If a bee stings you, it will hurt"
+       "stem": "If a bee sting you, it will hurt."
       }
      ]
     },
@@ -3887,8 +3885,8 @@
         "four metres",
         "five metres"
        ],
-       "key": "b (three",
-       "key_text": "b (three"
+       "key": 1,
+       "key_text": "three metres"
       },
       {
        "n": 6,
@@ -4172,8 +4170,8 @@
       {
        "n": 5,
        "stem": "They eat wild sheep and goats.",
-       "key": "b (three",
-       "key_text": "b (three"
+       "key": 1,
+       "key_text": "three metres"
       },
       {
        "n": 6,
@@ -4514,8 +4512,8 @@
         "a toothbrush",
         "flip-flops"
        ],
-       "key": "b (shampoo",
-       "key_text": "b (shampoo"
+       "key": 1,
+       "key_text": "shampoo and soap"
       }
      ]
     },
@@ -4601,8 +4599,8 @@
         "tomorrow morning",
         "in one hour"
        ],
-       "key": "a (in",
-       "key_text": "a (in"
+       "key": 0,
+       "key_text": "in ten minutes"
       }
      ],
      "audio": true,
@@ -4632,8 +4630,8 @@
       {
        "n": 3,
        "stem": "They are not going to swim in the _______",
-       "key": "it is too rough (in",
-       "key_text": "it is too rough (in"
+       "key": "it is too rough (in July)",
+       "key_text": "it is too rough (in July)"
       },
       {
        "n": 4,
@@ -4697,8 +4695,8 @@
       {
        "n": 7,
        "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
-       "key": "False (the",
-       "key_text": "False (the"
+       "key": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)",
+       "key_text": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)"
       }
      ]
     },
@@ -4760,8 +4758,8 @@
         "helps",
         "am helping yesterday"
        ],
-       "key": "b (will",
-       "key_text": "b (will"
+       "key": 1,
+       "key_text": "will help — offer now"
       },
       {
        "n": 4,
@@ -4784,8 +4782,8 @@
         "don't be",
         "wasn't"
        ],
-       "key": "a (won't be",
-       "key_text": "a (won't be"
+       "key": 0,
+       "key_text": "won't be — promise"
       }
      ]
     },
@@ -4952,7 +4950,7 @@
      "page": 55,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -4961,48 +4959,55 @@
        "stem": "I'm going to pack my suitcase tonight _______",
        "options": [
         "at half past nine tomorrow morning."
-       ]
+       ],
+       "key": 3
       },
       {
        "n": 2,
        "stem": "Watch out! You are going to _______",
        "options": [
         "the summer holidays!"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 3,
        "stem": "The train to Sohar leaves _______",
        "options": [
         "drop your passport!"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 4,
        "stem": "I promise I will _______",
        "options": [
         "because our trip starts early tomorrow."
-       ]
+       ],
+       "key": 7
       },
       {
        "n": 5,
-       "stem": "On Monday, we're going to explore _______"
+       "stem": "On Monday, we're going to explore _______",
+       "key": 6
       },
       {
        "n": 6,
-       "stem": "Our plane takes off _______"
+       "stem": "Our plane takes off _______",
+       "key": 5
       },
       {
        "n": 7,
-       "stem": "I can't wait for _______"
+       "stem": "I can't wait for _______",
+       "key": 1
       },
       {
        "n": 8,
-       "stem": "If you wait a minute, I will _______"
+       "stem": "If you wait a minute, I will _______",
+       "key": "e. Own sentences: accept any",
+       "key_text": "e. Own sentences: accept any"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "3.box55_18",

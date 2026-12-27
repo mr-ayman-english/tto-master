@@ -44,7 +44,7 @@
   "label": "Listening 1 (table)",
   "page": 107,
   "answers": {
-   "1": "b (last",
+   "1": "b (last month)",
    "2": "b (write articles)"
   }
  },
@@ -84,9 +84,9 @@
   "answers": {
    "1": "a (goes — present simple)",
    "2": "b (watched — past simple)",
-   "3": "b (was",
+   "3": "b (was walking — past continuous)",
    "4": "a (eaten — present perfect)",
-   "5": "a (are",
+   "5": "a (are going to)",
    "6": "a (will win)",
    "7": "a (play)",
    "8": "b (was doing)"
@@ -309,77 +309,13 @@
   "label": "Reading (T/F ×7)",
   "page": 111,
   "answers": {
-   "1": "True",
-   "2": "True",
-   "3": "False (we make twenty times MORE than 50 years",
-   "4": "True",
-   "5": "False (small pieces can kill fish and are dangerous to",
-   "6": "True",
-   "7": "False (plastic should NEVER end up in the"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Grammar Ex. A",
-  "page": 111,
-  "answers": {
-   "1": "a (mustn't)",
-   "2": "b (must)",
-   "3": "c (needn't)",
-   "4": "b (need to)",
-   "5": "d (shouldn't)"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Grammar Ex. B",
-  "page": 111,
-  "answers": {
-   "1": "The teacher asked us where the leopards lived",
-   "2": "Mum asked me if I",
-   "3": "Sara asked how much plastic went into the",
-   "4": "The boys asked if they could help the turtles",
-   "5": "Ali asked when"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Grammar Ex. C",
-  "page": 111,
-  "answers": {
-   "1": "Dad told us to close the windows before the storm",
-   "2": "The officer told",
-   "3": "The teacher told us to put",
-   "4": "Grandma told me not to waste water",
-   "5": "Mr"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "Grammar Ex. D (advice)",
-  "page": 111,
-  "answers": {
-   "1": "a",
-   "2": "b",
-   "3": "a"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "★ Challenge (odd",
-  "page": 111,
-  "answers": {
-   "1": "drought (the others are wind/water events that happen suddenly; a"
-  }
- },
- {
-  "unit": "Unit 1",
-  "label": "one out)",
-  "page": 111,
-  "answers": {
-   "2": "waste energy (the others help the",
-   "3": "jellyfish (the others are natural disasters)",
-   "4": "yesterday (the"
+   "1": "b",
+   "2": "c",
+   "3": "b",
+   "4": "c",
+   "5": "b",
+   "6": "sandstorm (accept: cyclone/storm)",
+   "7": "because"
   }
  },
  {
@@ -387,13 +323,6 @@
   "label": "Unit Quiz",
   "page": 111,
   "answers": {
-   "5": "b",
-   "1": "b",
-   "2": "c",
-   "3": "b",
-   "4": "c",
-   "6": "sandstorm (accept: cyclone/storm)",
-   "7": "because",
    "8": "must",
    "9": "waste",
    "10": "plant"
@@ -565,7 +494,7 @@
    "3": "a (small)",
    "4": "d (Australia)",
    "5": "a (Oman)",
-   "6": "b (expert",
+   "6": "b (expert climbers)",
    "7": "c (the Salalah Mountains)",
    "8": "b (the Antarctic)"
   }
@@ -721,7 +650,8 @@
    "3": "True",
    "4": "True",
    "5": "False",
-   "6": "False (he waited at the"
+   "6": "False (he waited at the top)",
+   "7": "True"
   }
  },
  {
@@ -729,22 +659,14 @@
   "label": "Reading Text 2 (8)",
   "page": 117,
   "answers": {
-   "7": "d (their bike)",
    "1": "b",
    "2": "c (the UK)",
    "3": "a (puck)",
    "4": "b (fifteen minutes)",
    "5": "b (China)",
    "6": "c",
+   "7": "d (their bike)",
    "8": "a (1893)"
-  }
- },
- {
-  "unit": "Unit 2",
-  "label": "Writing (15)",
-  "page": 117,
-  "answers": {
-   "00": "words"
   }
  },
  {
@@ -756,7 +678,7 @@
    "2": "b (receipt)",
    "3": "c (on sale)",
    "4": "a (shop assistant)",
-   "5": "d (second-"
+   "5": "d (second- hand)"
   }
  },
  {
@@ -838,9 +760,9 @@
   "answers": {
    "1": "True",
    "2": "False (the present is for her mother)",
-   "3": "False (she won't have",
+   "3": "False (she won't have time unless she goes next weekend)",
    "4": "True",
-   "5": "False (she loves",
+   "5": "False (she loves shopping)",
    "6": "True",
    "7": "True"
   }
@@ -853,7 +775,7 @@
    "1": "a (heat — zero)",
    "2": "a (rains — first)",
    "3": "b (ask — zero)",
-   "4": "a (can send —",
+   "4": "a (can send — zero)",
    "5": "c (don't)"
   }
  },
@@ -899,6 +821,21 @@
    "2": "has",
    "3": "were",
    "4": "boils"
+  }
+ },
+ {
+  "unit": "Unit 3",
+  "label": "★ Challenge",
+  "page": 119,
+  "answers": {
+   "1": "b",
+   "2": "c",
+   "3": "d",
+   "4": "e",
+   "5": "f",
+   "6": "g",
+   "7": "h",
+   "8": "a. Own sentences: accept any"
   }
  },
  {
@@ -985,278 +922,6 @@
    "6": "b",
    "7": "b",
    "8": "c"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "Writing (15)",
-  "page": 122,
-  "answers": {
-   "00": "words"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 1 — Answers (Items 1–5)",
-  "page": 124,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 2 — Answers (Items 6–10)",
-  "page": 124,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "GRAMMAR / VOCABULARY — Answers",
-  "page": 124,
-  "answers": {
-   "10": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 1 — Answers",
-  "page": 124,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 2 — Answers",
-  "page": 125,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 1 — Model answer",
-  "page": 126,
-  "answers": {
-   "21": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 2 — Model answer",
-  "page": 126,
-  "answers": {
-   "23": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 1 — Answers (Items 1–5)",
-  "page": 128,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 2 — Answers (Items 6–10)",
-  "page": 128,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "GRAMMAR / VOCABULARY — Answers",
-  "page": 128,
-  "answers": {
-   "10": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 1 — Answers",
-  "page": 128,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 2 — Answers",
-  "page": 129,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 1 — Model answer",
-  "page": 130,
-  "answers": {
-   "18": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 2 — Model answer",
-  "page": 131,
-  "answers": {
-   "09": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 1 — Answers (Items 1–5)",
-  "page": 132,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 2 — Answers (Items 6–10)",
-  "page": 132,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "GRAMMAR / VOCABULARY — Answers",
-  "page": 132,
-  "answers": {
-   "10": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 1 — Answers",
-  "page": 132,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 2 — Answers",
-  "page": 133,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 1 — Model answer",
-  "page": 134,
-  "answers": {
-   "28": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 2 — Model answer",
-  "page": 134,
-  "answers": {
-   "17": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 1 — Answers (Items 1–5)",
-  "page": 136,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 2 — Answers (Items 6–10)",
-  "page": 136,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "GRAMMAR / VOCABULARY — Answers",
-  "page": 136,
-  "answers": {
-   "10": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 1 — Answers",
-  "page": 136,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 2 — Answers",
-  "page": 137,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 1 — Model answer",
-  "page": 138,
-  "answers": {
-   "24": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "WRITING 2 — Model answer",
-  "page": 139,
-  "answers": {
-   "14": "words)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 1 — Answers (Items 1–5)",
-  "page": 140,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "LISTENING 2 — Answers (Items 6–10)",
-  "page": 140,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "GRAMMAR / VOCABULARY — Answers",
-  "page": 140,
-  "answers": {
-   "10": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 1 — Answers",
-  "page": 140,
-  "answers": {
-   "5": "marks)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "READING 2 — Answers",
-  "page": 141,
-  "answers": {
-   "5": "marks)"
   }
  }
 ]

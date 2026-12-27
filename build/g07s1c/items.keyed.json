@@ -2253,9 +2253,9 @@
     ],
     "page": 20,
     "y": 212.9,
-    "key_raw": "a (art",
-    "key": "a (art",
-    "key_text": "a (art"
+    "key_raw": "a (art gallery)",
+    "key": 0,
+    "key_text": "art gallery"
    },
    {
     "n": 5,
@@ -2703,9 +2703,9 @@
     "options": [],
     "page": 22,
     "y": 193.4,
-    "key_raw": "False (Dad has had",
-    "key": "False (Dad has had",
-    "key_text": "False (Dad has had"
+    "key_raw": "False (Dad has had the tickets since September)",
+    "key": "False (Dad has had the tickets since September)",
+    "key_text": "False (Dad has had the tickets since September)"
    },
    {
     "n": 6,
@@ -2723,9 +2723,9 @@
     "options": [],
     "page": 22,
     "y": 244.3,
-    "key_raw": "False (they are flying home to",
-    "key": "False (they are flying home to",
-    "key_text": "False (they are flying home to"
+    "key_raw": "False (they are flying home to Khasab)",
+    "key": "False (they are flying home to Khasab)",
+    "key_text": "False (they are flying home to Khasab)"
    }
   ],
   "section": 4,
@@ -2962,9 +2962,9 @@
     ],
     "page": 23,
     "y": 236.2,
-    "key_raw": "b (is",
-    "key": "b (is",
-    "key_text": "b (is"
+    "key_raw": "b (is performing)",
+    "key": 1,
+    "key_text": "is performing"
    },
    {
     "n": 5,
@@ -3074,9 +3074,7 @@
     "options": [],
     "page": 23,
     "y": 585.0,
-    "key_raw": "winter (the others are",
-    "key": "winter (the others are",
-    "key_text": "winter (the others are"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -3084,9 +3082,7 @@
     "options": [],
     "page": 23,
     "y": 601.6,
-    "key_raw": "ticket (the others are kinds of energy)",
-    "key": "ticket (the others are kinds of energy)",
-    "key_text": "ticket (the others are kinds of energy)"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -3106,7 +3102,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 4,
+  "keyed": 2,
   "total": 5
  },
  {
@@ -4917,9 +4913,9 @@
     ],
     "page": 37,
     "y": 495.6,
-    "key_raw": "b (orange fur with",
-    "key": "b (orange fur with",
-    "key_text": "b (orange fur with"
+    "key_raw": "b (orange fur with black stripes)",
+    "key": 1,
+    "key_text": "orange fur with black stripes"
    },
    {
     "n": 5,
@@ -5043,9 +5039,9 @@
     ],
     "page": 38,
     "y": 262.9,
-    "key_raw": "c (lakes, ponds and rivers in",
-    "key": "c (lakes, ponds and rivers in",
-    "key_text": "c (lakes, ponds and rivers in"
+    "key_raw": "c (lakes, ponds and rivers in South America)",
+    "key": 2,
+    "key_text": "lakes, ponds and rivers in South America"
    },
    {
     "n": 7,
@@ -5058,7 +5054,9 @@
     ],
     "page": 38,
     "y": 323.6,
-    "key_raw": null
+    "key_raw": "c (15 kilograms)",
+    "key": 2,
+    "key_text": "15 kilograms"
    },
    {
     "n": 8,
@@ -5071,7 +5069,9 @@
     ],
     "page": 38,
     "y": 370.4,
-    "key_raw": null
+    "key_raw": "b (breathe)",
+    "key": 1,
+    "key_text": "breathe"
    }
   ],
   "section": 4,
@@ -5086,7 +5086,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 8,
   "total": 8
  },
  {
@@ -5381,9 +5381,9 @@
     "options": [],
     "page": 39,
     "y": 588.2,
-    "key_raw": "…they will die out. (Accept any",
-    "key": "…they will die out. (Accept any",
-    "key_text": "…they will die out. (Accept any"
+    "key_raw": "…they will die out. (Accept any logical ending with will + verb.)",
+    "key": "…they will die out. (Accept any logical ending with will + verb.)",
+    "key_text": "…they will die out. (Accept any logical ending with will + verb.)"
    }
   ],
   "section": 5,
@@ -5537,9 +5537,9 @@
     "options": [],
     "page": 40,
     "y": 387.5,
-    "key_raw": "Do you like butterflies? → I'm crazy about them!",
-    "key": "Do you like butterflies? → I'm crazy about them!",
-    "key_text": "Do you like butterflies? → I'm crazy about them!"
+    "key_raw": "It must be a bird. Look — it has a beak and wings!",
+    "key": "It must be a bird. Look — it has a beak and wings!",
+    "key_text": "It must be a bird. Look — it has a beak and wings!"
    },
    {
     "n": 2,
@@ -5557,9 +5557,9 @@
     "options": [],
     "page": 40,
     "y": 420.7,
-    "key_raw": "Do you like cats? →",
-    "key": "Do you like cats? →",
-    "key_text": "Do you like cats? →"
+    "key_raw": "If you come with us, you'll see the oryx",
+    "key": "If you come with us, you'll see the oryx",
+    "key_text": "If you come with us, you'll see the oryx"
    },
    {
     "n": 4,
@@ -5567,9 +5567,9 @@
     "options": [],
     "page": 40,
     "y": 437.3,
-    "key_raw": "Do you like bees? → I don't mind them — they help",
-    "key": "Do you like bees? → I don't mind them — they help",
-    "key_text": "Do you like bees? → I don't mind them — they help"
+    "key_raw": "If it rains tomorrow, we'll stay at home",
+    "key": "If it rains tomorrow, we'll stay at home",
+    "key_text": "If it rains tomorrow, we'll stay at home"
    },
    {
     "n": 5,
@@ -5587,9 +5587,7 @@
     "options": [],
     "page": 40,
     "y": 470.5,
-    "key_raw": "If a bee stings you, it will hurt",
-    "key": "If a bee stings you, it will hurt",
-    "key_text": "If a bee stings you, it will hurt"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -5601,7 +5599,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 5,
   "total": 6
  },
  {
@@ -5886,9 +5884,9 @@
     ],
     "page": 43,
     "y": 303.1,
-    "key_raw": "b (three",
-    "key": "b (three",
-    "key_text": "b (three"
+    "key_raw": "b (three metres)",
+    "key": 1,
+    "key_text": "three metres"
    },
    {
     "n": 6,
@@ -6161,9 +6159,9 @@
     "options": [],
     "page": 44,
     "y": 523.2,
-    "key_raw": "b (three",
-    "key": "b (three",
-    "key_text": "b (three"
+    "key_raw": "b (three metres)",
+    "key": 1,
+    "key_text": "three metres"
    },
    {
     "n": 6,
@@ -6812,9 +6810,9 @@
     ],
     "page": 51,
     "y": 453.3,
-    "key_raw": "b (shampoo",
-    "key": "b (shampoo",
-    "key_text": "b (shampoo"
+    "key_raw": "b (shampoo and soap)",
+    "key": 1,
+    "key_text": "shampoo and soap"
    }
   ],
   "section": 2,
@@ -7009,9 +7007,9 @@
     ],
     "page": 52,
     "y": 410.3,
-    "key_raw": "a (in",
-    "key": "a (in",
-    "key_text": "a (in"
+    "key_raw": "a (in ten minutes)",
+    "key": 0,
+    "key_text": "in ten minutes"
    }
   ],
   "section": 3,
@@ -7060,9 +7058,9 @@
     "options": [],
     "page": 52,
     "y": 593.0,
-    "key_raw": "it is too rough (in",
-    "key": "it is too rough (in",
-    "key_text": "it is too rough (in"
+    "key_raw": "it is too rough (in July)",
+    "key": "it is too rough (in July)",
+    "key_text": "it is too rough (in July)"
    },
    {
     "n": 4,
@@ -7171,9 +7169,9 @@
     "options": [],
     "page": 53,
     "y": 219.0,
-    "key_raw": "False (the",
-    "key": "False (the",
-    "key_text": "False (the"
+    "key_raw": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)",
+    "key": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)",
+    "key_text": "False (the coach leaves Bahla at 9 a.m. and arrives at school at about 11 a.m.)"
    }
   ],
   "section": 4,
@@ -7256,9 +7254,9 @@
     ],
     "page": 53,
     "y": 502.3,
-    "key_raw": "b (will",
-    "key": "b (will",
-    "key_text": "b (will"
+    "key_raw": "b (will help — offer now)",
+    "key": 1,
+    "key_text": "will help — offer now"
    },
    {
     "n": 4,
@@ -7286,9 +7284,9 @@
     ],
     "page": 53,
     "y": 595.9,
-    "key_raw": "a (won't be",
-    "key": "a (won't be",
-    "key_text": "a (won't be"
+    "key_raw": "a (won't be — promise)",
+    "key": 0,
+    "key_text": "won't be — promise"
    }
   ],
   "section": 5,
@@ -7598,7 +7596,9 @@
     ],
     "page": 55,
     "y": 194.9,
-    "key_raw": null
+    "key_raw": "d",
+    "key": 3,
+    "key_text": null
    },
    {
     "n": 2,
@@ -7608,7 +7608,9 @@
     ],
     "page": 55,
     "y": 212.5,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 3,
@@ -7618,7 +7620,9 @@
     ],
     "page": 55,
     "y": 230.0,
-    "key_raw": null
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 4,
@@ -7628,7 +7632,9 @@
     ],
     "page": 55,
     "y": 247.6,
-    "key_raw": null
+    "key_raw": "h",
+    "key": 7,
+    "key_text": null
    },
    {
     "n": 5,
@@ -7636,7 +7642,9 @@
     "options": [],
     "page": 55,
     "y": 265.1,
-    "key_raw": null
+    "key_raw": "g",
+    "key": 6,
+    "key_text": null
    },
    {
     "n": 6,
@@ -7644,7 +7652,9 @@
     "options": [],
     "page": 55,
     "y": 282.7,
-    "key_raw": null
+    "key_raw": "f",
+    "key": 5,
+    "key_text": null
    },
    {
     "n": 7,
@@ -7652,7 +7662,9 @@
     "options": [],
     "page": 55,
     "y": 300.2,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 8,
@@ -7660,7 +7672,9 @@
     "options": [],
     "page": 55,
     "y": 317.8,
-    "key_raw": null
+    "key_raw": "e. Own sentences: accept any",
+    "key": "e. Own sentences: accept any",
+    "key_text": "e. Own sentences: accept any"
    }
   ],
   "section": null,
@@ -7676,9 +7690,8 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 0,
-  "total": 8,
-  "noKeyBook": true
+  "keyed": 8,
+  "total": 8
  },
  {
   "page": 55,

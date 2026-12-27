@@ -441,9 +441,9 @@
     ],
     "page": 6,
     "y": 351.1,
-    "key_raw": "b (last",
-    "key": "b (last",
-    "key_text": "b (last"
+    "key_raw": "b (last month)",
+    "key": 1,
+    "key_text": "last month"
    },
    {
     "n": 2,
@@ -790,9 +790,9 @@
     ],
     "page": 7,
     "y": 618.8,
-    "key_raw": "b (was",
-    "key": "b (was",
-    "key_text": "b (was"
+    "key_raw": "b (was walking — past continuous)",
+    "key": 1,
+    "key_text": "was walking — past continuous"
    },
    {
     "n": 4,
@@ -818,9 +818,9 @@
     ],
     "page": 8,
     "y": 46.3,
-    "key_raw": "a (are",
-    "key": "a (are",
-    "key_text": "a (are"
+    "key_raw": "a (are going to)",
+    "key": 0,
+    "key_text": "are going to"
    },
    {
     "n": 6,
@@ -1088,9 +1088,7 @@
     "options": [],
     "page": 8,
     "y": 607.3,
-    "key_raw": "BIRTHDAY",
-    "key": "BIRTHDAY",
-    "key_text": "BIRTHDAY"
+    "key_raw": null
    },
    {
     "n": 8,
@@ -1098,9 +1096,7 @@
     "options": [],
     "page": 8,
     "y": 623.9,
-    "key_raw": "PLANET",
-    "key": "PLANET",
-    "key_text": "PLANET"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -1112,7 +1108,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 7,
+  "keyed": 5,
   "total": 8
  },
  {
@@ -2642,9 +2638,9 @@
     "options": [],
     "page": 20,
     "y": 283.6,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -2652,9 +2648,9 @@
     "options": [],
     "page": 20,
     "y": 316.2,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 3,
@@ -2662,9 +2658,9 @@
     "options": [],
     "page": 20,
     "y": 334.5,
-    "key_raw": "False (we make twenty times MORE than 50 years",
-    "key": "False (we make twenty times MORE than 50 years",
-    "key_text": "False (we make twenty times MORE than 50 years"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 4,
@@ -2672,9 +2668,9 @@
     "options": [],
     "page": 20,
     "y": 367.1,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 5,
@@ -2682,9 +2678,9 @@
     "options": [],
     "page": 20,
     "y": 399.7,
-    "key_raw": "False (small pieces can kill fish and are dangerous to",
-    "key": "False (small pieces can kill fish and are dangerous to",
-    "key_text": "False (small pieces can kill fish and are dangerous to"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 6,
@@ -2692,9 +2688,9 @@
     "options": [],
     "page": 20,
     "y": 418.1,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "sandstorm (accept: cyclone/storm)",
+    "key": "sandstorm (accept: cyclone/storm)",
+    "key_text": "sandstorm (accept: cyclone/storm)"
    },
    {
     "n": 7,
@@ -2702,9 +2698,9 @@
     "options": [],
     "page": 20,
     "y": 450.7,
-    "key_raw": "False (plastic should NEVER end up in the",
-    "key": "False (plastic should NEVER end up in the",
-    "key_text": "False (plastic should NEVER end up in the"
+    "key_raw": "because",
+    "key": "because",
+    "key_text": "because"
    }
   ],
   "section": 4,
@@ -2736,9 +2732,7 @@
     ],
     "page": 20,
     "y": 594.4,
-    "key_raw": "a (mustn't)",
-    "key": 0,
-    "key_text": "mustn't"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -2751,9 +2745,7 @@
     ],
     "page": 20,
     "y": 641.2,
-    "key_raw": "b (must)",
-    "key": 1,
-    "key_text": "must"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -2766,9 +2758,7 @@
     ],
     "page": 21,
     "y": 46.3,
-    "key_raw": "c (needn't)",
-    "key": 2,
-    "key_text": "needn't"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -2781,9 +2771,7 @@
     ],
     "page": 21,
     "y": 93.1,
-    "key_raw": "b (need to)",
-    "key": 1,
-    "key_text": "need to"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -2796,9 +2784,7 @@
     ],
     "page": 21,
     "y": 139.8,
-    "key_raw": "d (shouldn't)",
-    "key": 3,
-    "key_text": "shouldn't"
+    "key_raw": null
    }
   ],
   "section": 5,
@@ -2815,8 +2801,9 @@
   ],
   "numbered_ok": true,
   "letter": "A",
-  "keyed": 5,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 21,
@@ -2829,9 +2816,7 @@
     "options": [],
     "page": 21,
     "y": 203.7,
-    "key_raw": "The teacher asked us where the leopards lived",
-    "key": "The teacher asked us where the leopards lived",
-    "key_text": "The teacher asked us where the leopards lived"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -2839,9 +2824,7 @@
     "options": [],
     "page": 21,
     "y": 234.3,
-    "key_raw": "Mum asked me if I",
-    "key": "Mum asked me if I",
-    "key_text": "Mum asked me if I"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -2849,9 +2832,7 @@
     "options": [],
     "page": 21,
     "y": 264.8,
-    "key_raw": "Sara asked how much plastic went into the",
-    "key": "Sara asked how much plastic went into the",
-    "key_text": "Sara asked how much plastic went into the"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -2859,9 +2840,7 @@
     "options": [],
     "page": 21,
     "y": 295.4,
-    "key_raw": "The boys asked if they could help the turtles",
-    "key": "The boys asked if they could help the turtles",
-    "key_text": "The boys asked if they could help the turtles"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -2869,9 +2848,7 @@
     "options": [],
     "page": 21,
     "y": 326.0,
-    "key_raw": "Ali asked when",
-    "key": "Ali asked when",
-    "key_text": "Ali asked when"
+    "key_raw": null
    }
   ],
   "section": 5,
@@ -2879,8 +2856,9 @@
   "letter": "B",
   "unit": 1,
   "numbered_ok": true,
-  "keyed": 5,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 21,
@@ -2893,9 +2871,7 @@
     "options": [],
     "page": 21,
     "y": 359.7,
-    "key_raw": "Dad told us to close the windows before the storm",
-    "key": "Dad told us to close the windows before the storm",
-    "key_text": "Dad told us to close the windows before the storm"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -2903,9 +2879,7 @@
     "options": [],
     "page": 21,
     "y": 376.3,
-    "key_raw": "The officer told",
-    "key": "The officer told",
-    "key_text": "The officer told"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -2913,9 +2887,7 @@
     "options": [],
     "page": 21,
     "y": 406.8,
-    "key_raw": "The teacher told us to put",
-    "key": "The teacher told us to put",
-    "key_text": "The teacher told us to put"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -2923,9 +2895,7 @@
     "options": [],
     "page": 21,
     "y": 423.4,
-    "key_raw": "Grandma told me not to waste water",
-    "key": "Grandma told me not to waste water",
-    "key_text": "Grandma told me not to waste water"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -2933,9 +2903,7 @@
     "options": [],
     "page": 21,
     "y": 440.0,
-    "key_raw": "Mr",
-    "key": "Mr",
-    "key_text": "Mr"
+    "key_raw": null
    }
   ],
   "section": 5,
@@ -2943,8 +2911,9 @@
   "letter": "C",
   "unit": 1,
   "numbered_ok": true,
-  "keyed": 5,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 21,
@@ -2960,9 +2929,7 @@
     ],
     "page": 21,
     "y": 525.0,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 2,
@@ -2973,9 +2940,7 @@
     ],
     "page": 21,
     "y": 571.0,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 3,
@@ -2986,9 +2951,7 @@
     ],
     "page": 21,
     "y": 617.1,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": null
    }
   ],
   "section": 5,
@@ -2996,8 +2959,9 @@
   "letter": "D",
   "unit": 1,
   "numbered_ok": true,
-  "keyed": 3,
-  "total": 3
+  "keyed": 0,
+  "total": 3,
+  "noKeyBook": true
  },
  {
   "page": 22,
@@ -3010,9 +2974,7 @@
     "options": [],
     "page": 22,
     "y": 85.3,
-    "key_raw": "drought (the others are wind/water events that happen suddenly; a",
-    "key": "drought (the others are wind/water events that happen suddenly; a",
-    "key_text": "drought (the others are wind/water events that happen suddenly; a"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -3020,9 +2982,7 @@
     "options": [],
     "page": 22,
     "y": 101.9,
-    "key_raw": "waste energy (the others help the",
-    "key": "waste energy (the others help the",
-    "key_text": "waste energy (the others help the"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -3030,9 +2990,7 @@
     "options": [],
     "page": 22,
     "y": 118.5,
-    "key_raw": "jellyfish (the others are natural disasters)",
-    "key": "jellyfish (the others are natural disasters)",
-    "key_text": "jellyfish (the others are natural disasters)"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -3040,9 +2998,7 @@
     "options": [],
     "page": 22,
     "y": 135.1,
-    "key_raw": "yesterday (the",
-    "key": "yesterday (the",
-    "key_text": "yesterday (the"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -3062,8 +3018,9 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 4,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 22,
@@ -3121,9 +3078,7 @@
     ],
     "page": 23,
     "y": 400.6,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 2,
@@ -3136,9 +3091,7 @@
     ],
     "page": 23,
     "y": 447.4,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 3,
@@ -3151,9 +3104,7 @@
     ],
     "page": 23,
     "y": 494.2,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 4,
@@ -3166,9 +3117,7 @@
     ],
     "page": 23,
     "y": 540.9,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": null
    },
    {
     "n": 5,
@@ -3181,9 +3130,7 @@
     ],
     "page": 23,
     "y": 587.7,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": null
    }
   ],
   "section": 8,
@@ -3191,7 +3138,7 @@
   "unit": 1,
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 0,
   "total": 5
  },
  {
@@ -4815,9 +4762,9 @@
     ],
     "page": 35,
     "y": 290.8,
-    "key_raw": "b (expert",
-    "key": "b (expert",
-    "key_text": "b (expert"
+    "key_raw": "b (expert climbers)",
+    "key": 1,
+    "key_text": "expert climbers"
    },
    {
     "n": 7,
@@ -5316,9 +5263,9 @@
     "options": [],
     "page": 37,
     "y": 524.0,
-    "key_raw": "Would you rather go diving or go caving? → I'd",
-    "key": "Would you rather go diving or go caving? → I'd",
-    "key_text": "Would you rather go diving or go caving? → I'd"
+    "key_raw": "I hurt myself when I fell off my bike",
+    "key": "I hurt myself when I fell off my bike",
+    "key_text": "I hurt myself when I fell off my bike"
    },
    {
     "n": 2,
@@ -5326,9 +5273,9 @@
     "options": [],
     "page": 37,
     "y": 540.6,
-    "key_raw": "Would you rather watch the sunrise or the sunset?",
-    "key": "Would you rather watch the sunrise or the sunset?",
-    "key_text": "Would you rather watch the sunrise or the sunset?"
+    "key_raw": "She enjoyed herself at the",
+    "key": "She enjoyed herself at the",
+    "key_text": "She enjoyed herself at the"
    },
    {
     "n": 3,
@@ -5336,9 +5283,9 @@
     "options": [],
     "page": 37,
     "y": 557.2,
-    "key_raw": "Would you rather camp in a wood or",
-    "key": "Would you rather camp in a wood or",
-    "key_text": "Would you rather camp in a wood or"
+    "key_raw": "After we had eaten lunch, we went caving",
+    "key": "After we had eaten lunch, we went caving",
+    "key_text": "After we had eaten lunch, we went caving"
    },
    {
     "n": 4,
@@ -5346,9 +5293,9 @@
     "options": [],
     "page": 37,
     "y": 573.8,
-    "key_raw": "Would you rather try",
-    "key": "Would you rather try",
-    "key_text": "Would you rather try"
+    "key_raw": "They",
+    "key": "They",
+    "key_text": "They"
    },
    {
     "n": 5,
@@ -5366,9 +5313,7 @@
     "options": [],
     "page": 37,
     "y": 607.0,
-    "key_raw": "We looked at ourselves in the photo of",
-    "key": "We looked at ourselves in the photo of",
-    "key_text": "We looked at ourselves in the photo of"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -5380,7 +5325,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 5,
   "total": 6
  },
  {
@@ -5875,9 +5820,9 @@
     "options": [],
     "page": 41,
     "y": 637.3,
-    "key_raw": "b (his uncle)",
-    "key": 1,
-    "key_text": "his uncle"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 2,
@@ -5885,9 +5830,9 @@
     "options": [],
     "page": 41,
     "y": 655.7,
-    "key_raw": "c (horse riding)",
-    "key": 2,
-    "key_text": "horse riding"
+    "key_raw": "False (she had only climbed indoors)",
+    "key": "False (she had only climbed indoors)",
+    "key_text": "False (she had only climbed indoors)"
    },
    {
     "n": 3,
@@ -5895,9 +5840,9 @@
     "options": [],
     "page": 42,
     "y": 61.5,
-    "key_raw": "b (second)",
-    "key": 1,
-    "key_text": "second"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -5905,9 +5850,9 @@
     "options": [],
     "page": 42,
     "y": 79.9,
-    "key_raw": "b (helmets and ropes)",
-    "key": 1,
-    "key_text": "helmets and ropes"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 5,
@@ -5915,9 +5860,9 @@
     "options": [],
     "page": 42,
     "y": 98.3,
-    "key_raw": "c (it rained)",
-    "key": 2,
-    "key_text": "it rained"
+    "key_raw": "False",
+    "key": "False",
+    "key_text": "False"
    },
    {
     "n": 6,
@@ -5925,9 +5870,9 @@
     "options": [],
     "page": 42,
     "y": 116.7,
-    "key_raw": "In the south",
-    "key": "In the south",
-    "key_text": "In the south"
+    "key_raw": "False (he waited at the top)",
+    "key": "False (he waited at the top)",
+    "key_text": "False (he waited at the top)"
    },
    {
     "n": 7,
@@ -5935,9 +5880,9 @@
     "options": [],
     "page": 42,
     "y": 135.0,
-    "key_raw": "A bit nervous",
-    "key": "A bit nervous",
-    "key_text": "A bit nervous"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,
@@ -6332,9 +6277,9 @@
     ],
     "page": 47,
     "y": 460.7,
-    "key_raw": "d (second-",
-    "key": "d (second-",
-    "key_text": "d (second-"
+    "key_raw": "d (second- hand)",
+    "key": 3,
+    "key_text": "second- hand"
    }
   ],
   "section": 2,
@@ -6934,9 +6879,9 @@
     "options": [],
     "page": 50,
     "y": 464.6,
-    "key_raw": "False (she won't have",
-    "key": "False (she won't have",
-    "key_text": "False (she won't have"
+    "key_raw": "False (she won't have time unless she goes next weekend)",
+    "key": "False (she won't have time unless she goes next weekend)",
+    "key_text": "False (she won't have time unless she goes next weekend)"
    },
    {
     "n": 4,
@@ -6954,9 +6899,9 @@
     "options": [],
     "page": 50,
     "y": 516.3,
-    "key_raw": "False (she loves",
-    "key": "False (she loves",
-    "key_text": "False (she loves"
+    "key_raw": "False (she loves shopping)",
+    "key": "False (she loves shopping)",
+    "key_text": "False (she loves shopping)"
    },
    {
     "n": 6,
@@ -7076,9 +7021,9 @@
     ],
     "page": 51,
     "y": 371.7,
-    "key_raw": "a (can send —",
-    "key": "a (can send —",
-    "key_text": "a (can send —"
+    "key_raw": "a (can send — zero)",
+    "key": 0,
+    "key_text": "can send — zero"
    },
    {
     "n": 5,
@@ -7370,7 +7315,9 @@
     "options": [],
     "page": 53,
     "y": 148.0,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -7380,7 +7327,9 @@
     ],
     "page": 53,
     "y": 171.8,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 3,
@@ -7390,7 +7339,9 @@
     ],
     "page": 53,
     "y": 189.3,
-    "key_raw": null
+    "key_raw": "d",
+    "key": 3,
+    "key_text": null
    },
    {
     "n": 4,
@@ -7400,7 +7351,9 @@
     ],
     "page": 53,
     "y": 206.9,
-    "key_raw": null
+    "key_raw": "e",
+    "key": 4,
+    "key_text": null
    },
    {
     "n": 5,
@@ -7408,7 +7361,9 @@
     "options": [],
     "page": 53,
     "y": 230.6,
-    "key_raw": null
+    "key_raw": "f",
+    "key": 5,
+    "key_text": null
    },
    {
     "n": 6,
@@ -7416,7 +7371,9 @@
     "options": [],
     "page": 53,
     "y": 254.4,
-    "key_raw": null
+    "key_raw": "g",
+    "key": 6,
+    "key_text": null
    },
    {
     "n": 7,
@@ -7424,7 +7381,9 @@
     "options": [],
     "page": 53,
     "y": 271.9,
-    "key_raw": null
+    "key_raw": "h",
+    "key": 7,
+    "key_text": null
    },
    {
     "n": 8,
@@ -7432,7 +7391,9 @@
     "options": [],
     "page": 53,
     "y": 289.5,
-    "key_raw": null
+    "key_raw": "a. Own sentences: accept any",
+    "key": "a. Own sentences: accept any",
+    "key_text": "a. Own sentences: accept any"
    }
   ],
   "section": null,
@@ -7450,9 +7411,8 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 0,
-  "total": 8,
-  "noKeyBook": true
+  "keyed": 8,
+  "total": 8
  },
  {
   "page": 53,

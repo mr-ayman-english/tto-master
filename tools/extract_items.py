@@ -169,6 +169,39 @@ def main():
         if above:
             ex['passage'] = re.sub(r'\)(\d{1,2})\(', r'(\1)', ' '.join(above[-8:]))
 
+    # a matching task ("★ CHALLENGE — Matching halves") prints its beginnings on the left and
+    # its endings a-h in a second column. Each item was getting whichever ending sat nearest,
+    # so the exercise could not be answered; every item gets the same printed list of endings,
+    # which is what the student sees, and the printed letter is the key.
+    for ex in out:
+        head = (ex.get('heading') or '') + ' ' + ' '.join(ex.get('pre') or [])
+        if 'matching' not in head.lower() or len(ex['items']) < 4:
+            continue
+        pages = {ex['page']} | {it['page'] for it in ex['items']}
+        ys = [it['y'] for it in ex['items'] if it.get('y')]
+        lo_y = min(ys) - 30 if ys else 0
+        hi_y = max(ys) + 30 if ys else 10 ** 6
+        endings, cur_e = [], None
+        for pg in sorted(pages):
+            for l in sorted(bypage.get(pg, []), key=lambda x: (x['y'], x['x0'])):
+                t = l['text'].strip()
+                if not (lo_y <= l['y'] <= hi_y):
+                    continue
+                # an ending can print in the left column too, when its beginning above it was
+                # long: "3. We are meeting at the station c) to and from businesses in the city."
+                m = re.search(r'(?:^|\s)([a-h])[).]\s*(.*)$', t)
+                if m:
+                    cur_e = m.group(2).strip()
+                    endings.append(cur_e)
+                elif cur_e is not None and endings and l['x0'] >= 180:
+                    endings[-1] = (endings[-1] + ' ' + t).strip()
+        endings = [e for e in endings if e]
+        if len(endings) < 4:
+            continue
+        for it in ex['items']:
+            it['options'] = list(endings)
+            it['matching'] = True
+
     json.dump(out, open('build/%s/items.raw.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(e['items']) for e in out)
     print('%s: %d headings, %d items -> build/%s/items.raw.json' % (a.book, len(out), tot, a.book))

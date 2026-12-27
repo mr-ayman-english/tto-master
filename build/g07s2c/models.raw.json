@@ -93,7 +93,7 @@
    "4": "b (the 1980s)",
    "6": "a (local teenagers)",
    "7": "b (safe and quiet)",
-   "8": "c (an art gallery"
+   "8": "c (an art gallery and a shopping mall)"
   }
  },
  {
@@ -104,7 +104,7 @@
    "1": "a",
    "2": "c (didn't use to — no -d after didn't)",
    "3": "b (Did)",
-   "4": "d (be — base",
+   "4": "d (be — base form after used to)",
    "5": "b (be)"
   }
  },
@@ -147,7 +147,14 @@
   "label": "★ Challenge (matching halves)",
   "page": 111,
   "answers": {
-   "30": "a.m. — timetable, present simple)"
+   "1": "e (People used to travel by horse and carriage)",
+   "2": "g (The bus for the city leaves at 9.30 a.m. — timetable, present simple)",
+   "3": "d (We are meeting at the station at half past nine tomorrow — arrangement, present continuous)",
+   "4": "b",
+   "5": "f",
+   "6": "a",
+   "7": "h",
+   "8": "c"
   }
  },
  {
@@ -158,7 +165,7 @@
    "1": "b",
    "2": "c (didn't use to)",
    "3": "d (leaves — timetable)",
-   "4": "a (are visiting —",
+   "4": "a (are visiting — plan)",
    "5": "b (roundabout)",
    "6": "coach",
    "7": "luggage",
@@ -202,7 +209,7 @@
    "1": "d (used to)",
    "2": "b (Did)",
    "3": "a (opens — timetable)",
-   "4": "c (are having —",
+   "4": "c (are having — plan)",
    "5": "d (be)"
   }
  },
@@ -330,7 +337,7 @@
    "1": "True",
    "2": "True",
    "3": "True",
-   "4": "False (Budoor thinks robots will take SOME of",
+   "4": "False (Budoor thinks robots will take SOME of our jobs, not all)",
    "5": "False (robots will NEVER have feelings)",
    "6": "True"
   }
@@ -340,21 +347,11 @@
   "label": "Grammar Ex. A",
   "page": 115,
   "answers": {
-   "1": "a (will be)",
-   "2": "b (will drop)",
-   "3": "c (won't be)",
-   "4": "a (Will … go)",
-   "5": "b (she"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "Grammar Ex. B",
-  "page": 115,
-  "answers": {
    "1": "might/may/could",
    "2": "could/might/may",
-   "3": "could/"
+   "3": "could/",
+   "4": "a (Will … go)",
+   "5": "b (she sure” prediction)"
   }
  },
  {
@@ -374,45 +371,13 @@
   "label": "★ Challenge (error-",
   "page": 115,
   "answers": {
-   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "spotting)",
-  "page": 115,
-  "answers": {
-   "2": "She might travel abroad next year. (mights — modals never",
-   "3": "Will you come to my party on Friday? (comes — base form",
-   "4": "He may be a diver one day. (may is — base form be after",
-   "5": "They won't save money this year. (won't to save — no to after"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "Writing — plan (sample)",
-  "page": 115,
-  "answers": {
-   "6": "I could find a job in a big city. (finds — base form after",
-   "1": "a blog about robots doing our jobs",
-   "2": "my opinion: we will always",
-   "3": "reasons: robots have no feelings; teachers understand",
-   "4": "final idea:"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "Unit Quiz",
-  "page": 115,
-  "answers": {
-   "1": "a",
-   "2": "b",
-   "3": "a",
-   "4": "b",
-   "5": "b",
-   "6": "will",
-   "7": "might (accept: may)",
-   "8": "could (accept:",
+   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+   "2": "She might travel abroad next year. (mights — modals never ✗ take -s)",
+   "3": "Will you come to my party on Friday? (comes — base form after will)",
+   "4": "He may be a diver one day. (may is — base form be after may)",
+   "5": "They won't save money this year. (won't to save — no to after won't)",
+   "6": "I could find a job in a big city. (finds — base form after 1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may)",
+   "8": "could (accept: might/may)",
    "9": "get",
    "10": "may (accept: might/could)"
   }
@@ -472,7 +437,10 @@
   "answers": {
    "5": "True",
    "6": "True",
-   "7": "False (the manager says the hospital"
+   "7": "False (the manager says the hospital Extra A: 1 a (journalist)",
+   "2": "b (astronaut)",
+   "3": "a (celebration)",
+   "4": "a (blog)"
   }
  },
  {
@@ -497,14 +465,6 @@
    "3": "“Shall I open it for you?”",
    "4": "“Would you like a hand with those",
    "5": "“I'll clean the shelves.”"
-  }
- },
- {
-  "unit": "Unit 5",
-  "label": "Content (5)",
-  "page": 118,
-  "answers": {
-   "00": "words for the exam task"
   }
  },
  {
@@ -580,14 +540,6 @@
    "3": "a tiny key",
    "4": "in a",
    "5": "a secret door"
-  }
- },
- {
-  "unit": "Unit 6",
-  "label": "Listening 3 (notes)",
-  "page": 119,
-  "answers": {
-   "00": "years ago"
   }
  },
  {
@@ -735,7 +687,7 @@
    "2": "False (it was built of stone)",
    "3": "True",
    "4": "True",
-   "5": "False (it stayed",
+   "5": "False (it stayed closed for a few years)",
    "6": "True",
    "7": "True"
   }
@@ -766,11 +718,12 @@
    "2": "a (empty)",
    "3": "b (were)",
    "4": "b (is checked)",
-   "5": "b (was",
+   "5": "b (was printed)",
    "6": "a (glacier)",
    "7": "b (liked)",
    "8": "a (the same as)",
-   "9": "b (was"
+   "9": "b (was questioned)",
+   "10": "b (are enjoyed)"
   }
  },
  {
@@ -778,7 +731,6 @@
   "label": "Keep Practising 3",
   "page": 120,
   "answers": {
-   "10": "b (are enjoyed)",
    "1": "was stolen",
    "2": "are sold",
    "3": "told",
