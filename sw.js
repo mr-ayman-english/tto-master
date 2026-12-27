@@ -67,7 +67,7 @@ self.addEventListener('fetch', function (e) {
   const url = e.request.url;
   if (e.request.headers.get('range')) { e.respondWith(rangeResponse(e.request)); return; }
   if (isCode(url)) {
-    e.respondWith(fetch(e.request).then(function (resp) {
+    e.respondWith(fetch(e.request, {cache: 'reload'}).then(function (resp) {
       const copy = resp.clone();
       caches.open(CACHE).then(function (c) { c.put(e.request, copy); });
       return resp;
