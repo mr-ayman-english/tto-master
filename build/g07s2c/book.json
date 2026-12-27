@@ -4371,7 +4371,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E1.Listen1.mp3"
     },
     {
      "id": "E1.Listening2",
@@ -4432,7 +4432,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E1.Listen2.mp3"
     },
     {
      "id": "E1.GrammarVocab",
@@ -4758,7 +4758,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E2.Listen1.mp3"
     },
     {
      "id": "E2.Listening2",
@@ -4819,7 +4819,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E2.Listen2.mp3"
     },
     {
      "id": "E2.GrammarVocab",
@@ -5150,7 +5150,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E3.Listen1.mp3"
     },
     {
      "id": "E3.Listening2",
@@ -5211,7 +5211,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E3.Listen2.mp3"
     },
     {
      "id": "E3.GrammarVocab",
@@ -5537,7 +5537,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E4.Listen1.mp3"
     },
     {
      "id": "E4.Listening2",
@@ -5598,7 +5598,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E4.Listen2.mp3"
     },
     {
      "id": "E4.GrammarVocab",
@@ -5925,7 +5925,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E5.Listen1.mp3"
     },
     {
      "id": "E5.Listening2",
@@ -5986,7 +5986,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E5.Listen2.mp3"
     },
     {
      "id": "E5.GrammarVocab",
@@ -6077,7 +6077,6 @@
        "stem": "",
        "options": [
         "the",
-        "a",
         "an"
        ],
        "key": 0,

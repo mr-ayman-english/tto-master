@@ -27,8 +27,11 @@ def main():
     pages = {p['n']: p['lines'] for p in json.load(open('build/%s/lines.json' % a.book))}
 
     exams, cur = [], None
+    carry = None      # a table can start at the foot of one page and continue on the next
     for pg in range(a.lo, a.hi + 1):
         labels, answers = [], []
+        if carry is not None:
+            labels.append((-1.0, carry))
         for ln in sorted(pages.get(pg, []), key=lambda l: (l['y'], l['x0'])):
             t = ln['text'].strip()
             if not t:
@@ -74,6 +77,10 @@ def main():
             cells.sort()
             if len(cells) >= 2 and cells[0][1].isdigit() and cells[0][0] < 100:
                 table_rows.append((y, '%s. %s' % (cells[0][1], cells[1][1])))
+        # remember the last real label on this page: a table can run over onto the next
+        real = [l for l in labels if l[0] >= 0]
+        if real:
+            carry = max(real, key=lambda l: l[0])[1]
         # a table row belongs to the section label printed above it, not the nearest one
         for y, t in table_rows:
             above = [l for l in labels if l[0] <= y + 1]
