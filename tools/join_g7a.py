@@ -157,6 +157,9 @@ def main():
             if best is not None and score > 0:
                 parts.remove(best)
                 ans = best
+            elif parts:
+                # no numbering overlap: fall back to the order the exam prints its parts in
+                ans = parts.pop(0)
             else:
                 ans = None
             got = 0
@@ -222,6 +225,12 @@ def main():
                        or from_models(u, 'Extra %s' % letter)
                        or from_models(u, 'Keep Practising'))
 
+        # a key table can number its answers 1..n while the items are numbered on from the
+        # section above; shift the numbers onto the items rather than lose the key
+        if ans and e['items'] and not any(str(it['n']) in ans for it in e['items']):
+            first = e['items'][0]['n']
+            if '1' in ans and first > 1:
+                ans = {str(int(kk) + first - 1): vv for kk, vv in ans.items()}
         got = 0
         for it in e['items']:
             v = (ans or {}).get(str(it['n']))
