@@ -176,8 +176,9 @@ html[dir="rtl"] .qpage{float:left}
 .study{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
 .sblk{background:#fff;border:1px solid #EADFD8;border-radius:12px;padding:10px 12px;border-right:4px solid #6B1220}
 .sblk .slab{font-weight:700;font-size:13px;color:#6B1220;margin-bottom:6px}
-.sblk ul.sln{margin:0;padding-inline-start:18px}
-.sblk ul.sln li{font-size:15px;line-height:1.8;margin-bottom:3px}
+.sblk ul.sln{margin:0;padding:0;list-style:none}
+.sblk ul.sln li{font-size:15px;line-height:1.85;padding:2px 0}
+.sblk ul.sln li + li{margin-top:2px}
 .sblk.k-tip{border-right-color:#C79A2E;background:#FFFBF0}
 .sblk.k-tip .slab{color:#8A6414}
 .sblk.k-skill,.sblk.k-culture{border-right-color:#2F6B4A}
