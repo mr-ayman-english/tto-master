@@ -323,7 +323,8 @@
        "stem": "Who is Laila going to paint a picture for?"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/W.Listen2.mp3"
     },
     {
      "id": "W.box6",
@@ -403,7 +404,8 @@
        "key_text": "to ride a horse"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/W.Listen1.mp3"
     },
     {
      "id": "W.Gramma1",
@@ -1533,7 +1535,8 @@
        "key": 0
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/1.Listen1.mp3"
     },
     {
      "id": "1.Vocabu4",
@@ -1662,7 +1665,8 @@
        "key": 2
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/1.Listen2.mp3"
     },
     {
      "id": "1.Listen3",
@@ -1715,7 +1719,8 @@
        "key": 0
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/1.Listen3.mp3"
     },
     {
      "id": "1.Gramma2",
@@ -3096,7 +3101,8 @@
        "key_text": "on one leg"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/2.Listen1.mp3"
     },
     {
      "id": "2.Readin1",
@@ -3261,7 +3267,8 @@
        "key_text": "The penguins (penguins)"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/2.Listen2.mp3"
     },
     {
      "id": "2.Listen3",
@@ -3333,7 +3340,8 @@
        "key_text": "go a long time without water"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/2.Listen3.mp3"
     },
     {
      "id": "2.Gramma1",
@@ -4412,7 +4420,8 @@
        "key_text": "half past seven (7.30)"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/3.Listen1.mp3"
     },
     {
      "id": "3.Vocabu4",
@@ -4571,7 +4580,8 @@
        "key_text": "a (in"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/3.Listen2.mp3"
     },
     {
      "id": "3.Listen3",
@@ -4613,7 +4623,8 @@
        "key_text": "half past six (6.30)"
       }
      ],
-     "audio": true
+     "audio": true,
+     "audioUrl": "audio/g07s1/3.Listen3.mp3"
     },
     {
      "id": "3.Readin1",

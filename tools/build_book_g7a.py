@@ -10,7 +10,7 @@ does not print: a section with no items (a vocabulary table, a grammar box, a sp
 writing task) is emitted as a study or open screen with its printed text, and a listening
 exercise is marked as needing its recording.
 """
-import argparse, json, re
+import argparse, json, os, re
 
 UNIT_NAME = {'Welcome': 'الوحدة التمهيدية', 'Unit 1': 'الوحدة 1', 'Unit 2': 'الوحدة 2', 'Unit 3': 'الوحدة 3'}
 SECTION_AR = {'Vocabulary': 'المفردات', 'Vocabulary Exercises': 'تمارين المفردات', 'Listening': 'الاستماع',
@@ -62,6 +62,8 @@ def main():
             ex['passage'] = e['passage']
         if sec == 'Listening':
             ex['audio'] = True
+            path = 'audio/g07s1/%s.mp3' % ex_id
+            ex['audioUrl'] = path if os.path.exists(path) else None
         for it in e['items']:
             row = {'n': it['n'], 'stem': it['stem']}
             if it.get('options'):
