@@ -1930,8 +1930,8 @@
     ],
     "page": 16,
     "y": 159.3,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -2000,9 +2000,9 @@
     ],
     "page": 16,
     "y": 360.8,
-    "key_raw": "four rials",
-    "key": "four rials",
-    "key_text": "four rials"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 7,
@@ -2014,9 +2014,9 @@
     ],
     "page": 16,
     "y": 395.1,
-    "key_raw": "two rials",
-    "key": "two rials",
-    "key_text": "two rials"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 8,
@@ -2028,9 +2028,9 @@
     ],
     "page": 16,
     "y": 429.5,
-    "key_raw": "the city's sailors",
-    "key": "the city's sailors",
-    "key_text": "the city's sailors"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": null,
@@ -4096,8 +4096,8 @@
     ],
     "page": 31,
     "y": 495.0,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -4110,8 +4110,8 @@
     ],
     "page": 31,
     "y": 529.4,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -4124,9 +4124,9 @@
     ],
     "page": 31,
     "y": 578.6,
-    "key_raw": "doctors",
-    "key": "doctors",
-    "key_text": "doctors"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 7,
@@ -4138,9 +4138,9 @@
     ],
     "page": 31,
     "y": 627.8,
-    "key_raw": "(to) one hundred / 100 (years old)",
-    "key": "(to) one hundred / 100 (years old)",
-    "key_text": "(to) one hundred / 100 (years old)"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 8,
@@ -4152,9 +4152,9 @@
     ],
     "page": 32,
     "y": 29.4,
-    "key_raw": "letters and parcels · 9 at home · 10 2050",
-    "key": "letters and parcels · 9 at home · 10 2050",
-    "key_text": "letters and parcels · 9 at home · 10 2050"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    }
   ],
   "section": null,
@@ -5360,7 +5360,9 @@
     ],
     "page": 41,
     "y": 434.3,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -5372,7 +5374,9 @@
     ],
     "page": 41,
     "y": 466.4,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 3,
@@ -5384,7 +5388,9 @@
     ],
     "page": 41,
     "y": 498.5,
-    "key_raw": null
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 4,
@@ -5396,7 +5402,9 @@
     ],
     "page": 41,
     "y": 530.5,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 5,
@@ -5408,7 +5416,9 @@
     ],
     "page": 41,
     "y": 576.6,
-    "key_raw": null
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 6,
@@ -5420,7 +5430,9 @@
     ],
     "page": 41,
     "y": 608.6,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 7,
@@ -5432,7 +5444,9 @@
     ],
     "page": 41,
     "y": 654.7,
-    "key_raw": null
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 8,
@@ -5444,7 +5458,9 @@
     ],
     "page": 42,
     "y": 46.3,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": 4,
@@ -5497,9 +5513,8 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 0,
-  "total": 8,
-  "noKeyBook": true
+  "keyed": 8,
+  "total": 8
  },
  {
   "page": 42,
@@ -6414,9 +6429,9 @@
     ],
     "page": 48,
     "y": 328.5,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 2,
@@ -6429,9 +6444,9 @@
     ],
     "page": 48,
     "y": 378.4,
-    "key_raw": "False (it was built of stone)",
-    "key": "False (it was built of stone)",
-    "key_text": "False (it was built of stone)"
+    "key_raw": "d",
+    "key": 3,
+    "key_text": null
    },
    {
     "n": 3,
@@ -6444,9 +6459,9 @@
     ],
     "page": 48,
     "y": 428.4,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 4,
@@ -6459,9 +6474,9 @@
     ],
     "page": 48,
     "y": 478.4,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 5,
@@ -6474,9 +6489,9 @@
     ],
     "page": 48,
     "y": 528.3,
-    "key_raw": "False (it stayed",
-    "key": "False (it stayed",
-    "key_text": "False (it stayed"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": null,
@@ -6498,9 +6513,9 @@
     "options": [],
     "page": 49,
     "y": 256.6,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 2,
@@ -6508,9 +6523,9 @@
     "options": [],
     "page": 49,
     "y": 275.9,
-    "key_raw": "False (it was built of stone)",
-    "key": "False (it was built of stone)",
-    "key_text": "False (it was built of stone)"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 3,
@@ -6518,9 +6533,9 @@
     "options": [],
     "page": 49,
     "y": 295.2,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 4,
@@ -6528,9 +6543,9 @@
     "options": [],
     "page": 49,
     "y": 314.4,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 5,
@@ -6538,9 +6553,9 @@
     "options": [],
     "page": 49,
     "y": 348.8,
-    "key_raw": "False (it stayed",
-    "key": "False (it stayed",
-    "key_text": "False (it stayed"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 6,
@@ -6548,9 +6563,9 @@
     "options": [],
     "page": 49,
     "y": 383.2,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 7,
@@ -6558,9 +6573,9 @@
     "options": [],
     "page": 49,
     "y": 402.5,
-    "key_raw": "True",
-    "key": "True",
-    "key_text": "True"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    }
   ],
   "section": null,

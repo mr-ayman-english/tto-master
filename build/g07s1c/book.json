@@ -2061,7 +2061,8 @@
       },
       {
        "n": 5,
-       "stem": "since · for · tonight · because _______"
+       "stem": "since · for · tonight · because _______",
+       "key": 2
       }
      ]
     },
@@ -2391,39 +2392,44 @@
       {
        "n": 1,
        "stem": "The museum opened at night on Friday.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "Three hundred children came to the event.",
-       "key": 0
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 3,
        "stem": "The event finished at seven o'clock.",
-       "key": 1
+       "key": "False (it finished at ten o'clock)",
+       "key_text": "False (it finished at ten o'clock)"
       },
       {
        "n": 4,
        "stem": "The children watched a film about animals.",
-       "key": 0
+       "key": "False (a film about",
+       "key_text": "False (a film about"
       },
       {
        "n": 5,
        "stem": "The experiments were about light and sound.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 6,
        "stem": "Three robots danced on the stage.",
-       "key": "(evening shows with) clowns and puppeteers",
-       "key_text": "(evening shows with) clowns and puppeteers"
+       "key": "False (two robots danced)",
+       "key_text": "False (two robots danced)"
       },
       {
        "n": 7,
        "stem": "Every child got a free ticket for an exhibition in January. True ○ False ○ _______",
-       "key": "(at) ten (o'clock at night)",
-       "key_text": "(at) ten (o'clock at night)"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -4061,8 +4067,7 @@
         "seeds, fruit and new plants",
         "pollen",
         "juice"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 2,
@@ -4072,9 +4077,7 @@
         "honey",
         "pollen",
         "water"
-       ],
-       "key": 2,
-       "key_text": "pollen"
+       ]
       },
       {
        "n": 3,
@@ -4084,8 +4087,7 @@
         "many fruits and vegetables grow",
         "bees frighten other insects",
         "bees eat the bad insects"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 4,
@@ -4095,9 +4097,7 @@
         "nest",
         "garden",
         "pond"
-       ],
-       "key": 0,
-       "key_text": "hive"
+       ]
       },
       {
        "n": 5,
@@ -4107,9 +4107,7 @@
         "four thousand",
         "forty thousand",
         "forty"
-       ],
-       "key": 2,
-       "key_text": "forty thousand"
+       ]
       },
       {
        "n": 6,
@@ -4119,9 +4117,7 @@
         "two",
         "three",
         "forty thousand"
-       ],
-       "key": 0,
-       "key_text": "one"
+       ]
       },
       {
        "n": 7,
@@ -4131,8 +4127,7 @@
         "is frightened",
         "visits a flower",
         "makes honey"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 8,
@@ -4142,11 +4137,11 @@
         "catch it",
         "stay calm and quiet",
         "give it food"
-       ],
-       "key": 2,
-       "key_text": "stay calm and quiet"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "2.Exam4",
@@ -4625,43 +4620,35 @@
      "page": 52,
      "title": "Listening 3",
      "titleAr": "الاستماع",
-     "marks": 5,
+     "marks": null,
      "type": "typed",
      "shape": "listening",
      "items": [
       {
        "n": 1,
-       "stem": "The flight lands in Salalah at _______",
-       "key": "twenty to ten (9.40)",
-       "key_text": "twenty to ten (9.40)"
+       "stem": "The flight lands in Salalah at _______"
       },
       {
        "n": 2,
-       "stem": "On Tuesday, they are going to visit _______",
-       "key": "the (beautiful) waterfalls",
-       "key_text": "the (beautiful) waterfalls"
+       "stem": "On Tuesday, they are going to visit _______"
       },
       {
        "n": 3,
-       "stem": "They are not going to swim in the _______",
-       "key": "it is too rough (in",
-       "key_text": "it is too rough (in"
+       "stem": "They are not going to swim in the _______"
       },
       {
        "n": 4,
-       "stem": "They are going to stay for _______",
-       "key": "five (days)",
-       "key_text": "five (days)"
+       "stem": "They are going to stay for _______"
       },
       {
        "n": 5,
-       "stem": "The plane home takes off at _______",
-       "key": "half past six (6.30)",
-       "key_text": "half past six (6.30)"
+       "stem": "The plane home takes off at _______"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/3.Listen3.mp3"
+     "audioUrl": "audio/g07s1/3.Listen3.mp3",
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "3.Readin1",
@@ -5232,7 +5219,7 @@
       {
        "n": 2,
        "stem": "The coach left the city at nine o'clock in the evening.",
-       "key": 1
+       "key": 2
       },
       {
        "n": 3,
@@ -5242,22 +5229,24 @@
       {
        "n": 4,
        "stem": "Omar read a guidebook about the town on the coach.",
-       "key": 1
+       "key": 2
       },
       {
        "n": 5,
        "stem": "Omar's uncle met the family at the station.",
-       "key": 0
+       "key": 1
       },
       {
        "n": 6,
        "stem": "The family stayed near the beach for four days.",
-       "key": 2
+       "key": "half past six (6.30)",
+       "key_text": "half past six (6.30)"
       },
       {
        "n": 7,
        "stem": "On the last day, the family went to the beach.",
-       "key": 0
+       "key": "a pillow",
+       "key_text": "a pillow"
       }
      ]
     },

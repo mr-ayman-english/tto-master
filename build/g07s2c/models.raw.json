@@ -1,6 +1,16 @@
 [
  {
   "unit": "Unit 4",
+  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
+  "page": 111,
+  "answers": {
+   "4": "Exam"
+  },
+  "_last": " 4 Exam · Full transcripts of",
+  "_raw": "4 Exam · Full transcripts of"
+ },
+ {
+  "unit": "Unit 4",
   "label": "Vocabulary Ex. A",
   "page": 111,
   "answers": {
@@ -238,25 +248,32 @@
  },
  {
   "unit": "Unit 4",
-  "label": "Exam Reading Text 1 1 True · 2 False (the people of the town made it, not a big company) · 3",
+  "label": "Exam Reading Text 1",
   "page": 111,
   "answers": {
-   "4": "False (teenagers help to look after the plants)",
-   "5": "True",
-   "6": "False"
+   "1": "True",
+   "2": "False (the people of the town made it, not a big company)",
+   "3": "True · 4 False (teenagers help to look after the plants) · 5 True · 6 False"
   },
   "_last": "True · 4 False (teenagers help to look after the plants) · 5 True · 6 False",
-  "_raw": "True · 4 False (teenagers help to look after the plants) · 5 True · 6 False"
+  "_raw": "1 True · 2 False (the people of the town made it, not a big company) · 3 True · 4 False (teenagers help to look after the plants) · 5 True · 6 False"
  },
  {
   "unit": "Unit 4",
-  "label": "Exam Reading Text 2 1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c",
+  "label": "Exam Reading Text 2",
   "page": 111,
   "answers": {
-   "7": "True"
+   "7": "a",
+   "1": "a",
+   "2": "c",
+   "3": "b",
+   "4": "a",
+   "5": "c",
+   "6": "b",
+   "8": "c"
   },
-  "_last": "(it is a safe, quiet place) · 7 True",
-  "_raw": "(it is a safe, quiet place) · 7 True"
+  "_last": " 1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c",
+  "_raw": "(it is a safe, quiet place) · 7 True  1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c"
  },
  {
   "unit": "Unit 4",
@@ -283,6 +300,16 @@
    "6": "a (relax)",
    "7": "b (hotel)"
   }
+ },
+ {
+  "unit": "Unit 5",
+  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
+  "page": 115,
+  "answers": {
+   "5": "Exam"
+  },
+  "_last": " 5 Exam · Full transcripts of",
+  "_raw": "5 Exam · Full transcripts of"
  },
  {
   "unit": "Unit 5",
@@ -540,25 +567,33 @@
  },
  {
   "unit": "Unit 5",
-  "label": "Exam Reading Text 1 1 False (the robots work in a HOSPITAL in Muscat) · 2 True · 3 False (the",
+  "label": "Exam Reading Text 1",
   "page": 115,
   "answers": {
+   "1": "False (the robots work in a HOSPITAL in Muscat)",
+   "2": "True",
+   "3": "False (the",
    "4": "False (they NEVER"
   },
   "_last": "robots give nurses MORE time with sick people) · 4 False (they NEVER",
-  "_raw": "robots give nurses MORE time with sick people) · 4 False (they NEVER"
+  "_raw": "1 False (the robots work in a HOSPITAL in Muscat) · 2 True · 3 False (the robots give nurses MORE time with sick people) · 4 False (they NEVER"
  },
  {
   "unit": "Unit 5",
-  "label": "Exam Reading Text 2 1 a · 2 b · 3 a · 4 b · 5 a · 6 b · 7 c · 8 a",
+  "label": "Exam Reading Text 2",
   "page": 116,
   "answers": {
-   "5": "True",
-   "6": "True",
-   "7": "False (the manager says the hospital"
+   "5": "a",
+   "6": "b",
+   "7": "c",
+   "1": "a",
+   "2": "b",
+   "3": "a",
+   "4": "b",
+   "8": "a"
   },
-  "_last": "forget a job) · 5 True · 6 True · 7 False (the manager says the hospital",
-  "_raw": "forget a job) · 5 True · 6 True · 7 False (the manager says the hospital"
+  "_last": " 1 a · 2 b · 3 a · 4 b · 5 a · 6 b · 7 c · 8 a",
+  "_raw": "forget a job) · 5 True · 6 True · 7 False (the manager says the hospital  1 a · 2 b · 3 a · 4 b · 5 a · 6 b · 7 c · 8 a"
  },
  {
   "unit": "Unit 5",
@@ -638,6 +673,16 @@
   },
   "_last": "reasons · a final idea. At least 100 words for the exam task.",
   "_raw": "reasons · a final idea. At least 100 words for the exam task."
+ },
+ {
+  "unit": "Unit 6",
+  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
+  "page": 119,
+  "answers": {
+   "6": "Exam"
+  },
+  "_last": " 6 Exam · Full transcripts of",
+  "_raw": "6 Exam · Full transcripts of"
  },
  {
   "unit": "Unit 6",
@@ -728,13 +773,31 @@
  },
  {
   "unit": "Unit 6",
-  "label": "Listening 3 (notes)",
+  "label": "Listening",
   "page": 119,
   "answers": {
+   "3": "(notes)",
    "00": "years ago"
   },
   "_last": "Built about: 600 years ago · Damaged by: a terrible storm (in 1950) ·",
-  "_raw": "Built about: 600 years ago · Damaged by: a terrible storm (in 1950) ·"
+  "_raw": "3 (notes) Built about: 600 years ago · Damaged by: a terrible storm (in 1950) ·"
+ },
+ {
+  "unit": "Unit 6",
+  "label": "Reading (MCQ ×8, on",
+  "page": 119,
+  "answers": {
+   "1": "b",
+   "2": "c",
+   "3": "a",
+   "4": "b",
+   "5": "a",
+   "6": "b",
+   "7": "b",
+   "8": "c"
+  },
+  "_last": " 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c",
+  "_raw": "1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c"
  },
  {
   "unit": "Unit 6",
@@ -896,19 +959,20 @@
  },
  {
   "unit": "Unit 6",
-  "label": "Exam Reading Text 2 1 b · 2 b · 3 a · 4 b · 5 b · 6 c · 7 a · 8 b",
+  "label": "Exam Reading Text 2",
   "page": 120,
   "answers": {
-   "1": "True",
-   "2": "False (it was built of stone)",
-   "3": "True",
-   "4": "True",
-   "5": "False (it stayed",
-   "6": "True",
-   "7": "True"
+   "1": "b",
+   "2": "b",
+   "3": "a",
+   "4": "b",
+   "5": "b",
+   "6": "c",
+   "7": "a",
+   "8": "b"
   },
-  "_last": "closed for a few years) · 6 True · 7 True",
-  "_raw": "1 True · 2 False (it was built of stone) · 3 True · 4 True · 5 False (it stayed closed for a few years) · 6 True · 7 True"
+  "_last": " 1 b · 2 b · 3 a · 4 b · 5 b · 6 c · 7 a · 8 b",
+  "_raw": "1 True · 2 False (it was built of stone) · 3 True · 4 True · 5 False (it stayed closed for a few years) · 6 True · 7 True  1 b · 2 b · 3 a · 4 b · 5 b · 6 c · 7 a · 8 b"
  },
  {
   "unit": "Unit 6",

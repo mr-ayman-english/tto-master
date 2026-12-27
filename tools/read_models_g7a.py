@@ -59,9 +59,15 @@ def main():
             if unit is None:
                 continue
             if ln['x0'] < 120 and not re.match(r'^\d', t):
-                row = {'unit': unit, 'label': re.sub(r'\s+', ' ', t), 'page': n, 'answers': {}}
+                # a heading that also carries its answers on the same line ("Exam Reading
+                # Text 1 1 True · 2 True · 3 False ...") is a label plus a run, not a label
+                m_ans = re.search(r'\s(?=\d{1,2}\s+[A-Za-z(★])', t[6:])
+                head, tail = (t[:m_ans.start() + 6], t[m_ans.start() + 6:]) if m_ans else (t, '')
+                row = {'unit': unit, 'label': re.sub(r'\s+', ' ', head), 'page': n, 'answers': {}}
                 rows.append(row)
                 labels.append((ln['y'], row))
+                if tail and ANS.search(tail):
+                    answers.append((ln['y'], tail))
             elif ln['x0'] >= 120 and ANS.search(t):
                 answers.append((ln['y'], t))
         for y, t in answers:

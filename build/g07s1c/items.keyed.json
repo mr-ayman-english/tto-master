@@ -3094,7 +3094,9 @@
     "options": [],
     "page": 23,
     "y": 618.2,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": null,
@@ -3106,7 +3108,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -3575,9 +3577,9 @@
     "options": [],
     "page": 27,
     "y": 472.8,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 2,
@@ -3585,9 +3587,9 @@
     "options": [],
     "page": 27,
     "y": 492.0,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 3,
@@ -3595,9 +3597,9 @@
     "options": [],
     "page": 27,
     "y": 511.3,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "False (it finished at ten o'clock)",
+    "key": "False (it finished at ten o'clock)",
+    "key_text": "False (it finished at ten o'clock)"
    },
    {
     "n": 4,
@@ -3605,9 +3607,9 @@
     "options": [],
     "page": 27,
     "y": 530.6,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "False (a film about",
+    "key": "False (a film about",
+    "key_text": "False (a film about"
    },
    {
     "n": 5,
@@ -3615,9 +3617,9 @@
     "options": [],
     "page": 27,
     "y": 549.8,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 6,
@@ -3625,9 +3627,9 @@
     "options": [],
     "page": 27,
     "y": 569.1,
-    "key_raw": "(evening shows with) clowns and puppeteers",
-    "key": "(evening shows with) clowns and puppeteers",
-    "key_text": "(evening shows with) clowns and puppeteers"
+    "key_raw": "False (two robots danced)",
+    "key": "False (two robots danced)",
+    "key_text": "False (two robots danced)"
    },
    {
     "n": 7,
@@ -3635,9 +3637,9 @@
     "options": [],
     "page": 27,
     "y": 588.4,
-    "key_raw": "(at) ten (o'clock at night)",
-    "key": "(at) ten (o'clock at night)",
-    "key_text": "(at) ten (o'clock at night)"
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": null,
@@ -6228,8 +6230,8 @@
     ],
     "page": 45,
     "y": 194.6,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "b (his school)",
+    "key": null,
     "key_text": null
    },
    {
@@ -6243,9 +6245,9 @@
     ],
     "page": 45,
     "y": 241.4,
-    "key_raw": "c (pollen)",
-    "key": 2,
-    "key_text": "pollen"
+    "key_raw": "c (eight o'clock)",
+    "key": null,
+    "key_text": null
    },
    {
     "n": 3,
@@ -6258,8 +6260,8 @@
     ],
     "page": 45,
     "y": 288.2,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a (Jumbo)",
+    "key": null,
     "key_text": null
    },
    {
@@ -6273,9 +6275,9 @@
     ],
     "page": 45,
     "y": 349.0,
-    "key_raw": "a (hive)",
-    "key": 0,
-    "key_text": "hive"
+    "key_raw": "c (eleven)",
+    "key": null,
+    "key_text": null
    },
    {
     "n": 5,
@@ -6288,9 +6290,9 @@
     ],
     "page": 45,
     "y": 395.7,
-    "key_raw": "c (forty thousand)",
-    "key": 2,
-    "key_text": "forty thousand"
+    "key_raw": "b (three",
+    "key": null,
+    "key_text": null
    },
    {
     "n": 6,
@@ -6303,9 +6305,9 @@
     ],
     "page": 45,
     "y": 442.5,
-    "key_raw": "a (one)",
-    "key": 0,
-    "key_text": "one"
+    "key_raw": "Four metres",
+    "key": null,
+    "key_text": null
    },
    {
     "n": 7,
@@ -6318,8 +6320,8 @@
     ],
     "page": 45,
     "y": 489.3,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "Different",
+    "key": null,
     "key_text": null
    },
    {
@@ -6333,9 +6335,9 @@
     ],
     "page": 45,
     "y": 536.1,
-    "key_raw": "c (stay calm and quiet)",
-    "key": 2,
-    "key_text": "stay calm and quiet"
+    "key_raw": "Near the lake",
+    "key": null,
+    "key_text": null
    }
   ],
   "section": null,
@@ -6359,7 +6361,8 @@
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
-  "total": 8
+  "total": 8,
+  "noKeyBook": true
  },
  {
   "page": 49,
@@ -7043,9 +7046,7 @@
     "options": [],
     "page": 52,
     "y": 557.9,
-    "key_raw": "twenty to ten (9.40)",
-    "key": "twenty to ten (9.40)",
-    "key_text": "twenty to ten (9.40)"
+    "key_raw": null
    },
    {
     "n": 2,
@@ -7053,9 +7054,7 @@
     "options": [],
     "page": 52,
     "y": 575.4,
-    "key_raw": "the (beautiful) waterfalls",
-    "key": "the (beautiful) waterfalls",
-    "key_text": "the (beautiful) waterfalls"
+    "key_raw": null
    },
    {
     "n": 3,
@@ -7063,9 +7062,7 @@
     "options": [],
     "page": 52,
     "y": 593.0,
-    "key_raw": "it is too rough (in",
-    "key": "it is too rough (in",
-    "key_text": "it is too rough (in"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -7073,9 +7070,7 @@
     "options": [],
     "page": 52,
     "y": 623.0,
-    "key_raw": "five (days)",
-    "key": "five (days)",
-    "key_text": "five (days)"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -7083,9 +7078,7 @@
     "options": [],
     "page": 52,
     "y": 653.0,
-    "key_raw": "half past six (6.30)",
-    "key": "half past six (6.30)",
-    "key_text": "half past six (6.30)"
+    "key_raw": null
    }
   ],
   "section": 3,
@@ -7102,8 +7095,9 @@
    "Answer"
   ],
   "numbered_ok": true,
-  "keyed": 5,
-  "total": 5
+  "keyed": 0,
+  "total": 5,
+  "noKeyBook": true
  },
  {
   "page": 53,
@@ -8166,8 +8160,8 @@
     "options": [],
     "page": 59,
     "y": 265.6,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -8186,8 +8180,8 @@
     "options": [],
     "page": 59,
     "y": 302.8,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "c",
+    "key": 2,
     "key_text": null
    },
    {
@@ -8196,8 +8190,8 @@
     "options": [],
     "page": 59,
     "y": 321.4,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -8206,9 +8200,9 @@
     "options": [],
     "page": 59,
     "y": 340.1,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "half past six (6.30)",
+    "key": "half past six (6.30)",
+    "key_text": "half past six (6.30)"
    },
    {
     "n": 7,
@@ -8216,9 +8210,9 @@
     "options": [],
     "page": 59,
     "y": 358.7,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "a pillow",
+    "key": "a pillow",
+    "key_text": "a pillow"
    }
   ],
   "section": null,

@@ -45,14 +45,14 @@
  },
  {
   "unit": "Welcome",
-  "label": "Listening 1 (table)",
+  "label": "Listening",
   "page": 107,
   "answers": {
    "1": "b (last",
    "2": "b (write articles)"
   },
   "_last": "month) · 2 b (write articles)",
-  "_raw": "Salalah · English · swimming and playing the piano. MCQ: 1 b (last month) · 2 b (write articles)"
+  "_raw": "1 (table) Salalah · English · swimming and playing the piano. MCQ: 1 b (last month) · 2 b (write articles)"
  },
  {
   "unit": "Welcome",
@@ -232,26 +232,74 @@
  },
  {
   "unit": "Welcome",
-  "label": "Exam — Reading Text 1 True · 2 False (Tuesday) · 3 True · 4 False (an adventure novel) · 5 True",
+  "label": "Exam — Grammar (5)",
   "page": 107,
   "answers": {
+   "1": "b (have lived)",
+   "2": "a (was reading)",
+   "3": "a (will)",
+   "4": "a (Who)",
+   "5": "b (went)"
+  },
+  "_last": " 1 b (have lived) · 2 a (was reading) · 3 a (will) · 4 a (Who) · 5 b (went)",
+  "_raw": "1 b (have lived) · 2 a (was reading) · 3 a (will) · 4 a (Who) · 5 b (went)"
+ },
+ {
+  "unit": "Welcome",
+  "label": "Exam — Reading Text",
+  "page": 107,
+  "answers": {
+   "1": "True",
+   "2": "False (Tuesday)",
+   "3": "True",
+   "4": "False (an adventure novel)",
+   "5": "True",
    "6": "False (in the library)",
    "7": "True"
   },
   "_last": "· 6 False (in the library) · 7 True",
-  "_raw": "· 6 False (in the library) · 7 True"
+  "_raw": "1 True · 2 False (Tuesday) · 3 True · 4 False (an adventure novel) · 5 True · 6 False (in the library) · 7 True"
  },
  {
   "unit": "Welcome",
-  "label": "Exam — Reading Text 1 b (fourteen) · 2 a (Rustaq) · 3 b (her uncle) · 4 b (birds) · 5 a (Fridays) ·",
+  "label": "Exam — Reading Text",
   "page": 107,
   "answers": {
+   "1": "b (fourteen)",
+   "2": "a (Rustaq)",
+   "3": "b (her uncle)",
+   "4": "b (birds)",
+   "5": "a (Fridays)",
    "6": "a (a heron)",
    "7": "b (the school magazine)",
    "8": "b (a wildlife photographer)"
   },
   "_last": "6 a (a heron) · 7 b (the school magazine) · 8 b (a wildlife photographer)",
-  "_raw": "6 a (a heron) · 7 b (the school magazine) · 8 b (a wildlife photographer)"
+  "_raw": "1 b (fourteen) · 2 a (Rustaq) · 3 b (her uncle) · 4 b (birds) · 5 a (Fridays) · 6 a (a heron) · 7 b (the school magazine) · 8 b (a wildlife photographer)"
+ },
+ {
+  "unit": "Welcome",
+  "label": "Keep Practising (extra",
+  "page": 107,
+  "answers": {
+   "1": "a (surname)",
+   "2": "a (backpack)",
+   "3": "a (ice skating)",
+   "4": "a (How many)",
+   "5": "a"
+  },
+  "_last": " 1 a (surname) · 2 a (backpack) · 3 a (ice skating) · 4 a (How many) · 5 a",
+  "_raw": "1 a (surname) · 2 a (backpack) · 3 a (ice skating) · 4 a (How many) · 5 a"
+ },
+ {
+  "unit": "Unit 1",
+  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
+  "page": 111,
+  "answers": {
+   "1": "Exam"
+  },
+  "_last": " 1 Exam · Full transcripts of",
+  "_raw": "1 Exam · Full transcripts of"
  },
  {
   "unit": "Unit 1",
@@ -510,14 +558,19 @@
  },
  {
   "unit": "Unit 1",
-  "label": "Exam Reading Text 1 1 False · 2 True · 3 True · 4 False (it cost a lot of money) · 5 False (short",
+  "label": "Exam Reading Text 1",
   "page": 111,
   "answers": {
+   "1": "False",
+   "2": "True",
+   "3": "True",
+   "4": "False (it cost a lot of money)",
+   "5": "False (short",
    "6": "True",
    "7": "True"
   },
   "_last": "showers) · 6 True · 7 True",
-  "_raw": "showers) · 6 True · 7 True"
+  "_raw": "1 False · 2 True · 3 True · 4 False (it cost a lot of money) · 5 False (short showers) · 6 True · 7 True"
  },
  {
   "unit": "Unit 1",
@@ -566,15 +619,60 @@
  },
  {
   "unit": "Unit 1",
-  "label": "Exam Reading Text 2 1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b",
+  "label": "Exam Reading Text 2",
   "page": 112,
   "answers": {
-   "3": "one thousand five hundred students",
-   "4": "sixty-three",
-   "5": "twenty fifty"
+   "3": "a",
+   "4": "b",
+   "5": "b",
+   "1": "a",
+   "2": "b",
+   "6": "b",
+   "7": "b",
+   "8": "b"
   },
-  "_last": "bags · 5 twenty fifty",
-  "_raw": "hundred leopards · 3 one thousand five hundred students · 4 sixty-three bags · 5 twenty fifty"
+  "_last": " 1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b",
+  "_raw": "hundred leopards · 3 one thousand five hundred students · 4 sixty-three bags · 5 twenty fifty  1 a · 2 b · 3 a · 4 b · 5 b · 6 b · 7 b · 8 b"
+ },
+ {
+  "unit": "Unit 1",
+  "label": "This report is about a survey in our class. We asked",
+  "page": 113,
+  "answers": {
+   "30": "students about endangered animals in Oman"
+  },
+  "_last": " 30 students about endangered animals in Oman.",
+  "_raw": "30 students about endangered animals in Oman."
+ },
+ {
+  "unit": "Unit 1",
+  "label": "Most students,",
+  "page": 113,
+  "answers": {
+   "18": "out of 30, chose the Arabian leopard because there are fewer than 200 left in the"
+  },
+  "_last": " 18 out of 30, chose the Arabian leopard because there are fewer than 200 left in the",
+  "_raw": "18 out of 30, chose the Arabian leopard because there are fewer than 200 left in the"
+ },
+ {
+  "unit": "Unit 1",
+  "label": "This report presents the results of a survey in our school magazine. We asked",
+  "page": 114,
+  "answers": {
+   "60": "students about"
+  },
+  "_last": " 60 students about",
+  "_raw": "60 students about"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Keys for every exercise, the Unit Quiz and the Unit",
+  "page": 115,
+  "answers": {
+   "2": "Exam"
+  },
+  "_last": " 2 Exam · Full transcripts of the new",
+  "_raw": "2 Exam · Full transcripts of the new"
  },
  {
   "unit": "Unit 2",
@@ -796,6 +894,16 @@
  },
  {
   "unit": "Unit 2",
+  "label": "E Unit",
+  "page": 117,
+  "answers": {
+   "2": "Exam — Answer Models (50 marks)"
+  },
+  "_last": " 2 Exam — Answer Models (50 marks)",
+  "_raw": "2 Exam — Answer Models (50 marks)"
+ },
+ {
+  "unit": "Unit 2",
   "label": "Listening (10)",
   "page": 117,
   "answers": {
@@ -842,7 +950,7 @@
  },
  {
   "unit": "Unit 2",
-  "label": "Reading Text 1 (7)",
+  "label": "Reading Text",
   "page": 117,
   "answers": {
    "1": "True",
@@ -853,16 +961,16 @@
    "6": "False (he waited at the"
   },
   "_last": "(she climbed slowly; her hands were shaking) · 6 False (he waited at the",
-  "_raw": "1 True · 2 False (she had only climbed indoors) · 3 True · 4 True · 5 False (she climbed slowly; her hands were shaking) · 6 False (he waited at the"
+  "_raw": "1 (7) 1 True · 2 False (she had only climbed indoors) · 3 True · 4 True · 5 False (she climbed slowly; her hands were shaking) · 6 False (he waited at the"
  },
  {
   "unit": "Unit 2",
-  "label": "Reading Text 2 (8)",
+  "label": "Reading Text",
   "page": 117,
   "answers": {
    "7": "d (their bike)",
-   "1": "b",
    "2": "c (the UK)",
+   "1": "b",
    "3": "a (puck)",
    "4": "b (fifteen minutes)",
    "5": "b (China)",
@@ -870,7 +978,7 @@
    "8": "a (1893)"
   },
   "_last": "(nine metres) · 7 d (their bike) · 8 a (1893)",
-  "_raw": "top) · 7 True 1 b · 2 c (the UK) · 3 a (puck) · 4 b (fifteen minutes) · 5 b (China) · 6 c (nine metres) · 7 d (their bike) · 8 a (1893)"
+  "_raw": "top) · 7 True  2 (8) 1 b · 2 c (the UK) · 3 a (puck) · 4 b (fifteen minutes) · 5 b (China) · 6 c (nine metres) · 7 d (their bike) · 8 a (1893)"
  },
  {
   "unit": "Unit 2",
@@ -881,6 +989,62 @@
   },
   "_last": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
   "_raw": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "themselves ·",
+  "page": 118,
+  "answers": {
+   "2": "had checked",
+   "3": "yourself / yourselves",
+   "4": "had never visited",
+   "5": "himself"
+  },
+  "_last": " 2 had checked · 3 yourself / yourselves · 4 had never visited · 5 himself.",
+  "_raw": "2 had checked · 3 yourself / yourselves · 4 had never visited · 5 himself."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "caving ·",
+  "page": 118,
+  "answers": {
+   "2": "tent",
+   "3": "sunrise",
+   "4": "helmet",
+   "5": "brochure"
+  },
+  "_last": " 2 tent · 3 sunrise · 4 helmet · 5 brochure.",
+  "_raw": "2 tent · 3 sunrise · 4 helmet · 5 brochure."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Teacher checklist — Unit",
+  "page": 118,
+  "answers": {
+   "2": "outcomes: by the end of the unit, students can (1) name the 12"
+  },
+  "_last": " 2 outcomes: by the end of the unit, students can (1) name the 12",
+  "_raw": "2 outcomes: by the end of the unit, students can (1) name the 12"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "extreme sports and",
+  "page": 118,
+  "answers": {
+   "12": "geography words; (2) use all eight reflexive pronouns correctly; (3)"
+  },
+  "_last": " 12 geography words; (2) use all eight reflexive pronouns correctly; (3)",
+  "_raw": "12 geography words; (2) use all eight reflexive pronouns correctly; (3)"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "Keys for every exercise, the Unit Quiz and the Unit",
+  "page": 119,
+  "answers": {
+   "3": "Exam"
+  },
+  "_last": " 3 Exam · Full transcripts of the new",
+  "_raw": "3 Exam · Full transcripts of the new"
  },
  {
   "unit": "Unit 3",
@@ -1082,6 +1246,16 @@
  },
  {
   "unit": "Unit 3",
+  "label": "E Unit",
+  "page": 121,
+  "answers": {
+   "3": "Exam — Answer Models (50 marks)"
+  },
+  "_last": " 3 Exam — Answer Models (50 marks)",
+  "_raw": "3 Exam — Answer Models (50 marks)"
+ },
+ {
+  "unit": "Unit 3",
   "label": "Listening (10)",
   "page": 121,
   "answers": {
@@ -1129,7 +1303,7 @@
  },
  {
   "unit": "Unit 3",
-  "label": "Reading Text 1 (7)",
+  "label": "Reading Text",
   "page": 121,
   "answers": {
    "1": "True",
@@ -1141,15 +1315,15 @@
    "7": "True"
   },
   "_last": "(everybody pays in cash) · 5 False (second-hand books) · 6 True · 7 True",
-  "_raw": "1 True · 2 False (nothing comes from far away) · 3 True · 4 False (everybody pays in cash) · 5 False (second-hand books) · 6 True · 7 True"
+  "_raw": "1 (7) 1 True · 2 False (nothing comes from far away) · 3 True · 4 False (everybody pays in cash) · 5 False (second-hand books) · 6 True · 7 True"
  },
  {
   "unit": "Unit 3",
-  "label": "Reading Text 2 (8)",
+  "label": "Reading Text",
   "page": 121,
   "answers": {
-   "1": "b",
    "2": "b",
+   "1": "b",
    "3": "b",
    "4": "c",
    "5": "a",
@@ -1158,7 +1332,7 @@
    "8": "c"
   },
   "_last": "1 b · 2 b · 3 b · 4 c · 5 a · 6 b · 7 b · 8 c",
-  "_raw": "1 b · 2 b · 3 b · 4 c · 5 a · 6 b · 7 b · 8 c"
+  "_raw": "2 (8) 1 b · 2 b · 3 b · 4 c · 5 a · 6 b · 7 b · 8 c"
  },
  {
   "unit": "Unit 3",
@@ -1169,6 +1343,18 @@
   },
   "_last": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words",
   "_raw": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "were rich…). (4) borrow / lend swapped: you borrow from a person; you lend to a person. (5) Wrong reflexive after by (by himself for a girl → by herself). Keep-practising answers (Unit book, after the exam):",
+  "page": 122,
+  "answers": {
+   "1": "see",
+   "2": "saves",
+   "3": "were",
+   "4": "don't hurry",
+   "5": "could"
+  }
  },
  {
   "unit": "Unit 3",
@@ -1229,6 +1415,16 @@
   },
   "_last": "(121 words)",
   "_raw": "(121 words)"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "A survey was carried out with 100 Grade",
+  "page": 126,
+  "answers": {
+   "8": "students. They were asked how they usually travel to"
+  },
+  "_last": " 8 students. They were asked how they usually travel to",
+  "_raw": "8 students. They were asked how they usually travel to"
  },
  {
   "unit": "Unit 3",
@@ -1302,6 +1498,16 @@
  },
  {
   "unit": "Unit 3",
+  "label": "One hundred Grade",
+  "page": 130,
+  "answers": {
+   "8": "students answered a survey about their pocket money. The chart shows what they"
+  },
+  "_last": " 8 students answered a survey about their pocket money. The chart shows what they",
+  "_raw": "8 students answered a survey about their pocket money. The chart shows what they"
+ },
+ {
+  "unit": "Unit 3",
   "label": "WRITING 2 — Model answer",
   "page": 131,
   "answers": {
@@ -1372,6 +1578,16 @@
  },
  {
   "unit": "Unit 3",
+  "label": "A survey asked 100 Grade",
+  "page": 134,
+  "answers": {
+   "8": "students how many hours a week they spend on sports and exercise. The"
+  },
+  "_last": " 8 students how many hours a week they spend on sports and exercise. The",
+  "_raw": "8 students how many hours a week they spend on sports and exercise. The"
+ },
+ {
+  "unit": "Unit 3",
   "label": "WRITING 2 — Model answer",
   "page": 134,
   "answers": {
@@ -1439,6 +1655,16 @@
   },
   "_last": "(124 words)",
   "_raw": "(124 words)"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "One hundred Grade",
+  "page": 138,
+  "answers": {
+   "8": "students were asked about their favourite free-time activity. The chart shows the"
+  },
+  "_last": " 8 students were asked about their favourite free-time activity. The chart shows the",
+  "_raw": "8 students were asked about their favourite free-time activity. The chart shows the"
  },
  {
   "unit": "Unit 3",

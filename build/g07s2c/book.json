@@ -1264,7 +1264,7 @@
         "quarter to ten",
         "quarter past five"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 2,
@@ -1314,8 +1314,7 @@
         "the clock tower",
         "the old market"
        ],
-       "key": "four rials",
-       "key_text": "four rials"
+       "key": 1
       },
       {
        "n": 7,
@@ -1325,8 +1324,7 @@
         "met the tour guide",
         "had lunch"
        ],
-       "key": "two rials",
-       "key_text": "two rials"
+       "key": 0
       },
       {
        "n": 8,
@@ -1336,8 +1334,7 @@
         "quarter to ten",
         "quarter past five"
        ],
-       "key": "the city's sailors",
-       "key_text": "the city's sailors"
+       "key": 2
       }
      ]
     },
@@ -2638,7 +2635,7 @@
         "laugh at a joke",
         "answer quickly"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 5,
@@ -2648,7 +2645,7 @@
         "no teachers at all",
         "beds for students"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 6,
@@ -2658,8 +2655,7 @@
         "teachers in other",
         "robots only"
        ],
-       "key": "doctors",
-       "key_text": "doctors"
+       "key": 1
       },
       {
        "n": 7,
@@ -2669,8 +2665,7 @@
         "schools will close",
         "schools will change"
        ],
-       "key": "(to) one hundred / 100 (years old)",
-       "key_text": "(to) one hundred / 100 (years old)"
+       "key": 2
       },
       {
        "n": 8,
@@ -2680,8 +2675,7 @@
         "computers only",
         "homework"
        ],
-       "key": "letters and parcels · 9 at home · 10 2050",
-       "key_text": "letters and parcels · 9 at home · 10 2050"
+       "key": 0
       }
      ]
     },
@@ -3391,7 +3385,7 @@
      "page": 40,
      "title": "Reading",
      "titleAr": "القراءة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "reading",
      "items": [
@@ -3402,7 +3396,8 @@
         "black hair",
         "red hair",
         "no hair"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -3411,7 +3406,8 @@
         "brother",
         "customer",
         "assistant"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 3,
@@ -3420,7 +3416,8 @@
         "10 a.m. to 2 p.m.",
         "9 a.m. to 5 p.m.",
         "2 p.m. to 6 p.m."
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 4,
@@ -3429,7 +3426,8 @@
         "a letter",
         "a sign on the door",
         "a newspaper"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 5,
@@ -3438,7 +3436,8 @@
         "dirty trousers",
         "red hair",
         "a new hat"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 6,
@@ -3447,7 +3446,8 @@
         "a painting",
         "a tunnel to the bank",
         "a secret room"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 7,
@@ -3456,7 +3456,8 @@
         "buy the shop",
         "rob the bank",
         "close the library"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 8,
@@ -3465,11 +3466,10 @@
         "the tunnel fell down",
         "Mr Ross left London",
         "Holmes understood the"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "6.box40_7",
@@ -4124,8 +4124,7 @@
         "like",
         "liking"
        ],
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       },
       {
        "n": 2,
@@ -4136,8 +4135,7 @@
         "is built",
         "was built"
        ],
-       "key": "False (it was built of stone)",
-       "key_text": "False (it was built of stone)"
+       "key": 3
       },
       {
        "n": 3,
@@ -4148,8 +4146,7 @@
         "are read",
         "readed"
        ],
-       "key": "True",
-       "key_text": "True"
+       "key": 2
       },
       {
        "n": 4,
@@ -4160,8 +4157,7 @@
         "be",
         "are"
        ],
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       },
       {
        "n": 5,
@@ -4172,8 +4168,7 @@
         "enjoyed",
         "enjoying"
        ],
-       "key": "False (it stayed",
-       "key_text": "False (it stayed"
+       "key": 2
       }
      ]
     },
@@ -4189,44 +4184,37 @@
       {
        "n": 1,
        "stem": "The castle was built more than 800 years ago.",
-       "key": "True",
-       "key_text": "True"
+       "key": 1
       },
       {
        "n": 2,
        "stem": "The castle was built of glass and metal.",
-       "key": "False (it was built of stone)",
-       "key_text": "False (it was built of stone)"
+       "key": 1
       },
       {
        "n": 3,
        "stem": "Soldiers used the castle in the past.",
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       },
       {
        "n": 4,
        "stem": "The storm damaged the castle about fifty years _______",
-       "key": "True",
-       "key_text": "True"
+       "key": 1
       },
       {
        "n": 5,
        "stem": "After the storm, the castle was opened again _______",
-       "key": "False (it stayed",
-       "key_text": "False (it stayed"
+       "key": 1
       },
       {
        "n": 6,
        "stem": "The roof was repaired by local builders.",
-       "key": "True",
-       "key_text": "True"
+       "key": 2
       },
       {
        "n": 7,
        "stem": "Guides tell visitors interesting stories about the _______",
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       }
      ]
     },

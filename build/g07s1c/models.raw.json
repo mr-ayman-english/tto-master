@@ -1,6 +1,16 @@
 [
  {
   "unit": "Unit 1",
+  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
+  "page": 127,
+  "answers": {
+   "1": "Exam"
+  },
+  "_last": " 1 Exam · Full transcripts of",
+  "_raw": "1 Exam · Full transcripts of"
+ },
+ {
+  "unit": "Unit 1",
   "label": "Vocabulary Ex. A",
   "page": 127,
   "answers": {
@@ -255,15 +265,36 @@
  },
  {
   "unit": "Unit 1",
-  "label": "Exam Reading Text 1 1 True · 2 True · 3 False (it finished at ten o'clock) · 4 False (a film about",
+  "label": "Exam Reading Text 1",
   "page": 127,
   "answers": {
+   "1": "True",
+   "2": "True",
+   "3": "False (it finished at ten o'clock)",
+   "4": "False (a film about",
    "5": "True",
    "6": "False (two robots danced)",
    "7": "True"
   },
   "_last": "the planets) · 5 True · 6 False (two robots danced) · 7 True",
-  "_raw": "the planets) · 5 True · 6 False (two robots danced) · 7 True"
+  "_raw": "1 True · 2 True · 3 False (it finished at ten o'clock) · 4 False (a film about the planets) · 5 True · 6 False (two robots danced) · 7 True"
+ },
+ {
+  "unit": "Unit 1",
+  "label": "Exam Reading Text 2",
+  "page": 127,
+  "answers": {
+   "1": "b",
+   "2": "b",
+   "3": "c",
+   "4": "a",
+   "5": "b",
+   "6": "a",
+   "7": "c",
+   "8": "b"
+  },
+  "_last": " 1 b · 2 b · 3 c · 4 a · 5 b · 6 a · 7 c · 8 b",
+  "_raw": "1 b · 2 b · 3 c · 4 a · 5 b · 6 a · 7 c · 8 b"
  },
  {
   "unit": "Unit 1",
@@ -347,6 +378,16 @@
    "4": "b",
    "5": "a"
   }
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Keys for every exercise, the Unit Quiz and the Unit",
+  "page": 131,
+  "answers": {
+   "2": "Exam"
+  },
+  "_last": " 2 Exam · Full transcripts of the new",
+  "_raw": "2 Exam · Full transcripts of the new"
  },
  {
   "unit": "Unit 2",
@@ -565,6 +606,16 @@
  },
  {
   "unit": "Unit 2",
+  "label": "E Unit",
+  "page": 133,
+  "answers": {
+   "2": "Exam — Answer Models (50 marks)"
+  },
+  "_last": " 2 Exam — Answer Models (50 marks)",
+  "_raw": "2 Exam — Answer Models (50 marks)"
+ },
+ {
+  "unit": "Unit 2",
   "label": "Listening (10)",
   "page": 133,
   "answers": {
@@ -612,7 +663,7 @@
  },
  {
   "unit": "Unit 2",
-  "label": "Reading Text 1 (7)",
+  "label": "Reading Text",
   "page": 133,
   "answers": {
    "1": "False (cold mountains)",
@@ -623,15 +674,15 @@
    "6": "False (only a few thousand) · 7 True"
   },
   "_last": "False (only a few thousand) · 7 True",
-  "_raw": "1 False (cold mountains) · 2 True · 3 True · 4 False (at night) · 5 True · 6 False (only a few thousand) · 7 True"
+  "_raw": "1 (7) 1 False (cold mountains) · 2 True · 3 True · 4 False (at night) · 5 True · 6 False (only a few thousand) · 7 True"
  },
  {
   "unit": "Unit 2",
-  "label": "Reading Text 2 (8)",
+  "label": "Reading Text",
   "page": 133,
   "answers": {
-   "1": "b",
    "2": "c (pollen)",
+   "1": "b",
    "3": "b",
    "4": "a (hive)",
    "5": "c (forty thousand)",
@@ -640,7 +691,7 @@
    "8": "c (stay calm and quiet)"
   },
   "_last": "(frightened) · 8 c (stay calm and quiet)",
-  "_raw": "1 b · 2 c (pollen) · 3 b · 4 a (hive) · 5 c (forty thousand) · 6 a (one) · 7 b (frightened) · 8 c (stay calm and quiet)"
+  "_raw": "2 (8) 1 b · 2 c (pollen) · 3 b · 4 a (hive) · 5 c (forty thousand) · 6 a (one) · 7 b (frightened) · 8 c (stay calm and quiet)"
  },
  {
   "unit": "Unit 2",
@@ -651,6 +702,94 @@
   },
   "_last": "least 100 words.",
   "_raw": "least 100 words."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Keep-practising answers (Unit book, §8 box) — animals revision:",
+  "page": 134,
+  "answers": {
+   "1": "fin",
+   "2": "antennae"
+  },
+  "_last": " 1 fin · 2 antennae · 3",
+  "_raw": "1 fin · 2 antennae · 3"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "flew ·",
+  "page": 134,
+  "answers": {
+   "4": "must",
+   "5": "are"
+  },
+  "_last": " 4 must · 5 are.",
+  "_raw": "4 must · 5 are."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Keep-practising answers (Unit book, after the exam) — deduction revision:",
+  "page": 134,
+  "answers": {
+   "1": "might"
+  },
+  "_last": " 1 might · 2",
+  "_raw": "1 might · 2"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "must ·",
+  "page": 134,
+  "answers": {
+   "3": "can't",
+   "4": "see",
+   "5": "will miss"
+  },
+  "_last": " 3 can't · 4 see · 5 will miss.",
+  "_raw": "3 can't · 4 see · 5 will miss."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "tongue ·",
+  "page": 134,
+  "answers": {
+   "2": "fight",
+   "3": "bites",
+   "4": "lays eggs",
+   "5": "must",
+   "6": "put"
+  },
+  "_last": " 2 fight · 3 bites · 4 lays eggs · 5 must · 6 put.",
+  "_raw": "2 fight · 3 bites · 4 lays eggs · 5 must · 6 put."
+ },
+ {
+  "unit": "Unit 2",
+  "label": "Teacher checklist — Unit",
+  "page": 134,
+  "answers": {
+   "2": "outcomes: by the end of the unit, students can (1) name the 12"
+  },
+  "_last": " 2 outcomes: by the end of the unit, students can (1) name the 12",
+  "_raw": "2 outcomes: by the end of the unit, students can (1) name the 12"
+ },
+ {
+  "unit": "Unit 2",
+  "label": "animal body parts and use the",
+  "page": 134,
+  "answers": {
+   "12": "animal verbs; (2) make deductions with may / might /"
+  },
+  "_last": " 12 animal verbs; (2) make deductions with may / might /",
+  "_raw": "12 animal verbs; (2) make deductions with may / might /"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "Keys for every exercise, the Unit Quiz and the Unit",
+  "page": 135,
+  "answers": {
+   "3": "Exam"
+  },
+  "_last": " 3 Exam · Full transcripts of the new",
+  "_raw": "3 Exam · Full transcripts of the new"
  },
  {
   "unit": "Unit 3",
@@ -738,17 +877,17 @@
  },
  {
   "unit": "Unit 3",
-  "label": "Listening 3 (notes)",
+  "label": "Listening",
   "page": 135,
   "answers": {
+   "3": "it is too rough (in",
    "1": "twenty to ten (9.40)",
    "2": "the (beautiful) waterfalls",
-   "3": "it is too rough (in",
    "4": "five (days)",
    "5": "half past six (6.30)"
   },
   "_last": "July) · 4 five (days) · 5 half past six (6.30)",
-  "_raw": "1 twenty to ten (9.40) · 2 the (beautiful) waterfalls · 3 it is too rough (in July) · 4 five (days) · 5 half past six (6.30)"
+  "_raw": "3 (notes) 1 twenty to ten (9.40) · 2 the (beautiful) waterfalls · 3 it is too rough (in July) · 4 five (days) · 5 half past six (6.30)"
  },
  {
   "unit": "Unit 3",
@@ -855,6 +994,16 @@
  },
  {
   "unit": "Unit 3",
+  "label": "E Unit",
+  "page": 137,
+  "answers": {
+   "3": "Exam — Answer Models (50 marks)"
+  },
+  "_last": " 3 Exam — Answer Models (50 marks)",
+  "_raw": "3 Exam — Answer Models (50 marks)"
+ },
+ {
+  "unit": "Unit 3",
   "label": "Listening (10)",
   "page": 137,
   "answers": {
@@ -902,7 +1051,17 @@
  },
  {
   "unit": "Unit 3",
-  "label": "Reading Text 2 (8)",
+  "label": "Reading Text",
+  "page": 137,
+  "answers": {
+   "1": "(7)"
+  },
+  "_last": " 1 (7)",
+  "_raw": "1 (7)"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "Reading Text",
   "page": 138,
   "answers": {
    "1": "a",
@@ -915,7 +1074,7 @@
    "8": "b"
   },
   "_last": "1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b",
-  "_raw": "1 False (they travelled by coach) · 2 True · 3 True · 4 False (Lina read the guidebook; Omar slept) · 5 True · 6 True · 7 False (they visited a 1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b"
+  "_raw": "1 False (they travelled by coach) · 2 True · 3 True · 4 False (Lina read the guidebook; Omar slept) · 5 True · 6 True · 7 False (they visited a  2 (8) 1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b"
  },
  {
   "unit": "Unit 3",
@@ -926,5 +1085,68 @@
   },
   "_last": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words",
   "_raw": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "after the exam):",
+  "page": 139,
+  "answers": {
+   "1": "are going to explore",
+   "2": "takes off",
+   "3": "will carry",
+   "4": "isn't going to take"
+  },
+  "_last": " 1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5",
+  "_raw": "1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "FORMAT — TOTAL:",
+  "page": 140,
+  "answers": {
+   "40": "MARKS PER EXAM"
+  },
+  "_last": " 40 MARKS PER EXAM",
+  "_raw": "40 MARKS PER EXAM"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "How to use this guide: mark each exam out of 40 — Listening",
+  "page": 140,
+  "answers": {
+   "10": "(5+5), Grammar/Vocabulary 10,"
+  },
+  "_last": " 10 (5+5), Grammar/Vocabulary 10,",
+  "_raw": "10 (5+5), Grammar/Vocabulary 10,"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "Reading",
+  "page": 140,
+  "answers": {
+   "10": "(5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this"
+  },
+  "_last": " 10 (5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this",
+  "_raw": "10 (5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "The five-level writing rating scale (each writing task,",
+  "page": 141,
+  "answers": {
+   "5": "marks)"
+  },
+  "_last": " 5 marks)",
+  "_raw": "5 marks)"
+ },
+ {
+  "unit": "Unit 3",
+  "label": "Length: Writing",
+  "page": 141,
+  "answers": {
+   "2": "(the email) must be at least 80 words for the top levels. Writing 1 has no"
+  },
+  "_last": " 2 (the email) must be at least 80 words for the top levels. Writing 1 has no",
+  "_raw": "2 (the email) must be at least 80 words for the top levels. Writing 1 has no"
  }
 ]

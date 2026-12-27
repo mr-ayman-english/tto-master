@@ -350,7 +350,7 @@
      "page": 6,
      "title": "Listening 1",
      "titleAr": "الاستماع",
-     "marks": 2,
+     "marks": null,
      "type": "choice",
      "shape": "listening",
      "items": [
@@ -361,9 +361,7 @@
         "last week",
         "last month",
         "last year"
-       ],
-       "key": "b (last",
-       "key_text": "b (last"
+       ]
       },
       {
        "n": 2,
@@ -372,13 +370,13 @@
         "take photographs",
         "write articles",
         "design the pages"
-       ],
-       "key": 1,
-       "key_text": "write articles"
+       ]
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g08s1/W.Listen1.mp3"
+     "audioUrl": "audio/g08s1/W.Listen1.mp3",
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "W.Gramma1",
@@ -1016,43 +1014,44 @@
       {
        "n": 1,
        "stem": "The book club started in September.",
-       "key": 1,
-       "key_text": "Ibri"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
        "stem": "The club meets on Thursdays.",
-       "key": 0,
-       "key_text": "three weeks ago"
+       "key": "False (Tuesday)",
+       "key_text": "False (Tuesday)"
       },
       {
        "n": 3,
        "stem": "There are twenty-four members in the club.",
-       "key": 2,
-       "key_text": "sixteen"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "In October, the members read a science book.",
-       "key": 1,
-       "key_text": "a doctor"
+       "key": "False (an adventure novel)",
+       "key_text": "False (an adventure novel)"
       },
       {
        "n": 5,
        "stem": "The members choose the next book by voting.",
-       "key": 2
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 6,
        "stem": "The club meets in a classroom.",
-       "key": "(because of) her father's new job",
-       "key_text": "(because of) her father's new job"
+       "key": "False (in the library)",
+       "key_text": "False (in the library)"
       },
       {
        "n": 7,
        "stem": "New members can join the club.",
-       "key": "a badminton",
-       "key_text": "a badminton"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -1140,7 +1139,7 @@
         "lives"
        ],
        "key": 1,
-       "key_text": "Ibri"
+       "key_text": "have lived"
       },
       {
        "n": 2,
@@ -1151,7 +1150,7 @@
         "read every day"
        ],
        "key": 0,
-       "key_text": "three weeks ago"
+       "key_text": "was reading"
       },
       {
        "n": 3,
@@ -1161,8 +1160,8 @@
         "yesterday",
         "has"
        ],
-       "key": 2,
-       "key_text": "sixteen"
+       "key": 0,
+       "key_text": "will"
       },
       {
        "n": 4,
@@ -1172,8 +1171,8 @@
         "Where",
         "When"
        ],
-       "key": 1,
-       "key_text": "a doctor"
+       "key": 0,
+       "key_text": "Who"
       },
       {
        "n": 5,
@@ -1183,7 +1182,8 @@
         "went",
         "goes"
        ],
-       "key": 2
+       "key": 1,
+       "key_text": "went"
       }
      ]
     },
@@ -2007,7 +2007,8 @@
       },
       {
        "n": 5,
-       "stem": "thousand · million · hundred · habitat _______"
+       "stem": "thousand · million · hundred · habitat _______",
+       "key": 1
       }
      ]
     },
@@ -2274,39 +2275,44 @@
       {
        "n": 1,
        "stem": "Rain fell many times during the hot summer two years True ○ False ○ _______",
-       "key": 1
+       "key": "False",
+       "key_text": "False"
       },
       {
        "n": 2,
        "stem": "The river became so low that only stones and dry mud True ○ False ○ _______",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 3,
        "stem": "The farmers' trees needed water every day.",
-       "key": 1
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
        "stem": "Buying water in tanks was cheap for the families.",
-       "key": 2
+       "key": "False (it cost a lot of money)",
+       "key_text": "False (it cost a lot of money)"
       },
       {
        "n": 5,
        "stem": "Students in the project taught younger children to take True ○ False ○ _______",
-       "key": 1
+       "key": "False (short",
+       "key_text": "False (short"
       },
       {
        "n": 6,
        "stem": "The village built three tanks to catch rainwater.",
-       "key": "leaking taps",
-       "key_text": "leaking taps"
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
        "stem": "This summer, the farmers used the saved water for _______",
-       "key": "the tap",
-       "key_text": "the tap"
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -2392,7 +2398,7 @@
         "six o'clock",
         "ten o'clock"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 2,
@@ -2410,7 +2416,7 @@
         "eggs",
         "food"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 4,
@@ -2419,7 +2425,7 @@
         "a fish",
         "a jellyfish"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 5,
@@ -2437,8 +2443,7 @@
         "forty",
         "sixty-three"
        ],
-       "key": "leaking taps",
-       "key_text": "leaking taps"
+       "key": 1
       },
       {
        "n": 7,
@@ -2447,8 +2452,7 @@
         "a boat",
         "an old bicycle"
        ],
-       "key": "the tap",
-       "key_text": "the tap"
+       "key": 1
       },
       {
        "n": 8,
@@ -2457,8 +2461,7 @@
         "every week",
         "every term"
        ],
-       "key": "(in) tanks",
-       "key_text": "(in) tanks"
+       "key": 1
       }
      ]
     },
@@ -3904,8 +3907,7 @@
         "at the bottom of a swimming pool",
         "on ice",
         "on a beach"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 2,
@@ -3915,9 +3917,7 @@
         "America",
         "the UK",
         "Oman"
-       ],
-       "key": 2,
-       "key_text": "the UK"
+       ]
       },
       {
        "n": 3,
@@ -3927,9 +3927,7 @@
         "bamboo",
         "goal",
         "stick"
-       ],
-       "key": 0,
-       "key_text": "puck"
+       ]
       },
       {
        "n": 4,
@@ -3939,9 +3937,7 @@
         "fifteen minutes",
         "thirty minutes",
         "six minutes"
-       ],
-       "key": 1,
-       "key_text": "fifteen minutes"
+       ]
       },
       {
        "n": 5,
@@ -3951,9 +3947,7 @@
         "China",
         "America",
         "India"
-       ],
-       "key": 1,
-       "key_text": "China"
+       ]
       },
       {
        "n": 6,
@@ -3963,8 +3957,7 @@
         "six metres",
         "nine metres",
         "fifteen metres"
-       ],
-       "key": 2
+       ]
       },
       {
        "n": 7,
@@ -3974,9 +3967,7 @@
         "their hands",
         "a stick",
         "their bike"
-       ],
-       "key": 3,
-       "key_text": "their bike"
+       ]
       },
       {
        "n": 8,
@@ -3986,11 +3977,11 @@
         "the 1950s",
         "a thousand years ago",
         "1983"
-       ],
-       "key": 0,
-       "key_text": "1893"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     }
    ]
   },
@@ -5032,44 +5023,43 @@
       {
        "n": 1,
        "stem": "The night market opens every Thursday evening.",
-       "key": "True",
-       "key_text": "True"
+       "key": 1,
+       "key_text": "green"
       },
       {
        "n": 2,
        "stem": "Everything in the market comes from other countries.",
-       "key": "False (nothing comes from far away)",
-       "key_text": "False (nothing comes from far away)"
+       "key": 2,
+       "key_text": "95"
       },
       {
        "n": 3,
        "stem": "The market is busiest at about eight o'clock.",
-       "key": "True",
-       "key_text": "True"
+       "key": 1,
+       "key_text": "half"
       },
       {
        "n": 4,
        "stem": "People can pay with bank cards at the night market.",
-       "key": "False",
-       "key_text": "False"
+       "key": 0
       },
       {
        "n": 5,
        "stem": "Khalid sells new books at his stall.",
-       "key": "False (second-hand books)",
-       "key_text": "False (second-hand books)"
+       "key": 2,
+       "key_text": "85"
       },
       {
        "n": 6,
        "stem": "Khalid's books cost one rial each.",
-       "key": "True",
-       "key_text": "True"
+       "key": "three rials",
+       "key_text": "three rials"
       },
       {
        "n": 7,
        "stem": "Khalid's stall is the most popular in the market.",
-       "key": "True",
-       "key_text": "True"
+       "key": "eighty-",
+       "key_text": "eighty-"
       }
      ]
     },
@@ -5203,7 +5193,8 @@
         "once a year",
         "only online"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "green"
       },
       {
        "n": 2,
@@ -5214,7 +5205,8 @@
         "in their school bags",
         "at the market"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "95"
       },
       {
        "n": 3,
@@ -5225,7 +5217,8 @@
         "two hundred",
         "ten"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "half"
       },
       {
        "n": 4,
@@ -5236,7 +5229,7 @@
         "in the first week of the month",
         "on bikes"
        ],
-       "key": 2
+       "key": 0
       }
      ]
     }
