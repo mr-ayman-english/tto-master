@@ -1470,7 +1470,9 @@
     ],
     "page": 11,
     "y": 272.1,
-    "key_raw": null
+    "key_raw": "b (Ibri)",
+    "key": 1,
+    "key_text": "Ibri"
    },
    {
     "n": 2,
@@ -1482,7 +1484,9 @@
     ],
     "page": 11,
     "y": 304.1,
-    "key_raw": null
+    "key_raw": "a (three weeks ago)",
+    "key": 0,
+    "key_text": "three weeks ago"
    },
    {
     "n": 3,
@@ -1494,7 +1498,9 @@
     ],
     "page": 11,
     "y": 336.2,
-    "key_raw": null
+    "key_raw": "c (sixteen)",
+    "key": 2,
+    "key_text": "sixteen"
    },
    {
     "n": 4,
@@ -1506,7 +1512,9 @@
     ],
     "page": 11,
     "y": 368.3,
-    "key_raw": null
+    "key_raw": "b (a doctor)",
+    "key": 1,
+    "key_text": "a doctor"
    },
    {
     "n": 5,
@@ -1518,7 +1526,9 @@
     ],
     "page": 11,
     "y": 400.3,
-    "key_raw": null
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    }
   ],
   "section": 8,
@@ -1526,7 +1536,7 @@
   "letter": null,
   "unit": null,
   "numbered_ok": true,
-  "keyed": 0,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -1544,7 +1554,9 @@
     ],
     "page": 11,
     "y": 449.5,
-    "key_raw": null
+    "key_raw": "a (How)",
+    "key": 0,
+    "key_text": "How"
    },
    {
     "n": 2,
@@ -1556,7 +1568,9 @@
     ],
     "page": 11,
     "y": 481.5,
-    "key_raw": null
+    "key_raw": "a (sport)",
+    "key": 0,
+    "key_text": "sport"
    },
    {
     "n": 3,
@@ -1568,7 +1582,9 @@
     ],
     "page": 11,
     "y": 513.6,
-    "key_raw": null
+    "key_raw": "a (clothes)",
+    "key": 0,
+    "key_text": "clothes"
    },
    {
     "n": 4,
@@ -1580,7 +1596,9 @@
     ],
     "page": 11,
     "y": 545.7,
-    "key_raw": null
+    "key_raw": "a (magazine)",
+    "key": 0,
+    "key_text": "magazine"
    },
    {
     "n": 5,
@@ -1592,7 +1610,9 @@
     ],
     "page": 11,
     "y": 577.7,
-    "key_raw": null
+    "key_raw": "a (nervous)",
+    "key": 0,
+    "key_text": "nervous"
    }
   ],
   "section": 8,
@@ -1600,7 +1620,7 @@
   "letter": null,
   "unit": null,
   "numbered_ok": true,
-  "keyed": 0,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -1748,7 +1768,9 @@
     ],
     "page": 13,
     "y": 78.3,
-    "key_raw": null
+    "key_raw": "False (in the library)",
+    "key": "False (in the library)",
+    "key_text": "False (in the library)"
    },
    {
     "n": 7,
@@ -1760,7 +1782,9 @@
     ],
     "page": 13,
     "y": 110.4,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 8,
@@ -1780,7 +1804,7 @@
   "letter": null,
   "unit": null,
   "numbered_ok": true,
-  "keyed": 0,
+  "keyed": 2,
   "total": 8
  },
  {

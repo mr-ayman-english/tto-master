@@ -45,8 +45,10 @@ def exam_parts(unit, keys=None, models=None):
             for want in ('Exam Listening', 'Exam Vocabulary', 'Exam Grammar',
                          'Exam Reading Text 1', 'Exam Reading Text 2', 'Exam Reading'):
                 got = None
+                wnorm = re.sub(r'\s+', ' ', re.sub(r'[—–-]', ' ', want.lower())).strip()
                 for r in MODELS_G['Welcome']:
-                    if r['label'].lower().startswith(want.lower()):
+                    lnorm = re.sub(r'\s+', ' ', re.sub(r'[—–-]', ' ', r['label'].lower())).strip()
+                    if lnorm.startswith(wnorm):
                         got = r['answers']; break
                 out.append(got)
             if any(out):
@@ -90,9 +92,14 @@ def main():
     for r in models:
         mrow.setdefault(r['unit'], []).append(r)
 
+    def norm_label(t):
+        t = re.sub(r'[—–-]', ' ', t.lower())
+        return re.sub(r'\s+', ' ', t).strip()
+
     def from_models(unit, want):
+        w = norm_label(want)
         for r in mrow.get(unit, []):
-            if r['label'].lower().startswith(want.lower()):
+            if norm_label(r['label']).startswith(w):
                 return r['answers']
         return None
 
