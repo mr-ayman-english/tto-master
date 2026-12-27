@@ -74,7 +74,8 @@ def main():
                 row['passage'] = ' '.join(sec['lines'])[:2000]
             for it in sec['items']:
                 item = {'n': it['n'], 'stem': norm(it['text'])}
-                opts = it.get('options') or []
+                opts = [o for o in (it.get('options') or [])
+                        if not re.fullmatch(r'[a-dA-D][.)(]?', o.strip())]
                 if name == 'Listening 1':
                     # 7A prints three pictures (A/B/C); 7B prints three phrases in a row,
                     # which are read as the options in their own right

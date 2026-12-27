@@ -59,7 +59,7 @@ def main():
                     continue
                 # the grammar/vocabulary cloze prints its three options in a row of cells
                 # under each gap number (x ~ 48 / 203 / 358)
-                if cur['kind'] in ('grammar', 'listening') and cur['items'] and len(t) < 60 and \
+                if t.strip(' .()') and cur['kind'] in ('grammar', 'listening') and cur['items'] and len(t) < 60 and \
                         any(abs(ln['x0'] - x) < 14 for x in (47.7, 202.7, 357.7)):
                     it = cur['items'][-1]
                     it.setdefault('options', [])

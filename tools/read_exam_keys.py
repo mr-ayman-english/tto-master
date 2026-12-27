@@ -69,11 +69,24 @@ def main():
             t = ln['text'].strip()
             if t:
                 byy.setdefault(round(ln['y'], 1), []).append((ln['x0'], t))
+        table_rows = []
         for y, cells in sorted(byy.items()):
             cells.sort()
             if len(cells) >= 2 and cells[0][1].isdigit() and cells[0][0] < 100:
-                answers.append((y, '%s. %s' % (cells[0][1], cells[1][1])))
-        # attach each answer line to the nearest label on this page
+                table_rows.append((y, '%s. %s' % (cells[0][1], cells[1][1])))
+        # a table row belongs to the section label printed above it, not the nearest one
+        for y, t in table_rows:
+            above = [l for l in labels if l[0] <= y + 1]
+            if not above:
+                continue
+            sec = max(above, key=lambda l: l[0])[1]
+            if sec is None:
+                continue
+            for mm in ANS.finditer(t):
+                v = mm.group(2).strip(' ·.')
+                if v:
+                    sec['answers'][mm.group(1)] = v
+        # attach each dotted-run answer line to the nearest label on this page
         for y, t in answers:
             if not labels:
                 continue

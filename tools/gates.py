@@ -39,6 +39,11 @@ def gate_no_gap(data):
                 k = it.get('key')
                 # choosing the right response to a prompt is not a gap-fill: its options are
                 # whole sentences, and the blank would be the whole answer
+                # an error-correction task prints a whole sentence and asks for the word to
+                # change; the sentence is complete, so there is no blank to find
+                if not opts and (s.rstrip().endswith('.') or s.rstrip().endswith('?')) and \
+                        'challenge' in ((e.get('shape') or '') + (e.get('title') or '')).lower():
+                    continue
                 if opts and sum(1 for o in opts if ' ' in o) >= 2:
                     continue          # responses, not words to fill in
                 # a sentence answer ("He has worked here since 2020") needs no printed blank;
@@ -61,6 +66,19 @@ def gate_no_stem(data):
                 if (it.get('stem') or '').strip() or it.get('img') or it.get('audio'):
                     continue
                 bad.append((e['id'], it['n'], (e.get('shape') or '')[:18]))
+    return bad
+
+def gate_unkeyed(data):
+    """A question the book answers but the app cannot: a choice or typed item in a scored
+    exercise with no key at all. An open writing task and a study screen are not scored."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('type') in ('study', 'open') or not e.get('items'):
+                continue
+            for it in e.get('items', []):
+                if it.get('key') is None and not (it.get('key_text') or '').strip():
+                    bad.append((e['id'], it['n'], (it.get('stem') or '')[:40]))
     return bad
 
 def gate_bare_blank(data):
@@ -215,6 +233,7 @@ def main():
         ('items repeating options with no stem and no picture', gate_repeated_options(data)),
         ('picture that resolves to no file', gate_pictures(data, a.root)),
         ('answer key outside its options', gate_keys_in_range(data)),
+        ('question the book answers but the app cannot mark', gate_unkeyed(data)),
         ('study screen with no blocks', gate_study_blocks(data)),
         ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),
         ('listening exercise with no recording in the app', gate_audio(data, a.root)),

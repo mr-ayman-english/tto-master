@@ -7,42 +7,39 @@
     "answers": {
      "1": "b",
      "2": "b",
-     "3": "hunt",
-     "4": "energy",
-     "5": "polluted"
+     "3": "c",
+     "4": "a",
+     "5": "a"
     }
    },
    {
     "name": "Listening 2",
     "answers": {
-     "3": "c",
-     "4": "a",
-     "5": "a",
      "6": "True",
-     "7": "False"
+     "7": "False",
+     "8": "True",
+     "9": "False",
+     "10": "False"
     }
    },
    {
     "name": "Grammar/Vocab",
     "answers": {
-     "8": "True",
-     "9": "False",
-     "10": "False",
      "1": "c. was",
      "2": "b. got",
      "3": "a. to",
      "4": "c. so",
-     "5": "b. showed"
+     "5": "b. showed",
+     "6": "a. than",
+     "7": "c. for",
+     "8": "b. because",
+     "9": "a. have",
+     "10": "c. best"
     }
    },
    {
     "name": "Reading 1",
     "answers": {
-     "6": "a. than",
-     "7": "c. for",
-     "8": "b. because",
-     "9": "a. have",
-     "10": "c. best",
      "1": "D",
      "2": "A"
     }
@@ -50,11 +47,11 @@
    {
     "name": "Reading 2",
     "answers": {
-     "3": "Because turtles can eat plastic and become ill",
-     "4": "Ninety-three (93)",
-     "5": "A small visitor centre",
-     "1": "At sunrise / every morning at sunrise",
-     "2": "With his father in a wooden boat"
+     "1": "recycle",
+     "2": "storm",
+     "3": "hunt",
+     "4": "energy",
+     "5": "polluted"
     }
    }
   ]
@@ -67,42 +64,39 @@
     "answers": {
      "1": "b",
      "2": "b",
-     "3": "dangerous",
-     "4": "guide",
-     "5": "afraid"
+     "3": "b",
+     "4": "b",
+     "5": "c"
     }
    },
    {
     "name": "Listening 2",
     "answers": {
-     "3": "b",
-     "4": "b",
-     "5": "c",
      "6": "False",
-     "7": "True"
+     "7": "True",
+     "8": "True",
+     "9": "False",
+     "10": "True"
     }
    },
    {
     "name": "Grammar/Vocab",
     "answers": {
-     "8": "True",
-     "9": "False",
-     "10": "True",
      "1": "c. taught",
      "2": "b. swims",
      "3": "a. at",
      "4": "c. but",
-     "5": "b. him"
+     "5": "b. him",
+     "6": "a. will",
+     "7": "c. to",
+     "8": "b. are",
+     "9": "a. than",
+     "10": "c. of"
     }
    },
    {
     "name": "Reading 1",
     "answers": {
-     "6": "a. will",
-     "7": "c. to",
-     "8": "b. are",
-     "9": "a. than",
-     "10": "c. of",
      "1": "C",
      "2": "D"
     }
@@ -110,11 +104,11 @@
    {
     "name": "Reading 2",
     "answers": {
-     "3": "At night",
-     "4": "Directions",
-     "5": "On the highest dune",
-     "1": "Three hours",
-     "2": "Six"
+     "1": "helmet",
+     "2": "tent",
+     "3": "dangerous",
+     "4": "guide",
+     "5": "afraid"
     }
    }
   ]
@@ -127,42 +121,39 @@
     "answers": {
      "1": "b",
      "2": "b",
-     "3": "cash",
-     "4": "refund",
-     "5": "spend"
+     "3": "b",
+     "4": "a",
+     "5": "a"
     }
    },
    {
     "name": "Listening 2",
     "answers": {
-     "3": "b",
-     "4": "a",
-     "5": "a",
      "6": "False",
-     "7": "False"
+     "7": "False",
+     "8": "True",
+     "9": "True",
+     "10": "False"
     }
    },
    {
     "name": "Grammar/Vocab",
     "answers": {
-     "8": "True",
-     "9": "True",
-     "10": "False",
      "1": "c. was",
      "2": "b. to",
      "3": "a. to",
      "4": "c. that",
-     "5": "b. to"
+     "5": "b. to",
+     "6": "a. than",
+     "7": "c. to",
+     "8": "b. after",
+     "9": "a. best",
+     "10": "c. feels"
     }
    },
    {
     "name": "Reading 1",
     "answers": {
-     "6": "a. than",
-     "7": "c. to",
-     "8": "b. after",
-     "9": "a. best",
-     "10": "c. feels",
      "1": "C",
      "2": "E"
     }
@@ -170,11 +161,11 @@
    {
     "name": "Reading 2",
     "answers": {
-     "3": "Twelve",
-     "4": "Thirty (30)",
-     "5": "New shelves",
-     "1": "Home (from school)",
-     "2": "The librarian, Mr Sami"
+     "1": "expensive",
+     "2": "saving",
+     "3": "cash",
+     "4": "refund",
+     "5": "spend"
     }
    }
   ]
@@ -187,41 +178,38 @@
     "answers": {
      "1": "b",
      "2": "a",
-     "3": "finish",
-     "4": "mark",
-     "5": "science"
+     "3": "b",
+     "4": "c",
+     "5": "a"
     }
    },
    {
     "name": "Listening 2",
     "answers": {
-     "3": "b",
-     "4": "c",
-     "5": "a",
      "6": "True",
-     "7": "False"
+     "7": "False",
+     "8": "False",
+     "9": "False"
     }
    },
    {
     "name": "Grammar/Vocab",
     "answers": {
-     "8": "False",
-     "9": "False",
      "1": "c. shining",
      "2": "b. for",
      "3": "a. with",
      "4": "c. to",
-     "5": "b. so"
+     "5": "b. so",
+     "6": "a. because",
+     "7": "c. was",
+     "8": "b. the",
+     "9": "a. would",
+     "10": "c. of"
     }
    },
    {
     "name": "Reading 1",
     "answers": {
-     "6": "a. because",
-     "7": "c. was",
-     "8": "b. the",
-     "9": "a. would",
-     "10": "c. of",
      "1": "B",
      "2": "E"
     }
@@ -229,11 +217,11 @@
    {
     "name": "Reading 2",
     "answers": {
-     "3": "Wide straw hats",
-     "4": "Between seven and nine (in the morning)",
-     "5": "More than a hundred years",
-     "1": "In Thailand (in a town in Thailand)",
-     "2": "More than two hundred"
+     "1": "question",
+     "2": "quiet",
+     "3": "finish",
+     "4": "mark",
+     "5": "science"
     }
    }
   ]
@@ -246,42 +234,39 @@
     "answers": {
      "1": "b",
      "2": "c",
-     "3": "rubbish",
-     "4": "temperature",
-     "5": "endangered"
+     "3": "b",
+     "4": "b",
+     "5": "b"
     }
    },
    {
     "name": "Listening 2",
     "answers": {
-     "3": "b",
-     "4": "b",
-     "5": "b",
      "6": "True",
-     "7": "False"
+     "7": "False",
+     "8": "True",
+     "9": "False",
+     "10": "True"
     }
    },
    {
     "name": "Grammar/Vocab",
     "answers": {
-     "8": "True",
-     "9": "False",
-     "10": "True",
      "1": "c. gave",
      "2": "b. to",
      "3": "a. enough",
      "4": "c. when",
-     "5": "b. is not"
+     "5": "b. is not",
+     "6": "a. to",
+     "7": "c. to",
+     "8": "b. every",
+     "9": "a. to",
+     "10": "c. best"
     }
    },
    {
     "name": "Reading 1",
     "answers": {
-     "6": "a. to",
-     "7": "c. to",
-     "8": "b. every",
-     "9": "a. to",
-     "10": "c. best",
      "1": "B",
      "2": "E"
     }
@@ -289,11 +274,11 @@
    {
     "name": "Reading 2",
     "answers": {
-     "3": "Three",
-     "4": "Up to twenty kilometres",
-     "5": "A full mountain guide",
-     "1": "In a small village in Nepal",
-     "2": "Six years old"
+     "1": "peak",
+     "2": "glacier",
+     "3": "rubbish",
+     "4": "temperature",
+     "5": "endangered"
     }
    }
   ]

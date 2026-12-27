@@ -16,9 +16,11 @@
       {
        "n": 1,
        "stem": "What animal did Salim see in the sea?",
+       "img": "workbook/img/g08s1c/exam1_i1.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -26,9 +28,11 @@
       {
        "n": 2,
        "stem": "What was the weather like after lunch?",
+       "img": "workbook/img/g08s1c/exam1_i2.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -36,32 +40,38 @@
       {
        "n": 3,
        "stem": "How does Omar travel to school?",
+       "img": "workbook/img/g08s1c/exam1_i3.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "hunt"
+       "key": 2,
+       "key_text": "c"
       },
       {
        "n": 4,
        "stem": "What present did Dana get for her birthday?",
+       "img": "workbook/img/g08s1c/exam1_i4.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 4,
-       "key_text": "energy"
+       "key": 0,
+       "key_text": "a"
       },
       {
        "n": 5,
        "stem": "Where did Youssef go last weekend?",
+       "img": "workbook/img/g08s1c/exam1_i5.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "polluted"
+       "key": 0,
+       "key_text": "a"
       }
      ],
      "audio": true,
@@ -100,7 +110,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       },
       {
        "n": 9,
@@ -108,7 +120,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       },
       {
        "n": 10,
@@ -116,7 +130,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       }
      ],
      "audio": true,
@@ -161,29 +177,33 @@
       },
       {
        "n": 6,
-       "stem": ""
+       "stem": "",
+       "key": "a. than",
+       "key_text": "a. than"
       },
       {
        "n": 7,
-       "stem": ""
+       "stem": "",
+       "key": "c. for",
+       "key_text": "c. for"
       },
       {
        "n": 8,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "b. because",
+       "key_text": "b. because"
       },
       {
        "n": 9,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "a. have",
+       "key_text": "a. have"
       },
       {
        "n": 10,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "c. best",
+       "key_text": "c. best"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Last summer, we visited a mountain village. The weather 1 cool and the air was fresh. Every morning, we 2 up early and walked to the river. My brother tried 3 catch fish, but the water was too cold. In the village, people grow vegetables, 4 they do not buy much food. An old man 5 us how to make bread. It tasted better 6 any bread at home. We stayed 7 ten days. I will never forget the holiday, 8 everyone was kind. If I 9 the chance, I will return. It was the 10 holiday of my life. a. were b. are c. was a. gets b. got c. get a. to b. for c. of a. but b. because c. so 63 63 ENGLISH, GRADE 8, SEMESTER ONE a. showing b. showed c. shows a. than b. then c. that a. since b. from c. for a. unless b. because c. although a. have b. had c. having a. better b. good c. best"
@@ -271,32 +291,32 @@
       {
        "n": 1,
        "stem": "When does Jassim walk along the beach?",
-       "key": "At sunrise / every morning at sunrise",
-       "key_text": "At sunrise / every morning at sunrise"
+       "key": "recycle",
+       "key_text": "recycle"
       },
       {
        "n": 2,
        "stem": "How did Jassim catch fish when he was young?",
-       "key": "With his father in a wooden boat",
-       "key_text": "With his father in a wooden boat"
+       "key": "storm",
+       "key_text": "storm"
       },
       {
        "n": 3,
        "stem": "Why does Jassim pick up plastic bags from the beach?",
-       "key": "Because turtles can eat plastic and become ill",
-       "key_text": "Because turtles can eat plastic and become ill"
+       "key": "hunt",
+       "key_text": "hunt"
       },
       {
        "n": 4,
        "stem": "How many nests did they count last year?",
-       "key": "Ninety-three (93)",
-       "key_text": "Ninety-three (93)"
+       "key": "energy",
+       "key_text": "energy"
       },
       {
        "n": 5,
        "stem": "What has opened near the beach?",
-       "key": "A small visitor centre",
-       "key_text": "A small visitor centre"
+       "key": "polluted",
+       "key_text": "polluted"
       }
      ]
     },
@@ -335,9 +355,11 @@
       {
        "n": 1,
        "stem": "What was the weather like in Nasser's village last night?",
+       "img": "workbook/img/g08s1c/exam2_i1.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -345,9 +367,11 @@
       {
        "n": 2,
        "stem": "What present did Reem buy for her sister?",
+       "img": "workbook/img/g08s1c/exam2_i2.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -355,32 +379,38 @@
       {
        "n": 3,
        "stem": "Which animal is Khalid describing?",
+       "img": "workbook/img/g08s1c/exam2_i3.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 3,
-       "key_text": "dangerous"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 4,
        "stem": "How will Salwa's class travel to the island?",
+       "img": "workbook/img/g08s1c/exam2_i4.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "guide"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 5,
        "stem": "Which sport does Adam play?",
+       "img": "workbook/img/g08s1c/exam2_i5.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 0,
-       "key_text": "afraid"
+       "key": 2,
+       "key_text": "c"
       }
      ],
      "audio": true,
@@ -419,7 +449,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       },
       {
        "n": 9,
@@ -427,7 +459,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       },
       {
        "n": 10,
@@ -435,7 +469,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       }
      ],
      "audio": true,
@@ -483,29 +519,33 @@
       },
       {
        "n": 6,
-       "stem": ""
+       "stem": "",
+       "key": "a. will",
+       "key_text": "a. will"
       },
       {
        "n": 7,
-       "stem": ""
+       "stem": "",
+       "key": "c. to",
+       "key_text": "c. to"
       },
       {
        "n": 8,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "b. are",
+       "key_text": "b. are"
       },
       {
        "n": 9,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "a. than",
+       "key_text": "a. than"
       },
       {
        "n": 10,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "c. of",
+       "key_text": "c. of"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Ahmed has always loved the sea. When he was five, his father 1 him to swim in the harbour. Now Ahmed 2 in the school swimming team. Last month, he won a gold medal 3 a big competition. He trains four times a week, 4 he still helps his brother with homework. Swimming makes 5 strong and patient. His coach believes Ahmed 6 become famous one day. Next summer, he hopes 7 join a national camp. Only twenty swimmers 8 chosen every year. Ahmed is working harder 9 ever. His family is proud 10 him. a. teach b. teaches c. taught a. swimming b. swims c. swim a. at b. on c. of 72 72 ENGLISH, GRADE 8, SEMESTER ONE a. because of b. so that c. but a. his b. him c. he a. will b. would yesterday c. is yesterday a. for b. of c. to a. am b. are c. is a. than b. then c. that a. from b. with c. of"
@@ -593,32 +633,32 @@
       {
        "n": 1,
        "stem": "How long did the group drive before the road ended?",
-       "key": "Three hours",
-       "key_text": "Three hours"
+       "key": "helmet",
+       "key_text": "helmet"
       },
       {
        "n": 2,
        "stem": "How many tents did the group put up?",
-       "key": "Six",
-       "key_text": "Six"
+       "key": "tent",
+       "key_text": "tent"
       },
       {
        "n": 3,
        "stem": "When do desert foxes hunt?",
-       "key": "At night",
-       "key_text": "At night"
+       "key": "dangerous",
+       "key_text": "dangerous"
       },
       {
        "n": 4,
        "stem": "What did Mr Rashid teach the students to find using the stars?",
-       "key": "Directions",
-       "key_text": "Directions"
+       "key": "guide",
+       "key_text": "guide"
       },
       {
        "n": 5,
        "stem": "Where did the group watch the sunrise?",
-       "key": "On the highest dune",
-       "key_text": "On the highest dune"
+       "key": "afraid",
+       "key_text": "afraid"
       }
      ]
     },
@@ -657,9 +697,11 @@
       {
        "n": 1,
        "stem": "What wakes Hind up every morning?",
+       "img": "workbook/img/g08s1c/exam3_i1.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -667,9 +709,11 @@
       {
        "n": 2,
        "stem": "What did Faisal buy?",
+       "img": "workbook/img/g08s1c/exam3_i2.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -677,32 +721,38 @@
       {
        "n": 3,
        "stem": "What is Aisha's hobby equipment?",
+       "img": "workbook/img/g08s1c/exam3_i3.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 2,
-       "key_text": "cash"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 4,
        "stem": "What does Tariq do with his grandfather?",
+       "img": "workbook/img/g08s1c/exam3_i4.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "refund"
+       "key": 0,
+       "key_text": "a"
       },
       {
        "n": 5,
        "stem": "What is Lama's mother making?",
+       "img": "workbook/img/g08s1c/exam3_i5.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "spend"
+       "key": 0,
+       "key_text": "a"
       }
      ],
      "audio": true,
@@ -741,7 +791,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       },
       {
        "n": 9,
@@ -749,7 +801,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       },
       {
        "n": 10,
@@ -757,7 +811,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       }
      ],
      "audio": true,
@@ -802,29 +858,33 @@
       },
       {
        "n": 6,
-       "stem": ""
+       "stem": "",
+       "key": "a. than",
+       "key_text": "a. than"
       },
       {
        "n": 7,
-       "stem": ""
+       "stem": "",
+       "key": "c. to",
+       "key_text": "c. to"
       },
       {
        "n": 8,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "b. after",
+       "key_text": "b. after"
       },
       {
        "n": 9,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "a. best",
+       "key_text": "a. best"
       },
       {
        "n": 10,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "c. feels",
+       "key_text": "c. feels"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Our school has a garden behind the library. Two years ago, it 1 empty and full of stones. Then Miss Noor asked the students 2 help her change it. Every Thursday, twenty students take turns 3 water the plants. Last spring, it produced so many vegetables 4 the cook used them in lunches. It teaches students 5 be patient. Sara has learned more there 6 in any book. This year, the school plans 7 build a pond. If students look 8 the garden, it will become more beautiful. It is the 9 place in the school. Everyone who visits 10 happy and relaxed. a. were b. are c. was a. of b. to c. for 81 81 ENGLISH, GRADE 8, SEMESTER ONE a. to b. for c. of a. than b. then c. that a. of b. to c. for a. than b. then c. that a. for b. of c. to a. between b. after c. before a. best b. better c. good a. feel b. feeling c. feels"
@@ -912,32 +972,32 @@
       {
        "n": 1,
        "stem": "Where was Mariam going when she saw the water?",
-       "key": "Home (from school)",
-       "key_text": "Home (from school)"
+       "key": "expensive",
+       "key_text": "expensive"
       },
       {
        "n": 2,
        "stem": "Who lived two streets away from the library?",
-       "key": "The librarian, Mr Sami",
-       "key_text": "The librarian, Mr Sami"
+       "key": "saving",
+       "key_text": "saving"
       },
       {
        "n": 3,
        "stem": "How many neighbours helped inside the library?",
-       "key": "Twelve",
-       "key_text": "Twelve"
+       "key": "cash",
+       "key_text": "cash"
       },
       {
        "n": 4,
        "stem": "How many books were damaged?",
-       "key": "Thirty (30)",
-       "key_text": "Thirty (30)"
+       "key": "refund",
+       "key_text": "refund"
       },
       {
        "n": 5,
        "stem": "What did the town council give the library?",
-       "key": "New shelves",
-       "key_text": "New shelves"
+       "key": "spend",
+       "key_text": "spend"
       }
      ]
     },
@@ -976,9 +1036,11 @@
       {
        "n": 1,
        "stem": "What did Waleed build for the science fair?",
+       "img": "workbook/img/g08s1c/exam4_i1.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -986,9 +1048,11 @@
       {
        "n": 2,
        "stem": "What will Amina receive at the ceremony?",
+       "img": "workbook/img/g08s1c/exam4_i2.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 0,
        "key_text": "a"
@@ -996,32 +1060,38 @@
       {
        "n": 3,
        "stem": "What can Joseph see from his window?",
+       "img": "workbook/img/g08s1c/exam4_i3.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 5,
-       "key_text": "finish"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 4,
        "stem": "What shape can Salma see in the sky tonight?",
+       "img": "workbook/img/g08s1c/exam4_i4.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "mark"
+       "key": 2,
+       "key_text": "c"
       },
       {
        "n": 5,
        "stem": "What does Peter's uncle sell?",
+       "img": "workbook/img/g08s1c/exam4_i5.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "science"
+       "key": 0,
+       "key_text": "a"
       }
      ],
      "audio": true,
@@ -1060,7 +1130,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       },
       {
        "n": 9,
@@ -1068,7 +1140,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       },
       {
        "n": 10,
@@ -1121,27 +1195,33 @@
       },
       {
        "n": 6,
-       "stem": ""
+       "stem": "",
+       "key": "a. because",
+       "key_text": "a. because"
       },
       {
        "n": 7,
-       "stem": ""
+       "stem": "",
+       "key": "c. was",
+       "key_text": "c. was"
       },
       {
        "n": 8,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "b. the",
+       "key_text": "b. the"
       },
       {
        "n": 9,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "a. would",
+       "key_text": "a. would"
       },
       {
        "n": 10,
-       "stem": ""
+       "stem": "",
+       "key": "c. of",
+       "key_text": "c. of"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. My uncle works in a lighthouse on an island. He keeps the light 1 at night for ships. He lives there 2 two weeks, then goes home for a week. There are no shops, so he takes food 3 him by boat. In the evenings, he reads and listens 4 the radio. In winter, the sea is 5 rough that boats cannot reach him. He never feels lonely 6 the sea is always different. Last year, he saved a boat that 7 lost in a storm. He has 8 most interesting job in our family. I 9 like to work by the sea too, as a captain 10 a big ship. a. shine b. shines yesterday c. shining a. from b. for c. since a. with b. by c. of 90 90 ENGLISH, GRADE 8, SEMESTER ONE a. for b. of c. to a. too many b. so c. such a. because b. although c. unless a. were b. are c. was a. an b. the c. a a. would b. will yesterday c. am a. from b. with c. of"
@@ -1229,32 +1309,32 @@
       {
        "n": 1,
        "stem": "Where is the floating market?",
-       "key": "In Thailand (in a town in Thailand)",
-       "key_text": "In Thailand (in a town in Thailand)"
+       "key": "question",
+       "key_text": "question"
       },
       {
        "n": 2,
        "stem": "How many boats fill the canals every morning?",
-       "key": "More than two hundred",
-       "key_text": "More than two hundred"
+       "key": "quiet",
+       "key_text": "quiet"
       },
       {
        "n": 3,
        "stem": "What do most of the sellers wear?",
-       "key": "Wide straw hats",
-       "key_text": "Wide straw hats"
+       "key": "finish",
+       "key_text": "finish"
       },
       {
        "n": 4,
        "stem": "When is the market busiest?",
-       "key": "Between seven and nine (in the morning)",
-       "key_text": "Between seven and nine (in the morning)"
+       "key": "mark",
+       "key_text": "mark"
       },
       {
        "n": 5,
        "stem": "How long have local people traded at the market?",
-       "key": "More than a hundred years",
-       "key_text": "More than a hundred years"
+       "key": "science",
+       "key_text": "science"
       }
      ]
     },
@@ -1293,9 +1373,11 @@
       {
        "n": 1,
        "stem": "What does George water in the garden?",
+       "img": "workbook/img/g08s1c/exam5_i1.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 1,
        "key_text": "b"
@@ -1303,9 +1385,11 @@
       {
        "n": 2,
        "stem": "What did Noura lose?",
+       "img": "workbook/img/g08s1c/exam5_i2.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
        "key": 2,
        "key_text": "c"
@@ -1313,32 +1397,38 @@
       {
        "n": 3,
        "stem": "When does Said start work?",
+       "img": "workbook/img/g08s1c/exam5_i3.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "rubbish"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 4,
        "stem": "What has the weather been like this week?",
+       "img": "workbook/img/g08s1c/exam5_i4.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": null,
-       "key_text": "temperature"
+       "key": 1,
+       "key_text": "b"
       },
       {
        "n": 5,
        "stem": "What pet does Faisal have?",
+       "img": "workbook/img/g08s1c/exam5_i5.png",
        "options": [
-        "a.",
-        "b."
+        "A",
+        "B",
+        "C"
        ],
-       "key": 4,
-       "key_text": "endangered"
+       "key": 1,
+       "key_text": "b"
       }
      ],
      "audio": true,
@@ -1377,7 +1467,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       },
       {
        "n": 9,
@@ -1385,7 +1477,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 1,
+       "key_text": "False"
       },
       {
        "n": 10,
@@ -1393,7 +1487,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       }
      ],
      "audio": true,
@@ -1438,29 +1534,33 @@
       },
       {
        "n": 6,
-       "stem": ""
+       "stem": "",
+       "key": "a. to",
+       "key_text": "a. to"
       },
       {
        "n": 7,
-       "stem": ""
+       "stem": "",
+       "key": "c. to",
+       "key_text": "c. to"
       },
       {
        "n": 8,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "b. every",
+       "key_text": "b. every"
       },
       {
        "n": 9,
        "stem": "",
-       "key": "False",
-       "key_text": "False"
+       "key": "a. to",
+       "key_text": "a. to"
       },
       {
        "n": 10,
        "stem": "",
-       "key": "True",
-       "key_text": "True"
+       "key": "c. best",
+       "key_text": "c. best"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. When Dina was ten, she found a bird with a broken wing. She put it in a box and 1 it water and seeds. Every day, she talked 2 it softly. After three weeks, it was strong 3 to fly. Dina felt sad 4 she opened the box. A year later, a bird built a nest in a tree nearby. It 5 afraid of her. It taught her 6 be gentle. Now she wants 7 become a vet and help animals 8 day. Her parents promised 9 buy her a book about birds. Helping animals is the 10 job in the world. a. give b. gives yesterday c. gave a. of b. to c. for a. enough b. too c. so that a. which b. who c. when 99 99 ENGLISH, GRADE 8, SEMESTER ONE a. not is b. is not c. are not a. to b. for c. of a. for b. of c. to a. much b. every c. all of a. to b. for c. of a. better b. good c. best"
@@ -1548,32 +1648,32 @@
       {
        "n": 1,
        "stem": "Where does Temba live?",
-       "key": "In a small village in Nepal",
-       "key_text": "In a small village in Nepal"
+       "key": "peak",
+       "key_text": "peak"
       },
       {
        "n": 2,
        "stem": "How old was Temba when he started climbing the local paths?",
-       "key": "Six years old",
-       "key_text": "Six years old"
+       "key": "glacier",
+       "key_text": "glacier"
       },
       {
        "n": 3,
        "stem": "How many languages does Temba speak?",
-       "key": "Three",
-       "key_text": "Three"
+       "key": "rubbish",
+       "key_text": "rubbish"
       },
       {
        "n": 4,
        "stem": "How far can Temba walk in one day?",
-       "key": "Up to twenty kilometres",
-       "key_text": "Up to twenty kilometres"
+       "key": "temperature",
+       "key_text": "temperature"
       },
       {
        "n": 5,
        "stem": "What is Temba's dream job?",
-       "key": "A full mountain guide",
-       "key_text": "A full mountain guide"
+       "key": "endangered",
+       "key_text": "endangered"
       }
      ]
     },
