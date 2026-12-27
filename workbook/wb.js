@@ -39,7 +39,14 @@
     $('wbBack').onclick = function () { closeAll(); };
     $('wbPdf').onclick = function () { if (window.openReader) window.openReader(id, 1, true); };
 
-    fetch('workbook/data/' + id + '.json').then(function (r) { return r.json(); }).then(function (d) {
+    // The data carries the build version too: without it the browser's ten-minute http cache
+    // can hand an installed app yesterday's exercises after a fix has already shipped.
+    var VER = (function () {
+      var s = document.querySelector('script[src*="wb.js"]');
+      var m = s && /v=(\d+)/.exec(s.src || '');
+      return m ? m[1] : '';
+    })();
+    fetch('workbook/data/' + id + '.json' + (VER ? '?v=' + VER : '')).then(function (r) { return r.json(); }).then(function (d) {
       state.data = d;
       renderList();
     }).catch(function () {
