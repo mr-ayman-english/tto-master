@@ -1,5 +1,5 @@
 {
- "book": "g07s1",
+ "book": "g07s1c",
  "units": [
   {
    "id": "W",
@@ -113,7 +113,7 @@
      ]
     },
     {
-     "id": "W.box4",
+     "id": "W.box4_1",
      "page": 4,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -327,7 +327,7 @@
      "audioUrl": "audio/g07s1/W.Listen2.mp3"
     },
     {
-     "id": "W.box6",
+     "id": "W.box6_2",
      "page": 6,
      "title": "3 Listening",
      "titleAr": "الاستماع",
@@ -620,7 +620,7 @@
      ]
     },
     {
-     "id": "W.box7",
+     "id": "W.box7_3",
      "page": 7,
      "title": "5 Grammar — Grade 6 Revision",
      "titleAr": "القواعد",
@@ -741,7 +741,7 @@
      ]
     },
     {
-     "id": "W.box9",
+     "id": "W.box9_4",
      "page": 9,
      "title": "6 Speaking — Introducing Yourself",
      "titleAr": "المحادثة",
@@ -757,7 +757,7 @@
      "img": "workbook/img/g07s1c/g07s1c_p9_6_speaking_introducing_yourself.png"
     },
     {
-     "id": "W.box9",
+     "id": "W.box9_5",
      "page": 9,
      "title": "7 Writing — A Paragraph About Yourself",
      "titleAr": "الكتابة",
@@ -805,6 +805,11 @@
       {
        "n": 3,
        "stem": "",
+       "options": [
+        "see",
+        "saw",
+        "sees"
+       ],
        "key": 1,
        "key_text": "saw"
       },
@@ -1247,7 +1252,13 @@
         "T-shirts",
         "swimming clothes",
         "warm sweatshirts",
-        "school uniforms",
+        "school uniforms"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "On Saturday, it rained for _______.",
+       "options": [
         "ten minutes",
         "one hour",
         "three hours",
@@ -1275,23 +1286,7 @@
    "titleAr": "الوحدة 1",
    "exercises": [
     {
-     "id": "1.box18",
-     "page": 18,
-     "title": "Unit 1 — Entertainment",
-     "titleAr": "Unit 1 — Entertainment",
-     "type": "study",
-     "blocks": [
-      {
-       "k": "note",
-       "t": [
-        "Unit 1 — Entertainment"
-       ]
-      }
-     ],
-     "img": "workbook/img/g07s1c/g07s1c_p18_unit_1_entertainment.png"
-    },
-    {
-     "id": "1.box18",
+     "id": "1.box18_6",
      "page": 18,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -1494,10 +1489,19 @@
      "page": 20,
      "title": "Listening 1",
      "titleAr": "الاستماع",
-     "marks": 4,
+     "marks": 5,
      "type": "choice",
      "shape": "listening",
      "items": [
+      {
+       "n": 1,
+       "stem": "Omar does the _______ scenes in films.",
+       "options": [
+        "funny",
+        "dangerous"
+       ],
+       "key": 1
+      },
       {
        "n": 2,
        "stem": "Omar has been a stunt performer for _______ years.",
@@ -1717,6 +1721,10 @@
       {
        "n": 5,
        "stem": "Dana is bringing _______.",
+       "options": [
+        "her camera",
+        "her cousin"
+       ],
        "key": 0
       }
      ],
@@ -1728,13 +1736,19 @@
      "page": 22,
      "title": "Grammar B",
      "titleAr": "القواعد",
-     "marks": 4,
+     "marks": 5,
      "type": "typed",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "They have had the tickets _______ September.",
+       "key": "since",
+       "key_text": "since"
+      },
+      {
+       "n": 2,
+       "stem": "I haven't seen a clown _______ I was five.",
        "key": "since",
        "key_text": "since"
       },
@@ -2025,7 +2039,7 @@
      ]
     },
     {
-     "id": "1.box24",
+     "id": "1.box24_7",
      "page": 24,
      "title": "6 Speaking",
      "titleAr": "المحادثة",
@@ -2041,7 +2055,7 @@
      "img": "workbook/img/g07s1c/g07s1c_p24_6_speaking.png"
     },
     {
-     "id": "1.box24",
+     "id": "1.box24_8",
      "page": 24,
      "title": "7 Writing — An advert",
      "titleAr": "الكتابة",
@@ -2785,7 +2799,7 @@
      ]
     },
     {
-     "id": "1.box31",
+     "id": "1.box31_9",
      "page": 31,
      "title": "Extra F. Complete the ticket-office dialogue with words from the box.",
      "titleAr": "تدريب إضافي",
@@ -2808,23 +2822,7 @@
    "titleAr": "الوحدة 2",
    "exercises": [
     {
-     "id": "2.box34",
-     "page": 34,
-     "title": "Unit 2 — Awesome animals",
-     "titleAr": "Unit 2 — Awesome animals",
-     "type": "study",
-     "blocks": [
-      {
-       "k": "note",
-       "t": [
-        "Unit 2 — Awesome animals"
-       ]
-      }
-     ],
-     "img": "workbook/img/g07s1c/g07s1c_p34_unit_2_awesome_animals.png"
-    },
-    {
-     "id": "2.box34",
+     "id": "2.box34_10",
      "page": 34,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -2904,7 +2902,7 @@
        "key_text": "hides"
       }
      ],
-     "passage": "The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until"
+     "passage": "correct option. The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until"
     },
     {
      "id": "2.Vocabu1",
@@ -3019,7 +3017,7 @@
      ]
     },
     {
-     "id": "2.box36",
+     "id": "2.box36_11",
      "page": 36,
      "title": "3 Listening",
      "titleAr": "الاستماع",
@@ -3095,6 +3093,8 @@
        "n": 5,
        "stem": "The animal often stands _______.",
        "options": [
+        "on two legs",
+        "on one leg",
         "on its tail",
         "in a tree"
        ],
@@ -3416,7 +3416,7 @@
      ]
     },
     {
-     "id": "2.box38",
+     "id": "2.box38_12",
      "page": 38,
      "title": "5 Grammar — Modals of Deduction & the First Conditional",
      "titleAr": "القواعد",
@@ -3674,7 +3674,7 @@
      ]
     },
     {
-     "id": "2.box40",
+     "id": "2.box40_13",
      "page": 40,
      "title": "6 Speaking — Talking about Your Favourite Animal",
      "titleAr": "المحادثة",
@@ -3690,7 +3690,7 @@
      "img": "workbook/img/g07s1c/g07s1c_p40_6_speaking_talking_about_your_favourite_animal.png"
     },
     {
-     "id": "2.box41",
+     "id": "2.box41_14",
      "page": 41,
      "title": "7 Writing — An Information Text about an Animal",
      "titleAr": "الكتابة",
@@ -4157,23 +4157,7 @@
    "titleAr": "الوحدة 3",
    "exercises": [
     {
-     "id": "3.box49",
-     "page": 49,
-     "title": "Unit 3 — Travel",
-     "titleAr": "Unit 3 — Travel",
-     "type": "study",
-     "blocks": [
-      {
-       "k": "note",
-       "t": [
-        "Unit 3 — Travel"
-       ]
-      }
-     ],
-     "img": "workbook/img/g07s1c/g07s1c_p49_unit_3_travel.png"
-    },
-    {
-     "id": "3.box49",
+     "id": "3.box49_15",
      "page": 49,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -4253,7 +4237,7 @@
        "key_text": "can't wait"
       }
      ],
-     "passage": "Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this"
+     "passage": "correct option. Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this trip!” she says."
     },
     {
      "id": "3.Vocabu1",
@@ -4496,7 +4480,7 @@
      ]
     },
     {
-     "id": "3.box51",
+     "id": "3.box51_16",
      "page": 51,
      "title": "3 Listening",
      "titleAr": "الاستماع",
@@ -4671,7 +4655,7 @@
      ]
     },
     {
-     "id": "3.box53",
+     "id": "3.box53_17",
      "page": 53,
      "title": "5 Grammar — going to and will · Present Simple for the Future",
      "titleAr": "القواعد",
@@ -4762,7 +4746,7 @@
      "page": 54,
      "title": "Grammar E",
      "titleAr": "القواعد",
-     "marks": 4,
+     "marks": 5,
      "type": "typed",
      "shape": "grammar",
      "items": [
@@ -4771,6 +4755,12 @@
        "stem": "He _______ )take( a guidebook on the trip. He bought it yesterday.",
        "key": "is going to take",
        "key_text": "is going to take"
+      },
+      {
+       "n": 2,
+       "stem": "Hurry up! The bus _______ )leave( in fifteen minutes.",
+       "key": "leaves",
+       "key_text": "leaves"
       },
       {
        "n": 3,
@@ -4966,7 +4956,7 @@
      "noKey": true
     },
     {
-     "id": "3.box55",
+     "id": "3.box55_18",
      "page": 55,
      "title": "6 Speaking — Journeys & Feelings about the Future",
      "titleAr": "المحادثة",
@@ -4982,7 +4972,7 @@
      "img": "workbook/img/g07s1c/g07s1c_p55_6_speaking_journeys_feelings_about_the_future.png"
     },
     {
-     "id": "3.box56",
+     "id": "3.box56_19",
      "page": 56,
      "title": "7 Writing — An Email to a Friend about Travel Plans",
      "titleAr": "الكتابة",
@@ -5103,6 +5093,8 @@
        "n": 3,
        "stem": "The train arrives in Ibri at _______.",
        "options": [
+        "half past six",
+        "a quarter past ten",
         "four o'clock",
         "half past ten"
        ],

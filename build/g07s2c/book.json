@@ -7,23 +7,7 @@
    "titleAr": "الوحدة 4",
    "exercises": [
     {
-     "id": "4.box4",
-     "page": 4,
-     "title": "Unit 4 — City life",
-     "titleAr": "Unit 4 — City life",
-     "type": "study",
-     "blocks": [
-      {
-       "k": "note",
-       "t": [
-        "Unit 4 — City life"
-       ]
-      }
-     ],
-     "img": "workbook/img/g07s2c/g07s2c_p4_unit_4_city_life.png"
-    },
-    {
-     "id": "4.box4",
+     "id": "4.box4_1",
      "page": 4,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -874,7 +858,7 @@
      "noKey": true
     },
     {
-     "id": "4.box11",
+     "id": "4.box11_2",
      "page": 11,
      "title": "6 Speaking",
      "titleAr": "المحادثة",
@@ -890,7 +874,7 @@
      "img": "workbook/img/g07s2c/g07s2c_p11_6_speaking.png"
     },
     {
-     "id": "4.box11",
+     "id": "4.box11_3",
      "page": 11,
      "title": "7 Writing — An article about where you live",
      "titleAr": "الكتابة",
@@ -1510,23 +1494,7 @@
    "titleAr": "الوحدة 5",
    "exercises": [
     {
-     "id": "5.box20",
-     "page": 20,
-     "title": "Unit 5 — Our future",
-     "titleAr": "Unit 5 — Our future",
-     "type": "study",
-     "blocks": [
-      {
-       "k": "note",
-       "t": [
-        "Unit 5 — Our future"
-       ]
-      }
-     ],
-     "img": "workbook/img/g07s2c/g07s2c_p20_unit_5_our_future.png"
-    },
-    {
-     "id": "5.box20",
+     "id": "5.box20_4",
      "page": 20,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -2249,7 +2217,7 @@
      ]
     },
     {
-     "id": "5.box26",
+     "id": "5.box26_5",
      "page": 26,
      "title": "6 Speaking",
      "titleAr": "المحادثة",
@@ -2969,7 +2937,7 @@
    "titleAr": "الوحدة 6",
    "exercises": [
     {
-     "id": "6.box36",
+     "id": "6.box36_6",
      "page": 36,
      "title": "1 Vocabulary",
      "titleAr": "المفردات",
@@ -3459,7 +3427,7 @@
      "noKey": true
     },
     {
-     "id": "6.box40",
+     "id": "6.box40_7",
      "page": 40,
      "title": "Listening 3 — A guide talks about a famous castle",
      "titleAr": "الاستماع",
@@ -3732,7 +3700,7 @@
      ]
     },
     {
-     "id": "6.box44",
+     "id": "6.box44_8",
      "page": 44,
      "title": "6 Speaking",
      "titleAr": "المحادثة",
@@ -3787,7 +3755,7 @@
      ]
     },
     {
-     "id": "6.box44",
+     "id": "6.box44_9",
      "page": 44,
      "title": "7 Writing — A detective story",
      "titleAr": "الكتابة",

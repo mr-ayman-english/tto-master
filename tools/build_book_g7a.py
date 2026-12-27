@@ -90,14 +90,18 @@ def main():
 
     # the printed study boxes join their unit in page order, so a vocabulary table sits
     # where the book prints it, before the exercises that practise it
+    boxn = 0
     for b in boxes:
         page = b['page']
+        if (b['heading'] or '').strip().lower().startswith('unit '):
+            continue                     # a unit header is not a study box
         unit = ('Unit %d' % b['unit']) if b.get('unit') else ('Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3')))
         if unit not in units:
             continue
         sec = b.get('section') or ''
         title = b['heading']
-        ex = {'id': '%s.box%d' % (unit_code(unit), page), 'page': page, 'title': title[:80],
+        boxn += 1
+        ex = {'id': '%s.box%d_%d' % (unit_code(unit), page, boxn), 'page': page, 'title': title[:80],
               'titleAr': SECTION_AR.get(sec, title[:40]), 'type': 'study',
               'blocks': [{'k': 'note', 't': [title]}], 'img': b['img'], '_y': b['y0']}
         units[unit]['exercises'].append(ex)
