@@ -288,7 +288,7 @@
       '<div class="cert-t">شهادة نتيجة</div>' +
       '<div class="cert-x" dir="auto">' + esc(examName(ex)) + ' — ' + esc(ex.titleAr || ex.title) + '</div>' +
       '<div class="cert-m">' + score + ' / ' + total + '</div>' +
-      '<div class="cert-o" dir="ltr">Mr. Ooka: ' + esc(line) + '</div>' +
+      '<div class="cert-o" dir="ltr"><img class="ohead" src="workbook/img/ooka.png" alt="Mr. Ooka"><span>Mr. Ooka: ' + esc(line) + '</span></div>' +
       '<div class="cert-b" dir="ltr">' + esc(bookLine()) + '</div>' +
       '</div>';
   }
@@ -366,7 +366,7 @@
       if (inp) {
         var ref = unitStudyTitle(ex);
         var html = ok
-          ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
+          ? '<div class="balloon ok" dir="auto"><img class="ohead" src="workbook/img/ooka.png" alt="Mr. Ooka"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
           : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: <span dir="ltr" style="unicode-bidi:isolate">' + esc(acc[0] || '') + '</span>'
             + (ref ? '<br>راجع: ' + esc(ref) : '') + '</div>';
         inp.insertAdjacentHTML('afterend', html);
@@ -387,7 +387,7 @@
     }
     var gref = unitStudyTitle(ex);
     var ghtml = right
-      ? '<div class="balloon ok" dir="auto"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
+      ? '<div class="balloon ok" dir="auto"><img class="ohead" src="workbook/img/ooka.png" alt="Mr. Ooka"><span class="ooka" dir="ltr">' + esc(OOKA_LINES[(ookaTurn++) % OOKA_LINES.length]) + '</span></div>'
       : '<div class="balloon bad" dir="auto">الإجابة الصحيحة: ' + balloonAnswer((it.options && it.options[it.key]) || '') + (gref ? '<br>راجع: ' + esc(gref) : '') + '</div>';
     group[0].parentNode.insertAdjacentHTML('afterend', ghtml);
   }

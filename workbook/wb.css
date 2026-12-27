@@ -138,7 +138,10 @@ html[dir="rtl"] .qimg.stemimg { text-align: left; }
 .balloon{margin-top:8px;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.6}
 .balloon.ok{background:#EAF7EF;border:1px solid #BFE3CC}
 .balloon.bad{background:#FDEDEA;border:1px solid #F3C7BE}
-.balloon .ooka{display:block;font-weight:700;color:#1F6B4A;margin-bottom:4px}
+.balloon .ooka{display:block;font-weight:700;color:#1F6B4A;margin-bottom:0}
+.balloon.ok{display:flex;align-items:center;gap:10px}
+.ohead{width:42px;height:42px;border-radius:50%;flex:0 0 auto;object-fit:cover;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.18);background:#fff}
+.cert-o{display:flex;align-items:center;justify-content:center;gap:8px}
 
 /* RULE: never render an image larger than its own pixels - a blurry face is worse than a small one.
    The question picture is centred at its native size, capped to the card. Picture options sit three to a row. */
