@@ -12,14 +12,28 @@ BAR = re.compile(r'(?:(?<=\s)|^)\|+_*(?=\s|$)')
 BLANK = '_______'
 
 def gate_no_gap(data):
-    """A fill-in item whose sentence has no blank: the blank is the question."""
+    """A fill-in item whose sentence has no blank: the blank is the question.
+
+    A reading or quiz item asks a question ("Who learned about first aid?") or asks the
+    student to judge a statement (True/False); neither needs a blank, and flagging them
+    would train the gate to be ignored. Only completion items are checked.
+    """
+    ASK = ('reading', 'quiz', 'exam')
     bad = []
     for u in data['units']:
         for e in u['exercises']:
             if e.get('type') == 'study':
                 continue
+            shape = (e.get('shape') or '') + ' ' + (e.get('title') or '').lower()
+            if any(w in shape for w in ASK):
+                continue
             for it in e.get('items', []):
                 s = it.get('stem') or ''
+                opts = it.get('options') or []
+                if [o.lower() for o in opts] == ['true', 'false']:
+                    continue
+                if s.rstrip().endswith('?'):
+                    continue
                 if not s or it.get('img') or '_' in s:
                     continue
                 k = it.get('key')

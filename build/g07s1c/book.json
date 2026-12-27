@@ -1,0 +1,5040 @@
+{
+ "book": "g07s1",
+ "units": [
+  {
+   "id": "W",
+   "title": "Welcome",
+   "titleAr": "الوحدة التمهيدية",
+   "exercises": [
+    {
+     "id": "W.Vocabu1",
+     "page": 4,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 8,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“_______ do you live?” — “In Muscat.”",
+       "options": [
+        "Who",
+        "Where",
+        "Why",
+        "When"
+       ],
+       "key": 1,
+       "key_text": "Where"
+      },
+      {
+       "n": 2,
+       "stem": "You should always take a _______ when you go camping, in case someone",
+       "options": [
+        "sleeping mat",
+        "first-aid kit",
+        "camping stove",
+        "compass"
+       ],
+       "key": 1,
+       "key_text": "first-aid kit"
+      },
+      {
+       "n": 3,
+       "stem": "In my _______, I love reading and playing football.",
+       "options": [
+        "subject",
+        "season",
+        "free time",
+        "team"
+       ],
+       "key": 2,
+       "key_text": "free time"
+      },
+      {
+       "n": 4,
+       "stem": "Egyptian food _______ like Spanish food.",
+       "options": [
+        "smells",
+        "tastes",
+        "looks",
+        "sounds"
+       ],
+       "key": 1,
+       "key_text": "tastes"
+      },
+      {
+       "n": 5,
+       "stem": "She usually wears _______ clothes at the weekend — jeans and a T-shirt.",
+       "options": [
+        "smart",
+        "checked",
+        "casual",
+        "striped"
+       ],
+       "key": 2,
+       "key_text": "casual"
+      },
+      {
+       "n": 6,
+       "stem": "_______ in my class knows what to do in first aid.",
+       "options": [
+        "Everything",
+        "Everyone",
+        "Someone",
+        "Anything"
+       ],
+       "key": 1
+      },
+      {
+       "n": 7,
+       "stem": "A _______ designs buildings and houses.",
+       "options": [
+        "dentist",
+        "writer",
+        "architect",
+        "teacher"
+       ],
+       "key": 2,
+       "key_text": "architect"
+      },
+      {
+       "n": 8,
+       "stem": "His shirt is not plain — it is _______, with blue and white lines.",
+       "options": [
+        "striped",
+        "baggy",
+        "colourful",
+        "smart"
+       ],
+       "key": 0,
+       "key_text": "striped"
+      }
+     ]
+    },
+    {
+     "id": "W.Vocabu2",
+     "page": 5,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 6,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "WOW! is a _______ full of articles for young readers.",
+       "key": "magazine",
+       "key_text": "magazine"
+      },
+      {
+       "n": 2,
+       "stem": "Films, music and games are all kinds of _______.",
+       "key": "entertainment",
+       "key_text": "entertainment"
+      },
+      {
+       "n": 3,
+       "stem": "Winter is my favourite _______ of the year.",
+       "key": "season",
+       "key_text": "season"
+      },
+      {
+       "n": 4,
+       "stem": "Wear _______ to keep your hands warm in cold weather.",
+       "key": "gloves",
+       "key_text": "gloves"
+      },
+      {
+       "n": 5,
+       "stem": "Add a little salt and _______ to the soup.",
+       "key": "pepper",
+       "key_text": "pepper"
+      },
+      {
+       "n": 6,
+       "stem": "He carried his tent and food in a big _______.",
+       "key": "rucksack",
+       "key_text": "rucksack"
+      }
+     ]
+    },
+    {
+     "id": "W.Vocabu3",
+     "page": 5,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "key": 0,
+       "key_text": "in"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "by",
+        "with",
+        "from"
+       ],
+       "key": 1,
+       "key_text": "with"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "because",
+        "but",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "because"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "go",
+        "goes",
+        "went"
+       ],
+       "key": 2,
+       "key_text": "went"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "join",
+        "joins",
+        "joined"
+       ],
+       "key": 0,
+       "key_text": "join"
+      }
+     ]
+    },
+    {
+     "id": "W.Listen1",
+     "page": 6,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 7,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "_______ Muscat",
+       "key": "twelve (12)",
+       "key_text": "twelve (12)"
+      },
+      {
+       "n": 2,
+       "stem": "_______",
+       "key": "English",
+       "key_text": "English"
+      },
+      {
+       "n": 3,
+       "stem": "_______",
+       "key": "Sohar",
+       "key_text": "Sohar"
+      },
+      {
+       "n": 4,
+       "stem": "_______",
+       "key": "camping (near the beach)",
+       "key_text": "camping (near the beach)"
+      },
+      {
+       "n": 5,
+       "stem": "_______ Rustaq",
+       "key": "twelve (12)",
+       "key_text": "twelve (12)"
+      },
+      {
+       "n": 6,
+       "stem": "Khalid plays football _______.",
+       "options": [
+        "every day",
+        "every Friday",
+        "every Sunday"
+       ],
+       "key": 1,
+       "key_text": "every Friday"
+      },
+      {
+       "n": 7,
+       "stem": "This year, Omar is going to learn _______.",
+       "options": [
+        "to cook",
+        "to take photos",
+        "to ride a horse"
+       ],
+       "key": 2,
+       "key_text": "to ride a horse"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "W.Listen2",
+     "page": 6,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 7,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "At the weekend, Hamed went _______ with his brother.",
+       "options": [
+        "swimming",
+        "cycling",
+        "fishing"
+       ],
+       "key": 1,
+       "key_text": "cycling"
+      },
+      {
+       "n": 2,
+       "stem": "Laila baked a cake with _______.",
+       "options": [
+        "her sister",
+        "her friend",
+        "her mother"
+       ],
+       "key": 2,
+       "key_text": "her mother"
+      },
+      {
+       "n": 3,
+       "stem": "Hamed plays basketball _______.",
+       "options": [
+        "once a week",
+        "twice a week",
+        "every day"
+       ],
+       "key": 1,
+       "key_text": "twice a week"
+      },
+      {
+       "n": 4,
+       "stem": "Laila's favourite free-time activity is _______.",
+       "options": [
+        "reading",
+        "painting",
+        "cooking"
+       ],
+       "key": 1,
+       "key_text": "painting"
+      },
+      {
+       "n": 5,
+       "stem": "Next weekend, Hamed is going to _______.",
+       "options": [
+        "go camping",
+        "paint a picture",
+        "watch a football match"
+       ],
+       "key": "c (watch a",
+       "key_text": "c (watch a"
+      },
+      {
+       "n": 6,
+       "stem": "What is Hamed's team's match next weekend? Write a short answer."
+      },
+      {
+       "n": 7,
+       "stem": "Who is Laila going to paint a picture for?"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "W.Readin1",
+     "page": 7,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Who is NOT one of the new WOW! Team members?",
+       "options": [
+        "Majid",
+        "Bayan",
+        "Reem",
+        "Emily"
+       ],
+       "key": 2,
+       "key_text": "Reem — she was in last year's team"
+      },
+      {
+       "n": 2,
+       "stem": "Last year, the magazine looked at all of these topics EXCEPT _______.",
+       "options": [
+        "happy homes",
+        "different clothes",
+        "keeping safe outdoors",
+        "famous animals"
+       ],
+       "key": 3,
+       "key_text": "famous animals"
+      },
+      {
+       "n": 3,
+       "stem": "Razan went to the zoo and wants to learn more about _______.",
+       "options": [
+        "parts of animals",
+        "jobs in theatres",
+        "writers and poets",
+        "trains and metros"
+       ],
+       "key": 0,
+       "key_text": "parts of animals"
+      },
+      {
+       "n": 4,
+       "stem": "Basim is going to fly to _______ next summer.",
+       "options": [
+        "Egypt",
+        "Oman",
+        "Spain",
+        "Italy"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "Eliza's family are going to move _______.",
+       "options": [
+        "from the city to the country",
+        "from the country to the city",
+        "to Egypt",
+        "to a new school"
+       ],
+       "key": 1,
+       "key_text": "from the country to the city"
+      },
+      {
+       "n": 6,
+       "stem": "According to her profile, Emily does not usually wear her long coat because",
+       "options": [
+        "it is too old",
+        "it is not cold enough in Oman",
+        "she lost it",
+        "it is too small"
+       ],
+       "key": 1,
+       "key_text": "it is not cold enough in Oman"
+      },
+      {
+       "n": 7,
+       "stem": "Who learned about first aid at school?",
+       "options": [
+        "Frank",
+        "Emily",
+        "Majid",
+        "Bayan"
+       ],
+       "key": 2,
+       "key_text": "Majid"
+      },
+      {
+       "n": 8,
+       "stem": "Bayan was hungry when she went camping before because _______.",
+       "options": [
+        "the shops were closed",
+        "they did not take enough food",
+        "her sleeping mat was uncomfortable",
+        "it rained all day"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "W.Gramma1",
+     "page": 7,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 8,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She _______ to school by bus every day.",
+       "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+       ],
+       "key": 1,
+       "key_text": "goes"
+      },
+      {
+       "n": 2,
+       "stem": "We _______ a great film last night.",
+       "options": [
+        "watch",
+        "watches",
+        "watched",
+        "watching"
+       ],
+       "key": 2,
+       "key_text": "watched"
+      },
+      {
+       "n": 3,
+       "stem": "At 8 pm yesterday, I _______ my homework.",
+       "options": [
+        "do",
+        "did",
+        "was doing",
+        "have done"
+       ],
+       "key": 2,
+       "key_text": "was doing"
+      },
+      {
+       "n": 4,
+       "stem": "I _______ never _______ to Salalah.",
+       "options": [
+        "has / been",
+        "have / been",
+        "have / be",
+        "did / been"
+       ],
+       "key": 1,
+       "key_text": "have / been"
+      },
+      {
+       "n": 5,
+       "stem": "Watch out! You _______ drop your phone!",
+       "options": [
+        "are going to",
+        "goes",
+        "went",
+        "has gone"
+       ],
+       "key": 0,
+       "key_text": "are going to"
+      },
+      {
+       "n": 6,
+       "stem": "I think it _______ rain tomorrow.",
+       "options": [
+        "will",
+        "is",
+        "did",
+        "has"
+       ],
+       "key": 0
+      },
+      {
+       "n": 7,
+       "stem": "_______ brothers and sisters do you have?",
+       "options": [
+        "How much",
+        "How many",
+        "What",
+        "Why"
+       ],
+       "key": 1,
+       "key_text": "How many"
+      },
+      {
+       "n": 8,
+       "stem": "_______ is your favourite subject?",
+       "options": [
+        "Where",
+        "When",
+        "What",
+        "Who"
+       ],
+       "key": 2,
+       "key_text": "What"
+      }
+     ]
+    },
+    {
+     "id": "W.Gramma2",
+     "page": 8,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 6,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He usually _______ )wear( casual clothes at the weekend.",
+       "key": "wears",
+       "key_text": "wears"
+      },
+      {
+       "n": 2,
+       "stem": "They _______ )travel( to Egypt last summer.",
+       "key": "travelled",
+       "key_text": "travelled"
+      },
+      {
+       "n": 3,
+       "stem": "While I _______ )read(, my brother was playing outside.",
+       "key": "was reading",
+       "key_text": "was reading"
+      },
+      {
+       "n": 4,
+       "stem": "She _______ )visit( the zoo twice this year.",
+       "key": "has visited",
+       "key_text": "has visited"
+      },
+      {
+       "n": 5,
+       "stem": "Next Friday, we _______ )go( camping with our family.",
+       "key": "are going to go (are going)",
+       "key_text": "are going to go (are going)"
+      },
+      {
+       "n": 6,
+       "stem": "_______ )be( you at school yesterday?",
+       "key": ""
+      }
+     ]
+    },
+    {
+     "id": "W.Challe1",
+     "page": 9,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": 8,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "p p H O B B Y p p → _______",
+       "key": "HOBBY",
+       "key_text": "HOBBY"
+      },
+      {
+       "n": 2,
+       "stem": "s s T E A M s s → _______",
+       "key": "TEAM",
+       "key_text": "TEAM"
+      },
+      {
+       "n": 3,
+       "stem": "k k S E A S O N k k → _______",
+       "key": "SEASON",
+       "key_text": "SEASON"
+      },
+      {
+       "n": 4,
+       "stem": "m m G L O V E S m m → _______",
+       "key": "GLOVES",
+       "key_text": "GLOVES"
+      },
+      {
+       "n": 5,
+       "stem": "t t P E P P E R t t → _______",
+       "key": "PEPPER",
+       "key_text": "PEPPER"
+      },
+      {
+       "n": 6,
+       "stem": "w w C A S U A L w w → _______",
+       "key": "CASUAL",
+       "key_text": "CASUAL"
+      },
+      {
+       "n": 7,
+       "stem": "r r S M A R T r r → _______",
+       "key": "SMART",
+       "key_text": "SMART"
+      },
+      {
+       "n": 8,
+       "stem": "b b T A S T E b b → _______",
+       "key": "TASTE",
+       "key_text": "TASTE"
+      }
+     ]
+    },
+    {
+     "id": "W.UnitQu1",
+     "page": 10,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“_______ are you learning English?” — “Because I love languages.”",
+       "options": [
+        "What",
+        "Why",
+        "Who",
+        "Where"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Put a _______ on the cut on your finger.",
+       "options": [
+        "bracelet",
+        "bandage",
+        "compass",
+        "gloves"
+       ],
+       "key": 1,
+       "key_text": "loves"
+      },
+      {
+       "n": 3,
+       "stem": "He _______ football every Friday.",
+       "options": [
+        "play",
+        "plays",
+        "played yesterday only",
+        "playing"
+       ],
+       "key": 1,
+       "key_text": "saw"
+      },
+      {
+       "n": 4,
+       "stem": "They _______ in a tent last weekend.",
+       "options": [
+        "sleep",
+        "sleeps",
+        "slept",
+        "sleeping now"
+       ],
+       "key": 1,
+       "key_text": "is reading"
+      },
+      {
+       "n": 5,
+       "stem": "I _______ my homework. Now I can play!",
+       "options": [
+        "finish",
+        "have finished",
+        "finishes",
+        "finishing"
+       ],
+       "key": 0,
+       "key_text": "learn"
+      }
+     ]
+    },
+    {
+     "id": "W.UnitQu2",
+     "page": 10,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "from",
+        "of",
+        "at"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "love",
+        "loves",
+        "loved yesterday"
+       ],
+       "key": 1,
+       "key_text": "loves"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": 1,
+       "key_text": "saw"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "reads",
+        "is reading",
+        "read yesterday"
+       ],
+       "key": 1,
+       "key_text": "is reading"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "learn",
+        "learns",
+        "learned"
+       ],
+       "key": 0,
+       "key_text": "learn"
+      }
+     ]
+    },
+    {
+     "id": "W.Exam1",
+     "page": 11,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Yasmin has just moved from _______.",
+       "options": [
+        "Muscat",
+        "Nizwa",
+        "Sohar"
+       ],
+       "key": 1,
+       "key_text": "Nizwa"
+      },
+      {
+       "n": 2,
+       "stem": "Yasmin is _______ years old.",
+       "options": [
+        "eleven",
+        "twelve",
+        "thirteen"
+       ],
+       "key": 1,
+       "key_text": "twelve"
+      },
+      {
+       "n": 3,
+       "stem": "Her class is _______.",
+       "options": [
+        "Seven One",
+        "Seven Two",
+        "Seven Three"
+       ],
+       "key": 2,
+       "key_text": "Seven Three"
+      },
+      {
+       "n": 4,
+       "stem": "Her favourite subjects are English and _______.",
+       "options": [
+        "maths",
+        "science",
+        "art"
+       ],
+       "key": 2,
+       "key_text": "art"
+      },
+      {
+       "n": 5,
+       "stem": "Yasmin wants to join the school _______ club.",
+       "options": [
+        "reading",
+        "football",
+        "music"
+       ],
+       "key": 0,
+       "key_text": "reading"
+      },
+      {
+       "n": 6,
+       "stem": "What is Yasmin's family name?",
+       "key": "Al-Balushi",
+       "key_text": "Al-Balushi"
+      },
+      {
+       "n": 7,
+       "stem": "What is her first lesson today?"
+      },
+      {
+       "n": 8,
+       "stem": "What sport does Yasmin play with her friends?"
+      },
+      {
+       "n": 9,
+       "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______"
+      },
+      {
+       "n": 10,
+       "stem": "Where does her older sister study?"
+      }
+     ]
+    },
+    {
+     "id": "W.Exam2",
+     "page": 11,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You use a _______ to find north when you are camping.",
+       "options": [
+        "compass",
+        "bracelet",
+        "stove",
+        "mat"
+       ],
+       "key": 0,
+       "key_text": "compass"
+      },
+      {
+       "n": 2,
+       "stem": "Please _______ the vegetables into small pieces.",
+       "options": [
+        "fry",
+        "chop",
+        "tie",
+        "taste"
+       ],
+       "key": 1,
+       "key_text": "chop"
+      },
+      {
+       "n": 3,
+       "stem": "It is cold — wear a warm _______.",
+       "options": [
+        "sweatshirt",
+        "bracelet",
+        "bandage",
+        "pepper"
+       ],
+       "key": 0,
+       "key_text": "sweatshirt"
+      },
+      {
+       "n": 4,
+       "stem": "_______ the floor, please — it is dirty.",
+       "options": [
+        "Empty",
+        "Sweep",
+        "Fry",
+        "Chop"
+       ],
+       "key": 1,
+       "key_text": "Sweep"
+      },
+      {
+       "n": 5,
+       "stem": "Her dress is _______, with red and yellow flowers.",
+       "options": [
+        "plain",
+        "baggy",
+        "colourful",
+        "empty"
+       ],
+       "key": 2,
+       "key_text": "colourful"
+      }
+     ]
+    },
+    {
+     "id": "W.Exam3",
+     "page": 12,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He _______ his ankle while he was playing football.",
+       "options": [
+        "hurt",
+        "hurts",
+        "hurting now",
+        "has hurt yesterday"
+       ],
+       "key": 0,
+       "key_text": "hurt"
+      },
+      {
+       "n": 2,
+       "stem": "We _______ camping twice before.",
+       "options": [
+        "has been",
+        "have been",
+        "is",
+        "was yesterday"
+       ],
+       "key": 1,
+       "key_text": "have been"
+      },
+      {
+       "n": 3,
+       "stem": "Be careful! You _______ burn your hand!",
+       "options": [
+        "will yesterday",
+        "are going to",
+        "goes",
+        "did"
+       ],
+       "key": 1,
+       "key_text": "are going to"
+      },
+      {
+       "n": 4,
+       "stem": "_______ does the lesson start? — At eight o'clock.",
+       "options": [
+        "What time / When",
+        "Who",
+        "Why",
+        "How many"
+       ],
+       "key": 0,
+       "key_text": "When / What time"
+      },
+      {
+       "n": 5,
+       "stem": "She _______ wear a long coat because it is hot today.",
+       "options": [
+        "doesn't",
+        "don't",
+        "isn't yesterday",
+        "hasn't yesterday"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "W.Exam4",
+     "page": 13,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The Garden Club meets every Wednesday.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "Twelve students are in the club this year.",
+       "key": "False (twenty students)",
+       "key_text": "False (twenty students)"
+      },
+      {
+       "n": 3,
+       "stem": "The students grow tomatoes and peppers.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 4,
+       "stem": "The club earned forty rials at the school market.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 5,
+       "stem": "They spent the money on new books.",
+       "key": "False (gloves, seeds",
+       "key_text": "False (gloves, seeds"
+      },
+      {
+       "n": 6,
+       "stem": "Mr Said teaches the Garden Club."
+      },
+      {
+       "n": 7,
+       "stem": "Next month, the club is going to cut down ten trees."
+      }
+     ]
+    },
+    {
+     "id": "W.Exam5",
+     "page": 13,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Fahad's family travelled to _______.",
+       "options": [
+        "the beach",
+        "the mountains",
+        "the desert",
+        "the city"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "They arrived at _______.",
+       "options": [
+        "seven o'clock",
+        "eight o'clock",
+        "nine o'clock",
+        "ten o'clock"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Who put up the tent?",
+       "options": [
+        "Fahad",
+        "his mother",
+        "his sister",
+        "his father"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "His mother cooked lunch _______.",
+       "options": [
+        "on a camping stove",
+        "in a restaurant",
+        "at home",
+        "on a fire"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "In the afternoon, Fahad and his sister _______.",
+       "options": [
+        "swam in a river",
+        "climbed a hill",
+        "played football",
+        "read books"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "At night, they wore _______ because it was cold.",
+       "options": [
+        "T-shirts",
+        "swimming clothes",
+        "warm sweatshirts",
+        "school uniforms",
+        "ten minutes",
+        "one hour",
+        "three hours",
+        "all day"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "After the rain, the sky was _______.",
+       "options": [
+        "cloudy",
+        "stormy",
+        "clear and full of stars",
+        "dark and foggy"
+       ]
+      }
+     ],
+     "noKey": true
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "title": "Unit 1",
+   "titleAr": "الوحدة 1",
+   "exercises": [
+    {
+     "id": "1.Vocabu1",
+     "page": 19,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ makes people laugh at the circus with",
+       "options": [
+        "clown",
+        "writer",
+        "camera operator",
+        "presenter"
+       ],
+       "key": 0,
+       "key_text": "clown"
+      },
+      {
+       "n": 2,
+       "stem": "You can watch fish and turtles at a(n) _______.",
+       "options": [
+        "ice rink",
+        "aquarium",
+        "bowling alley",
+        "art gallery"
+       ],
+       "key": 1,
+       "key_text": "aquarium"
+      },
+      {
+       "n": 3,
+       "stem": "A _______ moves puppets and speaks for them in a show.",
+       "options": [
+        "animator",
+        "puppeteer",
+        "sound editor",
+        "comedian"
+       ],
+       "key": 1,
+       "key_text": "puppeteer"
+      },
+      {
+       "n": 4,
+       "stem": "At a _______, you can learn about the planets and the stars.",
+       "options": [
+        "planetarium",
+        "safari park",
+        "soft play centre",
+        "circus"
+       ],
+       "key": 0,
+       "key_text": "planetarium"
+      },
+      {
+       "n": 5,
+       "stem": "The _______ designs the clothes that actors wear in a film.",
+       "options": [
+        "make-up artist",
+        "stunt performer",
+        "costume designer",
+        "presenter"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "1.Vocabu2",
+     "page": 19,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We bought our _______ online before the show.",
+       "key": "tickets",
+       "key_text": "tickets"
+      },
+      {
+       "n": 2,
+       "stem": "The _______ clapped loudly at the end of the performance.",
+       "key": "audience",
+       "key_text": "audience"
+      },
+      {
+       "n": 3,
+       "stem": "Children love the fast rides at the _______.",
+       "key": "theme park",
+       "key_text": "theme park"
+      },
+      {
+       "n": 4,
+       "stem": "At the _______, you can touch models and do fun experiments.",
+       "key": "science museum",
+       "key_text": "science museum"
+      },
+      {
+       "n": 5,
+       "stem": "Winter is my favourite _______ because the weather is cool.",
+       "key": "season",
+       "key_text": "season"
+      }
+     ]
+    },
+    {
+     "id": "1.Vocabu3",
+     "page": 19,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "theme park",
+        "winter",
+        "ticket",
+        "sound"
+       ],
+       "key": 0,
+       "key_text": "theme park"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "camera operator",
+        "comedian",
+        "costume designer",
+        "writer"
+       ],
+       "key": 1,
+       "key_text": "comedian"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "ice rink",
+        "planetarium",
+        "soft play centre",
+        "aquarium"
+       ],
+       "key": 2,
+       "key_text": "soft play centre"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "art gallery",
+        "bowling alley",
+        "safari park",
+        "stage"
+       ],
+       "key": "a (art",
+       "key_text": "a (art"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "presenters",
+        "stunt performers",
+        "make-up artists",
+        "animators"
+       ],
+       "key": 1,
+       "key_text": "stunt performers"
+      }
+     ]
+    },
+    {
+     "id": "1.Vocabu4",
+     "page": 20,
+     "title": "Vocabulary Exercises D",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ films the actors with a big camera.",
+       "options": [
+        "sound editor",
+        "camera operator",
+        "clown",
+        "writer"
+       ],
+       "key": 1,
+       "key_text": "camera operator"
+      },
+      {
+       "n": 2,
+       "stem": "You need special shoes with a blade to skate at a(n) _______.",
+       "options": [
+        "ice rink",
+        "aquarium",
+        "circus",
+        "science museum"
+       ],
+       "key": 0,
+       "key_text": "ice rink"
+      },
+      {
+       "n": 3,
+       "stem": "A cinema needs _______ to make the film bright on the screen.",
+       "options": [
+        "heat",
+        "light",
+        "winter",
+        "seats"
+       ],
+       "key": 1,
+       "key_text": "light"
+      },
+      {
+       "n": 4,
+       "stem": "The month after September is _______.",
+       "options": [
+        "August",
+        "November",
+        "October",
+        "December"
+       ],
+       "key": 2,
+       "key_text": "October"
+      },
+      {
+       "n": 5,
+       "stem": "A street parade _______ need electricity.",
+       "options": [
+        "doesn't",
+        "need",
+        "needs to",
+        "don't"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "1.Listen1",
+     "page": 20,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 4,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 2,
+       "stem": "Omar has been a stunt performer for _______ years.",
+       "options": [
+        "six",
+        "nine"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Before this job, Omar was a _______.",
+       "options": [
+        "gymnast",
+        "driver"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Omar has appeared in _______ films since 2019.",
+       "options": [
+        "nine",
+        "six",
+        "fourteen"
+       ],
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "Omar has _______ broken a bone.",
+       "options": [
+        "never",
+        "once"
+       ],
+       "key": 0
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "1.Listen2",
+     "page": 21,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The woman wants tickets for _______.",
+       "options": [
+        "a film",
+        "an ice show"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "She buys _______ tickets.",
+       "options": [
+        "two",
+        "three",
+        "four"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "The show starts at _______.",
+       "options": [
+        "four o'clock",
+        "five o'clock"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "An adult ticket costs _______ rials.",
+       "options": [
+        "two",
+        "four"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The woman pays _______ rials altogether.",
+       "options": [
+        "eight",
+        "ten",
+        "twelve"
+       ],
+       "key": 2
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "1.Listen3",
+     "page": 21,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Salma is visiting the planetarium _______.",
+       "options": [
+        "on Friday afternoon",
+        "on Saturday morning"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "“We are meeting at the entrance at three o'clock” means _______.",
+       "options": [
+        "the show starts at three",
+        "they will be at the entrance at three"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The planet show starts at _______.",
+       "options": [
+        "three o'clock",
+        "half past three"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "After the show, the girls are _______.",
+       "options": [
+        "going home at once",
+        "having ice cream at a café"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Dana is bringing _______.",
+       "key": 0
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "1.Readin1",
+     "page": 22,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The family arrived in Muscat on Saturday evening.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "They went to the cinema on Saturday evening.",
+       "key": "False (they went to the cinema on Sunday evening)",
+       "key_text": "False (they went to the cinema on Sunday evening)"
+      },
+      {
+       "n": 3,
+       "stem": "The writer was a bit tired at the art gallery.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 4,
+       "stem": "The family went out on Monday evening."
+      },
+      {
+       "n": 5,
+       "stem": "Dad bought the Opera House tickets in December.",
+       "key": "False (Dad has had",
+       "key_text": "False (Dad has had"
+      },
+      {
+       "n": 6,
+       "stem": "The younger children fell asleep in the taxi after the _______",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "The family is flying home to Salalah.",
+       "key": "False (they are flying home to",
+       "key_text": "False (they are flying home to"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma1",
+     "page": 22,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I have lived in Salalah _______ 2019.",
+       "options": [
+        "for",
+        "since",
+        "from",
+        "at"
+       ],
+       "key": 1,
+       "key_text": "since"
+      },
+      {
+       "n": 2,
+       "stem": "She has been a comedian _______ a long time.",
+       "options": [
+        "since",
+        "for",
+        "until",
+        "by"
+       ],
+       "key": 1,
+       "key_text": "for"
+      },
+      {
+       "n": 3,
+       "stem": "We haven't been to the cinema _______ we were seven.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "last"
+       ],
+       "key": 1,
+       "key_text": "since"
+      },
+      {
+       "n": 4,
+       "stem": "He has worked at the circus _______ ten years.",
+       "options": [
+        "since",
+        "from",
+        "for",
+        "in"
+       ],
+       "key": 2,
+       "key_text": "for"
+      },
+      {
+       "n": 5,
+       "stem": "Mum has wanted to see this show _______ years.",
+       "options": [
+        "for",
+        "since",
+        "at",
+        "on"
+       ],
+       "key": 0,
+       "key_text": "for"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma2",
+     "page": 22,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 4,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "They have had the tickets _______ September.",
+       "key": "since",
+       "key_text": "since"
+      },
+      {
+       "n": 3,
+       "stem": "The presenter has worked on TV _______ twelve years.",
+       "key": "for",
+       "key_text": "for"
+      },
+      {
+       "n": 4,
+       "stem": "We have known the puppeteer _______ a long time.",
+       "key": "for",
+       "key_text": "for"
+      },
+      {
+       "n": 5,
+       "stem": "She has played the piano _______ she was six.",
+       "key": "since",
+       "key_text": "since"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma3",
+     "page": 23,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We _______ the science museum tomorrow.",
+       "options": [
+        "are visiting",
+        "visits",
+        "visited",
+        "visit yesterday"
+       ],
+       "key": 0,
+       "key_text": "are visiting"
+      },
+      {
+       "n": 2,
+       "stem": "I _______ my friends tonight at the bowling alley.",
+       "options": [
+        "am meeting",
+        "meets",
+        "met",
+        "meet last night"
+       ],
+       "key": 0,
+       "key_text": "am meeting"
+      },
+      {
+       "n": 3,
+       "stem": "They _______ out this evening. They are staying at home.",
+       "options": [
+        "aren't going",
+        "goes",
+        "go yesterday",
+        "is going"
+       ],
+       "key": 0,
+       "key_text": "aren't going"
+      },
+      {
+       "n": 4,
+       "stem": "She _______ in the school show on Friday.",
+       "options": [
+        "are performing",
+        "is performing",
+        "perform last week",
+        "performs yesterday"
+       ],
+       "key": "b (is",
+       "key_text": "b (is"
+      },
+      {
+       "n": 5,
+       "stem": "_______ you _______ to the theme park on Saturday?",
+       "options": [
+        "Are … going",
+        "Did … goes",
+        "Is … went",
+        "Do … went"
+       ],
+       "key": 0,
+       "key_text": "Are … going"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma4",
+     "page": 23,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 3,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“Can I have three tickets, please?” — “_______”",
+       "options": [
+        "Of course. For adults or children?",
+        "The show was great."
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "“How much is that?” — “_______”",
+       "options": [
+        "It starts at six.",
+        "That's nine rials, please."
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "“What time does the show start?” — “_______”",
+       "options": [
+        "Two adults and a child.",
+        "At half past five."
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Challe1",
+     "page": 23,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": 5,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "clown · comedian · puppeteer · planetarium _______",
+       "key": "planetarium (the others are people with entertainment jobs)",
+       "key_text": "planetarium (the others are people with entertainment jobs)"
+      },
+      {
+       "n": 2,
+       "stem": "aquarium · ice rink · bowling alley · writer _______",
+       "key": "writer",
+       "key_text": "writer"
+      },
+      {
+       "n": 3,
+       "stem": "January · March · winter · June _______"
+      },
+      {
+       "n": 4,
+       "stem": "sound · light · heat · ticket _______"
+      },
+      {
+       "n": 5,
+       "stem": "since · for · tonight · because _______"
+      }
+     ]
+    },
+    {
+     "id": "1.UnitQu1",
+     "page": 25,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ works with puppets in a show.",
+       "options": [
+        "puppeteer",
+        "clown",
+        "animator",
+        "presenter"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "I have known my best friend _______ 2021.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "until"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "We _______ a show at the opera house this evening.",
+       "options": [
+        "are watching",
+        "watches",
+        "watched yesterday evening",
+        "watch last night"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "You can skate on ice at a(n) _______.",
+       "options": [
+        "aquarium",
+        "ice rink",
+        "art gallery",
+        "safari park"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "“How much is that?” asks about the _______.",
+       "options": [
+        "time",
+        "place",
+        "price",
+        "date"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "1.Exam1",
+     "page": 25,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Hana Khalil is the manager of _______.",
+       "options": [
+        "a cinema",
+        "Adventure World theme park"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Hana has worked at the park since _______.",
+       "options": [
+        "2016",
+        "2019"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "Hana's first job at the park was _______.",
+       "options": [
+        "a clown",
+        "a presenter"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "The new water ride is called _______.",
+       "options": [
+        "Splash Mountain",
+        "Star Tower"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "A family ticket costs _______ rials.",
+       "options": [
+        "twelve",
+        "twenty"
+       ],
+       "key": 1
+      },
+      {
+       "n": 6,
+       "stem": "What are the park's new evening shows this Friday?",
+       "key": "(evening shows with) clowns and puppeteers",
+       "key_text": "(evening shows with) clowns and puppeteers"
+      },
+      {
+       "n": 7,
+       "stem": "What time does the park close at the weekend?",
+       "key": "(at) ten (o'clock at night)",
+       "key_text": "(at) ten (o'clock at night)"
+      },
+      {
+       "n": 8,
+       "stem": "Who does not need a ticket at the park?",
+       "key": "children under five",
+       "key_text": "children under five"
+      },
+      {
+       "n": 9,
+       "stem": "What three things should visitors bring?",
+       "key": "comfortable shoes,",
+       "key_text": "comfortable shoes,"
+      },
+      {
+       "n": 10,
+       "stem": "What is the new place for little children called?",
+       "key": "a soft play centre",
+       "key_text": "a soft play centre"
+      }
+     ]
+    },
+    {
+     "id": "1.Exam2",
+     "page": 26,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ tells jokes and makes the audience laugh.",
+       "options": [
+        "comedian",
+        "animator",
+        "sound editor",
+        "camera operator"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "At a _______, you can drive around and watch wild animals.",
+       "options": [
+        "planetarium",
+        "safari park",
+        "3D cinema",
+        "ice rink"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The _______ puts make-up on the actors' faces before a show.",
+       "options": [
+        "writer",
+        "presenter",
+        "make-up artist",
+        "stunt performer"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "A theatre needs _______ so the audience can hear the actors.",
+       "options": [
+        "sound",
+        "winter",
+        "seats",
+        "tickets"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "The first month of the year is _______.",
+       "options": [
+        "December",
+        "February",
+        "January",
+        "June"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "1.Exam3",
+     "page": 26,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I haven't been to a theme park _______ last summer.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "by"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "They have had their dog _______ five years.",
+       "options": [
+        "since",
+        "for",
+        "until",
+        "from"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "We _______ our grandparents this weekend.",
+       "options": [
+        "are visiting",
+        "visits",
+        "visited next week",
+        "visit last weekend"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "He _______ football tonight. He is staying at home.",
+       "options": [
+        "isn't playing",
+        "plays",
+        "played tonight",
+        "is playing always"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "She has been a writer _______ she was twenty.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "last"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Exam4",
+     "page": 27,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The museum opened at night on Friday."
+      },
+      {
+       "n": 2,
+       "stem": "Three hundred children came to the event."
+      },
+      {
+       "n": 3,
+       "stem": "The event finished at seven o'clock."
+      },
+      {
+       "n": 4,
+       "stem": "The children watched a film about animals."
+      },
+      {
+       "n": 5,
+       "stem": "The experiments were about light and sound.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 6,
+       "stem": "Three robots danced on the stage.",
+       "key": "False (two robots danced)",
+       "key_text": "False (two robots danced)"
+      },
+      {
+       "n": 7,
+       "stem": "Every child got a free ticket for an exhibition in January. True ○ False ○ _______",
+       "key": "True",
+       "key_text": "True"
+      }
+     ]
+    },
+    {
+     "id": "1.Exam5",
+     "page": 28,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Noura is _______ years old.",
+       "options": [
+        "nine",
+        "thirteen"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "Noura has made puppets since she was _______.",
+       "options": [
+        "seven",
+        "nine"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Her first puppet was a _______.",
+       "options": [
+        "fox",
+        "farmer",
+        "cat"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Noura has _______ puppets now.",
+       "options": [
+        "twenty-two",
+        "twelve"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "This Saturday, she is performing at _______.",
+       "options": [
+        "a school",
+        "the City Library"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "Her new show is about a fox and a _______.",
+       "options": [
+        "farmer",
+        "cat"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "Kareem is the show's _______.",
+       "options": [
+        "writer",
+        "camera operator",
+        "sound editor"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "The shows are free for children under _______.",
+       "options": [
+        "five",
+        "seven"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "1.Extra1",
+     "page": 30,
+     "title": "Extra A",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "choice",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ draws the pictures for a cartoon film.",
+       "options": [
+        "animator",
+        "clown",
+        "presenter",
+        "adult"
+       ],
+       "key": 0,
+       "key_text": "animator"
+      },
+      {
+       "n": 2,
+       "stem": "We have had these seats _______ the show started.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "until"
+       ],
+       "key": 1,
+       "key_text": "since"
+      },
+      {
+       "n": 3,
+       "stem": "I _______ my cousins at the aquarium tomorrow morning.",
+       "options": [
+        "am meeting",
+        "meets",
+        "met tomorrow",
+        "meet yesterday"
+       ],
+       "key": 0,
+       "key_text": "am meeting"
+      },
+      {
+       "n": 4,
+       "stem": "At a _______ alley, you roll a heavy ball at ten pins.",
+       "options": [
+        "bowling",
+        "ice",
+        "safari",
+        "soft"
+       ],
+       "key": 0,
+       "key_text": "bowling"
+      },
+      {
+       "n": 5,
+       "stem": "Spring comes _______ summer.",
+       "options": [
+        "before",
+        "after",
+        "between",
+        "under"
+       ],
+       "key": 0,
+       "key_text": "before"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra2",
+     "page": 30,
+     "title": "Extra B",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The actors stood on the _______ and bowed.",
+       "key": "stage",
+       "key_text": "stage"
+      },
+      {
+       "n": 2,
+       "stem": "She has worked at the theatre _______ 2022.",
+       "key": "since",
+       "key_text": "since"
+      },
+      {
+       "n": 3,
+       "stem": "The last month of the year is _______.",
+       "key": "December",
+       "key_text": "December"
+      },
+      {
+       "n": 4,
+       "stem": "The _______ clapped at the end of the show.",
+       "key": "audience",
+       "key_text": "audience"
+      },
+      {
+       "n": 5,
+       "stem": "A 3D cinema needs _______ for its special glasses and screens.",
+       "key": "electricity",
+       "key_text": "electricity"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra3",
+     "page": 30,
+     "title": "Extra C",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He has played in the band _______ three years.",
+       "key": "for",
+       "key_text": "for"
+      },
+      {
+       "n": 2,
+       "stem": "We _______ (fly) to Muscat on Thursday.",
+       "key": "are flying",
+       "key_text": "are flying"
+      },
+      {
+       "n": 3,
+       "stem": "I haven't visited the circus _______ I was a child.",
+       "key": "since",
+       "key_text": "since"
+      },
+      {
+       "n": 4,
+       "stem": "She _______ (perform) at the festival tonight.",
+       "key": "is performing",
+       "key_text": "is performing"
+      },
+      {
+       "n": 5,
+       "stem": "They have lived here _______ a long time.",
+       "key": "for",
+       "key_text": "for"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra4",
+     "page": 31,
+     "title": "Extra D",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "June comes after _______",
+       "key": "May",
+       "key_text": "May"
+      },
+      {
+       "n": 2,
+       "stem": "October comes before _______",
+       "key": "November",
+       "key_text": "November"
+      },
+      {
+       "n": 3,
+       "stem": "The month between February and April is _______",
+       "key": "March",
+       "key_text": "March"
+      },
+      {
+       "n": 4,
+       "stem": "August is in the season of _______",
+       "key": "summer",
+       "key_text": "summer"
+      },
+      {
+       "n": 5,
+       "stem": "The month after November is _______",
+       "key": "December",
+       "key_text": "December"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra5",
+     "page": 31,
+     "title": "Extra E",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "choice",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The person who presents a TV programme is a _______.",
+       "options": [
+        "presenter",
+        "clown",
+        "ticket",
+        "audience"
+       ],
+       "key": 0,
+       "key_text": "presenter"
+      },
+      {
+       "n": 2,
+       "stem": "We _______ to the safari park next Friday.",
+       "options": [
+        "are going",
+        "goes",
+        "went next week",
+        "go yesterday"
+       ],
+       "key": 0,
+       "key_text": "are going"
+      },
+      {
+       "n": 3,
+       "stem": "He has been an animator _______ 2018.",
+       "options": [
+        "for",
+        "since",
+        "ago",
+        "until"
+       ],
+       "key": 1,
+       "key_text": "since"
+      },
+      {
+       "n": 4,
+       "stem": "You can watch a film in 3D at a _______.",
+       "options": [
+        "bowling alley",
+        "ice rink",
+        "3D cinema",
+        "safari park"
+       ],
+       "key": 2,
+       "key_text": "3D cinema"
+      },
+      {
+       "n": 5,
+       "stem": "A _______ designs clothes for actors.",
+       "options": [
+        "costume designer",
+        "sound editor",
+        "camera operator",
+        "writer"
+       ],
+       "key": 0,
+       "key_text": "costume designer"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra6",
+     "page": 31,
+     "title": "Extra G",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "choice",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The festival is on _______.",
+       "options": [
+        "Friday",
+        "Saturday"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Mr Salem has performed there since _______.",
+       "options": [
+        "2005",
+        "2015"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "This week's show is about _______.",
+       "options": [
+        "a clown",
+        "a sailor"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "The show starts at _______.",
+       "options": [
+        "four o'clock",
+        "half past four"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "A child's ticket costs _______.",
+       "options": [
+        "one rial",
+        "two rials"
+       ],
+       "key": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Unit 2",
+   "titleAr": "الوحدة 2",
+   "exercises": [
+    {
+     "id": "2.Vocabu1",
+     "page": 35,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A bird catches fish and holds them in its _______.",
+       "options": [
+        "hump",
+        "beak",
+        "fin",
+        "tongue"
+       ],
+       "key": 1,
+       "key_text": "beak"
+      },
+      {
+       "n": 2,
+       "stem": "A camel can travel for many days without water because of the fat in its",
+       "options": [
+        "scales",
+        "horns",
+        "hump",
+        "paws"
+       ],
+       "key": 2,
+       "key_text": "hump"
+      },
+      {
+       "n": 3,
+       "stem": "Be careful! A bee can _______ you if you touch it.",
+       "options": [
+        "sting",
+        "dig",
+        "dive",
+        "curl up"
+       ],
+       "key": 0,
+       "key_text": "sting"
+      },
+      {
+       "n": 4,
+       "stem": "A fish moves through the water with its tail and its _______.",
+       "options": [
+        "whiskers",
+        "antennae",
+        "claws",
+        "fin"
+       ],
+       "key": 3,
+       "key_text": "fin"
+      },
+      {
+       "n": 5,
+       "stem": "When the lion began to _______, all the other animals ran away.",
+       "options": [
+        "hide",
+        "roar",
+        "die",
+        "lay eggs"
+       ],
+       "key": 1,
+       "key_text": "roar"
+      }
+     ]
+    },
+    {
+     "id": "2.Vocabu2",
+     "page": 35,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Seals swim fast because they have strong _______ instead of feet.",
+       "key": "flippers",
+       "key_text": "flippers"
+      },
+      {
+       "n": 2,
+       "stem": "A cat catches small animals with its sharp _______.",
+       "key": "claws",
+       "key_text": "claws"
+      },
+      {
+       "n": 3,
+       "stem": "The Arabian oryx has two long, straight _______.",
+       "key": "horns",
+       "key_text": "horns"
+      },
+      {
+       "n": 4,
+       "stem": "A snake's body is covered in small, hard _______.",
+       "key": "scales",
+       "key_text": "scales"
+      },
+      {
+       "n": 5,
+       "stem": "The long _______ on a cat's face help it feel things in the dark.",
+       "key": "whiskers",
+       "key_text": "whiskers"
+      }
+     ]
+    },
+    {
+     "id": "2.Vocabu3",
+     "page": 35,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "fins",
+        "spines",
+        "horns"
+       ],
+       "key": 1,
+       "key_text": "spines"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "flies away",
+        "dives",
+        "curls up"
+       ],
+       "key": 2,
+       "key_text": "curls up"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "digs",
+        "roars",
+        "stings"
+       ],
+       "key": 0,
+       "key_text": "digs"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "lay eggs",
+        "run away",
+        "sting"
+       ],
+       "key": 1,
+       "key_text": "run away"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "roars",
+        "fights",
+        "hides"
+       ],
+       "key": 2,
+       "key_text": "hides"
+      }
+     ]
+    },
+    {
+     "id": "2.Listen1",
+     "page": 36,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The animal in the game is a _______.",
+       "options": [
+        "ostrich",
+        "flamingo",
+        "penguin",
+        "duck"
+       ],
+       "key": 1,
+       "key_text": "flamingo"
+      },
+      {
+       "n": 2,
+       "stem": "The animal is _______ in colour.",
+       "options": [
+        "white",
+        "brown",
+        "pink",
+        "black"
+       ],
+       "key": 2,
+       "key_text": "pink"
+      },
+      {
+       "n": 3,
+       "stem": "The animal _______.",
+       "options": [
+        "cannot fly",
+        "can fly very fast",
+        "lives in the desert",
+        "eats meat"
+       ],
+       "key": 0,
+       "key_text": "cannot fly"
+      },
+      {
+       "n": 4,
+       "stem": "It finds its food in the water with its _______.",
+       "options": [
+        "feet",
+        "wings",
+        "beak",
+        "tail"
+       ],
+       "key": 2,
+       "key_text": "beak"
+      },
+      {
+       "n": 5,
+       "stem": "The animal often stands _______.",
+       "options": [
+        "on its tail",
+        "in a tree"
+       ],
+       "key": 1,
+       "key_text": "on one leg"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "2.Listen2",
+     "page": 37,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The giraffes have their breakfast at _______.",
+       "options": [
+        "eight o'clock",
+        "nine o'clock",
+        "ten o'clock",
+        "half past eleven"
+       ],
+       "key": 1,
+       "key_text": "nine o'clock"
+      },
+      {
+       "n": 2,
+       "stem": "A giraffe's tongue can be _______ long.",
+       "options": [
+        "twenty centimetres",
+        "thirty centimetres",
+        "fifty centimetres",
+        "fifteen centimetres"
+       ],
+       "key": 2,
+       "key_text": "fifty centimetres"
+      },
+      {
+       "n": 3,
+       "stem": "The male lion usually roars _______.",
+       "options": [
+        "in the morning",
+        "at midday",
+        "in the late afternoon",
+        "at night"
+       ],
+       "key": 2,
+       "key_text": "in the late afternoon"
+      },
+      {
+       "n": 4,
+       "stem": "What time do the monkeys get their food?"
+      },
+      {
+       "n": 5,
+       "stem": "Which animals can you watch at two o'clock?",
+       "key": "The penguins (penguins)",
+       "key_text": "The penguins (penguins)"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "2.Listen3",
+     "page": 37,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The national animal of Canada is the _______.",
+       "options": [
+        "kangaroo",
+        "tiger",
+        "beaver",
+        "kiwi"
+       ],
+       "key": 2,
+       "key_text": "beaver"
+      },
+      {
+       "n": 2,
+       "stem": "Beavers build their homes _______.",
+       "options": [
+        "in rivers",
+        "in the desert",
+        "in trees",
+        "under the ground"
+       ],
+       "key": 0,
+       "key_text": "in rivers"
+      },
+      {
+       "n": 3,
+       "stem": "A kangaroo can jump up to _______ in one jump.",
+       "options": [
+        "three metres",
+        "five metres",
+        "nine metres",
+        "twelve metres"
+       ],
+       "key": 2,
+       "key_text": "nine metres"
+      },
+      {
+       "n": 4,
+       "stem": "The Bengal tiger has _______.",
+       "options": [
+        "black fur with white stripes",
+        "orange fur with black stripes",
+        "grey fur",
+        "brown fur with spots"
+       ],
+       "key": "b (orange fur with",
+       "key_text": "b (orange fur with"
+      },
+      {
+       "n": 5,
+       "stem": "The Arabian oryx can _______.",
+       "options": [
+        "fly",
+        "jump nine metres",
+        "go a long time without water",
+        "build homes in rivers"
+       ],
+       "key": 2,
+       "key_text": "go a long time without water"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "2.Readin1",
+     "page": 37,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The giant prickly stick insect is a/an _______.",
+       "options": [
+        "mammal",
+        "fish",
+        "vertebrate reptile",
+        "invertebrate insect"
+       ],
+       "key": 3,
+       "key_text": "invertebrate insect"
+      },
+      {
+       "n": 2,
+       "stem": "The stick insect lives in _______.",
+       "options": [
+        "lakes in South America",
+        "forests in Australia",
+        "deserts in Oman",
+        "rivers in Africa"
+       ],
+       "key": 1,
+       "key_text": "forests in Australia"
+      },
+      {
+       "n": 3,
+       "stem": "The stick insect can be up to _______ long.",
+       "options": [
+        "45 centimetres",
+        "20 centimetres",
+        "15 kilograms",
+        "6 metres"
+       ],
+       "key": 1,
+       "key_text": "20 centimetres"
+      },
+      {
+       "n": 4,
+       "stem": "The stick insect eats _______.",
+       "options": [
+        "fish",
+        "meat",
+        "leaves",
+        "small animals"
+       ],
+       "key": 2,
+       "key_text": "leaves"
+      },
+      {
+       "n": 5,
+       "stem": "The mata mata turtle is a/an _______.",
+       "options": [
+        "invertebrate insect",
+        "vertebrate reptile",
+        "fish",
+        "mammal"
+       ],
+       "key": 1,
+       "key_text": "vertebrate reptile"
+      },
+      {
+       "n": 6,
+       "stem": "The mata mata turtle lives in _______.",
+       "options": [
+        "forests in Australia",
+        "oceans around the world",
+        "lakes, ponds and rivers in South",
+        "deserts in South America"
+       ],
+       "key": "c (lakes, ponds and rivers in",
+       "key_text": "c (lakes, ponds and rivers in"
+      },
+      {
+       "n": 7,
+       "stem": "The mata mata turtle weighs up to _______.",
+       "options": [
+        "20 grams",
+        "45 centimetres",
+        "15 kilograms",
+        "450 kilograms"
+       ],
+       "key": 2,
+       "key_text": "15 kilograms"
+      },
+      {
+       "n": 8,
+       "stem": "The mata mata turtle uses its very long nose to _______.",
+       "options": [
+        "eat fish",
+        "breathe",
+        "smell flowers",
+        "dig in the sand"
+       ],
+       "key": 1,
+       "key_text": "breathe"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma1",
+     "page": 38,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Look at those black clouds! It _______ rain this afternoon.",
+       "options": [
+        "can't",
+        "might",
+        "mustn't",
+        "couldn't"
+       ],
+       "key": 1,
+       "key_text": "might"
+      },
+      {
+       "n": 2,
+       "stem": "This animal has spines and it curls up into a ball. It _______ be a hedgehog.",
+       "options": [
+        "must",
+        "can't",
+        "may not",
+        "couldn't"
+       ],
+       "key": 0,
+       "key_text": "must"
+      },
+      {
+       "n": 3,
+       "stem": "It has wings, but it has no beak and no feathers. It _______ be a bird.",
+       "options": [
+        "must",
+        "may",
+        "can't",
+        "could"
+       ],
+       "key": 2,
+       "key_text": "can't"
+      },
+      {
+       "n": 4,
+       "stem": "I'm not sure what that sound is. It _______ be a baby fox in the garden.",
+       "options": [
+        "can't",
+        "mustn't",
+        "must",
+        "could"
+       ],
+       "key": 3,
+       "key_text": "could"
+      },
+      {
+       "n": 5,
+       "stem": "Listen! The dog is running very fast and barking. It _______ be scared.",
+       "options": [
+        "can't",
+        "must",
+        "couldn't",
+        "may not"
+       ],
+       "key": 1,
+       "key_text": "must"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma2",
+     "page": 39,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "This animal has one hump and lives in the desert. It _______ be a camel.",
+       "key": "must",
+       "key_text": "must"
+      },
+      {
+       "n": 2,
+       "stem": "It has no legs, so it _______ be a fish or a snake — I'm not sure.",
+       "key": "could / might / may",
+       "key_text": "could / might / may"
+      },
+      {
+       "n": 3,
+       "stem": "This animal gives milk to its babies, so it _______ be a bird.",
+       "key": "can't",
+       "key_text": "can't"
+      },
+      {
+       "n": 4,
+       "stem": "Listen! Something is moving in the grass. It _______ be a lizard.",
+       "key": "might / may / could",
+       "key_text": "might / may / could"
+      },
+      {
+       "n": 5,
+       "stem": "It has six legs and two antennae. It _______ be an insect.",
+       "key": "must",
+       "key_text": "must"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma3",
+     "page": 39,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If you _______ (come) with us, you _______ (see) the ring-tailed",
+       "key": "come / will see",
+       "key_text": "come / will see"
+      },
+      {
+       "n": 2,
+       "stem": "If it _______ (rain) tonight, the ducks _______ (be) very happy.",
+       "key": "rains / will be",
+       "key_text": "rains / will be"
+      },
+      {
+       "n": 3,
+       "stem": "If we _______ (not protect) the Arabian oryx, it _______ (die)",
+       "key": "don't protect / will die",
+       "key_text": "don't protect / will die"
+      },
+      {
+       "n": 4,
+       "stem": "She _______ (be) scared if the lion _______ (roar).",
+       "key": "will be /",
+       "key_text": "will be /"
+      },
+      {
+       "n": 5,
+       "stem": "If you _______ (touch) the hedgehog, its spines _______ (hurt)",
+       "key": "touch / will hurt",
+       "key_text": "touch / will hurt"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma4",
+     "page": 39,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If we plant more flowers in the garden, bees _______",
+       "key": "…bees will come to our garden",
+       "key_text": "…bees will come to our garden"
+      },
+      {
+       "n": 2,
+       "stem": "If you visit the wildlife park early, you _______ .",
+       "key": "…you will see the",
+       "key_text": "…you will see the"
+      },
+      {
+       "n": 3,
+       "stem": "If the tiger is hungry, it _______ .",
+       "key": "…it will hunt the smaller animals",
+       "key_text": "…it will hunt the smaller animals"
+      },
+      {
+       "n": 4,
+       "stem": "If I see a snake near my house, I _______ ."
+      },
+      {
+       "n": 5,
+       "stem": "If we don't look after wild animals, they _______ .",
+       "key": "…they will die out. (Accept any",
+       "key_text": "…they will die out. (Accept any"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma5",
+     "page": 40,
+     "title": "Grammar E",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A: “Do you like spiders?” B: “No, I don't. I _______ them!”",
+       "key": "can't stand",
+       "key_text": "can't stand"
+      },
+      {
+       "n": 2,
+       "stem": "A: “What about ants?” B: “I _______ them really interesting.",
+       "key": "find",
+       "key_text": "find"
+      },
+      {
+       "n": 3,
+       "stem": "A: “Do you like sea animals?” B: “Yes! I'm _______ dolphins.”",
+       "key": "crazy about",
+       "key_text": "crazy about"
+      },
+      {
+       "n": 4,
+       "stem": "A: “Are you keen on snakes?” B: “I'm _______ them, to be",
+       "key": "not keen on",
+       "key_text": "not keen on"
+      },
+      {
+       "n": 5,
+       "stem": "A: “Do you like sharks?” B: “No — I don't like them _______ .",
+       "key": "at all",
+       "key_text": "at all"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma6",
+     "page": 40,
+     "title": "Grammar F",
+     "titleAr": "القواعد",
+     "marks": 4,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "(butterflies) _______ →",
+       "key": "Do you like butterflies? → I'm crazy about them!",
+       "key_text": "Do you like butterflies? → I'm crazy about them!"
+      },
+      {
+       "n": 2,
+       "stem": "(crocodiles) _______ →"
+      },
+      {
+       "n": 3,
+       "stem": "(cats) _______ → _______",
+       "key": "Do you like cats? →",
+       "key_text": "Do you like cats? →"
+      },
+      {
+       "n": 4,
+       "stem": "(bees) _______ → _______",
+       "key": "Do you like bees? → I don't mind them — they help",
+       "key_text": "Do you like bees? → I don't mind them — they help"
+      }
+     ]
+    },
+    {
+     "id": "2.Challe1",
+     "page": 40,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": 6,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "It mustn't be a bird. Look — it has a beak and wings!",
+       "key": "It must be a bird. Look — it has a beak and wings!",
+       "key_text": "It must be a bird. Look — it has a beak and wings!"
+      },
+      {
+       "n": 2,
+       "stem": "It can be a fish. Fish don't live in trees.",
+       "key": "It can't be a",
+       "key_text": "It can't be a"
+      },
+      {
+       "n": 3,
+       "stem": "If you will come with us, you'll see the oryx.",
+       "key": "If you come with us, you'll see the oryx",
+       "key_text": "If you come with us, you'll see the oryx"
+      },
+      {
+       "n": 4,
+       "stem": "If it rains tomorrow, we stay at home.",
+       "key": "If it rains tomorrow, we'll stay at home",
+       "key_text": "If it rains tomorrow, we'll stay at home"
+      },
+      {
+       "n": 5,
+       "stem": "It might is a baby panda.",
+       "key": "It might be a baby panda",
+       "key_text": "It might be a baby panda"
+      },
+      {
+       "n": 6,
+       "stem": "If a bee sting you, it will hurt.",
+       "key": "If a bee stings you, it will hurt",
+       "key_text": "If a bee stings you, it will hurt"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu1",
+     "page": 42,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A bird uses its _______ to pick up food.",
+       "options": [
+        "beak",
+        "hump",
+        "fin",
+        "whiskers"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "It has no legs and its body is covered in scales. It _______ be a snake.",
+       "options": [
+        "can't",
+        "must",
+        "mustn't",
+        "couldn't"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "If you come to the park tomorrow, you _______ the baby lemurs.",
+       "options": [
+        "see",
+        "will see",
+        "saw",
+        "sees"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "“Do you like spiders?” — “No! I _______ stand them!”",
+       "options": [
+        "can",
+        "can't",
+        "quite",
+        "mind"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "A bee can _______ you if you touch it.",
+       "options": [
+        "sting",
+        "roar",
+        "dive",
+        "dig"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Complete the sentence: When a hedgehog is scared, it _______ up",
+       "key": "curls",
+       "key_text": "curls"
+      },
+      {
+       "n": 7,
+       "stem": "Write the animal verb: Lions _______ loudly to frighten other animals.",
+       "key": "roar",
+       "key_text": "roar"
+      },
+      {
+       "n": 8,
+       "stem": "Complete with a modal: I'm not sure what that animal is — it _______",
+       "key": "might / may / could",
+       "key_text": "might / may / could"
+      },
+      {
+       "n": 9,
+       "stem": "Complete the sentence: If it _______ (rain) tonight, the snails will",
+       "key": "rains",
+       "key_text": "rains"
+      },
+      {
+       "n": 10,
+       "stem": "Which phrase means “I really don't like them”? _______",
+       "key": "I can't stand them",
+       "key_text": "I can't stand them"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu2",
+     "page": 43,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Tariq went to the animal park with _______.",
+       "options": [
+        "his family",
+        "his school",
+        "his friends",
+        "his cousins"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "They arrived at the park at _______.",
+       "options": [
+        "nine o'clock",
+        "seven o'clock",
+        "eight o'clock",
+        "ten o'clock"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The biggest elephant was called _______.",
+       "options": [
+        "Jumbo",
+        "Dumbo",
+        "Sambo",
+        "Bimbo"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Tariq counted _______ zebras.",
+       "options": [
+        "nine",
+        "ten",
+        "eleven",
+        "twelve"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The snake Tariq saw was _______ long.",
+       "options": [
+        "two metres",
+        "three metres",
+        "four metres",
+        "five metres"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "How tall was the biggest elephant?",
+       "key": "curls",
+       "key_text": "curls"
+      },
+      {
+       "n": 7,
+       "stem": "Every zebra's stripes were _______ . (one word)",
+       "key": "roar",
+       "key_text": "roar"
+      },
+      {
+       "n": 8,
+       "stem": "Where did they have lunch?",
+       "key": "might / may / could",
+       "key_text": "might / may / could"
+      },
+      {
+       "n": 9,
+       "stem": "What was the snake doing?",
+       "key": "rains",
+       "key_text": "rains"
+      },
+      {
+       "n": 10,
+       "stem": "What did Tariq buy at the gift shop?",
+       "key": "I can't stand them",
+       "key_text": "I can't stand them"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu3",
+     "page": 43,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The Arabian oryx has two long, straight _______.",
+       "options": [
+        "horns",
+        "fins",
+        "beaks",
+        "paws"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "A fish moves through the water with its _______.",
+       "options": [
+        "tongue",
+        "fin",
+        "hump",
+        "whiskers"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "A hedgehog's back is covered in sharp _______.",
+       "options": [
+        "scales",
+        "feathers",
+        "spines",
+        "claws"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "When the cat came near, the little bird quickly _______.",
+       "options": [
+        "laid eggs",
+        "flew away",
+        "curled up",
+        "dug"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Seals swim with their strong _______.",
+       "options": [
+        "flippers",
+        "horns",
+        "antennae",
+        "tongues"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu4",
+     "page": 44,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "It _______ be a bird — it has no wings and no beak. (modal: almost",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "If you _______ (drop) some food on the ground, the monkeys will",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "She _______ be right about the animal, but I'm not sure. (modal)",
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "If it is very hot tomorrow, the animals _______ (drink) more water.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Look at that animal — it has one hump! It _______ be a camel.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu5",
+     "page": 44,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The snow leopard lives in hot deserts.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Its thick fur is grey and white.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Its long tail helps it to balance when it climbs.",
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Snow leopards hunt in the day.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "They eat wild sheep and goats.",
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "There are millions of snow leopards in the wild.",
+       "key": "curls",
+       "key_text": "curls"
+      },
+      {
+       "n": 7,
+       "stem": "Baby snow leopards are called cubs.",
+       "key": "roar",
+       "key_text": "roar"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu6",
+     "page": 45,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Bees help plants to make _______.",
+       "options": [
+        "honey and wax",
+        "seeds, fruit and new plants",
+        "pollen",
+        "juice"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "A bee carries _______ from flower to flower.",
+       "options": [
+        "seeds",
+        "honey",
+        "pollen",
+        "water"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Farmers need bees because _______.",
+       "options": [
+        "bees make honey for them",
+        "many fruits and vegetables grow",
+        "bees frighten other insects",
+        "bees eat the bad insects"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "A bee's home is called a _______.",
+       "options": [
+        "hive",
+        "nest",
+        "garden",
+        "pond"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "One hive can have up to _______ bees.",
+       "options": [
+        "four hundred",
+        "four thousand",
+        "forty thousand",
+        "forty"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Every hive has _______ queen(s).",
+       "options": [
+        "one",
+        "two",
+        "three",
+        "forty thousand"
+       ],
+       "key": "curls",
+       "key_text": "curls"
+      },
+      {
+       "n": 7,
+       "stem": "A bee stings only when it _______.",
+       "options": [
+        "is hungry",
+        "is frightened",
+        "visits a flower",
+        "makes honey"
+       ],
+       "key": "roar",
+       "key_text": "roar"
+      },
+      {
+       "n": 8,
+       "stem": "If a bee comes near you, you should _______.",
+       "options": [
+        "run away and shout",
+        "catch it",
+        "stay calm and quiet",
+        "give it food"
+       ],
+       "key": "might / may / could",
+       "key_text": "might / may / could"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Unit 3",
+   "titleAr": "الوحدة 3",
+   "exercises": [
+    {
+     "id": "3.Vocabu1",
+     "page": 50,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The document with your photo that you need to travel to another country is",
+       "options": [
+        "passport",
+        "guidebook",
+        "washbag",
+        "charger"
+       ],
+       "key": 0,
+       "key_text": "passport"
+      },
+      {
+       "n": 2,
+       "stem": "You put your shampoo and soap in your _______.",
+       "options": [
+        "suitcase",
+        "washbag",
+        "pillow",
+        "umbrella"
+       ],
+       "key": 1,
+       "key_text": "washbag"
+      },
+      {
+       "n": 3,
+       "stem": "The plane _______ at six o'clock and lands at eight.",
+       "options": [
+        "gets off",
+        "takes off",
+        "arrives",
+        "explores"
+       ],
+       "key": 1,
+       "key_text": "takes off"
+      },
+      {
+       "n": 4,
+       "stem": "Please _______ the bus at the station and take a seat.",
+       "options": [
+        "get on",
+        "land",
+        "leave",
+        "pack"
+       ],
+       "key": 0,
+       "key_text": "get on"
+      },
+      {
+       "n": 5,
+       "stem": "You use a _______ to clean your teeth every morning and evening.",
+       "options": [
+        "soap",
+        "charger",
+        "toothbrush",
+        "medicine"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "3.Vocabu2",
+     "page": 50,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Take some _______ with you in case you feel ill on the journey.",
+       "key": "medicine",
+       "key_text": "medicine"
+      },
+      {
+       "n": 2,
+       "stem": "Don't forget the _______ for your phone, or the battery will finish.",
+       "key": "charger",
+       "key_text": "charger"
+      },
+      {
+       "n": 3,
+       "stem": "She always wears _______ at the swimming pool.",
+       "key": "flip-flops",
+       "key_text": "flip-flops"
+      },
+      {
+       "n": 4,
+       "stem": "It might rain this afternoon, so I'll take an _______.",
+       "key": "umbrella",
+       "key_text": "umbrella"
+      },
+      {
+       "n": 5,
+       "stem": "He put all his clothes and books in one big _______.",
+       "key": "suitcase",
+       "key_text": "suitcase"
+      }
+     ]
+    },
+    {
+     "id": "3.Vocabu3",
+     "page": 50,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "pack",
+        "land",
+        "catch"
+       ],
+       "key": 0,
+       "key_text": "pack"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "raincoat",
+        "toothbrush",
+        "charger"
+       ],
+       "key": 0,
+       "key_text": "raincoat"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "take off",
+        "catch",
+        "arrive"
+       ],
+       "key": 1,
+       "key_text": "catch"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "explore",
+        "leave",
+        "pack"
+       ],
+       "key": 0,
+       "key_text": "explore"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "can't wait",
+        "get off",
+        "take a seat"
+       ],
+       "key": 0,
+       "key_text": "can't wait"
+      }
+     ]
+    },
+    {
+     "id": "3.Vocabu4",
+     "page": 51,
+     "title": "Vocabulary Exercises D",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ is a book that tells you about the places you are going to visit.",
+       "options": [
+        "guidebook",
+        "washbag",
+        "raincoat",
+        "ticket"
+       ],
+       "key": 0,
+       "key_text": "guidebook"
+      },
+      {
+       "n": 2,
+       "stem": "On a long bus journey, a _______ makes sleeping more comfortable.",
+       "options": [
+        "charger",
+        "pillow",
+        "soap",
+        "passport"
+       ],
+       "key": 1,
+       "key_text": "pillow"
+      },
+      {
+       "n": 3,
+       "stem": "The train _______ at the station at ten o'clock. Don't be late!",
+       "options": [
+        "takes off",
+        "gets on",
+        "arrives",
+        "explores"
+       ],
+       "key": 2,
+       "key_text": "arrives"
+      },
+      {
+       "n": 4,
+       "stem": "We must _______ the hotel at nine o'clock and catch our coach.",
+       "options": [
+        "leave",
+        "land",
+        "arrive",
+        "pack"
+       ],
+       "key": 0,
+       "key_text": "leave"
+      },
+      {
+       "n": 5,
+       "stem": "You wash your body with _______ in the shower.",
+       "options": [
+        "medicine",
+        "shampoo and soap",
+        "a toothbrush",
+        "flip-flops"
+       ],
+       "key": "b (shampoo",
+       "key_text": "b (shampoo"
+      }
+     ]
+    },
+    {
+     "id": "3.Listen1",
+     "page": 51,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The boys' camp is _______.",
+       "options": [
+        "in the mountains",
+        "next to the sea",
+        "in a forest",
+        "in a big city"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Salim will take a pillow so he can _______.",
+       "options": [
+        "sleep in the car",
+        "sit on the beach",
+        "read in the tent",
+        "swim in the sea"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "Tariq has put _______ in his washbag.",
+       "options": [
+        "his charger and medicine",
+        "his umbrella and flip-flops",
+        "his toothbrush and soap",
+        "his passport and ticket"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "What will Salim download instead of a guidebook?",
+       "key": "an app",
+       "key_text": "an app"
+      },
+      {
+       "n": 5,
+       "stem": "What time does the bus leave tomorrow?",
+       "key": "half past seven (7.30)",
+       "key_text": "half past seven (7.30)"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "3.Listen2",
+     "page": 52,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The train to Sohar leaves from platform _______ today.",
+       "options": [
+        "five",
+        "three",
+        "seven",
+        "nine"
+       ],
+       "key": 1,
+       "key_text": "three"
+      },
+      {
+       "n": 2,
+       "stem": "The coach to Salalah leaves at _______.",
+       "options": [
+        "ten o'clock",
+        "eleven o'clock",
+        "twelve o'clock",
+        "half past nine"
+       ],
+       "key": 1,
+       "key_text": "eleven o'clock"
+      },
+      {
+       "n": 3,
+       "stem": "Passengers for the flight to Dubai must go to gate _______.",
+       "options": [
+        "three",
+        "five",
+        "seven",
+        "eleven"
+       ],
+       "key": 2,
+       "key_text": "seven"
+      },
+      {
+       "n": 4,
+       "stem": "The train from Muscat arrives in Nizwa at _______.",
+       "options": [
+        "twenty to one",
+        "half past two",
+        "a quarter past nine",
+        "eleven o'clock"
+       ],
+       "key": 1,
+       "key_text": "half past two"
+      },
+      {
+       "n": 5,
+       "stem": "The express bus to Duqm leaves _______.",
+       "options": [
+        "in ten minutes",
+        "at eleven o'clock",
+        "tomorrow morning",
+        "in one hour"
+       ],
+       "key": "a (in",
+       "key_text": "a (in"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "3.Listen3",
+     "page": 52,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "typed",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The flight lands in Salalah at _______",
+       "key": "twenty to ten (9.40)",
+       "key_text": "twenty to ten (9.40)"
+      },
+      {
+       "n": 2,
+       "stem": "On Tuesday, they are going to visit _______",
+       "key": "the (beautiful) waterfalls",
+       "key_text": "the (beautiful) waterfalls"
+      },
+      {
+       "n": 3,
+       "stem": "They are not going to swim in the _______",
+       "key": "it is too rough (in",
+       "key_text": "it is too rough (in"
+      },
+      {
+       "n": 4,
+       "stem": "They are going to stay for _______",
+       "key": "five (days)",
+       "key_text": "five (days)"
+      },
+      {
+       "n": 5,
+       "stem": "The plane home takes off at _______",
+       "key": "half past six (6.30)",
+       "key_text": "half past six (6.30)"
+      }
+     ],
+     "audio": true
+    },
+    {
+     "id": "3.Readin1",
+     "page": 53,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The school trip to Bahla is next Sunday.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "Students must arrive at the school at 4.30 p.m.",
+       "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
+       "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
+      },
+      {
+       "n": 3,
+       "stem": "The express coach arrives in Bahla at 6.30 p.m."
+      },
+      {
+       "n": 4,
+       "stem": "The hotel's swimming pool is old and small."
+      },
+      {
+       "n": 5,
+       "stem": "Dinner is at 7 p.m. every evening."
+      },
+      {
+       "n": 6,
+       "stem": "On Monday, students need money to buy a sandwich and a True / False _______"
+      },
+      {
+       "n": 7,
+       "stem": "The coach back to Muscat leaves Bahla at 11 a.m."
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma1",
+     "page": 53,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We've bought our tickets. We _______ to Salalah in July.",
+       "options": [
+        "are going to fly",
+        "will flies",
+        "flew",
+        "would fly yesterday"
+       ],
+       "key": 0,
+       "key_text": "are going to fly — plan + tickets"
+      },
+      {
+       "n": 2,
+       "stem": "Watch out! Your suitcase is open. You _______ your clothes!",
+       "options": [
+        "are going to lose",
+        "lost",
+        "loses",
+        "would lose last week"
+       ],
+       "key": 0,
+       "key_text": "are going to lose"
+      },
+      {
+       "n": 3,
+       "stem": "“Your bag looks very heavy.” — “Don't worry, I _______ you.”",
+       "options": [
+        "helped",
+        "will help",
+        "helps",
+        "am helping yesterday"
+       ],
+       "key": "b (will",
+       "key_text": "b (will"
+      },
+      {
+       "n": 4,
+       "stem": "Look at those black clouds! It _______ rain this afternoon.",
+       "options": [
+        "rained",
+        "rains every day",
+        "is going to rain",
+        "would rain last night"
+       ],
+       "key": 2,
+       "key_text": "is going to rain — black clouds"
+      },
+      {
+       "n": 5,
+       "stem": "I promise I _______ late for the train tomorrow.",
+       "options": [
+        "won't be",
+        "am not being now",
+        "don't be",
+        "wasn't"
+       ],
+       "key": "a (won't be",
+       "key_text": "a (won't be"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma2",
+     "page": 54,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We _______ )fly( to Dubai next Friday. We already have our tickets.",
+       "key": "are going to fly",
+       "key_text": "are going to fly"
+      },
+      {
+       "n": 2,
+       "stem": "If you wait a minute, I _______ )buy( you a drink.",
+       "key": "will buy",
+       "key_text": "will buy"
+      },
+      {
+       "n": 3,
+       "stem": "She _______ )not take( a raincoat. The sun is shining and the sky is",
+       "key": "isn't going to take",
+       "key_text": "isn't going to take"
+      },
+      {
+       "n": 4,
+       "stem": "_______ you _______ )pack( your suitcase tonight, or tomorrow",
+       "key": "Are … going to",
+       "key_text": "Are … going to"
+      },
+      {
+       "n": 5,
+       "stem": "Don't worry about the map. I _______ )download( an app for us now.",
+       "key": "will download",
+       "key_text": "will download"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma3",
+     "page": 54,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The coach to Bahla _______ )leave( school at 4.30 p.m.",
+       "key": "leaves",
+       "key_text": "leaves"
+      },
+      {
+       "n": 2,
+       "stem": "It _______ )arrive( in Bahla at 6.30 p.m.",
+       "key": "arrives",
+       "key_text": "arrives"
+      },
+      {
+       "n": 3,
+       "stem": "What time _______ the train to Sohar _______ )leave(?",
+       "key": "does … leave",
+       "key_text": "does … leave"
+      },
+      {
+       "n": 4,
+       "stem": "The flight to Salalah _______ )take off( at eight o'clock.",
+       "key": "takes off",
+       "key_text": "takes off"
+      },
+      {
+       "n": 5,
+       "stem": "When _______ we _______ )land( in Salalah?",
+       "key": "do … land",
+       "key_text": "do … land"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma4",
+     "page": 54,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 4,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A: The holidays start on Friday! _______ the summer",
+       "key": "I can't wait for",
+       "key_text": "I can't wait for"
+      },
+      {
+       "n": 2,
+       "stem": "B: Me too! _______ camping with my cousins.",
+       "key": "I'm excited about",
+       "key_text": "I'm excited about"
+      },
+      {
+       "n": 3,
+       "stem": "A: And the long car journey — nine hours? B: Hmm.",
+       "key": "I'm worried about",
+       "key_text": "I'm worried about"
+      },
+      {
+       "n": 4,
+       "stem": "A: But think of the beach at the end! B: You're right — _______",
+       "key": "I'm really",
+       "key_text": "I'm really"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma5",
+     "page": 54,
+     "title": "Grammar E",
+     "titleAr": "القواعد",
+     "marks": 4,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "He _______ )take( a guidebook on the trip. He bought it yesterday.",
+       "key": "is going to take",
+       "key_text": "is going to take"
+      },
+      {
+       "n": 3,
+       "stem": "I _______ )phone( the hotel now and ask about the rooms. (deciding",
+       "key": "will phone",
+       "key_text": "will phone"
+      },
+      {
+       "n": 4,
+       "stem": "We _______ )travel( by coach. We decided that last week.",
+       "key": "are going to travel",
+       "key_text": "are going to travel"
+      },
+      {
+       "n": 5,
+       "stem": "What time _______ the flight _______ )arrive( tomorrow?",
+       "key": "does",
+       "key_text": "does"
+      }
+     ]
+    },
+    {
+     "id": "3.Challe1",
+     "page": 55,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": null,
+     "type": "choice",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I'm going to pack my suitcase tonight",
+       "options": [
+        "at half past nine tomorrow morning."
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "Watch out! You are going to",
+       "options": [
+        "the summer holidays!"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "The train to Sohar leaves",
+       "options": [
+        "drop your passport!"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "I promise I will",
+       "options": [
+        "because our trip starts early tomorrow."
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "On Monday, we're going to explore _______"
+      },
+      {
+       "n": 6,
+       "stem": "Our plane takes off _______"
+      },
+      {
+       "n": 7,
+       "stem": "I can't wait for _______"
+      },
+      {
+       "n": 8,
+       "stem": "If you wait a minute, I will _______"
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "3.UnitQu1",
+     "page": 56,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 6,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You carry all your clothes for a holiday in a _______.",
+       "options": [
+        "suitcase",
+        "washbag",
+        "charger",
+        "pillow"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "When a plane comes down and arrives at an airport, it _______.",
+       "options": [
+        "takes off",
+        "lands",
+        "explores",
+        "packs"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "“I'm going to take a raincoat” talks about _______.",
+       "options": [
+        "a plan decided before now",
+        "something that happened yesterday",
+        "a timetable",
+        "a promise made now"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Hurry! The bus _______ at eight o'clock — in five minutes!",
+       "options": [
+        "leave",
+        "leaves",
+        "is leave",
+        "left yesterday"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "“I'm _______ the long journey — nine hours in a car!”",
+       "options": [
+        "can't wait",
+        "excited about travel",
+        "a bit worried about",
+        "looking forward to it"
+       ],
+       "key": 2
+      },
+      {
+       "n": 10,
+       "stem": ""
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu2",
+     "page": 57,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Bilal and his family are going to visit _______.",
+       "options": [
+        "his grandfather in Ibri",
+        "his cousins at the beach",
+        "his uncle in Muscat",
+        "his friend in Salalah"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "They are going to travel _______.",
+       "options": [
+        "by plane",
+        "by coach",
+        "by train",
+        "by car"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The train arrives in Ibri at _______.",
+       "options": [
+        "four o'clock",
+        "half past ten"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Lina is going to take _______.",
+       "options": [
+        "a pillow",
+        "a raincoat",
+        "a guidebook about Ibri",
+        "a camera"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Bilal is a bit worried about _______.",
+       "options": [
+        "the long walk",
+        "waking up at five o'clock",
+        "the price of the tickets",
+        "forgetting his passport"
+       ],
+       "key": 2
+      },
+      {
+       "n": 6,
+       "stem": "What time does the train leave in the morning?",
+       "key": "passport",
+       "key_text": "passport"
+      },
+      {
+       "n": 7,
+       "stem": "What is Bilal going to take so he can sleep on the train?",
+       "key": "seat",
+       "key_text": "seat"
+      },
+      {
+       "n": 8,
+       "stem": "How much did the four tickets cost altogether?",
+       "key": "charger",
+       "key_text": "charger"
+      },
+      {
+       "n": 9,
+       "stem": "What are they going to explore on Saturday?",
+       "key": "umbrella",
+       "key_text": "umbrella"
+      },
+      {
+       "n": 10,
+       "stem": "What time does the train home leave on Sunday?"
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu3",
+     "page": 58,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Show your _______ at the airport — it has your photo in it.",
+       "options": [
+        "passport",
+        "guidebook",
+        "washbag",
+        "charger"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "The plane _______ at nine and lands at eleven.",
+       "options": [
+        "gets off",
+        "takes off",
+        "takes a seat",
+        "packs"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Put your clothes in a _______ before you go to the airport.",
+       "options": [
+        "pillow",
+        "umbrella",
+        "suitcase",
+        "soap"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Run! We must _______ the bus — it leaves in two minutes!",
+       "options": [
+        "catch",
+        "land",
+        "explore",
+        "arrive"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Clean your teeth with a _______ and toothpaste.",
+       "options": [
+        "charger",
+        "toothbrush",
+        "raincoat",
+        "medicine"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu4",
+     "page": 58,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We _______ )visit( Salalah next summer. We bought the tickets last",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Watch out! You _______ )drop( your passport!",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The flight _______ )land( at six o'clock. (timetable)",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "That suitcase looks heavy. I _______ )help( you with it. (offering now)",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "What time _______ the coach _______ )leave( tomorrow?",
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu5",
+     "page": 59,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Omar's family travelled to the town by train.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "The coach left the city at nine o'clock in the evening.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The coach arrived at five o'clock in the morning.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Omar read a guidebook about the town on the coach.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Omar's uncle met the family at the station.",
+       "key": 2
+      },
+      {
+       "n": 6,
+       "stem": "The family stayed near the beach for four days.",
+       "key": "passport",
+       "key_text": "passport"
+      },
+      {
+       "n": 7,
+       "stem": "On the last day, the family went to the beach.",
+       "key": "seat",
+       "key_text": "seat"
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu6",
+     "page": 59,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "On a train, passengers can _______.",
+       "options": [
+        "sit by the window and watch places",
+        "drive the train",
+        "swim in a pool",
+        "sleep at an airport"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "When a train arrives, you are usually _______.",
+       "options": [
+        "far from the city",
+        "in the centre of a city",
+        "at an airport",
+        "on a beach"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The famous train journey in Russia takes about _______.",
+       "options": [
+        "one day",
+        "one week",
+        "one month",
+        "one hour"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "For a very long train journey, you need _______.",
+       "options": [
+        "a swimsuit and sunglasses",
+        "warm clothes, a washbag and",
+        "a tent and a torch",
+        "a guidebook only"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "On the long journey, passengers get off at stations to _______.",
+       "options": [
+        "buy food",
+        "catch a plane",
+        "visit museums",
+        "go home"
+       ],
+       "key": 2
+      },
+      {
+       "n": 6,
+       "stem": "In Oman, most people travel by _______.",
+       "options": [
+        "train",
+        "plane",
+        "car or coach",
+        "boat"
+       ],
+       "key": "passport",
+       "key_text": "passport"
+      },
+      {
+       "n": 7,
+       "stem": "Trains are better for the environment than planes for _______.",
+       "options": [
+        "short journeys",
+        "night journeys",
+        "long journeys only",
+        "journeys to Russia"
+       ],
+       "key": "seat",
+       "key_text": "seat"
+      },
+      {
+       "n": 8,
+       "stem": "At the end, the writer tells readers to _______.",
+       "options": [
+        "always travel by car",
+        "try the train on their next journey",
+        "never take a coach",
+        "stay at home"
+       ],
+       "key": "charger",
+       "key_text": "charger"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -31,7 +31,11 @@ OPT = re.compile(r'^([a-d])[.)]\s+(.*)$')
 BLANK_GAP = 22.0     # points between two words on one line where the book printed a rule
 
 def blankify(text):
-    return re.sub(r'_{2,}', '_______', text)
+    # the book prints its blanks three ways: underscores, a dot leader, and a wide gap
+    text = re.sub(r'_{2,}', '_______', text)
+    text = re.sub(r'[\u2026]{2,}', '_______', text)          # …… leader
+    text = re.sub(r'(?:\.\s*){4,}', '_______', text)        # . . . . leader
+    return text
 
 def main():
     ap = argparse.ArgumentParser()
@@ -110,6 +114,13 @@ def main():
                 continue
             i += 1
 
+    # a typed item with no blank and no full stop ends where the book printed its rule
+    # ("June comes after …"): the answer goes at the end, so the blank goes there
+    for ex in out:
+        for it in ex['items']:
+            st = it['stem'].strip()
+            if st and not it['options'] and '_' not in st and not st.endswith(('.', '?', '!', ':')):
+                it['stem'] = st + ' _______'
     # items keep their number order; report gaps rather than padding them
     for ex in out:
         nums = [it['n'] for it in ex['items']]

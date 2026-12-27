@@ -1261,7 +1261,7 @@
    },
    {
     "n": 9,
-    "stem": "How old is her brother Tariq's grade? )Which grade is he in?(",
+    "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______",
     "options": [],
     "page": 11,
     "y": 481.0,
@@ -2301,7 +2301,7 @@
    },
    {
     "n": 6,
-    "stem": "The younger children fell asleep in the taxi after the",
+    "stem": "The younger children fell asleep in the taxi after the _______",
     "options": [],
     "page": 22,
     "y": 211.7,
@@ -2620,7 +2620,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "clown · comedian · puppeteer · planetarium",
+    "stem": "clown · comedian · puppeteer · planetarium _______",
     "options": [],
     "page": 23,
     "y": 551.8,
@@ -2630,7 +2630,7 @@
    },
    {
     "n": 2,
-    "stem": "aquarium · ice rink · bowling alley · writer",
+    "stem": "aquarium · ice rink · bowling alley · writer _______",
     "options": [],
     "page": 23,
     "y": 568.4,
@@ -2640,7 +2640,7 @@
    },
    {
     "n": 3,
-    "stem": "January · March · winter · June",
+    "stem": "January · March · winter · June _______",
     "options": [],
     "page": 23,
     "y": 585.0,
@@ -2648,7 +2648,7 @@
    },
    {
     "n": 4,
-    "stem": "sound · light · heat · ticket",
+    "stem": "sound · light · heat · ticket _______",
     "options": [],
     "page": 23,
     "y": 601.6,
@@ -2656,7 +2656,7 @@
    },
    {
     "n": 5,
-    "stem": "since · for · tonight · because",
+    "stem": "since · for · tonight · because _______",
     "options": [],
     "page": 23,
     "y": 618.2,
@@ -3146,7 +3146,7 @@
    },
    {
     "n": 7,
-    "stem": "Every child got a free ticket for an exhibition in January. True ○ False ○",
+    "stem": "Every child got a free ticket for an exhibition in January. True ○ False ○ _______",
     "options": [],
     "page": 27,
     "y": 588.4,
@@ -3491,7 +3491,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "June comes after",
+    "stem": "June comes after _______",
     "options": [],
     "page": 31,
     "y": 60.1,
@@ -3501,7 +3501,7 @@
    },
    {
     "n": 2,
-    "stem": "October comes before",
+    "stem": "October comes before _______",
     "options": [],
     "page": 31,
     "y": 78.1,
@@ -3511,7 +3511,7 @@
    },
    {
     "n": 3,
-    "stem": "The month between February and April is",
+    "stem": "The month between February and April is _______",
     "options": [],
     "page": 31,
     "y": 96.1,
@@ -3521,7 +3521,7 @@
    },
    {
     "n": 4,
-    "stem": "August is in the season of",
+    "stem": "August is in the season of _______",
     "options": [],
     "page": 31,
     "y": 114.1,
@@ -3531,7 +3531,7 @@
    },
    {
     "n": 5,
-    "stem": "The month after November is",
+    "stem": "The month after November is _______",
     "options": [],
     "page": 31,
     "y": 132.1,
@@ -4561,7 +4561,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "If you ………………… (come) with us, you ………………… (see) the ring-tailed",
+    "stem": "If you _______ (come) with us, you _______ (see) the ring-tailed",
     "options": [],
     "page": 39,
     "y": 344.6,
@@ -4571,7 +4571,7 @@
    },
    {
     "n": 2,
-    "stem": "If it ………………… (rain) tonight, the ducks ………………… (be) very happy.",
+    "stem": "If it _______ (rain) tonight, the ducks _______ (be) very happy.",
     "options": [],
     "page": 39,
     "y": 375.1,
@@ -4581,7 +4581,7 @@
    },
    {
     "n": 3,
-    "stem": "If we ………………… (not protect) the Arabian oryx, it ………………… (die)",
+    "stem": "If we _______ (not protect) the Arabian oryx, it _______ (die)",
     "options": [],
     "page": 39,
     "y": 391.7,
@@ -4591,7 +4591,7 @@
    },
    {
     "n": 4,
-    "stem": "She ………………… (be) scared if the lion ………………… (roar).",
+    "stem": "She _______ (be) scared if the lion _______ (roar).",
     "options": [],
     "page": 39,
     "y": 422.3,
@@ -4601,7 +4601,7 @@
    },
    {
     "n": 5,
-    "stem": "If you ………………… (touch) the hedgehog, its spines ………………… (hurt)",
+    "stem": "If you _______ (touch) the hedgehog, its spines _______ (hurt)",
     "options": [],
     "page": 39,
     "y": 438.9,
@@ -4625,7 +4625,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "If we plant more flowers in the garden, bees",
+    "stem": "If we plant more flowers in the garden, bees _______",
     "options": [],
     "page": 39,
     "y": 507.8,
@@ -4635,7 +4635,7 @@
    },
    {
     "n": 2,
-    "stem": "If you visit the wildlife park early, you ………………………………………… .",
+    "stem": "If you visit the wildlife park early, you _______ .",
     "options": [],
     "page": 39,
     "y": 538.4,
@@ -4645,7 +4645,7 @@
    },
    {
     "n": 3,
-    "stem": "If the tiger is hungry, it ………………………………………… .",
+    "stem": "If the tiger is hungry, it _______ .",
     "options": [],
     "page": 39,
     "y": 555.0,
@@ -4655,7 +4655,7 @@
    },
    {
     "n": 4,
-    "stem": "If I see a snake near my house, I ………………………………………… .",
+    "stem": "If I see a snake near my house, I _______ .",
     "options": [],
     "page": 39,
     "y": 571.6,
@@ -4663,7 +4663,7 @@
    },
    {
     "n": 5,
-    "stem": "If we don't look after wild animals, they ………………………………………… .",
+    "stem": "If we don't look after wild animals, they _______ .",
     "options": [],
     "page": 39,
     "y": 588.2,
@@ -4687,7 +4687,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "A: “Do you like spiders?” B: “No, I don't. I …………………………… them!”",
+    "stem": "A: “Do you like spiders?” B: “No, I don't. I _______ them!”",
     "options": [],
     "page": 40,
     "y": 48.2,
@@ -4697,7 +4697,7 @@
    },
    {
     "n": 2,
-    "stem": "A: “What about ants?” B: “I …………………………… them really interesting.",
+    "stem": "A: “What about ants?” B: “I _______ them really interesting.",
     "options": [],
     "page": 40,
     "y": 64.8,
@@ -4707,7 +4707,7 @@
    },
    {
     "n": 3,
-    "stem": "A: “Do you like sea animals?” B: “Yes! I'm …………………………… dolphins.”",
+    "stem": "A: “Do you like sea animals?” B: “Yes! I'm _______ dolphins.”",
     "options": [],
     "page": 40,
     "y": 95.4,
@@ -4717,7 +4717,7 @@
    },
    {
     "n": 4,
-    "stem": "A: “Are you keen on snakes?” B: “I'm …………………………… them, to be",
+    "stem": "A: “Are you keen on snakes?” B: “I'm _______ them, to be",
     "options": [],
     "page": 40,
     "y": 112.0,
@@ -4727,7 +4727,7 @@
    },
    {
     "n": 5,
-    "stem": "A: “Do you like sharks?” B: “No — I don't like them …………………………… .",
+    "stem": "A: “Do you like sharks?” B: “No — I don't like them _______ .",
     "options": [],
     "page": 40,
     "y": 142.5,
@@ -4751,7 +4751,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "(butterflies) ………………………………………… →",
+    "stem": "(butterflies) _______ →",
     "options": [],
     "page": 40,
     "y": 211.4,
@@ -4761,7 +4761,7 @@
    },
    {
     "n": 2,
-    "stem": "(crocodiles) ………………………………………… →",
+    "stem": "(crocodiles) _______ →",
     "options": [],
     "page": 40,
     "y": 242.0,
@@ -4769,7 +4769,7 @@
    },
    {
     "n": 3,
-    "stem": "(cats) ………………………………………… → …………………………………………",
+    "stem": "(cats) _______ → _______",
     "options": [],
     "page": 40,
     "y": 272.6,
@@ -4779,7 +4779,7 @@
    },
    {
     "n": 4,
-    "stem": "(bees) ………………………………………… → …………………………………………",
+    "stem": "(bees) _______ → _______",
     "options": [],
     "page": 40,
     "y": 289.2,
@@ -4982,7 +4982,7 @@
    },
    {
     "n": 6,
-    "stem": "Complete the sentence: When a hedgehog is scared, it ………………… up",
+    "stem": "Complete the sentence: When a hedgehog is scared, it _______ up",
     "options": [],
     "page": 42,
     "y": 412.0,
@@ -4992,7 +4992,7 @@
    },
    {
     "n": 7,
-    "stem": "Write the animal verb: Lions ………………… loudly to frighten other animals.",
+    "stem": "Write the animal verb: Lions _______ loudly to frighten other animals.",
     "options": [],
     "page": 42,
     "y": 442.6,
@@ -5002,7 +5002,7 @@
    },
    {
     "n": 8,
-    "stem": "Complete with a modal: I'm not sure what that animal is — it …………………",
+    "stem": "Complete with a modal: I'm not sure what that animal is — it _______",
     "options": [],
     "page": 42,
     "y": 459.2,
@@ -5012,7 +5012,7 @@
    },
    {
     "n": 9,
-    "stem": "Complete the sentence: If it ………………… (rain) tonight, the snails will",
+    "stem": "Complete the sentence: If it _______ (rain) tonight, the snails will",
     "options": [],
     "page": 42,
     "y": 489.8,
@@ -5022,7 +5022,7 @@
    },
    {
     "n": 10,
-    "stem": "Which phrase means “I really don't like them”? …………………",
+    "stem": "Which phrase means “I really don't like them”? _______",
     "options": [],
     "page": 42,
     "y": 520.3,
@@ -5274,7 +5274,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "It ………………… be a bird — it has no wings and no beak. (modal: almost",
+    "stem": "It _______ be a bird — it has no wings and no beak. (modal: almost",
     "options": [],
     "page": 44,
     "y": 63.4,
@@ -5284,7 +5284,7 @@
    },
    {
     "n": 2,
-    "stem": "If you ………………… (drop) some food on the ground, the monkeys will",
+    "stem": "If you _______ (drop) some food on the ground, the monkeys will",
     "options": [],
     "page": 44,
     "y": 93.9,
@@ -5294,7 +5294,7 @@
    },
    {
     "n": 3,
-    "stem": "She ………………… be right about the animal, but I'm not sure. (modal)",
+    "stem": "She _______ be right about the animal, but I'm not sure. (modal)",
     "options": [],
     "page": 44,
     "y": 124.5,
@@ -5304,7 +5304,7 @@
    },
    {
     "n": 4,
-    "stem": "If it is very hot tomorrow, the animals ………………… (drink) more water.",
+    "stem": "If it is very hot tomorrow, the animals _______ (drink) more water.",
     "options": [],
     "page": 44,
     "y": 141.1,
@@ -5314,7 +5314,7 @@
    },
    {
     "n": 5,
-    "stem": "Look at that animal — it has one hump! It ………………… be a camel.",
+    "stem": "Look at that animal — it has one hump! It _______ be a camel.",
     "options": [],
     "page": 44,
     "y": 157.7,
@@ -6090,7 +6090,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "The flight lands in Salalah at",
+    "stem": "The flight lands in Salalah at _______",
     "options": [],
     "page": 52,
     "y": 557.9,
@@ -6100,7 +6100,7 @@
    },
    {
     "n": 2,
-    "stem": "On Tuesday, they are going to visit",
+    "stem": "On Tuesday, they are going to visit _______",
     "options": [],
     "page": 52,
     "y": 575.4,
@@ -6110,7 +6110,7 @@
    },
    {
     "n": 3,
-    "stem": "They are not going to swim in the",
+    "stem": "They are not going to swim in the _______",
     "options": [],
     "page": 52,
     "y": 593.0,
@@ -6120,7 +6120,7 @@
    },
    {
     "n": 4,
-    "stem": "They are going to stay for",
+    "stem": "They are going to stay for _______",
     "options": [],
     "page": 52,
     "y": 623.0,
@@ -6130,7 +6130,7 @@
    },
    {
     "n": 5,
-    "stem": "The plane home takes off at",
+    "stem": "The plane home takes off at _______",
     "options": [],
     "page": 52,
     "y": 653.0,
@@ -6198,7 +6198,7 @@
    },
    {
     "n": 6,
-    "stem": "On Monday, students need money to buy a sandwich and a True / False",
+    "stem": "On Monday, students need money to buy a sandwich and a True / False _______",
     "options": [],
     "page": 53,
     "y": 185.9,
@@ -6327,7 +6327,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "We ………………… )fly( to Dubai next Friday. We already have our tickets.",
+    "stem": "We _______ )fly( to Dubai next Friday. We already have our tickets.",
     "options": [],
     "page": 54,
     "y": 64.7,
@@ -6337,7 +6337,7 @@
    },
    {
     "n": 2,
-    "stem": "If you wait a minute, I ………………… )buy( you a drink.",
+    "stem": "If you wait a minute, I _______ )buy( you a drink.",
     "options": [],
     "page": 54,
     "y": 81.2,
@@ -6347,7 +6347,7 @@
    },
    {
     "n": 3,
-    "stem": "She ………………… )not take( a raincoat. The sun is shining and the sky is",
+    "stem": "She _______ )not take( a raincoat. The sun is shining and the sky is",
     "options": [],
     "page": 54,
     "y": 97.8,
@@ -6357,7 +6357,7 @@
    },
    {
     "n": 4,
-    "stem": "………………… you ………………… )pack( your suitcase tonight, or tomorrow",
+    "stem": "_______ you _______ )pack( your suitcase tonight, or tomorrow",
     "options": [],
     "page": 54,
     "y": 128.4,
@@ -6367,7 +6367,7 @@
    },
    {
     "n": 5,
-    "stem": "Don't worry about the map. I ………………… )download( an app for us now.",
+    "stem": "Don't worry about the map. I _______ )download( an app for us now.",
     "options": [],
     "page": 54,
     "y": 159.0,
@@ -6391,7 +6391,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "The coach to Bahla ………………… )leave( school at 4.30 p.m.",
+    "stem": "The coach to Bahla _______ )leave( school at 4.30 p.m.",
     "options": [],
     "page": 54,
     "y": 289.6,
@@ -6401,7 +6401,7 @@
    },
    {
     "n": 2,
-    "stem": "It ………………… )arrive( in Bahla at 6.30 p.m.",
+    "stem": "It _______ )arrive( in Bahla at 6.30 p.m.",
     "options": [],
     "page": 54,
     "y": 306.2,
@@ -6411,7 +6411,7 @@
    },
    {
     "n": 3,
-    "stem": "What time ………………… the train to Sohar ………………… )leave(?",
+    "stem": "What time _______ the train to Sohar _______ )leave(?",
     "options": [],
     "page": 54,
     "y": 322.8,
@@ -6421,7 +6421,7 @@
    },
    {
     "n": 4,
-    "stem": "The flight to Salalah ………………… )take off( at eight o'clock.",
+    "stem": "The flight to Salalah _______ )take off( at eight o'clock.",
     "options": [],
     "page": 54,
     "y": 339.4,
@@ -6431,7 +6431,7 @@
    },
    {
     "n": 5,
-    "stem": "When ………………… we ………………… )land( in Salalah?",
+    "stem": "When _______ we _______ )land( in Salalah?",
     "options": [],
     "page": 54,
     "y": 356.0,
@@ -6455,7 +6455,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "A: The holidays start on Friday! ………………………………………… the summer",
+    "stem": "A: The holidays start on Friday! _______ the summer",
     "options": [],
     "page": 54,
     "y": 499.1,
@@ -6465,7 +6465,7 @@
    },
    {
     "n": 2,
-    "stem": "B: Me too! ………………………………………… camping with my cousins.",
+    "stem": "B: Me too! _______ camping with my cousins.",
     "options": [],
     "page": 54,
     "y": 529.7,
@@ -6485,7 +6485,7 @@
    },
    {
     "n": 4,
-    "stem": "A: But think of the beach at the end! B: You're right —",
+    "stem": "A: But think of the beach at the end! B: You're right — _______",
     "options": [],
     "page": 54,
     "y": 576.8,
@@ -6509,7 +6509,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "He ………………… )take( a guidebook on the trip. He bought it yesterday.",
+    "stem": "He _______ )take( a guidebook on the trip. He bought it yesterday.",
     "options": [],
     "page": 54,
     "y": 645.7,
@@ -6519,7 +6519,7 @@
    },
    {
     "n": 3,
-    "stem": "I ………………… )phone( the hotel now and ask about the rooms. (deciding",
+    "stem": "I _______ )phone( the hotel now and ask about the rooms. (deciding",
     "options": [],
     "page": 55,
     "y": 28.9,
@@ -6529,7 +6529,7 @@
    },
    {
     "n": 4,
-    "stem": "We ………………… )travel( by coach. We decided that last week.",
+    "stem": "We _______ )travel( by coach. We decided that last week.",
     "options": [],
     "page": 55,
     "y": 59.5,
@@ -6539,7 +6539,7 @@
    },
    {
     "n": 5,
-    "stem": "What time ………………… the flight ………………… )arrive( tomorrow?",
+    "stem": "What time _______ the flight _______ )arrive( tomorrow?",
     "options": [],
     "page": 55,
     "y": 76.1,
@@ -6613,7 +6613,7 @@
    },
    {
     "n": 5,
-    "stem": "On Monday, we're going to explore",
+    "stem": "On Monday, we're going to explore _______",
     "options": [],
     "page": 55,
     "y": 265.1,
@@ -6621,7 +6621,7 @@
    },
    {
     "n": 6,
-    "stem": "Our plane takes off",
+    "stem": "Our plane takes off _______",
     "options": [],
     "page": 55,
     "y": 282.7,
@@ -6629,7 +6629,7 @@
    },
    {
     "n": 7,
-    "stem": "I can't wait for",
+    "stem": "I can't wait for _______",
     "options": [],
     "page": 55,
     "y": 300.2,
@@ -6637,7 +6637,7 @@
    },
    {
     "n": 8,
-    "stem": "If you wait a minute, I will",
+    "stem": "If you wait a minute, I will _______",
     "options": [],
     "page": 55,
     "y": 317.8,
@@ -7000,7 +7000,7 @@
   "items": [
    {
     "n": 1,
-    "stem": "We ………………… )visit( Salalah next summer. We bought the tickets last",
+    "stem": "We _______ )visit( Salalah next summer. We bought the tickets last",
     "options": [],
     "page": 58,
     "y": 504.9,
@@ -7010,7 +7010,7 @@
    },
    {
     "n": 2,
-    "stem": "Watch out! You ………………… )drop( your passport!",
+    "stem": "Watch out! You _______ )drop( your passport!",
     "options": [],
     "page": 58,
     "y": 535.5,
@@ -7020,7 +7020,7 @@
    },
    {
     "n": 3,
-    "stem": "The flight ………………… )land( at six o'clock. (timetable)",
+    "stem": "The flight _______ )land( at six o'clock. (timetable)",
     "options": [],
     "page": 58,
     "y": 552.0,
@@ -7030,7 +7030,7 @@
    },
    {
     "n": 4,
-    "stem": "That suitcase looks heavy. I ………………… )help( you with it. (offering now)",
+    "stem": "That suitcase looks heavy. I _______ )help( you with it. (offering now)",
     "options": [],
     "page": 58,
     "y": 568.6,
@@ -7040,7 +7040,7 @@
    },
    {
     "n": 5,
-    "stem": "What time ………………… the coach ………………… )leave( tomorrow?",
+    "stem": "What time _______ the coach _______ )leave( tomorrow?",
     "options": [],
     "page": 58,
     "y": 585.2,

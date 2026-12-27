@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Stage 7 for Grade 7A: turn the keyed items into the app's book data.
+
+    python3 tools/build_book_g7a.py --book g07s1c --out build/g07s1c/book.json
+
+One exercise per printed exercise, in book order, each carrying the page it is printed on
+(the page chip depends on it), its items, their options and the printed key. Choice items
+keep the key as an option index; typed items keep the word. Nothing is added that the book
+does not print: a section with no items (a vocabulary table, a grammar box, a speaking or
+writing task) is emitted as a study or open screen with its printed text, and a listening
+exercise is marked as needing its recording.
+"""
+import argparse, json, re
+
+UNIT_NAME = {'Welcome': 'الوحدة التمهيدية', 'Unit 1': 'الوحدة 1', 'Unit 2': 'الوحدة 2', 'Unit 3': 'الوحدة 3'}
+SECTION_AR = {'Vocabulary': 'المفردات', 'Vocabulary Exercises': 'تمارين المفردات', 'Listening': 'الاستماع',
+              'Reading': 'القراءة', 'Grammar': 'القواعد', 'Speaking': 'المحادثة', 'Writing': 'الكتابة',
+              'Unit Quiz': 'اختبار الوحدة', 'Exam': 'امتحان الوحدة', 'Challenge': 'تحدٍّ', 'Extra': 'تدريب إضافي'}
+
+def unit_code(u):
+    return {'Welcome': 'W', 'Unit 1': '1', 'Unit 2': '2', 'Unit 3': '3'}[u]
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--book', required=True)
+    ap.add_argument('--out', required=True)
+    a = ap.parse_args()
+    items = json.load(open('build/%s/items.keyed.json' % a.book))
+
+    units, order = {}, []
+    counters = {}
+    for e in items:
+        if not e['items']:
+            continue
+        u = e.get('_unit') or ''
+        page = e['page']
+        unit = 'Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3'))
+        if e.get('name') == 'Exam' or e['kind'].startswith('quiz'):
+            unit = unit
+        sec = (e.get('name') or 'Section').strip()
+        letter = e.get('letter')
+        k = (unit, sec)
+        counters[k] = counters.get(k, 0) + 1
+        idx = counters[k]
+        ex_id = '%s.%s%d' % (unit_code(unit), re.sub(r'\W+', '', sec)[:6], idx)
+        has_choice = any(it.get('options') for it in e['items'])
+        ex = {
+            'id': ex_id,
+            'page': page,
+            'title': '%s%s' % (sec, (' ' + letter) if letter else ''),
+            'titleAr': SECTION_AR.get(sec, sec),
+            'marks': len(e['items']) if e.get('keyed') else None,
+            'type': 'choice' if has_choice else 'typed',
+            'shape': re.sub(r'\W+', '-', sec.lower()),
+            'items': [],
+        }
+        if sec == 'Listening':
+            ex['audio'] = True
+        for it in e['items']:
+            row = {'n': it['n'], 'stem': it['stem']}
+            if it.get('options'):
+                row['options'] = it['options']
+            if it.get('key') is not None:
+                row['key'] = it['key']
+            if it.get('key_text'):
+                row['key_text'] = it['key_text']
+            ex['items'].append(row)
+        if not any('key' in r for r in ex['items']):
+            ex['noKey'] = True
+        if unit not in units:
+            units[unit] = {'id': unit_code(unit), 'title': unit, 'titleAr': UNIT_NAME[unit], 'exercises': []}
+            order.append(unit)
+        units[unit]['exercises'].append(ex)
+
+    book = {'book': 'g07s1', 'units': [units[u] for u in order]}
+    json.dump(book, open(a.out, 'w'), ensure_ascii=False, indent=1)
+    tot = sum(len(x['exercises']) for x in book['units'])
+    keys = sum(1 for u in book['units'] for x in u['exercises'] for r in x['items'] if 'key' in r)
+    allit = sum(len(x['items']) for u in book['units'] for x in u['exercises'])
+    print('%s: %d units, %d exercises, %d items, %d with a printed key' % (a.out, len(book['units']), tot, allit, keys))
+    for u in book['units']:
+        print('  %-8s %d exercises' % (u['title'], len(u['exercises'])))
+
+if __name__ == '__main__':
+    main()
