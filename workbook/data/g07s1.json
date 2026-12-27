@@ -290,7 +290,7 @@
        "stem": ""
       }
      ],
-     "instr": "صفحة شرح/تدريب من الكتاب — مفيش بنود بتتصحح",
+     "instr": "انظر إلى الصور. اختر الكلمة الصحيحة من الكلمات الخمس أسفل كل صورة.",
      "_authored": true
     },
     {
@@ -305,52 +305,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "The __ on TV reads the news every evening.",
+       "stem": "The _______ on TV reads the news every evening.",
        "key": "presenter"
       },
       {
        "n": 2,
-       "stem": "The __ made everyone laugh with his funny jokes.",
+       "stem": "The _______ made everyone laugh with his funny jokes.",
        "key": "comedian"
       },
       {
        "n": 3,
-       "stem": "The __ moved the little dolls on strings in the show,",
+       "stem": "The _______ moved the little dolls on strings in the show,",
        "key": "puppeteer"
       },
       {
        "n": 4,
-       "stem": "The __ draws the pictures for the cartoon film.",
+       "stem": "The _______ draws the pictures for the cartoon film.",
        "key": "animator"
       },
       {
        "n": 5,
-       "stem": "The __ wrote the story of the new play.",
+       "stem": "The _______ wrote the story of the new play.",
        "key": "writer"
       },
       {
        "n": 6,
-       "stem": "The __ made the beautiful clothes for the actors.",
+       "stem": "The _______ made the beautiful clothes for the actors.",
        "key": "costume designer"
       },
       {
        "n": 7,
-       "stem": "The ___ painted the actor's face to look like an old man.",
+       "stem": "The _______ painted the actor's face to look like an old man.",
        "key": "make-up artist"
       },
       {
        "n": 8,
-       "stem": "The ___ filmed the show with a big camera.",
+       "stem": "The _______ filmed the show with a big camera.",
        "key": "camera operator"
       },
       {
        "n": 9,
-       "stem": "The ___ jumped from a tall building in the film - what a dangerous job!",
+       "stem": "The _______ jumped from a tall building in the film - what a dangerous job!",
        "key": "stunt performer"
       },
       {
        "n": 10,
-       "stem": "The __ mixed the music and sounds on his computer.",
+       "stem": "The _______ mixed the music and sounds on his computer.",
        "key": "sound editor"
       }
      ],
@@ -626,7 +626,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "She ___a presenter for five years.",
+       "stem": "She _______ a presenter for five years.",
        "options": [
         "has been",
         "have been",
@@ -646,7 +646,7 @@
       },
       {
        "n": 3,
-       "stem": "He has worked at the circus 2020.",
+       "stem": "He has worked at the circus _______ 2020.",
        "options": [
         "for",
         "from",
@@ -656,7 +656,7 @@
       },
       {
        "n": 4,
-       "stem": "|__ my cousins tomorrow evening. We're meeting at the mall.",
+       "stem": "_______ my cousins tomorrow evening. We're meeting at the mall.",
        "options": [
         "am seeing",
         "see",
@@ -690,7 +690,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "We ___ the aquarium twice this year.",
+       "stem": "We _______ the aquarium twice this year.",
        "options": [
         "have visited",
         "has visited",
@@ -700,7 +700,7 @@
       },
       {
        "n": 2,
-       "stem": "She has been an animator ___ 2018.",
+       "stem": "She has been an animator _______ 2018.",
        "options": [
         "since",
         "for",
@@ -710,7 +710,7 @@
       },
       {
        "n": 3,
-       "stem": "They ___ to the theme park on Friday - they already have the tickets.",
+       "stem": "They _______ to the theme park on Friday - they already have the tickets.",
        "options": [
         "are going",
         "goes",
@@ -720,7 +720,7 @@
       },
       {
        "n": 4,
-       "stem": "He ___ a clown ___ ten years.",
+       "stem": "He _______ a clown _______ ten years.",
        "options": [
         "has been / for",
         "have been / for",
@@ -730,7 +730,7 @@
       },
       {
        "n": 5,
-       "stem": "I ___ my grandmother tomorrow. It's in my diary!",
+       "stem": "I _______ my grandmother tomorrow. It's in my diary!",
        "options": [
         "am visiting",
         "visits",
@@ -740,7 +740,7 @@
       },
       {
        "n": 6,
-       "stem": "The show ___ started yet.",
+       "stem": "The show _______ started yet.",
        "options": [
         "hasn't",
         "haven't",
@@ -750,7 +750,7 @@
       },
       {
        "n": 7,
-       "stem": "We have known the presenter ___ a long time.",
+       "stem": "We have known the presenter _______ a long time.",
        "options": [
         "for",
         "since",
@@ -760,7 +760,7 @@
       },
       {
        "n": 8,
-       "stem": "'What ___ this evening?' 'I'm going to the bowling alley with",
+       "stem": "'What _______ this evening?' 'I'm going to the bowling alley with",
        "options": [
         "are you doing",
         "do you do",
@@ -770,7 +770,7 @@
       },
       {
        "n": 9,
-       "stem": "Salim ___ in Muscat since he was a baby.",
+       "stem": "Salim _______ in Muscat since he was a baby.",
        "options": [
         "has lived",
         "have lived",
@@ -780,7 +780,7 @@
       },
       {
        "n": 10,
-       "stem": "They ___ the circus next weekend. The bus is booked!",
+       "stem": "They _______ the circus next weekend. The bus is booked!",
        "options": [
         "are visiting",
         "visits",
@@ -812,32 +812,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "She __ (work) at the circus since 2021.",
+       "stem": "She _______ (work) at the circus since 2021.",
        "key": "has worked"
       },
       {
        "n": 2,
-       "stem": "We __ (go) to the planetarium this Saturday - we have the tickets.",
+       "stem": "We _______ (go) to the planetarium this Saturday - we have the tickets.",
        "key": "are going"
       },
       {
        "n": 3,
-       "stem": "1__ (know) my best friend for six years.",
+       "stem": "1_______ (know) my best friend for six years.",
        "key": "have known"
       },
       {
        "n": 4,
-       "stem": "He ___ (not finish) his cartoon yet.",
+       "stem": "He _______ (not finish) his cartoon yet.",
        "key": "hasn't finished"
       },
       {
        "n": 5,
-       "stem": "They __ (have) a party tomorrow evening.",
+       "stem": "They _______ (have) a party tomorrow evening.",
        "key": "are having"
       },
       {
        "n": 6,
-       "stem": "My father ___ (be) a camera operator for twenty years.",
+       "stem": "My father _______ (be) a camera operator for twenty years.",
        "key": "has been"
       }
      ]
@@ -902,7 +902,7 @@
       },
       {
        "n": 2,
-       "stem": "| make people laugh for a living, | stand on a stage, tell jokes and stories, and the audience laughs. It's the best job in the world!",
+       "stem": "_______ make people laugh for a living, _______ stand on a stage, tell jokes and stories, and the audience laughs. It's the best job in the world!",
        "key": "B"
       },
       {
@@ -917,7 +917,7 @@
       },
       {
        "n": 5,
-       "stem": "| work on films, but you never see my face, I record and mix all the music and sounds on my computer.",
+       "stem": "_______ work on films, but you never see my face, I record and mix all the music and sounds on my computer.",
        "key": "E. Extra picture: F"
       }
      ]
@@ -1205,17 +1205,17 @@
      "items": [
       {
        "n": 1,
-       "stem": "Little children can climb and play safely at the __.",
+       "stem": "Little children can climb and play safely at the _______.",
        "key": "soft play centre"
       },
       {
        "n": 2,
-       "stem": "We learned about space rockets and dinosaurs at the __.",
+       "stem": "We learned about space rockets and dinosaurs at the _______.",
        "key": "science museum"
       },
       {
        "n": 3,
-       "stem": "You wear special glasses to watch a film at the __.",
+       "stem": "You wear special glasses to watch a film at the _______.",
        "key": "3D cinema"
       },
       {
@@ -1225,32 +1225,32 @@
       },
       {
        "n": 5,
-       "stem": "We watched the stars and planets on the dome at the ___.",
+       "stem": "We watched the stars and planets on the dome at the _______.",
        "key": "planetarium"
       },
       {
        "n": 6,
-       "stem": "The acrobats and clowns perform at the __.",
+       "stem": "The acrobats and clowns perform at the _______.",
        "key": "circus"
       },
       {
        "n": 7,
-       "stem": "We saw sharks and green turtles at the __.",
+       "stem": "We saw sharks and green turtles at the _______.",
        "key": "aquarium"
       },
       {
        "n": 8,
-       "stem": "You knock down ten pins at the __.",
+       "stem": "You knock down ten pins at the _______.",
        "key": "bowling alley"
       },
       {
        "n": 9,
-       "stem": "She skates with her friends every Friday at the __.",
+       "stem": "She skates with her friends every Friday at the _______.",
        "key": "ice rink"
       },
       {
        "n": 10,
-       "stem": "The new rollercoaster at the __ was amazing!",
+       "stem": "The new rollercoaster at the _______ was amazing!",
        "key": "theme park"
       }
      ],
@@ -1371,7 +1371,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "The presenter has worked on TV ——",
+       "stem": "The presenter has worked on TV _______ twelve years.",
        "options": [
         "for ten years.",
         "at the theatre tonight.",
@@ -1401,7 +1401,7 @@
       },
       {
        "n": 3,
-       "stem": "She has been an animator ___",
+       "stem": "She has been an animator _______",
        "options": [
         "for ten years.",
         "at the theatre tonight.",
@@ -1431,7 +1431,7 @@
       },
       {
        "n": 5,
-       "stem": "I have known the clown ___",
+       "stem": "I have known the clown _______",
        "options": [
         "for ten years.",
         "at the theatre tonight.",
@@ -1476,7 +1476,7 @@
       },
       {
        "n": 8,
-       "stem": "The puppeteer is making a new doll __,",
+       "stem": "The puppeteer is making a new doll _______,",
        "options": [
         "for ten years.",
         "at the theatre tonight.",
@@ -1572,7 +1572,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "I ___ never ___ to a 3D cinema.",
+       "stem": "I _______ never _______ to a 3D cinema.",
        "options": [
         "have been",
         "has been",
@@ -1582,7 +1582,7 @@
       },
       {
        "n": 2,
-       "stem": "Look! The clown ___ into the ring.",
+       "stem": "Look! The clown _______ into the ring.",
        "options": [
         "comes",
         "is coming",
@@ -1592,7 +1592,7 @@
       },
       {
        "n": 3,
-       "stem": "They ___ in this theatre since 2015.",
+       "stem": "They _______ in this theatre since 2015.",
        "options": [
         "have worked",
         "are working",
@@ -1602,7 +1602,7 @@
       },
       {
        "n": 4,
-       "stem": "We ___ the science museum tomorrow.",
+       "stem": "We _______ the science museum tomorrow.",
        "options": [
         "visit since",
         "are visiting",
@@ -1612,7 +1612,7 @@
       },
       {
        "n": 5,
-       "stem": "She ___ three cartoons this year.",
+       "stem": "She _______ three cartoons this year.",
        "options": [
         "has made",
         "is making now",
@@ -1622,7 +1622,7 @@
       },
       {
        "n": 6,
-       "stem": "He ___ his new film next Friday.",
+       "stem": "He _______ his new film next Friday.",
        "options": [
         "has shown since",
         "shows for",
@@ -1632,7 +1632,7 @@
       },
       {
        "n": 7,
-       "stem": "How long ___ your father ___ a cameraman?",
+       "stem": "How long _______ your father _______ a cameraman?",
        "options": [
         "has / been",
         "is / being",
@@ -1642,7 +1642,7 @@
       },
       {
        "n": 8,
-       "stem": "The acrobats ___ already arrived.",
+       "stem": "The acrobats _______ already arrived.",
        "options": [
         "have",
         "is",
@@ -1652,7 +1652,7 @@
       },
       {
        "n": 9,
-       "stem": "Be quiet! The presenter ___ now.",
+       "stem": "Be quiet! The presenter _______ now.",
        "options": [
         "is speaking",
         "has spoken since",
@@ -1662,7 +1662,7 @@
       },
       {
        "n": 10,
-       "stem": "I ___ my tickets for Friday - look, here they are.",
+       "stem": "I _______ my tickets for Friday - look, here they are.",
        "options": [
         "have bought",
         "am buying",
@@ -1939,32 +1939,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "We saw sharks and turtles at the ___.",
+       "stem": "We saw sharks and turtles at the _______.",
        "key": "aquarium"
       },
       {
        "n": 2,
-       "stem": "At the ___ you can see the stars and the planets on the ceiling.",
+       "stem": "At the _______ you can see the stars and the planets on the ceiling.",
        "key": "planetarium"
       },
       {
        "n": 3,
-       "stem": "The clowns and acrobats were great at the ___.",
+       "stem": "The clowns and acrobats were great at the _______.",
        "key": "circus"
       },
       {
        "n": 4,
-       "stem": "My brother fell down three times at the ___.",
+       "stem": "My brother fell down three times at the _______.",
        "key": "ice rink"
       },
       {
        "n": 5,
-       "stem": "We drove past lions and giraffes in the ___.",
+       "stem": "We drove past lions and giraffes in the _______.",
        "key": "safari park"
       },
       {
        "n": 6,
-       "stem": "You throw a heavy ball at the pins in a ___.",
+       "stem": "You throw a heavy ball at the pins in a _______.",
        "key": "bowling alley"
       }
      ],
@@ -2337,27 +2337,27 @@
      "items": [
       {
        "n": 1,
-       "stem": "|__ him since last year",
+       "stem": "_______ him since last year",
        "key": "have known"
       },
       {
        "n": 2,
-       "stem": "We __ to the planetarium on Friday",
+       "stem": "We _______ to the planetarium on Friday",
        "key": "are going"
       },
       {
        "n": 3,
-       "stem": "She has played the guitar __ ten years",
+       "stem": "She has played the guitar _______ ten years",
        "key": "for"
       },
       {
        "n": 4,
-       "stem": "__ you ever been safari park?",
+       "stem": "_______ you ever been safari park?",
        "key": "Have"
       },
       {
        "n": 5,
-       "stem": "What time ___ the show start tomorrow? (does",
+       "stem": "What time _______ the show start tomorrow? (does",
        "key": "does"
       }
      ]
@@ -2593,7 +2593,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ____ to the new science museum. We",
+       "stem": "_______ _______ to the new science museum. We",
        "options": [
         "went",
         "go",
@@ -2603,7 +2603,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ___ there twice before, so everyone was excited! A friendly",
+       "stem": "_______ _______ there twice before, so everyone was excited! A friendly",
        "options": [
         "have been",
         "has been",
@@ -2613,7 +2613,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ____ told us about the dinosaurs. She has worked there",
+       "stem": "_______ _______ told us about the dinosaurs. She has worked there",
        "options": [
         "animator",
         "presenter",
@@ -2623,7 +2623,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ 2020. Then we watched a film at the",
+       "stem": "_______ _______ 2020. Then we watched a film at the",
        "options": [
         "for",
         "since",
@@ -2643,7 +2643,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ the planetarium - the show starts",
+       "stem": "_______ _______ the planetarium - the show starts",
        "options": [
         "visit",
         "are visiting",
@@ -2653,7 +2653,7 @@
       },
       {
        "n": 7,
-       "stem": "____ ___ seven o'clock. I want to be a",
+       "stem": "_______ _______ seven o'clock. I want to be a",
        "options": [
         "on",
         "in",
@@ -2663,7 +2663,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ and film documentaries about space. My friend Salem wants to be a",
+       "stem": "_______ _______ and film documentaries about space. My friend Salem wants to be a",
        "options": [
         "camera operator",
         "clown",
@@ -2673,7 +2673,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ____ and make people laugh!",
+       "stem": "_______ _______ and make people laugh!",
        "options": [
         "sound editor",
         "comedian",
@@ -2683,7 +2683,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ____ class because we",
+       "stem": "_______ _______ class because we",
        "options": [
         "fun",
         "funny",
@@ -2719,7 +2719,7 @@
       },
       {
        "n": 2,
-       "stem": "| add music and sounds to films on my computer, You never see my face, but you always hear my work.",
+       "stem": "_______ add music and sounds to films on my computer, You never see my face, but you always hear my work.",
        "key": "B"
       },
       {
@@ -3128,52 +3128,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "The bird catches fish with its long orange __.",
+       "stem": "The bird catches fish with its long orange _______.",
        "key": "beak"
       },
       {
        "n": 2,
-       "stem": "The camel keeps fat in its __.",
+       "stem": "The camel keeps fat in its _______.",
        "key": "hump"
       },
       {
        "n": 3,
-       "stem": "The cat uses its long ___ to feel in the dark.",
+       "stem": "The cat uses its long _______ to feel in the dark.",
        "key": "whiskers"
       },
       {
        "n": 4,
-       "stem": "A butterfly feels the world with its two __.",
+       "stem": "A butterfly feels the world with its two _______.",
        "key": "antennae"
       },
       {
        "n": 5,
-       "stem": "The hedgehog protects itself with sharp __.",
+       "stem": "The hedgehog protects itself with sharp _______.",
        "key": "spines"
       },
       {
        "n": 6,
-       "stem": "Fish have __ on their skin, not fur.",
+       "stem": "Fish have _______ on their skin, not fur.",
        "key": "scales"
       },
       {
        "n": 7,
-       "stem": "The eagle catches small animals with its sharp __.",
+       "stem": "The eagle catches small animals with its sharp _______.",
        "key": "claws"
       },
       {
        "n": 8,
-       "stem": "Turtles swim with their __. not with fins.",
+       "stem": "Turtles swim with their _______. not with fins.",
        "key": "flippers"
       },
       {
        "n": 9,
-       "stem": "The goat has two hard ___ on its head.",
+       "stem": "The goat has two hard _______ on its head.",
        "key": "horns"
       },
       {
        "n": 10,
-       "stem": "The lion cleans its big ___ after it eats.",
+       "stem": "The lion cleans its big _______ after it eats.",
        "key": "paws"
       }
      ],
@@ -3451,7 +3451,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "That animal has a long beak. It __ be a pelican.",
+       "stem": "That animal has a long beak. It _______ be a pelican.",
        "options": [
         "can't",
         "must",
@@ -3461,7 +3461,7 @@
       },
       {
        "n": 2,
-       "stem": "A fish ___ have legs.",
+       "stem": "A fish _______ have legs.",
        "options": [
         "must",
         "can't",
@@ -3471,7 +3471,7 @@
       },
       {
        "n": 3,
-       "stem": "If you ___ quiet, you'll see the fox.",
+       "stem": "If you _______ quiet, you'll see the fox.",
        "options": [
         "are",
         "will be",
@@ -3481,7 +3481,7 @@
       },
       {
        "n": 4,
-       "stem": "We ___ the trip if it rains.",
+       "stem": "We _______ the trip if it rains.",
        "options": [
         "cancel",
         "will cancel",
@@ -3491,7 +3491,7 @@
       },
       {
        "n": 5,
-       "stem": "I'm not sure - it ___ be a wolf or a big dog.",
+       "stem": "I'm not sure - it _______ be a wolf or a big dog.",
        "options": [
         "must",
         "can't",
@@ -3527,52 +3527,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "Look - it has feathers and wings. It___ be a bird",
+       "stem": "Look - it has feathers and wings. It_______ be a bird",
        "key": "must"
       },
       {
        "n": 2,
-       "stem": "It has eight legs, so it___ be an insect - insects have six legs",
+       "stem": "It has eight legs, so it_______ be an insect - insects have six legs",
        "key": "can't"
       },
       {
        "n": 3,
-       "stem": "I'm not sure - it___ be a wolf, or maybe a big dog",
+       "stem": "I'm not sure - it_______ be a wolf, or maybe a big dog",
        "key": "might"
       },
       {
        "n": 4,
-       "stem": "If we __ to the nature park early, we'll see the deer",
+       "stem": "If we _______ to the nature park early, we'll see the deer",
        "key": "go"
       },
       {
        "n": 5,
-       "stem": "If you touch the fire coral, it___ you. _",
+       "stem": "If you touch the fire coral, it_______ you. _",
        "key": "will sting"
       },
       {
        "n": 6,
-       "stem": "The turtle ___ her eggs if people stand near her",
+       "stem": "The turtle _______ her eggs if people stand near her",
        "key": "won't lay"
       },
       {
        "n": 7,
-       "stem": "He speaks Arabic perfectly - he ___ be isn't lay",
+       "stem": "He speaks Arabic perfectly - he _______ be isn't lay",
        "key": "could"
       },
       {
        "n": 8,
-       "stem": "____ tonight, the desert flowers will open tomorrow,",
+       "stem": "_______ tonight, the desert flowers will open tomorrow,",
        "key": "rains"
       },
       {
        "n": 9,
-       "stem": "That animal __ be a dolphin - dolphins don't have legs!",
+       "stem": "That animal _______ be a dolphin - dolphins don't have legs!",
        "key": "can't"
       },
       {
        "n": 10,
-       "stem": "We __ the safari if the weather is bad",
+       "stem": "We _______ the safari if the weather is bad",
        "key": "won't do"
       }
      ]
@@ -3598,32 +3598,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "It has a hump, so it must ___ (be) a camel.",
+       "stem": "It has a hump, so it must _______ (be) a camel.",
        "key": "be"
       },
       {
        "n": 2,
-       "stem": "If you __ (come) with us, you'll see the oryx.",
+       "stem": "If you _______ (come) with us, you'll see the oryx.",
        "key": "come"
       },
       {
        "n": 3,
-       "stem": "It can't ____ (be) a shark - it's too small!",
+       "stem": "It can't _______ (be) a shark - it's too small!",
        "key": "be"
       },
       {
        "n": 4,
-       "stem": "rains, we ___ (stay) at home.",
+       "stem": "rains, we _______ (stay) at home.",
        "key": "will stay"
       },
       {
        "n": 5,
-       "stem": "If you are quiet, the fox ____ (come) closer.",
+       "stem": "If you are quiet, the fox _______ (come) closer.",
        "key": "will come"
       },
       {
        "n": 6,
-       "stem": "It might ___ (be) a hedgehog - I can see spines.",
+       "stem": "It might _______ (be) a hedgehog - I can see spines.",
        "key": "be. Mr. Ayman Mamdoh 98877937 Team Together Oman 7A Grade 7 | Semester 1 156 Unit"
       }
      ]
@@ -3989,52 +3989,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "The bird catches fish with its long ___.",
+       "stem": "The bird catches fish with its long _______.",
        "key": "beak"
       },
       {
        "n": 2,
-       "stem": "The frog catches flies with its long sticky __.",
+       "stem": "The frog catches flies with its long sticky _______.",
        "key": "tongue"
       },
       {
        "n": 3,
-       "stem": "The camel keeps fat in its __.",
+       "stem": "The camel keeps fat in its _______.",
        "key": "hump"
       },
       {
        "n": 4,
-       "stem": "The cat feels its way in the dark with its __.",
+       "stem": "The cat feels its way in the dark with its _______.",
        "key": "whiskers"
       },
       {
        "n": 5,
-       "stem": "The ant feels its way with its two __.",
+       "stem": "The ant feels its way with its two _______.",
        "key": "antennae"
       },
       {
        "n": 6,
-       "stem": "The hedgehog protects itself with its sharp __.",
+       "stem": "The hedgehog protects itself with its sharp _______.",
        "key": "spines"
       },
       {
        "n": 7,
-       "stem": "The fish has silver ___ on its body.",
+       "stem": "The fish has silver _______ on its body.",
        "key": "scales"
       },
       {
        "n": 8,
-       "stem": "The shark's ___ is above the water.",
+       "stem": "The shark's _______ is above the water.",
        "key": "fin"
       },
       {
        "n": 9,
-       "stem": "The dog hurt its front ___ on the hot sand.",
+       "stem": "The dog hurt its front _______ on the hot sand.",
        "key": "paws"
       },
       {
        "n": 10,
-       "stem": "The eagle catches the rabbit with its sharp __.",
+       "stem": "The eagle catches the rabbit with its sharp _______.",
        "key": "claws"
       }
      ],
@@ -4170,7 +4170,7 @@
       },
       {
        "n": 2,
-       "stem": "It has eight legs ___",
+       "stem": "It has eight legs _______",
        "options": [
         "it must be a seabird.",
         "the baby turtles will come out.",
@@ -4200,7 +4200,7 @@
       },
       {
        "n": 4,
-       "stem": "Look at its long beak ___",
+       "stem": "Look at its long beak _______",
        "options": [
         "it must be a seabird.",
         "the baby turtles will come out.",
@@ -4245,7 +4245,7 @@
       },
       {
        "n": 7,
-       "stem": "If the eggs are warm, ___,",
+       "stem": "If the eggs are warm, _______,",
        "options": [
         "it must be a seabird.",
         "the baby turtles will come out.",
@@ -4356,7 +4356,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "That animal ___ be a camel - it has two humps.",
+       "stem": "That animal _______ be a camel - it has two humps.",
        "options": [
         "must",
         "can't",
@@ -4366,7 +4366,7 @@
       },
       {
        "n": 2,
-       "stem": "It ___ be a fish - it has legs!",
+       "stem": "It _______ be a fish - it has legs!",
        "options": [
         "can't",
         "must",
@@ -4376,7 +4376,7 @@
       },
       {
        "n": 3,
-       "stem": "If it ___ tonight, the desert will be green tomorrow.",
+       "stem": "If it _______ tonight, the desert will be green tomorrow.",
        "options": [
         "rains",
         "will rain",
@@ -4386,7 +4386,7 @@
       },
       {
        "n": 4,
-       "stem": "You ___ see turtles at Ras al Jinz if you go in July.",
+       "stem": "You _______ see turtles at Ras al Jinz if you go in July.",
        "options": [
         "will",
         "would to",
@@ -4396,7 +4396,7 @@
       },
       {
        "n": 5,
-       "stem": "It ___ be hungry - it is eating everything!",
+       "stem": "It _______ be hungry - it is eating everything!",
        "options": [
         "must",
         "can't",
@@ -4406,7 +4406,7 @@
       },
       {
        "n": 6,
-       "stem": "If we ___ quietly, the fox will come near.",
+       "stem": "If we _______ quietly, the fox will come near.",
        "options": [
         "sit",
         "will sit",
@@ -4416,7 +4416,7 @@
       },
       {
        "n": 7,
-       "stem": "He ___ be",
+       "stem": "He _______ be",
        "options": [
         "could",
         "can't",
@@ -4426,7 +4426,7 @@
       },
       {
        "n": 8,
-       "stem": "If you ___ the turtle, it will hide in its shell.",
+       "stem": "If you _______ the turtle, it will hide in its shell.",
        "options": [
         "touch",
         "will touch",
@@ -4436,7 +4436,7 @@
       },
       {
        "n": 9,
-       "stem": "That __ be a shark - sharks don't live in lakes!",
+       "stem": "That _______ be a shark - sharks don't live in lakes!",
        "options": [
         "can't",
         "must",
@@ -4446,7 +4446,7 @@
       },
       {
        "n": 10,
-       "stem": "If the rain ___, the wadis will fill with water.",
+       "stem": "If the rain _______, the wadis will fill with water.",
        "options": [
         "comes",
         "will come",
@@ -4483,7 +4483,7 @@
       },
       {
        "n": 2,
-       "stem": "| am sure it is not a fish. (can't)",
+       "stem": "_______ am sure it is not a fish. (can't)",
        "key": "It can't be a fish"
       },
       {
@@ -4493,7 +4493,7 @@
       },
       {
        "n": 4,
-       "stem": "| am sure the eggs are turtle eggs. (must)",
+       "stem": "_______ am sure the eggs are turtle eggs. (must)",
        "key": "They must be turtle eggs"
       },
       {
@@ -4834,32 +4834,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "A lion can ___ very loudly.",
+       "stem": "A lion can _______ very loudly.",
        "key": "roar"
       },
       {
        "n": 2,
-       "stem": "A bee can ___ you if you touch it.",
+       "stem": "A bee can _______ you if you touch it.",
        "key": "sting"
       },
       {
        "n": 3,
-       "stem": "Turtles ___ on the beach at night.",
+       "stem": "Turtles _______ on the beach at night.",
        "key": "lay eggs"
       },
       {
        "n": 4,
-       "stem": "The rabbit ran to ___ in the long grass.",
+       "stem": "The rabbit ran to _______ in the long grass.",
        "key": "hide"
       },
       {
        "n": 5,
-       "stem": "Some dogs ___ holes in the garden.",
+       "stem": "Some dogs _______ holes in the garden.",
        "key": "dig"
       },
       {
        "n": 6,
-       "stem": "When the cat came, the birds began to ___.",
+       "stem": "When the cat came, the birds began to _______.",
        "key": "fly away"
       }
      ],
@@ -5227,7 +5227,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "It ___ be a crab. It has ten legs and claws.",
+       "stem": "It _______ be a crab. It has ten legs and claws.",
        "options": [
         "must",
         "can't",
@@ -5237,7 +5237,7 @@
       },
       {
        "n": 2,
-       "stem": "If you ___ the horse, it will run away.",
+       "stem": "If you _______ the horse, it will run away.",
        "options": [
         "frighten",
         "will frighten",
@@ -5247,7 +5247,7 @@
       },
       {
        "n": 3,
-       "stem": "I'm not sure, but that ___ be a dolphin.",
+       "stem": "I'm not sure, but that _______ be a dolphin.",
        "options": [
         "must",
         "might",
@@ -5257,7 +5257,7 @@
       },
       {
        "n": 4,
-       "stem": "If the weather ___ hot, the animals will hide in the shade.",
+       "stem": "If the weather _______ hot, the animals will hide in the shade.",
        "options": [
         "is",
         "will be",
@@ -5267,7 +5267,7 @@
       },
       {
        "n": 5,
-       "stem": "That ___ be an eagle. It is too small.",
+       "stem": "That _______ be an eagle. It is too small.",
        "options": [
         "must",
         "can't",
@@ -5510,7 +5510,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ __ many amazing animals. Look! That animal",
+       "stem": "_______ _______ many amazing animals. Look! That animal",
        "options": [
         "will see",
         "see",
@@ -5520,7 +5520,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ___ be a fox - it is too big. It",
+       "stem": "_______ _______ be a fox - it is too big. It",
        "options": [
         "can't",
         "must",
@@ -5530,7 +5530,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ___ be a wolf! It has sharp",
+       "stem": "_______ _______ be a wolf! It has sharp",
        "options": [
         "must",
         "can't",
@@ -5540,7 +5540,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ on its feet.",
+       "stem": "_______ _______ on its feet.",
        "options": [
         "claws",
         "beaks",
@@ -5550,7 +5550,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ___ is catching a fish. If you",
+       "stem": "_______ _______ is catching a fish. If you",
        "options": [
         "wing",
         "beak",
@@ -5560,7 +5560,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ quiet, you will see the baby lions. They",
+       "stem": "_______ _______ quiet, you will see the baby lions. They",
        "options": [
         "are",
         "will be",
@@ -5570,7 +5570,7 @@
       },
       {
        "n": 7,
-       "stem": "____ __ with their mother since this morning. Careful! That bee can",
+       "stem": "_______ _______ with their mother since this morning. Careful! That bee can",
        "options": [
         "have played",
         "has played",
@@ -5580,7 +5580,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ you. And look at the turtle! She",
+       "stem": "_______ _______ you. And look at the turtle! She",
        "options": [
         "sting",
         "stings",
@@ -5590,7 +5590,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ____ eggs in the sand every summer. Nature is amazing - we",
+       "stem": "_______ _______ eggs in the sand every summer. Nature is amazing - we",
        "options": [
         "lays",
         "lay",
@@ -5600,7 +5600,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ protect it.",
+       "stem": "_______ _______ protect it.",
        "options": [
         "must",
         "must to",
@@ -6046,27 +6046,27 @@
      "items": [
       {
        "n": 1,
-       "stem": "Take an __ - the weather can change quickly in the mountains.",
+       "stem": "Take an _______ - the weather can change quickly in the mountains.",
        "key": "passport"
       },
       {
        "n": 2,
-       "stem": "At the airport, the officer looked at my ___ and stamped it.",
+       "stem": "At the airport, the officer looked at my _______ and stamped it.",
        "key": "raincoat"
       },
       {
        "n": 3,
-       "stem": "It rains a lot in the khareef, so take a ____ with you.",
+       "stem": "It rains a lot in the khareef, so take a _______ with you.",
        "key": "charger"
       },
       {
        "n": 4,
-       "stem": "My phone battery is low - where is my ___?",
+       "stem": "My phone battery is low - where is my _______?",
        "key": "guidebook"
       },
       {
        "n": 5,
-       "stem": "We read about the old forts in our ___ before the trip.",
+       "stem": "We read about the old forts in our _______ before the trip.",
        "key": "flip-flops"
       },
       {
@@ -6076,22 +6076,22 @@
       },
       {
        "n": 7,
-       "stem": "Grandma keeps her ___ in a small bag when she travels.",
+       "stem": "Grandma keeps her _______ in a small bag when she travels.",
        "key": "pillow"
       },
       {
        "n": 8,
-       "stem": "The bus journey is long, so I take a small ___ to sleep well.",
+       "stem": "The bus journey is long, so I take a small _______ to sleep well.",
        "key": "suitcase"
       },
       {
        "n": 9,
-       "stem": "Pack your ___ early - don't wait for the morning of the trip!",
+       "stem": "Pack your _______ early - don't wait for the morning of the trip!",
        "key": "washbag"
       },
       {
        "n": 10,
-       "stem": "Keep your toothbrush and soap in your ___.",
+       "stem": "Keep your toothbrush and soap in your _______.",
        "key": "umbrella"
       }
      ],
@@ -6365,7 +6365,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "Look at those black clouds! It ___ rain.",
+       "stem": "Look at those black clouds! It _______ rain.",
        "options": [
         "is going to",
         "will to",
@@ -6375,7 +6375,7 @@
       },
       {
        "n": 2,
-       "stem": "'My suitcase is very heavy.' 'Don't worry, I ___ you.'",
+       "stem": "'My suitcase is very heavy.' 'Don't worry, I _______ you.'",
        "options": [
         "help",
         "I'll help",
@@ -6385,7 +6385,7 @@
       },
       {
        "n": 3,
-       "stem": "The train to Nizwa ___ at 6.45 every morning.",
+       "stem": "The train to Nizwa _______ at 6.45 every morning.",
        "options": [
         "leave",
         "will leaves",
@@ -6395,7 +6395,7 @@
       },
       {
        "n": 4,
-       "stem": "We ___ to explore the old souq tomorrow - it's our plan.",
+       "stem": "We _______ to explore the old souq tomorrow - it's our plan.",
        "options": [
         "are going",
         "will going",
@@ -6405,7 +6405,7 @@
       },
       {
        "n": 5,
-       "stem": "I think space tourism ___ very popular in the future.",
+       "stem": "I think space tourism _______ very popular in the future.",
        "options": [
         "is",
         "will be",
@@ -6439,52 +6439,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "A: I've decided! We ___ camping in the mountains this weekend",
+       "stem": "A: I've decided! We _______ camping in the mountains this weekend",
        "key": "are going to go"
       },
       {
        "n": 2,
-       "stem": "The ferry to Masirah __ at 9, on Saturdays",
+       "stem": "The ferry to Masirah _______ at 9, on Saturdays",
        "key": "leaves"
       },
       {
        "n": 3,
-       "stem": "Watch out! You __ your coffee!",
+       "stem": "Watch out! You _______ your coffee!",
        "key": "are going to spill"
       },
       {
        "n": 4,
-       "stem": "‘It's hot in here. 'I__ the window,",
+       "stem": "‘It's hot in here. 'I_______ the window,",
        "key": "'ll open"
       },
       {
        "n": 5,
-       "stem": "| think the new airport ___very big",
+       "stem": "_______ think the new airport _______very big",
        "key": "will be"
       },
       {
        "n": 6,
-       "stem": "The bus to Taqah ___ at 6.15 every morning",
+       "stem": "The bus to Taqah _______ at 6.15 every morning",
        "key": "leaves"
       },
       {
        "n": 7,
-       "stem": "We __ our cousins in Dubai next month - we bought the tickets yesterday.",
+       "stem": "We _______ our cousins in Dubai next month - we bought the tickets yesterday.",
        "key": "are going to visit"
       },
       {
        "n": 8,
-       "stem": "Look at the dark sky! It___ tonight",
+       "stem": "Look at the dark sky! It_______ tonight",
        "key": "is going to rain"
       },
       {
        "n": 9,
-       "stem": "'This suitcase is too heavy!’ 'Don't worry, 1 ___ it for you.’",
+       "stem": "'This suitcase is too heavy!’ 'Don't worry, 1 _______ it for you.’",
        "key": "'ll carry"
       },
       {
        "n": 10,
-       "stem": "Perhaps people ___ to the Moon for holidays one day",
+       "stem": "Perhaps people _______ to the Moon for holidays one day",
        "key": "will travel"
       }
      ]
@@ -6509,32 +6509,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "My flight ___ (leave) at 5.30 tomorrow morning.",
+       "stem": "My flight _______ (leave) at 5.30 tomorrow morning.",
        "key": "leaves"
       },
       {
        "n": 2,
-       "stem": "We __ (visit) the Frankincense Land Museum next week - it is our plan.",
+       "stem": "We _______ (visit) the Frankincense Land Museum next week - it is our plan.",
        "key": "are going to visit"
       },
       {
        "n": 3,
-       "stem": "I think the trip ___ (be) wonderful.",
+       "stem": "I think the trip _______ (be) wonderful.",
        "key": "will be"
       },
       {
        "n": 4,
-       "stem": "‘The bags are heavy!’ 'Don't worry, | ___ (help) you.’",
+       "stem": "‘The bags are heavy!’ 'Don't worry, _______ _______ (help) you.’",
        "key": "will"
       },
       {
        "n": 5,
-       "stem": "The ship ___ (arrive) in Duqm at eight o'clock.",
+       "stem": "The ship _______ (arrive) in Duqm at eight o'clock.",
        "key": "arrives"
       },
       {
        "n": 6,
-       "stem": "Look at those black clouds! It ___ (rain).",
+       "stem": "Look at those black clouds! It _______ (rain).",
        "key": "is going to rain"
       }
      ]
@@ -6896,52 +6896,52 @@
      "items": [
       {
        "n": 1,
-       "stem": "You must show your ___ at the airport before you fly.",
+       "stem": "You must show your _______ at the airport before you fly.",
        "key": "passport"
       },
       {
        "n": 2,
-       "stem": "The ___ tells you about the old city and its museums.",
+       "stem": "The _______ tells you about the old city and its museums.",
        "key": "guidebook"
       },
       {
        "n": 3,
-       "stem": "My phone is dead - where is my __?",
+       "stem": "My phone is dead - where is my _______?",
        "key": "charger"
       },
       {
        "n": 4,
-       "stem": "Pack your clothes in the __.",
+       "stem": "Pack your clothes in the _______.",
        "key": "suitcase"
       },
       {
        "n": 5,
-       "stem": "Take a___- it rains a lot in London in winter!",
+       "stem": "Take a_______- it rains a lot in London in winter!",
        "key": "raincoat"
       },
       {
        "n": 6,
-       "stem": "Mum always packs some ___- plasters and tablets.",
+       "stem": "Mum always packs some _______- plasters and tablets.",
        "key": "medicine"
       },
       {
        "n": 7,
-       "stem": "Take an ___ - look at those black clouds!",
+       "stem": "Take an _______ - look at those black clouds!",
        "key": "umbrella"
       },
       {
        "n": 8,
-       "stem": "I wear ___ on the beach, not shoes,",
+       "stem": "I wear _______ on the beach, not shoes,",
        "key": "flip-flops"
       },
       {
        "n": 9,
-       "stem": "A travel ___ helps me sleep on the plane.",
+       "stem": "A travel _______ helps me sleep on the plane.",
        "key": "pillow"
       },
       {
        "n": 10,
-       "stem": "Keep your toothbrush and soap in your __.",
+       "stem": "Keep your toothbrush and soap in your _______.",
        "key": "washbag"
       }
      ],
@@ -7062,7 +7062,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "Look at those black clouds ___",
+       "stem": "Look at those black clouds _______",
        "options": [
         "at nine o'clock on Saturdays.",
         "it is going to rain.",
@@ -7137,7 +7137,7 @@
       },
       {
        "n": 6,
-       "stem": "| think space tourism",
+       "stem": "_______ think space tourism",
        "options": [
         "at nine o'clock on Saturdays.",
         "it is going to rain.",
@@ -7263,7 +7263,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "We ___ to London next Friday - here are the tickets!",
+       "stem": "We _______ to London next Friday - here are the tickets!",
        "options": [
         "are going to fly",
         "will flying",
@@ -7273,7 +7273,7 @@
       },
       {
        "n": 2,
-       "stem": "The plane from Muscat ___ at 7.30 in the morning.",
+       "stem": "The plane from Muscat _______ at 7.30 in the morning.",
        "options": [
         "takes off",
         "is take off",
@@ -7283,7 +7283,7 @@
       },
       {
        "n": 3,
-       "stem": "Be careful with that tea! You ___ yourself!",
+       "stem": "Be careful with that tea! You _______ yourself!",
        "options": [
         "are going to burn",
         "will burning",
@@ -7293,7 +7293,7 @@
       },
       {
        "n": 4,
-       "stem": "'There is no milk!' 'I ___ some from the shop.'",
+       "stem": "'There is no milk!' 'I _______ some from the shop.'",
        "options": [
         "I'll buy",
         "buy to",
@@ -7303,7 +7303,7 @@
       },
       {
        "n": 5,
-       "stem": "In fifty years, people ___ flying cars, I think.",
+       "stem": "In fifty years, people _______ flying cars, I think.",
        "options": [
         "will use",
         "are use",
@@ -7313,7 +7313,7 @@
       },
       {
        "n": 6,
-       "stem": "The ship from Khasab ___ at five o'clock every day.",
+       "stem": "The ship from Khasab _______ at five o'clock every day.",
        "options": [
         "leaves",
         "is leave",
@@ -7323,7 +7323,7 @@
       },
       {
        "n": 7,
-       "stem": "They ___ a new house in Salalah next year - they signed the papers.",
+       "stem": "They _______ a new house in Salalah next year - they signed the papers.",
        "options": [
         "are going to buy",
         "will buying",
@@ -7333,7 +7333,7 @@
       },
       {
        "n": 8,
-       "stem": "Look at that boy on the wall! He ___!",
+       "stem": "Look at that boy on the wall! He _______!",
        "options": [
         "is going to fall",
         "will falling",
@@ -7343,7 +7343,7 @@
       },
       {
        "n": 9,
-       "stem": "'I am thirsty.' 'I ___ you some water.'",
+       "stem": "'I am thirsty.' 'I _______ you some water.'",
        "options": [
         "I'll get",
         "get to",
@@ -7353,7 +7353,7 @@
       },
       {
        "n": 10,
-       "stem": "The museum ___ at 9.00 and closes at 6.00 every day.",
+       "stem": "The museum _______ at 9.00 and closes at 6.00 every day.",
        "options": [
         "opens",
         "is open",
@@ -7390,7 +7390,7 @@
       },
       {
        "n": 2,
-       "stem": "| predict that people will travel to Mars one day. (will)",
+       "stem": "_______ predict that people will travel to Mars one day. (will)",
        "key": "People will travel to Mars one day"
       },
       {
@@ -7410,7 +7410,7 @@
       },
       {
        "n": 6,
-       "stem": "| predict that the journey will be wonderful. (will)",
+       "stem": "_______ predict that the journey will be wonderful. (will)",
        "key": "The journey will be wonderful"
       }
      ]
@@ -7637,7 +7637,7 @@
       },
       {
        "n": 5,
-       "stem": "a raincoat = ____| E. to keep your toothbrush and soap",
+       "stem": "a raincoat = _______| E. to keep your toothbrush and soap",
        "key": "A"
       },
       {
@@ -7664,32 +7664,32 @@
      "items": [
       {
        "n": 1,
-       "stem": "The plane will ___ at ten o'clock.",
+       "stem": "The plane will _______ at ten o'clock.",
        "key": "take off"
       },
       {
        "n": 2,
-       "stem": "We must ___ the bus at the next stop.",
+       "stem": "We must _______ the bus at the next stop.",
        "key": "get off"
       },
       {
        "n": 3,
-       "stem": "The train will ___ at the station at noon.",
+       "stem": "The train will _______ at the station at noon.",
        "key": "arrive"
       },
       {
        "n": 4,
-       "stem": "I want to ___ the old town by bicycle.",
+       "stem": "I want to _______ the old town by bicycle.",
        "key": "explore"
       },
       {
        "n": 5,
-       "stem": "We have to ___ the hotel before nine.",
+       "stem": "We have to _______ the hotel before nine.",
        "key": "leave"
       },
       {
        "n": 6,
-       "stem": "The pilot will ___ the plane in Dubai.",
+       "stem": "The pilot will _______ the plane in Dubai.",
        "key": "land"
       }
      ],
@@ -8065,7 +8065,7 @@
       },
       {
        "n": 2,
-       "stem": "A: It's very hot in here. B: I ___ open the window.",
+       "stem": "A: It's very hot in here. B: I _______ open the window.",
        "options": [
         "am going to",
         "will",
@@ -8075,7 +8075,7 @@
       },
       {
        "n": 3,
-       "stem": "We ___ visit Egypt this summer. We have booked the hotel.",
+       "stem": "We _______ visit Egypt this summer. We have booked the hotel.",
        "options": [
         "will",
         "are going to",
@@ -8085,7 +8085,7 @@
       },
       {
        "n": 4,
-       "stem": "What time ___ the bus leave?",
+       "stem": "What time _______ the bus leave?",
        "options": [
         "does",
         "is",
@@ -8095,7 +8095,7 @@
       },
       {
        "n": 5,
-       "stem": "Be careful! You ___ fall!",
+       "stem": "Be careful! You _______ fall!",
        "options": [
         "will",
         "are going to",
@@ -8338,7 +8338,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ___ at eight o'clock on Thursday morning, so we must get up early. I have already",
+       "stem": "_______ _______ at eight o'clock on Thursday morning, so we must get up early. I have already",
        "options": [
         "leaves",
         "leave",
@@ -8358,7 +8358,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ____ you,' I say. My brother says he",
+       "stem": "_______ _______ you,' I say. My brother says he",
        "options": [
         "'ll help",
         "help",
@@ -8368,7 +8368,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ me his charger, because I always forget mine. I think the trip",
+       "stem": "_______ _______ me his charger, because I always forget mine. I think the trip",
        "options": [
         "will lend",
         "lends",
@@ -8378,7 +8378,7 @@
       },
       {
        "n": 5,
-       "stem": "____ __ amazing. We",
+       "stem": "_______ _______ amazing. We",
        "options": [
         "will be",
         "is",
@@ -8388,7 +8388,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ explore the mountains and the souq - that is our plan. When the plane",
+       "stem": "_______ _______ explore the mountains and the souq - that is our plan. When the plane",
        "options": [
         "are going to",
         "will to",
@@ -8398,7 +8398,7 @@
       },
       {
        "n": 7,
-       "stem": "____ __ in Salalah, my uncle will meet us at the airport.",
+       "stem": "_______ _______ in Salalah, my uncle will meet us at the airport.",
        "options": [
         "lands",
         "land",
@@ -8408,7 +8408,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ the bus to Taqah. The bus",
+       "stem": "_______ _______ the bus to Taqah. The bus",
        "options": [
         "take",
         "takes",
@@ -8418,7 +8418,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ___ at 7.30, so we mustn't be late! I think we",
+       "stem": "_______ _______ at 7.30, so we mustn't be late! I think we",
        "options": [
         "leaves",
         "leave",
@@ -8428,7 +8428,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ never forget this trip.",
+       "stem": "_______ _______ never forget this trip.",
        "options": [
         "will",
         "are going",
@@ -8692,7 +8692,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ___ at eight o'clock, so we mustn't be late.",
+       "stem": "_______ _______ at eight o'clock, so we mustn't be late.",
        "options": [
         "leaves",
         "leave",
@@ -8702,7 +8702,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ____ see costumes from famous films, and I think it",
+       "stem": "_______ _______ see costumes from famous films, and I think it",
        "options": [
         "are going to",
         "will to",
@@ -8712,7 +8712,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ____ be really interesting. Look at this photo - that man",
+       "stem": "_______ _______ be really interesting. Look at this photo - that man",
        "options": [
         "will",
         "is going",
@@ -8722,7 +8722,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ be the presenter from Channel",
+       "stem": "_______ _______ be the presenter from Channel",
        "options": [
         "must",
         "can't",
@@ -8732,7 +8732,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ___ worked there",
+       "stem": "_______ _______ worked there",
        "options": [
         "has",
         "have",
@@ -8742,7 +8742,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ____ ten years. After the museum, we are going to",
+       "stem": "_______ _______ ten years. After the museum, we are going to",
        "options": [
         "for",
         "since",
@@ -8752,7 +8752,7 @@
       },
       {
        "n": 7,
-       "stem": "____ __ lunch at the aquarium restaurant. I have already",
+       "stem": "_______ _______ lunch at the aquarium restaurant. I have already",
        "options": [
         "have",
         "having",
@@ -8762,7 +8762,7 @@
       },
       {
        "n": 8,
-       "stem": "____ __ my bag: my camera, my guidebook and a",
+       "stem": "_______ _______ my bag: my camera, my guidebook and a",
        "options": [
         "packed",
         "pack",
@@ -8772,7 +8772,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ___. because it may rain. I can't wait - I think we",
+       "stem": "_______ _______. because it may rain. I can't wait - I think we",
        "options": [
         "raincoat",
         "pillow",
@@ -8782,7 +8782,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ have a great day!",
+       "stem": "_______ _______ have a great day!",
        "options": [
         "will",
         "are",
@@ -9085,7 +9085,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ___ early because the journey is long. When we arrived, we saw a fox! It",
+       "stem": "_______ _______ early because the journey is long. When we arrived, we saw a fox! It",
        "options": [
         "left",
         "leave",
@@ -9105,7 +9105,7 @@
       },
       {
        "n": 3,
-       "stem": "____ __.’ Then the fox ran away - it was fast! If you",
+       "stem": "_______ _______.’ Then the fox ran away - it was fast! If you",
        "options": [
         "claws",
         "flippers",
@@ -9115,7 +9115,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ quiet in the mountains, you will see many animals, We",
+       "stem": "_______ _______ quiet in the mountains, you will see many animals, We",
        "options": [
         "are",
         "will be",
@@ -9125,7 +9125,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ____ to camp there next month - that is our plan. The weather",
+       "stem": "_______ _______ to camp there next month - that is our plan. The weather",
        "options": [
         "are going",
         "will going",
@@ -9135,7 +9135,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ be cold at night, so Mum has already",
+       "stem": "_______ _______ be cold at night, so Mum has already",
        "options": [
         "is going to",
         "will to",
@@ -9145,7 +9145,7 @@
       },
       {
        "n": 7,
-       "stem": "____ ___ warm jackets for everyone.",
+       "stem": "_______ _______ warm jackets for everyone.",
        "options": [
         "packed",
         "pack",
@@ -9155,7 +9155,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ___ at six in the morning, so we must wake up early. I think camping in the mountains",
+       "stem": "_______ _______ at six in the morning, so we must wake up early. I think camping in the mountains",
        "options": [
         "leaves",
         "leave",
@@ -9165,7 +9165,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ____ the best holiday ever. We",
+       "stem": "_______ _______ the best holiday ever. We",
        "options": [
         "will be",
         "is",
@@ -9175,7 +9175,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ forget to take photos this time!",
+       "stem": "_______ _______ forget to take photos this time!",
        "options": [
         "won't",
         "aren't",
@@ -9216,7 +9216,7 @@
       },
       {
        "n": 3,
-       "stem": "My uncle has a small boat, and every Friday | # long beak, and it stands very still and waits for he takes tourists out to sea. hours.",
+       "stem": "My uncle has a small boat, and every Friday _______ # long beak, and it stands very still and waits for he takes tourists out to sea. hours.",
        "key": "C"
       },
       {
@@ -9226,7 +9226,7 @@
       },
       {
        "n": 5,
-       "stem": "When we visited my grandmother's village, | rode-an:animal for the ASS: D. He took it to the animal hospital in his car, and the vet says it will fly again in two months. E. It was tall and brown, and it walked very slowly",
+       "stem": "When we visited my grandmother's village, _______ rode-an:animal for the ASS: D. He took it to the animal hospital in his car, and the vet says it will fly again in two months. E. It was tall and brown, and it walked very slowly",
        "key": "E. Extra text: F"
       }
      ]
@@ -9445,7 +9445,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ __ many interesting places since 2020. Next month, we",
+       "stem": "_______ _______ many interesting places since 2020. Next month, we",
        "options": [
         "have visited",
         "visit",
@@ -9455,7 +9455,7 @@
       },
       {
        "n": 2,
-       "stem": "____ __ visit Turkey - we bought the tickets last week! The flight",
+       "stem": "_______ _______ visit Turkey - we bought the tickets last week! The flight",
        "options": [
         "are going to",
         "will to",
@@ -9465,7 +9465,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ____ at six in the morning, so we must wake up very early. I have already",
+       "stem": "_______ _______ at six in the morning, so we must wake up very early. I have already",
        "options": [
         "leaves",
         "leave",
@@ -9475,7 +9475,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ my suitcase. I'm taking my",
+       "stem": "_______ _______ my suitcase. I'm taking my",
        "options": [
         "packed",
         "pack",
@@ -9485,7 +9485,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ___ because it rains a lot in Istanbul, and my",
+       "stem": "_______ _______ because it rains a lot in Istanbul, and my",
        "options": [
         "raincoat",
         "pillow",
@@ -9495,7 +9495,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ with information about all the famous places. Look at this photo of the Blue Mosque - it",
+       "stem": "_______ _______ with information about all the famous places. Look at this photo of the Blue Mosque - it",
        "options": [
         "guidebook",
         "charger",
@@ -9505,7 +9505,7 @@
       },
       {
        "n": 7,
-       "stem": "____ ___ be beautiful inside! | think the food there",
+       "stem": "_______ _______ be beautiful inside! _______ think the food there",
        "options": [
         "must",
         "can't",
@@ -9515,7 +9515,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ amazing, too, We",
+       "stem": "_______ _______ amazing, too, We",
        "options": [
         "will be",
         "is",
@@ -9525,7 +9525,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ___ back on the twenty-second - the plane arrives at midnight. If we",
+       "stem": "_______ _______ back on the twenty-second - the plane arrives at midnight. If we",
        "options": [
         "are coming",
         "come",
@@ -9535,7 +9535,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ____ time, we will also visit my uncle in Izmir.",
+       "stem": "_______ _______ time, we will also visit my uncle in Izmir.",
        "options": [
         "have",
         "will have",
@@ -9802,7 +9802,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ___ in the club since last year, and this term I have an important job: I'm the",
+       "stem": "_______ _______ in the club since last year, and this term I have an important job: I'm the",
        "options": [
         "have been",
         "am",
@@ -9812,7 +9812,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ____ - I choose and record all the sounds! The show",
+       "stem": "_______ _______ - I choose and record all the sounds! The show",
        "options": [
         "sound editor",
         "costume",
@@ -9822,7 +9822,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ___ on the fifteenth of May at seven o'clock - put it in your diary! In the story, a clever fox",
+       "stem": "_______ _______ on the fifteenth of May at seven o'clock - put it in your diary! In the story, a clever fox",
        "options": [
         "is",
         "are",
@@ -9832,7 +9832,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ all the other animals. It can't",
+       "stem": "_______ _______ all the other animals. It can't",
        "options": [
         "tricks",
         "trick",
@@ -9842,7 +9842,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ____ a true story, you say? Well, perhaps not, but it's very funny! We",
+       "stem": "_______ _______ a true story, you say? Well, perhaps not, but it's very funny! We",
        "options": [
         "be",
         "is",
@@ -9852,7 +9852,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ the costumes next week - my friend is going to make a lion with big",
+       "stem": "_______ _______ the costumes next week - my friend is going to make a lion with big",
        "options": [
         "are making",
         "will making",
@@ -9862,7 +9862,7 @@
       },
       {
        "n": 7,
-       "stem": "____ ___ and a long tail. If you",
+       "stem": "_______ _______ and a long tail. If you",
        "options": [
         "claws",
         "fins",
@@ -9872,7 +9872,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ to the show, you",
+       "stem": "_______ _______ to the show, you",
        "options": [
         "come",
         "will come",
@@ -9882,7 +9882,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ___ have a wonderful evening. Tickets",
+       "stem": "_______ _______ have a wonderful evening. Tickets",
        "options": [
         "will",
         "are",
@@ -9892,7 +9892,7 @@
       },
       {
        "n": 10,
-       "stem": "____ __ only one rial!",
+       "stem": "_______ _______ only one rial!",
        "options": [
         "cost",
         "costs",
@@ -9923,7 +9923,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "Last month, our school put on a play about | A. I played the magic bird! My costume had Sinbad the sailor. enormous wings, and I had to jump from a rock",
+       "stem": "Last month, our school put on a play about _______ A. I played the magic bird! My costume had Sinbad the sailor. enormous wings, and I had to jump from a rock",
        "key": "A"
       },
       {
@@ -10157,7 +10157,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ ___ there by bus - the journey",
+       "stem": "_______ _______ there by bus - the journey",
        "options": [
         "went",
         "go",
@@ -10167,7 +10167,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ____ four hours. We arrived at nine o'clock in the evening,",
+       "stem": "_______ _______ four hours. We arrived at nine o'clock in the evening,",
        "options": [
         "took",
         "takes",
@@ -10177,7 +10177,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ___ the mother turtles come to the beach at night.",
+       "stem": "_______ _______ the mother turtles come to the beach at night.",
        "options": [
         "because",
         "so",
@@ -10187,7 +10187,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ eggs right now!' I have never",
+       "stem": "_______ _______ eggs right now!' I have never",
        "options": [
         "is laying",
         "lays",
@@ -10197,7 +10197,7 @@
       },
       {
        "n": 5,
-       "stem": "____ __ anything so amazing. The guide told us that green turtles",
+       "stem": "_______ _______ anything so amazing. The guide told us that green turtles",
        "options": [
         "seen",
         "see",
@@ -10207,7 +10207,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ live for eighty years. We",
+       "stem": "_______ _______ live for eighty years. We",
        "options": [
         "can",
         "must",
@@ -10217,7 +10217,7 @@
       },
       {
        "n": 7,
-       "stem": "____ __ take photos, but we couldn't use a flash, because the light scares the turtles. Next year, our teacher",
+       "stem": "_______ _______ take photos, but we couldn't use a flash, because the light scares the turtles. Next year, our teacher",
        "options": [
         "could",
         "can",
@@ -10227,7 +10227,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ take us to see the baby turtles. |",
+       "stem": "_______ _______ take us to see the baby turtles. _______",
        "options": [
         "is going to",
         "goes to",
@@ -10237,7 +10237,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ____ wait! If we",
+       "stem": "_______ _______ wait! If we",
        "options": [
         "can't",
         "mustn't",
@@ -10247,7 +10247,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ lucky, we will see hundreds of them running to the sea.",
+       "stem": "_______ _______ lucky, we will see hundreds of them running to the sea.",
        "options": [
         "are",
         "will be",
@@ -10516,7 +10516,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "____ __ us about her job, and she showed us some of her films. She",
+       "stem": "_______ _______ us about her job, and she showed us some of her films. She",
        "options": [
         "told",
         "tells",
@@ -10526,7 +10526,7 @@
       },
       {
        "n": 2,
-       "stem": "____ ___ making films when she was fifteen - just one year older than me! She said, 'You",
+       "stem": "_______ _______ making films when she was fifteen - just one year older than me! She said, 'You",
        "options": [
         "started",
         "starts",
@@ -10536,7 +10536,7 @@
       },
       {
        "n": 3,
-       "stem": "____ ___ need expensive cameras. A good story",
+       "stem": "_______ _______ need expensive cameras. A good story",
        "options": [
         "don't",
         "doesn't",
@@ -10546,7 +10546,7 @@
       },
       {
        "n": 4,
-       "stem": "____ ___ more important than equipment.’ After the talk, we",
+       "stem": "_______ _______ more important than equipment.’ After the talk, we",
        "options": [
         "is",
         "are",
@@ -10556,7 +10556,7 @@
       },
       {
        "n": 5,
-       "stem": "____ ___ her lots of questions.",
+       "stem": "_______ _______ her lots of questions.",
        "options": [
         "asked",
         "ask",
@@ -10566,7 +10566,7 @@
       },
       {
        "n": 6,
-       "stem": "____ ___ never met a film maker before! She invited us to the youth film festival in December.",
+       "stem": "_______ _______ never met a film maker before! She invited us to the youth film festival in December.",
        "options": [
         "have",
         "had",
@@ -10576,7 +10576,7 @@
       },
       {
        "n": 7,
-       "stem": "____ __ enter the competition - we are going to make a short film about the old souq in our town! If our film",
+       "stem": "_______ _______ enter the competition - we are going to make a short film about the old souq in our town! If our film",
        "options": [
         "is going to",
         "goes to",
@@ -10586,7 +10586,7 @@
       },
       {
        "n": 8,
-       "stem": "____ ____ a prize,",
+       "stem": "_______ _______ a prize,",
        "options": [
         "wins",
         "win",
@@ -10596,7 +10596,7 @@
       },
       {
        "n": 9,
-       "stem": "____ ___ be the happiest student in",
+       "stem": "_______ _______ be the happiest student in",
        "options": [
         "will",
         "am",
@@ -10606,7 +10606,7 @@
       },
       {
        "n": 10,
-       "stem": "____ ___ wait!",
+       "stem": "_______ _______ wait!",
        "options": [
         "can't",
         "mustn't",
@@ -10637,7 +10637,7 @@
      "items": [
       {
        "n": 1,
-       "stem": "Last summer, my family drove from Muscat | A. The journey took ten hours! We stopped in the to Salalah. desert for lunch, and we saw wild camels on the",
+       "stem": "Last summer, my family drove from Muscat _______ A. The journey took ten hours! We stopped in the to Salalah. desert for lunch, and we saw wild camels on the",
        "key": "A"
       },
       {

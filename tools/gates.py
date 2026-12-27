@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Stage 7: the gates. A book that fails any of these does not ship.
+
+    python3 tools/gates.py --book g07s1 [--data workbook/data/g07s1.json]
+
+Each gate is a defect class that reached a student's screen at least once. A gate fails the book;
+it is not a note. The exit code is the number of failing gates (0 = ready).
+"""
+import argparse, json, os, re, sys
+
+BAR = re.compile(r'(?:(?<=\s)|^)\|+_*(?=\s|$)')
+BLANK = '_______'
+
+def gate_no_gap(data):
+    """A fill-in item whose sentence has no blank: the blank is the question."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('type') == 'study':
+                continue
+            for it in e.get('items', []):
+                s = it.get('stem') or ''
+                if not s or it.get('img') or '_' in s:
+                    continue
+                k = it.get('key')
+                # a sentence answer ("He has worked here since 2020") needs no printed blank;
+                # a single-word or option answer does, because the blank is where it goes.
+                single = isinstance(k, str) and k and ' ' not in k.strip()
+                if single or isinstance(k, int) or e.get('shape') == 'inline-choice':
+                    bad.append((e['id'], it['n'], s[:60]))
+    return bad
+
+def gate_no_stem(data):
+    """An item with nothing to answer: no stem, no picture, no audio."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('type') == 'study':
+                continue
+            for it in e.get('items', []):
+                if (it.get('stem') or '').strip() or it.get('img') or it.get('audio'):
+                    continue
+                bad.append((e['id'], it['n'], (e.get('shape') or '')[:18]))
+    return bad
+
+def gate_bar_artefact(data):
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            for it in e.get('items', []):
+                s = it.get('stem') or ''
+                if BAR.search(s):
+                    bad.append((e['id'], it['n'], s[:60]))
+    return bad
+
+def gate_repeated_options(data):
+    """Five items in a row with identical options and no picture and no stem: nothing is asked."""
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            items = e.get('items', [])
+            if len(items) < 3:
+                continue
+            if all(not it.get('img') and not (it.get('stem') or '').strip() for it in items) \
+               and all(it.get('options') == items[0].get('options') for it in items):
+                bad.append((e['id'], e.get('shape'), len(items)))
+    return bad
+
+def gate_pictures(data, root):
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            for it in e.get('items', []):
+                p = it.get('img')
+                if not p:
+                    continue
+                if not os.path.exists(os.path.join(root, p)):
+                    bad.append((e['id'], it['n'], p))
+    return bad
+
+def gate_keys_in_range(data):
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            for it in e.get('items', []):
+                k = it.get('key')
+                opts = it.get('options') or []
+                if isinstance(k, int) and opts and not (0 <= k < len(opts)):
+                    bad.append((e['id'], it['n'], k, len(opts)))
+    return bad
+
+def gate_study_blocks(data):
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('type') == 'study' and not e.get('blocks'):
+                bad.append((e['id'], (e.get('title') or '')[:50]))
+    return bad
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--book', required=True)
+    ap.add_argument('--data')
+    ap.add_argument('--root', default='.')
+    a = ap.parse_args()
+    path = a.data or ('workbook/data/%s.json' % a.book)
+    data = json.load(open(path))
+
+    gates = [
+        ('stem with no blank where the answer goes', gate_no_gap(data)),
+        ('item with nothing to answer (no stem, picture or audio)', gate_no_stem(data)),
+        ('bar artefact in a stem ("|__")', gate_bar_artefact(data)),
+        ('items repeating options with no stem and no picture', gate_repeated_options(data)),
+        ('picture that resolves to no file', gate_pictures(data, a.root)),
+        ('answer key outside its options', gate_keys_in_range(data)),
+        ('study screen with no blocks', gate_study_blocks(data)),
+    ]
+    failing = 0
+    for name, bad in gates:
+        if bad:
+            failing += 1
+            print('FAIL  %-52s %d' % (name, len(bad)))
+            for b in bad[:6]:
+                print('        ', b)
+        else:
+            print('ok    %s' % name)
+    print('%s: %d failing gates' % (a.book, failing))
+    sys.exit(failing)
+
+if __name__ == '__main__':
+    main()

@@ -57,7 +57,8 @@ def parse_page(page):
                     break
             break
     if boundary is None:
-        boundary = 100.0
+        # the mock-exam answer pages have no Section/Answers header: labels sit at ~42, answers at ~150
+        boundary = 120.0 if title.startswith('MOCK EXAM') else 100.0
     rows, cur = [], None
     started = False
     for l in lines[1:]:
@@ -69,8 +70,9 @@ def parse_page(page):
         if l['text'].strip().lower() == 'answers':
             continue
         if l['x0'] < boundary:
-            if t.startswith('(') and rows:
-                # the section label wrapped onto a second line ("Vocabulary Ex. C" / "(cloze)")
+            if rows and (t.startswith('(') or t[:1].islower() or not rows[-1]['raw']):
+                # the section label wrapped onto a second line ("Vocabulary Ex. C" / "(cloze)",
+                # "★ Challenge (error-" / "spotting)")
                 rows[-1]['section'] += ' ' + t
                 cur = rows[-1]
             else:

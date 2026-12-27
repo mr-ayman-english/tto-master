@@ -630,12 +630,7 @@
     "raw_text": "True · 4 False (teenagers help to look after the plants) · 5 True · 6 False (it is a safe, quiet place) · 7 True"
    },
    {
-    "section": "Exam Reading Text 2 1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c",
-    "answers": [],
-    "raw_text": ""
-   },
-   {
-    "section": "Unit 4 · City life — Answer Answer Models Models — — Curriculum Curriculum Study Study Book Book — — External External Edition Edition · Grade · Grade 7B 7B · Mr. · Mr. Ayman Ayman",
+    "section": "Exam Reading Text 2 1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c Unit 4 · City life — Answer Answer Models Models — — Curriculum Curriculum Study Study Book Book — — External External Edition Edition · Grade · Grade 7B 7B · Mr. · Mr. Ayman Ayman",
     "answers": [
      {
       "n": 11,
@@ -991,21 +986,12 @@
     "raw_text": "1 a · 2 b · 3 a"
    },
    {
-    "section": "★ Challenge (error-",
+    "section": "★ Challenge (error- spotting)",
     "answers": [
      {
       "n": 1,
       "letter": null,
-      "text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
-     }
-    ],
-    "raw_text": "1 I will be a game designer when I grow up. (will to be ✗ — no to after"
-   },
-   {
-    "section": "spotting)",
-    "answers": [
-     {
-      "raw": "will)"
+      "text": "will to be ✗ — no to after will"
      },
      {
       "n": 2,
@@ -1033,7 +1019,7 @@
       "text": "finds — base form after ✗ could"
      }
     ],
-    "raw_text": "will) · 2 She might travel abroad next year. (mights — modals never ✗ take -s) · 3 Will you come to my party on Friday? (comes — base form ✗ after will) · 4 He may be a diver one day. (may is — base form be after ✗ may) · 5 They won't save money this year. (won't to save — no to after ✗ won't) · 6 I could find a job in a big city. (finds — base form after ✗ could)"
+    "raw_text": "1 I will be a game designer when I grow up. (will to be ✗ — no to after will) · 2 She might travel abroad next year. (mights — modals never ✗ take -s) · 3 Will you come to my party on Friday? (comes — base form ✗ after will) · 4 He may be a diver one day. (may is — base form be after ✗ may) · 5 They won't save money this year. (won't to save — no to after ✗ won't) · 6 I could find a job in a big city. (finds — base form after ✗ could)"
    },
    {
     "section": "Writing — plan (sample)",
@@ -1489,22 +1475,7 @@
     "raw_text": "Built about: 600 years ago · Damaged by: a terrible storm (in 1950) · Closed for: ten years · Secret room opened: only on Fridays · Food inside: not allowed"
    },
    {
-    "section": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c",
-    "answers": [],
-    "raw_text": ""
-   },
-   {
-    "section": "the Class Book",
-    "answers": [],
-    "raw_text": ""
-   },
-   {
-    "section": "detective story)",
-    "answers": [],
-    "raw_text": ""
-   },
-   {
-    "section": "Grammar Ex. A (reported speech)",
+    "section": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c the Class Book detective story) Grammar Ex. A (reported speech)",
     "answers": [
      {
       "n": 1,
@@ -1654,7 +1625,7 @@
     "raw_text": "1 a · 2 c · 3 a · 4 b"
    },
    {
-    "section": "★ Challenge (odd",
+    "section": "★ Challenge (odd one out)",
     "answers": [
      {
       "n": 1,
@@ -1664,16 +1635,7 @@
      {
       "n": 2,
       "letter": null,
-      "text": "solve — a verb;"
-     }
-    ],
-    "raw_text": "1 recipe book — the others are story/fiction types · 2 solve — a verb;"
-   },
-   {
-    "section": "one out)",
-    "answers": [
-     {
-      "raw": "the others are adjectives"
+      "text": "solve — a verb; the others are adjectives"
      },
      {
       "n": 3,
@@ -1696,7 +1658,7 @@
       "text": "was stolen — a passive verb; the others compare things"
      }
     ],
-    "raw_text": "the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a passive verb; the others compare things"
+    "raw_text": "1 recipe book — the others are story/fiction types · 2 solve — a verb; the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a passive verb; the others compare things"
    },
    {
     "section": "Unit Quiz",

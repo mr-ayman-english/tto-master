@@ -2328,8 +2328,39 @@
   "unit": "6",
   "family": "Reading",
   "letter": "A",
-  "key_row": null,
-  "keyed_items": []
+  "key_row": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c the Class Book detective story) Grammar Ex. A (reported speech)",
+  "keyed_items": [
+   {
+    "n": 1,
+    "letter": null,
+    "text": "Tasneem said that she loved detective stories."
+   },
+   {
+    "n": 2,
+    "letter": null,
+    "text": "The boys said that they were reading a graphic novel."
+   },
+   {
+    "n": 3,
+    "letter": null,
+    "text": "Aida told me that her favourite book was this/that classic novel."
+   },
+   {
+    "n": 4,
+    "letter": null,
+    "text": "Malik said that he didn’t like horror stories."
+   },
+   {
+    "n": 5,
+    "letter": null,
+    "text": "The girls told us that they enjoyed poetry."
+   },
+   {
+    "n": 6,
+    "letter": null,
+    "text": "Bayan told Marwa that her story was really funny."
+   }
+  ]
  },
  {
   "page": 42,
@@ -2591,8 +2622,39 @@
   "unit": "6",
   "family": "Reading",
   "letter": null,
-  "key_row": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c",
-  "keyed_items": []
+  "key_row": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c the Class Book detective story) Grammar Ex. A (reported speech)",
+  "keyed_items": [
+   {
+    "n": 1,
+    "letter": null,
+    "text": "Tasneem said that she loved detective stories."
+   },
+   {
+    "n": 2,
+    "letter": null,
+    "text": "The boys said that they were reading a graphic novel."
+   },
+   {
+    "n": 3,
+    "letter": null,
+    "text": "Aida told me that her favourite book was this/that classic novel."
+   },
+   {
+    "n": 4,
+    "letter": null,
+    "text": "Malik said that he didn’t like horror stories."
+   },
+   {
+    "n": 5,
+    "letter": null,
+    "text": "The girls told us that they enjoyed poetry."
+   },
+   {
+    "n": 6,
+    "letter": null,
+    "text": "Bayan told Marwa that her story was really funny."
+   }
+  ]
  },
  {
   "page": 118,
@@ -2665,7 +2727,48 @@
   "unit": "6",
   "family": "Reading",
   "letter": null,
-  "key_row": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c",
-  "keyed_items": []
+  "key_row": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c the Class Book detective story) Grammar Ex. A (reported speech)",
+  "keyed_items": [
+   {
+    "n": 1,
+    "letter": null,
+    "text": "Tasneem said that she loved detective stories."
+   },
+   {
+    "n": 2,
+    "letter": null,
+    "text": "The boys said that they were reading a graphic novel."
+   },
+   {
+    "n": 3,
+    "letter": null,
+    "text": "Aida told me that her favourite book was this/that classic novel."
+   },
+   {
+    "n": 4,
+    "letter": null,
+    "text": "Malik said that he didn’t like horror stories."
+   },
+   {
+    "n": 5,
+    "letter": null,
+    "text": "The girls told us that they enjoyed poetry."
+   },
+   {
+    "n": 1,
+    "letter": null,
+    "text": "Tasneem said that she loved detective stories."
+   },
+   {
+    "n": 2,
+    "letter": null,
+    "text": "The boys said that they were reading a graphic novel."
+   },
+   {
+    "n": 3,
+    "letter": null,
+    "text": "Aida told me that her favourite book was this/that classic novel."
+   }
+  ]
  }
 ]
