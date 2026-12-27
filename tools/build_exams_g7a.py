@@ -52,6 +52,12 @@ def main():
             if seen[name] > 1:
                 continue                       # a continuation of the same section
             ans = k.get(name, {})
+            # a marking table can number its answers 1-5 inside a section whose items are
+            # numbered 6-10; shift the numbers onto the items rather than lose the key
+            if ans and not any(str(it['n']) in ans for it in sec['items']):
+                first = sec['items'][0]['n'] if sec['items'] else 1
+                if str(1) in ans and first > 1:
+                    ans = {str(int(kk) + first - 1): vv for kk, vv in ans.items()}
             exid = 'E%d.%s' % (n, re.sub(r'\W+', '', name))
             row = {'id': exid, 'page': sec['page'], 'title': name,
                    'titleAr': {'Listening 1': 'الاستماع 1', 'Listening 2': 'الاستماع 2',

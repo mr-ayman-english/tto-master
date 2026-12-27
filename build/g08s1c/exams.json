@@ -1,0 +1,1601 @@
+{
+ "book": "g07s1",
+ "units": [
+  {
+   "id": "E1",
+   "title": "Mock Exam 1",
+   "titleAr": "الامتحان التجريبي 1",
+   "exercises": [
+    {
+     "id": "E1.Listening1",
+     "page": 62,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What animal did Salim see in the sea?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What was the weather like after lunch?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "How does Omar travel to school?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "hunt"
+      },
+      {
+       "n": 4,
+       "stem": "What present did Dana get for her birthday?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 4,
+       "key_text": "energy"
+      },
+      {
+       "n": 5,
+       "stem": "Where did Youssef go last weekend?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "polluted"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+    },
+    {
+     "id": "E1.Listening2",
+     "page": 63,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Layla and Tariq are working on a project about saving water. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "They asked thirty-five students in their survey. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Half of the students in the class take long showers. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Miss Rana wants the project on Saturday morning. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Tariq will bring the drawings to finish the project. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+    },
+    {
+     "id": "E1.GrammarVocab",
+     "page": 63,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. was",
+       "key_text": "c. was"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. got",
+       "key_text": "b. got"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. to",
+       "key_text": "a. to"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. so",
+       "key_text": "c. so"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. showed",
+       "key_text": "b. showed"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Last summer, we visited a mountain village. The weather 1 cool and the air was fresh. Every morning, we 2 up early and walked to the river. My brother tried 3 catch fish, but the water was too cold. In the village, people grow vegetables, 4 they do not buy much food. An old man 5 us how to make bread. It tasted better 6 any bread at home. We stayed 7 ten days. I will never forget the holiday, 8 everyone was kind. If I 9 the chance, I will return. It was the 10 holiday of my life. a. were b. are c. was a. gets b. got c. get a. to b. for c. of a. but b. because c. so 63 63 ENGLISH, GRADE 8, SEMESTER ONE a. showing b. showed c. shows a. than b. then c. that a. since b. from c. for a. unless b. because c. although a. have b. had c. having a. better b. good c. best"
+    },
+    {
+     "id": "E1.Reading1",
+     "page": 64,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "On Saturday morning, Ali went to",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 2,
+       "stem": "Sara was very excited when she",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "The school trip to the desert was",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Omar saved his money for three",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Huda planted small trees in the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E1.Reading2",
+     "page": 64,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "When does Jassim walk along the beach?",
+       "key": "At sunrise / every morning at sunrise",
+       "key_text": "At sunrise / every morning at sunrise"
+      },
+      {
+       "n": 2,
+       "stem": "How did Jassim catch fish when he was young?",
+       "key": "With his father in a wooden boat",
+       "key_text": "With his father in a wooden boat"
+      },
+      {
+       "n": 3,
+       "stem": "Why does Jassim pick up plastic bags from the beach?",
+       "key": "Because turtles can eat plastic and become ill",
+       "key_text": "Because turtles can eat plastic and become ill"
+      },
+      {
+       "n": 4,
+       "stem": "How many nests did they count last year?",
+       "key": "Ninety-three (93)",
+       "key_text": "Ninety-three (93)"
+      },
+      {
+       "n": 5,
+       "stem": "What has opened near the beach?",
+       "key": "A small visitor centre",
+       "key_text": "A small visitor centre"
+      }
+     ]
+    },
+    {
+     "id": "E1.W1",
+     "page": 66,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How do you usually travel to school?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the best way to travel to school. How Grade 8 students travel to school 45 30 15 10 Bus Car Walking Bicycle Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 66 66 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E1.W2",
+     "page": 67,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Fahad. Then write an email to reply to him. Hi, I am moving to your town next month, and I will join your school. I feel nervous because I do not know anybody there. What is your school like? What should I bring on the first day? Please write soon. Fahad Write an email to Fahad. Welcome him, describe your school, and give him advice for his first day. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 67 67 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "title": "Mock Exam 2",
+   "titleAr": "الامتحان التجريبي 2",
+   "exercises": [
+    {
+     "id": "E2.Listening1",
+     "page": 71,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What was the weather like in Nasser's village last night?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What present did Reem buy for her sister?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "Which animal is Khalid describing?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 3,
+       "key_text": "dangerous"
+      },
+      {
+       "n": 4,
+       "stem": "How will Salwa's class travel to the island?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "guide"
+      },
+      {
+       "n": 5,
+       "stem": "Which sport does Adam play?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 0,
+       "key_text": "afraid"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+    },
+    {
+     "id": "E2.Listening2",
+     "page": 72,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The camping trip starts on Friday morning. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "The students will sleep in tents for two nights. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "Four teachers are going on the trip. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students must bring their own meals. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Students cannot use phones during activities. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+    },
+    {
+     "id": "E2.GrammarVocab",
+     "page": 72,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. taught",
+       "key_text": "c. taught"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "yesterday"
+       ],
+       "key": null,
+       "key_text": "b. swims"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. at",
+       "key_text": "a. at"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. but",
+       "key_text": "c. but"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. him",
+       "key_text": "b. him"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Ahmed has always loved the sea. When he was five, his father 1 him to swim in the harbour. Now Ahmed 2 in the school swimming team. Last month, he won a gold medal 3 a big competition. He trains four times a week, 4 he still helps his brother with homework. Swimming makes 5 strong and patient. His coach believes Ahmed 6 become famous one day. Next summer, he hopes 7 join a national camp. Only twenty swimmers 8 chosen every year. Ahmed is working harder 9 ever. His family is proud 10 him. a. teach b. teaches c. taught a. swimming b. swims c. swim a. at b. on c. of 72 72 ENGLISH, GRADE 8, SEMESTER ONE a. because of b. so that c. but a. his b. him c. he a. will b. would yesterday c. is yesterday a. for b. of c. to a. am b. are c. is a. than b. then c. that a. from b. with c. of"
+    },
+    {
+     "id": "E2.Reading1",
+     "page": 73,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Fatima always takes a cloth bag",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "The students cleaned the beach",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 3,
+       "stem": "Bilal cycles to school every day",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Our teacher asked us to turn off",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Mariam planted a tree in her",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E2.Reading2",
+     "page": 73,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How long did the group drive before the road ended?",
+       "key": "Three hours",
+       "key_text": "Three hours"
+      },
+      {
+       "n": 2,
+       "stem": "How many tents did the group put up?",
+       "key": "Six",
+       "key_text": "Six"
+      },
+      {
+       "n": 3,
+       "stem": "When do desert foxes hunt?",
+       "key": "At night",
+       "key_text": "At night"
+      },
+      {
+       "n": 4,
+       "stem": "What did Mr Rashid teach the students to find using the stars?",
+       "key": "Directions",
+       "key_text": "Directions"
+      },
+      {
+       "n": 5,
+       "stem": "Where did the group watch the sunrise?",
+       "key": "On the highest dune",
+       "key_text": "On the highest dune"
+      }
+     ]
+    },
+    {
+     "id": "E2.W1",
+     "page": 75,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'What do you do with your pocket money?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the best way to use pocket money. What Grade 8 students do with their pocket money 40 35 15 10 Save it Snacks Games Books Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 75 75 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E2.W2",
+     "page": 76,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your cousin Dana. Then write an email to reply to her. Hi, Next week is my little brother's birthday. He is ten years old and he loves animals and reading. I have saved 15 rials, but I do not know what present to buy him. What do you suggest? Where can I buy it? Dana Write an email to Dana. Suggest a present for her brother, say where she can buy it, and explain why it is a good present. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 76 76 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "title": "Mock Exam 3",
+   "titleAr": "الامتحان التجريبي 3",
+   "exercises": [
+    {
+     "id": "E3.Listening1",
+     "page": 80,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What wakes Hind up every morning?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What did Faisal buy?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "What is Aisha's hobby equipment?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 2,
+       "key_text": "cash"
+      },
+      {
+       "n": 4,
+       "stem": "What does Tariq do with his grandfather?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "refund"
+      },
+      {
+       "n": 5,
+       "stem": "What is Lama's mother making?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "spend"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+    },
+    {
+     "id": "E3.Listening2",
+     "page": 81,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Sara is writing an article about sports for the school magazine. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "Mr Adel sometimes drinks fizzy drinks for breakfast. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Mr Adel says students who skip breakfast feel tired. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students should drink at least six glasses of water a day. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Mr Adel thinks eating while watching television is a good idea. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+    },
+    {
+     "id": "E3.GrammarVocab",
+     "page": 81,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. was",
+       "key_text": "c. was"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. to",
+       "key_text": "a. to"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. that",
+       "key_text": "c. that"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Our school has a garden behind the library. Two years ago, it 1 empty and full of stones. Then Miss Noor asked the students 2 help her change it. Every Thursday, twenty students take turns 3 water the plants. Last spring, it produced so many vegetables 4 the cook used them in lunches. It teaches students 5 be patient. Sara has learned more there 6 in any book. This year, the school plans 7 build a pond. If students look 8 the garden, it will become more beautiful. It is the 9 place in the school. Everyone who visits 10 happy and relaxed. a. were b. are c. was a. of b. to c. for 81 81 ENGLISH, GRADE 8, SEMESTER ONE a. to b. for c. of a. than b. then c. that a. of b. to c. for a. than b. then c. that a. for b. of c. to a. between b. after c. before a. best b. better c. good a. feel b. feeling c. feels"
+    },
+    {
+     "id": "E3.Reading1",
+     "page": 82,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The swimming pool will be closed A. there are no drinks for sale inside",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "Students who want to join the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "Please bring your own water",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "The football competition will start D. the school buses arrive at three",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "If you lose your sports shoes,",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E3.Reading2",
+     "page": 82,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where was Mariam going when she saw the water?",
+       "key": "Home (from school)",
+       "key_text": "Home (from school)"
+      },
+      {
+       "n": 2,
+       "stem": "Who lived two streets away from the library?",
+       "key": "The librarian, Mr Sami",
+       "key_text": "The librarian, Mr Sami"
+      },
+      {
+       "n": 3,
+       "stem": "How many neighbours helped inside the library?",
+       "key": "Twelve",
+       "key_text": "Twelve"
+      },
+      {
+       "n": 4,
+       "stem": "How many books were damaged?",
+       "key": "Thirty (30)",
+       "key_text": "Thirty (30)"
+      },
+      {
+       "n": 5,
+       "stem": "What did the town council give the library?",
+       "key": "New shelves",
+       "key_text": "New shelves"
+      }
+     ]
+    },
+    {
+     "id": "E3.W1",
+     "page": 84,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How many hours a week do you spend on sports and exercise?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about exercise for students. Hours of sport per week (Grade 8 students) 40 25 20 15 0–1 hours 2–3 hours 4–5 hours 6+ hours Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 84 84 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E3.W2",
+     "page": 85,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Jonas, who lives in another country. Then write an email to reply to him. Hi, In your last email you said you love adventure sports. Which adventure sport do you like most? Is it dangerous? Where do you do it? I would love to try it one day. Jonas Write an email to Jonas. Tell him about your favourite adventure sport, explain if it is dangerous, and invite him to try it with you. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 85 85 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "title": "Mock Exam 4",
+   "titleAr": "الامتحان التجريبي 4",
+   "exercises": [
+    {
+     "id": "E4.Listening1",
+     "page": 89,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What did Waleed build for the science fair?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What will Amina receive at the ceremony?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 0,
+       "key_text": "a"
+      },
+      {
+       "n": 3,
+       "stem": "What can Joseph see from his window?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 5,
+       "key_text": "finish"
+      },
+      {
+       "n": 4,
+       "stem": "What shape can Salma see in the sky tonight?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "mark"
+      },
+      {
+       "n": 5,
+       "stem": "What does Peter's uncle sell?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "science"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+    },
+    {
+     "id": "E4.Listening2",
+     "page": 90,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The Environment Club's project is called 'One Student, One Tree'. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "There are six hundred teachers in the school. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "The town council will sell the young trees to the school. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students need to bring their own tools. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Each class will look after its own trees. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+    },
+    {
+     "id": "E4.GrammarVocab",
+     "page": 90,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. shining",
+       "key_text": "c. shining"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. for",
+       "key_text": "b. for"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. with",
+       "key_text": "a. with"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. to",
+       "key_text": "c. to"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. so",
+       "key_text": "b. so"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": ""
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. My uncle works in a lighthouse on an island. He keeps the light 1 at night for ships. He lives there 2 two weeks, then goes home for a week. There are no shops, so he takes food 3 him by boat. In the evenings, he reads and listens 4 the radio. In winter, the sea is 5 rough that boats cannot reach him. He never feels lonely 6 the sea is always different. Last year, he saved a boat that 7 lost in a storm. He has 8 most interesting job in our family. I 9 like to work by the sea too, as a captain 10 a big ship. a. shine b. shines yesterday c. shining a. from b. for c. since a. with b. by c. of 90 90 ENGLISH, GRADE 8, SEMESTER ONE a. for b. of c. to a. too many b. so c. such a. because b. although c. unless a. were b. are c. was a. an b. the c. a a. would b. will yesterday c. am a. from b. with c. of"
+    },
+    {
+     "id": "E4.Reading1",
+     "page": 91,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I love science lessons most",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 2,
+       "stem": "Geography is my favourite",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "I enjoy art lessons because",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Maths is the subject I like best",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "I look forward to history lessons",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E4.Reading2",
+     "page": 91,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the floating market?",
+       "key": "In Thailand (in a town in Thailand)",
+       "key_text": "In Thailand (in a town in Thailand)"
+      },
+      {
+       "n": 2,
+       "stem": "How many boats fill the canals every morning?",
+       "key": "More than two hundred",
+       "key_text": "More than two hundred"
+      },
+      {
+       "n": 3,
+       "stem": "What do most of the sellers wear?",
+       "key": "Wide straw hats",
+       "key_text": "Wide straw hats"
+      },
+      {
+       "n": 4,
+       "stem": "When is the market busiest?",
+       "key": "Between seven and nine (in the morning)",
+       "key_text": "Between seven and nine (in the morning)"
+      },
+      {
+       "n": 5,
+       "stem": "How long have local people traded at the market?",
+       "key": "More than a hundred years",
+       "key_text": "More than a hundred years"
+      }
+     ]
+    },
+    {
+     "id": "E4.W1",
+     "page": 93,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'What is your favourite free-time activity?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the activities. Favourite free-time activities (Grade 8 students) 35 30 20 15 Sport Reading Video games Music Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 93 93 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E4.W2",
+     "page": 94,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Emma. Then write an email to reply to her. Hi, My family is visiting your country next month for one week. We want to see the most beautiful natural places. Where should we go? What can we do there? Please give me your advice! Emma Write an email to Emma. Suggest two natural places in your country, say what her family can do there, and give her one piece of advice for the trip. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 94 94 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "title": "Mock Exam 5",
+   "titleAr": "الامتحان التجريبي 5",
+   "exercises": [
+    {
+     "id": "E5.Listening1",
+     "page": 98,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What does George water in the garden?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What did Noura lose?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 2,
+       "key_text": "c"
+      },
+      {
+       "n": 3,
+       "stem": "When does Said start work?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "rubbish"
+      },
+      {
+       "n": 4,
+       "stem": "What has the weather been like this week?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "temperature"
+      },
+      {
+       "n": 5,
+       "stem": "What pet does Faisal have?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 4,
+       "key_text": "endangered"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+    },
+    {
+     "id": "E5.Listening2",
+     "page": 99,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Ali needs a photo to join the library. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Members can borrow six books at one time. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Books can be kept for two weeks. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "The computers are free for students for two hours a day. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "The library is closed on Fridays. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+    },
+    {
+     "id": "E5.GrammarVocab",
+     "page": 99,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. gave",
+       "key_text": "c. gave"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. enough",
+       "key_text": "a. enough"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. when",
+       "key_text": "c. when"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. is not",
+       "key_text": "b. is not"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. When Dina was ten, she found a bird with a broken wing. She put it in a box and 1 it water and seeds. Every day, she talked 2 it softly. After three weeks, it was strong 3 to fly. Dina felt sad 4 she opened the box. A year later, a bird built a nest in a tree nearby. It 5 afraid of her. It taught her 6 be gentle. Now she wants 7 become a vet and help animals 8 day. Her parents promised 9 buy her a book about birds. Helping animals is the 10 job in the world. a. give b. gives yesterday c. gave a. of b. to c. for a. enough b. too c. so that a. which b. who c. when 99 99 ENGLISH, GRADE 8, SEMESTER ONE a. not is b. is not c. are not a. to b. for c. of a. for b. of c. to a. much b. every c. all of a. to b. for c. of a. better b. good c. best"
+    },
+    {
+     "id": "E5.Reading1",
+     "page": 100,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Join the chess club on Tuesdays if A. learn how to make your own",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 2,
+       "stem": "The art club is looking for",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "Come to the coding club if you",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "The school choir needs singers",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Join the gardening club on",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E5.Reading2",
+     "page": 100,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where does Temba live?",
+       "key": "In a small village in Nepal",
+       "key_text": "In a small village in Nepal"
+      },
+      {
+       "n": 2,
+       "stem": "How old was Temba when he started climbing the local paths?",
+       "key": "Six years old",
+       "key_text": "Six years old"
+      },
+      {
+       "n": 3,
+       "stem": "How many languages does Temba speak?",
+       "key": "Three",
+       "key_text": "Three"
+      },
+      {
+       "n": 4,
+       "stem": "How far can Temba walk in one day?",
+       "key": "Up to twenty kilometres",
+       "key_text": "Up to twenty kilometres"
+      },
+      {
+       "n": 5,
+       "stem": "What is Temba's dream job?",
+       "key": "A full mountain guide",
+       "key_text": "A full mountain guide"
+      }
+     ]
+    },
+    {
+     "id": "E5.W1",
+     "page": 102,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How do you spend most of your time on the internet?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about using the internet. How Grade 8 students spend most of their internet time 40 25 20 15 Videos Games Homework Chatting Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 102 102 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E5.W2",
+     "page": 103,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Lily. Then write an email to reply to her. Hi, Our teacher asked us to write about an endangered animal. I chose the Arabian leopard, but I know very little about it. Can you tell me about it? Where does it live? Why is it in danger? Lily Write an email to Lily. Tell her about the Arabian leopard: where it lives, what it eats, and why it is in danger. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 103 103 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+[
+ {
+  "exam": 1,
+  "item": 1,
+  "page": 62,
+  "img": "workbook/img/g08s1c/exam1_i1.png"
+ },
+ {
+  "exam": 1,
+  "item": 2,
+  "page": 62,
+  "img": "workbook/img/g08s1c/exam1_i2.png"
+ },
+ {
+  "exam": 1,
+  "item": 3,
+  "page": 62,
+  "img": "workbook/img/g08s1c/exam1_i3.png"
+ },
+ {
+  "exam": 1,
+  "item": 4,
+  "page": 62,
+  "img": "workbook/img/g08s1c/exam1_i4.png"
+ },
+ {
+  "exam": 1,
+  "item": 5,
+  "page": 62,
+  "img": "workbook/img/g08s1c/exam1_i5.png"
+ },
+ {
+  "exam": 2,
+  "item": 1,
+  "page": 71,
+  "img": "workbook/img/g08s1c/exam2_i1.png"
+ },
+ {
+  "exam": 2,
+  "item": 2,
+  "page": 71,
+  "img": "workbook/img/g08s1c/exam2_i2.png"
+ },
+ {
+  "exam": 2,
+  "item": 3,
+  "page": 71,
+  "img": "workbook/img/g08s1c/exam2_i3.png"
+ },
+ {
+  "exam": 2,
+  "item": 4,
+  "page": 71,
+  "img": "workbook/img/g08s1c/exam2_i4.png"
+ },
+ {
+  "exam": 2,
+  "item": 5,
+  "page": 71,
+  "img": "workbook/img/g08s1c/exam2_i5.png"
+ },
+ {
+  "exam": 3,
+  "item": 1,
+  "page": 80,
+  "img": "workbook/img/g08s1c/exam3_i1.png"
+ },
+ {
+  "exam": 3,
+  "item": 2,
+  "page": 80,
+  "img": "workbook/img/g08s1c/exam3_i2.png"
+ },
+ {
+  "exam": 3,
+  "item": 3,
+  "page": 80,
+  "img": "workbook/img/g08s1c/exam3_i3.png"
+ },
+ {
+  "exam": 3,
+  "item": 4,
+  "page": 80,
+  "img": "workbook/img/g08s1c/exam3_i4.png"
+ },
+ {
+  "exam": 3,
+  "item": 5,
+  "page": 80,
+  "img": "workbook/img/g08s1c/exam3_i5.png"
+ },
+ {
+  "exam": 4,
+  "item": 1,
+  "page": 89,
+  "img": "workbook/img/g08s1c/exam4_i1.png"
+ },
+ {
+  "exam": 4,
+  "item": 2,
+  "page": 89,
+  "img": "workbook/img/g08s1c/exam4_i2.png"
+ },
+ {
+  "exam": 4,
+  "item": 3,
+  "page": 89,
+  "img": "workbook/img/g08s1c/exam4_i3.png"
+ },
+ {
+  "exam": 4,
+  "item": 4,
+  "page": 89,
+  "img": "workbook/img/g08s1c/exam4_i4.png"
+ },
+ {
+  "exam": 4,
+  "item": 5,
+  "page": 89,
+  "img": "workbook/img/g08s1c/exam4_i5.png"
+ },
+ {
+  "exam": 5,
+  "item": 1,
+  "page": 98,
+  "img": "workbook/img/g08s1c/exam5_i1.png"
+ },
+ {
+  "exam": 5,
+  "item": 2,
+  "page": 98,
+  "img": "workbook/img/g08s1c/exam5_i2.png"
+ },
+ {
+  "exam": 5,
+  "item": 3,
+  "page": 98,
+  "img": "workbook/img/g08s1c/exam5_i3.png"
+ },
+ {
+  "exam": 5,
+  "item": 4,
+  "page": 98,
+  "img": "workbook/img/g08s1c/exam5_i4.png"
+ },
+ {
+  "exam": 5,
+  "item": 5,
+  "page": 98,
+  "img": "workbook/img/g08s1c/exam5_i5.png"
+ }
+]

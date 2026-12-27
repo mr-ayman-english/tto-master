@@ -13,8 +13,8 @@ Writes build/<book>/exam-keys.json.
 """
 import argparse, json, re
 
-HEAD = re.compile(r'^MOCK EXAM\s+(\d+)\s*[—-]\s*ANSWERS')
-NAME = re.compile(r'^(Listening\s+\d|Grammar/Vocab|Reading\s+\d|Writing)\b')
+HEAD = re.compile(r'^(?:FINAL\s+)?MOCK EXAM\s+(\d+)\s*[—-]\s*(?:ANSWERS|MARKING GUIDE)')
+NAME = re.compile(r'^(Listening\s+\d|Grammar\s*/\s*Vocab(?:ulary)?|Reading\s+\d|Writing)\b', re.I)
 ANS = re.compile(r'(\d{1,2})\.\s*([^·]+)')
 STOP = re.compile(r'^Listening transcripts')
 
@@ -45,7 +45,12 @@ def main():
                 continue
             nm = NAME.match(t)
             if nm and ln['x0'] < 160:
-                sec = {'name': nm.group(1), 'answers': {}}
+                nm_name = re.sub(r'\s*/\s*', '/', nm.group(1))
+                nm_name = re.sub(r'(?i)^listening', 'Listening', nm_name)
+                nm_name = re.sub(r'(?i)^reading', 'Reading', nm_name)
+                nm_name = re.sub(r'(?i)^writing', 'Writing', nm_name)
+                nm_name = re.sub(r'(?i)^grammar.*', 'Grammar/Vocab', nm_name)
+                sec = {'name': nm_name, 'answers': {}}
                 cur['sections'].append(sec)
                 labels.append((ln['y'], sec))
                 rest = t[nm.end():]
@@ -57,6 +62,17 @@ def main():
                 continue
             if ANS.search(t) and ln['x0'] >= 150:
                 answers.append((ln['y'], t))
+        # a marking guide prints a table: the question number in one column and the answer
+        # in the next, on the same line
+        byy = {}
+        for ln in pages.get(pg, []):
+            t = ln['text'].strip()
+            if t:
+                byy.setdefault(round(ln['y'], 1), []).append((ln['x0'], t))
+        for y, cells in sorted(byy.items()):
+            cells.sort()
+            if len(cells) >= 2 and cells[0][1].isdigit() and cells[0][0] < 100:
+                answers.append((y, '%s. %s' % (cells[0][1], cells[1][1])))
         # attach each answer line to the nearest label on this page
         for y, t in answers:
             if not labels:
@@ -71,6 +87,17 @@ def main():
             tail = re.search(r'(\d{1,2})\.\s*$', t)
             if tail:
                 best[1]['pending'] = tail.group(1)
+
+    # the same section can be read twice (its label line and its table); keep the reading
+    # that actually carries the answers, and merge rather than pick one
+    for e in exams:
+        merged = {}
+        for s in e['sections']:
+            cur = merged.setdefault(s['name'], {'name': s['name'], 'answers': {}})
+            for k, v in s['answers'].items():
+                if v and not cur['answers'].get(k):
+                    cur['answers'][k] = v
+        e['sections'] = [v for v in merged.values() if v['answers']]
 
     # a key split across two lines ("… 9." then "get · 10. our")
     for e in exams:

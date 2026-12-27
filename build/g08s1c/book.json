@@ -1,0 +1,6640 @@
+{
+ "book": "g08s1c",
+ "units": [
+  {
+   "id": "W",
+   "title": "Welcome",
+   "titleAr": "الوحدة التمهيدية",
+   "exercises": [
+    {
+     "id": "W.Vocabu1",
+     "page": 4,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": null,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“_______ is your birthday?”",
+       "options": [
+        "Who",
+        "When",
+        "Why",
+        "How many"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "My favourite _______ is English.",
+       "options": [
+        "subject",
+        "uniform",
+        "rubber",
+        "timetable"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "She wears _______ because she cannot see very well.",
+       "options": [
+        "gloves",
+        "glasses",
+        "boots",
+        "earrings"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "In my free time, I enjoy _______ photographs.",
+       "options": [
+        "making",
+        "taking",
+        "doing",
+        "playing"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "A person who invents new things is an _______.",
+       "options": [
+        "inventor",
+        "editor",
+        "singer",
+        "farmer"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "We went _______ in the mountains last month.",
+       "options": [
+        "shopping",
+        "swimming",
+        "hiking",
+        "skating"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "He felt _______ just before the test.",
+       "options": [
+        "nervous",
+        "stormy",
+        "curly",
+        "comfortable"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "The school _______ tells us when every lesson starts.",
+       "options": [
+        "notebook",
+        "timetable",
+        "backpack",
+        "ruler"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.box4_1",
+     "page": 4,
+     "title": "1 Vocabulary",
+     "titleAr": "المفردات",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "1 Vocabulary"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p4_1_vocabulary.png"
+    },
+    {
+     "id": "W.Vocabu3",
+     "page": 5,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": null,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "from",
+        "of",
+        "at"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "by",
+        "with",
+        "from"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "because",
+        "but",
+        "or"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "swim",
+        "swimming",
+        "swims"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "join",
+        "joins",
+        "joining"
+       ]
+      }
+     ],
+     "passage": "Sara is a new student in Grade 8. She comes (1) ______ Oman. Every morning she walks to school (2) ______ her friend Huda. Her favourite subject is science (3) ______ she loves experiments. At the weekend, she often goes (4) ______ with her family near the sea. This year, she is going to (5) ______ the art club.",
+     "noKey": true
+    },
+    {
+     "id": "W.Vocabu2",
+     "page": 5,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": null,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Our class is making a school _______ about sports and science."
+      },
+      {
+       "n": 2,
+       "stem": "We must look after our _______ and keep it clean."
+      },
+      {
+       "n": 3,
+       "stem": "The children want to read stories about _______ in faraway lands."
+      },
+      {
+       "n": 4,
+       "stem": "Manar likes to _______ and make her own clothes."
+      },
+      {
+       "n": 5,
+       "stem": "The weather was _______, with heavy rain and strong winds."
+      },
+      {
+       "n": 6,
+       "stem": "A good _______ works together and helps everyone."
+      }
+     ],
+     "wordbox": [
+      "magazine",
+      "planet",
+      "adventure",
+      "design",
+      "stormy",
+      "team"
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Listen2",
+     "page": 6,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": null,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where did Mariam travel in July?",
+       "options": [
+        "Dubai",
+        "Turkey",
+        "Egypt"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "What did Mariam learn to make?",
+       "options": [
+        "Turkish bread",
+        "a notebook",
+        "a tent"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Where did Yusuf go camping?",
+       "options": [
+        "near the sea",
+        "in the desert",
+        "in the mountains near"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "What noise did Yusuf hear in his tent?",
+       "options": [
+        "an animal",
+        "the wind",
+        "heavy rain"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "What is Yusuf going to learn next summer?",
+       "options": [
+        "diving",
+        "the piano",
+        "drawing"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "What did Mariam buy for her drawings? _______"
+      },
+      {
+       "n": 7,
+       "stem": "Who is Mariam going to visit next summer?"
+      }
+     ],
+     "audio": true,
+     "audioUrl": null,
+     "noKey": true
+    },
+    {
+     "id": "W.box6_2",
+     "page": 6,
+     "title": "3 Listening",
+     "titleAr": "الاستماع",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "3 Listening"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p6_3_listening.png"
+    },
+    {
+     "id": "W.Listen1",
+     "page": 6,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": null,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Salim's family moved to Muscat _______.",
+       "options": [
+        "last week",
+        "last month",
+        "last year"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "This year, Dana is going to _______ for the school magazine.",
+       "options": [
+        "take photographs",
+        "write articles",
+        "design the pages"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": null,
+     "noKey": true
+    },
+    {
+     "id": "W.Gramma1",
+     "page": 7,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": null,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She _______ to school by bus every day.",
+       "options": [
+        "goes",
+        "went",
+        "go"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "We _______ a great film last night.",
+       "options": [
+        "watch",
+        "watched",
+        "watches"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "While I _______ home, it started to rain.",
+       "options": [
+        "walk",
+        "was walking",
+        "walks"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "I have never _______ sushi.",
+       "options": [
+        "eaten",
+        "ate",
+        "eats"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Watch out! You _______ drop your phone!",
+       "options": [
+        "are going to",
+        "goes",
+        "went"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "I think he _______ the match tomorrow.",
+       "options": [
+        "will win",
+        "yesterday won",
+        "has win"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "They _______ football on Fridays.",
+       "options": [
+        "play",
+        "plays",
+        "playing"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "She _______ her homework when her friend phoned.",
+       "options": [
+        "does",
+        "was doing",
+        "do"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Readin1",
+     "page": 7,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": null,
+     "type": "choice",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "WOW! stands for _______.",
+       "options": [
+        "World of Wonder",
+        "World of Weather",
+        "Wonderful World"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "Who was on the WOW! Team last year?",
+       "options": [
+        "Ali, Manar, Rosie and",
+        "Majid, Frank, Bayan",
+        "Abdulaziz, Razan,"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Abdulaziz wants to read stories about _______.",
+       "options": [
+        "shopping",
+        "adventure",
+        "inventions"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Selina wants articles about _______.",
+       "options": [
+        "mobile phones",
+        "changing weather",
+        "learning techniques"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Ali moved to Muscat _______.",
+       "options": [
+        "last year",
+        "two weeks ago",
+        "in the summer holidays"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "Manar is going to _______ the magazine this year.",
+       "options": [
+        "photograph",
+        "write",
+        "design"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "Rosie's grandmother comes from _______.",
+       "options": [
+        "Poland",
+        "Argentina",
+        "Jamaica"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "Eric promises to _______ for the magazine.",
+       "options": [
+        "take photographs",
+        "design the pages",
+        "write poems"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.box7_3",
+     "page": 7,
+     "title": "5 Grammar — Tense Revision & Question Words",
+     "titleAr": "القواعد",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "5 Grammar — Tense Revision & Question Words"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p7_5_grammar_tense_revision_question_words.png"
+    },
+    {
+     "id": "W.Gramma2",
+     "page": 8,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": null,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "_______ is your teacher's name?"
+      },
+      {
+       "n": 2,
+       "stem": "_______ do you live?"
+      },
+      {
+       "n": 3,
+       "stem": "_______ is the English exam?"
+      },
+      {
+       "n": 4,
+       "stem": "_______ students are in your class?"
+      },
+      {
+       "n": 5,
+       "stem": "_______ is that boy by the door?"
+      },
+      {
+       "n": 6,
+       "stem": "_______ are you late today?"
+      }
+     ],
+     "wordbox": [
+      "Who",
+      "What",
+      "Where",
+      "When",
+      "Why",
+      "How many"
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Gramma3",
+     "page": 8,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": null,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "_______? — I'm thirteen years old."
+      },
+      {
+       "n": 2,
+       "stem": "_______? — My birthday is on 5th May."
+      },
+      {
+       "n": 3,
+       "stem": "_______? — I come from Sur."
+      },
+      {
+       "n": 4,
+       "stem": "_______? — My favourite sport is basketball."
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Challe1",
+     "page": 8,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": null,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "X Q F O O T B A L L Z K → the word is there… can you spot the others _______"
+      },
+      {
+       "n": 2,
+       "stem": "P M A G A Z I N E T W _______"
+      },
+      {
+       "n": 3,
+       "stem": "S U N A T U R E B Q _______"
+      },
+      {
+       "n": 4,
+       "stem": "K H O B B Y J D _______"
+      },
+      {
+       "n": 5,
+       "stem": "W A D V E N T U R E P _______"
+      },
+      {
+       "n": 6,
+       "stem": "T G L A S S E S M _______"
+      },
+      {
+       "n": 7,
+       "stem": "R B I R T H D A Y Q _______"
+      },
+      {
+       "n": 8,
+       "stem": "Z P L A N E T K F _______"
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.UnitQu1",
+     "page": 9,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“_______ do you go to school?” — “By bus.”",
+       "options": [
+        "How",
+        "Who",
+        "When"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "She _______ her new school last September.",
+       "options": [
+        "starts",
+        "started",
+        "start"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "A _______ tells you the times of your lessons.",
+       "options": [
+        "timetable",
+        "backpack",
+        "rubber"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "We _______ in this town since 2019.",
+       "options": [
+        "live",
+        "have lived",
+        "lives"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "He enjoys _______ in the sea.",
+       "options": [
+        "swim",
+        "swimming",
+        "swims"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.box9_4",
+     "page": 9,
+     "title": "6 Speaking",
+     "titleAr": "المحادثة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "6 Speaking"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p9_6_speaking.png"
+    },
+    {
+     "id": "W.box9_5",
+     "page": 9,
+     "title": "7 Writing — A Paragraph About Yourself",
+     "titleAr": "الكتابة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "7 Writing — A Paragraph About Yourself"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p9_7_writing_a_paragraph_about_yourself.png"
+    },
+    {
+     "id": "W.UnitQu3",
+     "page": 10,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Layla comes from _______.",
+       "options": [
+        "Muscat",
+        "Ibri",
+        "Salalah"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "Her family moved to Muscat _______.",
+       "options": [
+        "three weeks ago",
+        "three months ago",
+        "last year"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Her brother Khalid is _______ years old.",
+       "options": [
+        "thirteen",
+        "fourteen",
+        "sixteen"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Layla's mother is _______.",
+       "options": [
+        "a teacher",
+        "a doctor",
+        "an engineer"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Layla has been learning English since she was _______.",
+       "options": [
+        "five",
+        "six",
+        "seven"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "Why did Layla's family move to Muscat? _______"
+      },
+      {
+       "n": 7,
+       "stem": "What competition did Layla win last year? _______"
+      },
+      {
+       "n": 8,
+       "stem": "What does Layla like taking photographs of?"
+      },
+      {
+       "n": 9,
+       "stem": "What is Layla's favourite subject? _______"
+      },
+      {
+       "n": 10,
+       "stem": "Which club is Layla going to join? _______"
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.UnitQu2",
+     "page": 10,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I _______ a new bike last week.",
+       "options": [
+        "buy",
+        "bought",
+        "buys"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "_______ is the library?",
+       "options": [
+        "Where",
+        "Who",
+        "Why"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "He _______ TV when I arrived home.",
+       "options": [
+        "watches",
+        "was watching",
+        "watch"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "My hobby is _______ stamps from other countries.",
+       "options": [
+        "collect",
+        "collecting",
+        "collects"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "She _______ to be a doctor when she grows up.",
+       "options": [
+        "wants",
+        "yesterday",
+        "went"
+       ]
+      }
+     ],
+     "wordbox": [
+      "team",
+      "nervous",
+      "design",
+      "planet",
+      "hobby"
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Exam1",
+     "page": 11,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“_______ old are you?”",
+       "options": [
+        "How",
+        "What",
+        "Who"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "My favourite _______ is football — I play every day.",
+       "options": [
+        "sport",
+        "rubber",
+        "timetable"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "She designs and makes her own _______.",
+       "options": [
+        "clothes",
+        "maps",
+        "poems"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "We read the school _______ every month.",
+       "options": [
+        "magazine",
+        "backpack",
+        "ruler"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "He was _______ before the big match.",
+       "options": [
+        "nervous",
+        "stormy",
+        "curly"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Exam2",
+     "page": 11,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I _______ in Muscat since 2020.",
+       "options": [
+        "live",
+        "have lived",
+        "lives"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "While she _______ a book, the phone rang.",
+       "options": [
+        "was reading",
+        "reads",
+        "read every day"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "They _______ visit us next Friday, I think.",
+       "options": [
+        "will",
+        "yesterday",
+        "has"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "_______ is your best friend?",
+       "options": [
+        "Who",
+        "Where",
+        "When"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "He _______ to school by car yesterday.",
+       "options": [
+        "go",
+        "went",
+        "goes"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Exam4",
+     "page": 12,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Noura is _______ years old.",
+       "options": [
+        "thirteen",
+        "fourteen",
+        "fifteen"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "Noura comes from _______.",
+       "options": [
+        "Rustaq",
+        "Ibri",
+        "Sur"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Her camera was a birthday present from _______.",
+       "options": [
+        "her father",
+        "her uncle",
+        "her teacher"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Noura loves taking photographs of _______.",
+       "options": [
+        "cars",
+        "birds",
+        "buildings"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "She takes photographs early on _______.",
+       "options": [
+        "Fridays",
+        "Mondays",
+        "Sundays"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "Her winning photograph showed _______.",
+       "options": [
+        "a heron",
+        "an eagle",
+        "a falcon"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "Some of her photographs were printed in _______.",
+       "options": [
+        "a newspaper",
+        "the school magazine",
+        "a book"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "In the future, Noura wants to be _______.",
+       "options": [
+        "a vet",
+        "a wildlife photographer",
+        "a journalist"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "W.Exam3",
+     "page": 12,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The book club started in September."
+      },
+      {
+       "n": 2,
+       "stem": "The club meets on Thursdays."
+      },
+      {
+       "n": 3,
+       "stem": "There are twenty-four members in the club."
+      },
+      {
+       "n": 4,
+       "stem": "In October, the members read a science book."
+      },
+      {
+       "n": 5,
+       "stem": "The members choose the next book by voting."
+      },
+      {
+       "n": 6,
+       "stem": "The club meets in a classroom."
+      },
+      {
+       "n": 7,
+       "stem": "New members can join the club."
+      }
+     ],
+     "noKey": true
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "title": "Unit 1",
+   "titleAr": "الوحدة 1",
+   "exercises": [
+    {
+     "id": "1.box16_6",
+     "page": 16,
+     "title": "1 Vocabulary",
+     "titleAr": "المفردات",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "1 Vocabulary"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p16_1_vocabulary.png"
+    },
+    {
+     "id": "1.Vocabu3",
+     "page": 17,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "drought",
+        "flood",
+        "heatwave",
+        "snowstorm"
+       ],
+       "key": 1,
+       "key_text": "flood"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "climate change",
+        "renewable energy",
+        "a sponsored walk",
+        "a habitat"
+       ],
+       "key": 0,
+       "key_text": "climate change"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "emergency",
+        "endangered",
+        "renewable",
+        "shallow"
+       ],
+       "key": 0,
+       "key_text": "emergency"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "gases",
+        "forests",
+        "fuels",
+        "species"
+       ],
+       "key": 1,
+       "key_text": "forests"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "litter",
+        "lightning",
+        "soil",
+        "light"
+       ],
+       "key": 0
+      }
+     ],
+     "passage": "Our town is close to the sea, and every winter we have strong winds and heavy rain. Last year, a terrible (1) ______ destroyed twenty houses near the beach. The water came into the streets, and families had to leave their homes. Events like this happen because of (2) ______. Hotter air holds more water, so storms become stronger. We cannot stop the weather, but we can prepare. Every family needs an (3) ______ bag with food, water and a torch. We must also protect nature: when people cut down (4) ______, the soil washes away and floods get worse. Finally, we should teach children not to drop (5) ______ in the street, because it blocks the drains and makes flooding"
+    },
+    {
+     "id": "1.Vocabu1",
+     "page": 17,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A long period with no rain is a _______.",
+       "options": [
+        "heatwave",
+        "drought",
+        "flood",
+        "hailstorm"
+       ],
+       "key": 1,
+       "key_text": "drought"
+      },
+      {
+       "n": 2,
+       "stem": "We must _______ plastic, glass and paper so we can use them again.",
+       "options": [
+        "destroy",
+        "waste",
+        "recycle",
+        "burn"
+       ],
+       "key": 2,
+       "key_text": "recycle"
+      },
+      {
+       "n": 3,
+       "stem": "A huge wave in the sea after an earthquake is a _______.",
+       "options": [
+        "cyclone",
+        "sandstorm",
+        "tsunami",
+        "tornado"
+       ],
+       "key": 2,
+       "key_text": "tsunami"
+      },
+      {
+       "n": 4,
+       "stem": "Cars and factories burn _______ such as oil and gas.",
+       "options": [
+        "fossil fuels",
+        "renewable energy",
+        "soil",
+        "species"
+       ],
+       "key": 0,
+       "key_text": "fossil fuels"
+      },
+      {
+       "n": 5,
+       "stem": "Turtles are in danger because they eat plastic bags that look like _______.",
+       "options": [
+        "trees",
+        "jellyfish",
+        "leopards",
+        "hailstones"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Vocabu2",
+     "page": 17,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The leopard's _______ is the mountains of Dhofar.",
+       "key": "habitat",
+       "key_text": "habitat"
+      },
+      {
+       "n": 2,
+       "stem": "Always _______ when you leave a room to save energy.",
+       "key": "switch off lights",
+       "key_text": "switch off lights"
+      },
+      {
+       "n": 3,
+       "stem": "Volunteers will _______ on the beach on Saturday morning.",
+       "key": "pick up rubbish",
+       "key_text": "pick up rubbish"
+      },
+      {
+       "n": 4,
+       "stem": "_______ is making summers hotter all over the world.",
+       "key": "Global warming",
+       "key_text": "Global warming"
+      },
+      {
+       "n": 5,
+       "stem": "The weather centre sent a _______ about the coming cyclone."
+      }
+     ]
+    },
+    {
+     "id": "1.Vocabu4",
+     "page": 18,
+     "title": "Vocabulary Exercises D",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Burning fossil fuels increases _______ in the air.",
+       "options": [
+        "gases",
+        "trees",
+        "bins",
+        "waves"
+       ],
+       "key": 0,
+       "key_text": "gases"
+      },
+      {
+       "n": 2,
+       "stem": "During a _______, balls of ice fall from the sky.",
+       "options": [
+        "drought",
+        "hailstorm",
+        "heatwave",
+        "tsunami"
+       ],
+       "key": 1,
+       "key_text": "hailstorm"
+      },
+      {
+       "n": 3,
+       "stem": "This happens _______ the cutting down of forests.",
+       "options": [
+        "because of",
+        "instead of",
+        "in front of",
+        "next to"
+       ],
+       "key": 0,
+       "key_text": "because of"
+      },
+      {
+       "n": 4,
+       "stem": "A _______ is a very strong wind that turns in a circle over land.",
+       "options": [
+        "volcano",
+        "tornado",
+        "flood",
+        "forest fire"
+       ],
+       "key": 1,
+       "key_text": "tornado"
+      },
+      {
+       "n": 5,
+       "stem": "Eight _______ tonnes of plastic enter the ocean every year.",
+       "options": [
+        "hundred",
+        "thousand",
+        "million",
+        "billion"
+       ],
+       "key": 2
+      }
+     ]
+    },
+    {
+     "id": "1.Listen3",
+     "page": 19,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The students' plan is about saving the _______.",
+       "options": [
+        "Arabian oryx",
+        "Arabian leopard"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "There are fewer than _______ Arabian leopards left in the wild.",
+       "options": [
+        "two hundred",
+        "two thousand"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "For step two, the students will collect money with _______.",
+       "options": [
+        "a school play",
+        "a sponsored walk"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "The wildlife officer will talk to _______.",
+       "options": [
+        "hunters",
+        "farmers"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The students will put up posters _______.",
+       "options": [
+        "only at school",
+        "at school and in their town"
+       ],
+       "key": 1
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "1.Listen1",
+     "page": 19,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Dr Haddad studies natural disasters caused by _______.",
+       "options": [
+        "people",
+        "nature"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Dr Haddad studies _______ most.",
+       "options": [
+        "floods",
+        "earthquakes",
+        "volcanoes"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "On the island, _______ villages were covered with ash.",
+       "options": [
+        "two",
+        "three"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Scientists warned the people _______ before the volcano happened.",
+       "options": [
+        "two hours",
+        "two days"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Dr Haddad says a flooded road is dangerous because the water _______.",
+       "options": [
+        "is very cold",
+        "looks shallow"
+       ],
+       "key": 1
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "1.Listen2",
+     "page": 19,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The tiny pieces of plastic in the sea _______.",
+       "options": [
+        "disappear quickly",
+        "never really disappear"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Turtles eat plastic bags because the bags look like _______.",
+       "options": [
+        "fish",
+        "sea plants",
+        "jellyfish"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "Students in the coastal town collected over _______ plastic bottles in one",
+       "options": [
+        "four hundred",
+        "four thousand"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "What did local shops stop giving to customers?",
+       "key": "free plastic bags",
+       "key_text": "free plastic bags"
+      },
+      {
+       "n": 5,
+       "stem": "Which animals feed small pieces of plastic to their babies?",
+       "key": "Birds",
+       "key_text": "Birds"
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "1.Gramma1",
+     "page": 20,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You _______ throw plastic into the sea. It kills turtles.",
+       "options": [
+        "mustn't",
+        "needn't",
+        "should",
+        "need to"
+       ],
+       "key": 0,
+       "key_text": "mustn't"
+      },
+      {
+       "n": 2,
+       "stem": "We _______ save water during a drought. Every litre is important.",
+       "options": [
+        "mustn't",
+        "must",
+        "needn't",
+        "shouldn't"
+       ],
+       "key": 1,
+       "key_text": "must"
+      },
+      {
+       "n": 3,
+       "stem": "You _______ buy a ticket for the beach clean-up. It is free.",
+       "options": [
+        "must",
+        "mustn't",
+        "needn't",
+        "should"
+       ],
+       "key": 2,
+       "key_text": "needn't"
+      },
+      {
+       "n": 4,
+       "stem": "Students _______ switch off the lights when they leave the classroom.",
+       "options": [
+        "shouldn't",
+        "need to",
+        "needn't",
+        "mustn't"
+       ],
+       "key": 1,
+       "key_text": "need to"
+      },
+      {
+       "n": 5,
+       "stem": "You _______ leave food out in the mountains. It attracts wild animals.",
+       "options": [
+        "need to",
+        "should",
+        "must",
+        "shouldn't"
+       ],
+       "key": 3,
+       "key_text": "shouldn't"
+      }
+     ]
+    },
+    {
+     "id": "1.Readin1",
+     "page": 20,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The report says that by 2050 there will be more plastic True ○ False ○ _______",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "Only 5% of the plastic we make is recycled.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 3,
+       "stem": "We made twenty times more plastic 50 years ago than True ○ False ○ _______",
+       "key": "False (we make twenty times MORE than 50 years",
+       "key_text": "False (we make twenty times MORE than 50 years"
+      },
+      {
+       "n": 4,
+       "stem": "Every year, 8 million tonnes of plastic pollution go into True ○ False ○ _______",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 5,
+       "stem": "Small pieces of plastic are safe for turtles and seals.",
+       "key": "False (small pieces can kill fish and are dangerous to",
+       "key_text": "False (small pieces can kill fish and are dangerous to"
+      },
+      {
+       "n": 6,
+       "stem": "The report told businesses and governments to work _______",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "The report said plastic should sometimes end up in the True ○ False ○ _______",
+       "key": "False (plastic should NEVER end up in the",
+       "key_text": "False (plastic should NEVER end up in the"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma2",
+     "page": 21,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“Where do the leopards live?” the teacher asked us. → The teacher asked _______",
+       "key": "The teacher asked us where the leopards lived",
+       "key_text": "The teacher asked us where the leopards lived"
+      },
+      {
+       "n": 2,
+       "stem": "“Did you recycle the bottles?” Mum asked me. → Mum asked me _______",
+       "key": "Mum asked me if I",
+       "key_text": "Mum asked me if I"
+      },
+      {
+       "n": 3,
+       "stem": "“How much plastic goes into the sea?” Sara asked. → Sara asked _______",
+       "key": "Sara asked how much plastic went into the",
+       "key_text": "Sara asked how much plastic went into the"
+      },
+      {
+       "n": 4,
+       "stem": "“Can we help the turtles?” the boys asked. → The boys asked _______",
+       "key": "The boys asked if they could help the turtles",
+       "key_text": "The boys asked if they could help the turtles"
+      },
+      {
+       "n": 5,
+       "stem": "“When will the storm arrive?” Ali asked. → Ali asked _______",
+       "key": "Ali asked when",
+       "key_text": "Ali asked when"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma3",
+     "page": 21,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "“Close the windows before the storm.” Dad told us _______",
+       "key": "Dad told us to close the windows before the storm",
+       "key_text": "Dad told us to close the windows before the storm"
+      },
+      {
+       "n": 2,
+       "stem": "“Don't touch the baby turtles.” The officer told the children _______",
+       "key": "The officer told",
+       "key_text": "The officer told"
+      },
+      {
+       "n": 3,
+       "stem": "“Put your litter in the bin.” The teacher told us _______",
+       "key": "The teacher told us to put",
+       "key_text": "The teacher told us to put"
+      },
+      {
+       "n": 4,
+       "stem": "“Don't waste water.” Grandma told me _______",
+       "key": "Grandma told me not to waste water",
+       "key_text": "Grandma told me not to waste water"
+      },
+      {
+       "n": 5,
+       "stem": "“Switch off the computer.” Mr. Ayman told Sami _______",
+       "key": "Mr",
+       "key_text": "Mr"
+      }
+     ]
+    },
+    {
+     "id": "1.Gramma4",
+     "page": 21,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 3,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Your friend leaves the tap running while he brushes his teeth.",
+       "options": [
+        "I think you should turn off the tap.",
+        "Perhaps you ought to buy a new tap."
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Your sister throws plastic bottles in the street bin with the rubbish.",
+       "options": [
+        "You mustn't recycle bottles.",
+        "I think you should put bottles in the"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Your class wants to help an endangered animal.",
+       "options": [
+        "You need to adopt one animal and",
+        "I think you should forget about"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "1.Challe1",
+     "page": 22,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": 5,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "cyclone · tornado · drought · sandstorm _______",
+       "key": "drought (the others are wind/water events that happen suddenly; a",
+       "key_text": "drought (the others are wind/water events that happen suddenly; a"
+      },
+      {
+       "n": 2,
+       "stem": "recycle · plant trees · waste energy · save water _______"
+      },
+      {
+       "n": 3,
+       "stem": "volcano · flood · tsunami · jellyfish _______"
+      },
+      {
+       "n": 4,
+       "stem": "must · need to · shouldn't · yesterday _______"
+      },
+      {
+       "n": 5,
+       "stem": "thousand · million · hundred · habitat _______"
+      }
+     ]
+    },
+    {
+     "id": "1.box22_7",
+     "page": 22,
+     "title": "6 Speaking",
+     "titleAr": "المحادثة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "6 Speaking"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p22_6_speaking.png"
+    },
+    {
+     "id": "1.box22_8",
+     "page": 22,
+     "title": "7 Writing — A report on a survey",
+     "titleAr": "الكتابة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "7 Writing — A report on a survey"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p22_7_writing_a_report_on_a_survey.png"
+    },
+    {
+     "id": "1.UnitQu1",
+     "page": 23,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A _______ is a long, hot period with no rain.",
+       "options": [
+        "flood",
+        "drought",
+        "hailstorm",
+        "cyclone"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "You _______ feed wild animals. It can make them ill.",
+       "options": [
+        "must",
+        "need to",
+        "shouldn't",
+        "needn't"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "“Don't drop litter,” the teacher told us. → The teacher told us _______ litter.",
+       "options": [
+        "to not drop",
+        "not to drop",
+        "don't drop",
+        "not drop"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "She asked me where _______.",
+       "options": [
+        "do I live",
+        "I live",
+        "I lived",
+        "live I"
+       ],
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "Burning _______ causes air pollution.",
+       "options": [
+        "renewable energy",
+        "fossil fuels",
+        "soil",
+        "habitats"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Exam2",
+     "page": 24,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A spinning wind that can destroy houses is a _______.",
+       "options": [
+        "tornado",
+        "drought",
+        "flood",
+        "heatwave"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "We should _______ rubbish from the beach, not leave it there.",
+       "options": [
+        "pick up",
+        "waste",
+        "destroy",
+        "burn"
+       ],
+       "key": 0
+      },
+      {
+       "n": 3,
+       "stem": "The place where an animal lives naturally is its _______.",
+       "options": [
+        "species",
+        "habitat",
+        "fuel",
+        "soil"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "_______ energy comes from the sun and the wind.",
+       "options": [
+        "Fossil",
+        "Renewable",
+        "Wasted",
+        "Shallow"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Cutting down forests is _______ the soil.",
+       "options": [
+        "causing floods in",
+        "bad for",
+        "good for",
+        "instead of"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Exam1",
+     "page": 24,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Kareem Aziz works at _______.",
+       "options": [
+        "a school",
+        "the National Weather Centre"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "A drought happens when a place has _______ for a long time.",
+       "options": [
+        "strong winds",
+        "no rain"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Some villages waited _______ for real rain.",
+       "options": [
+        "five weeks",
+        "five months"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "A dripping tap can waste _______ litres of water in one day.",
+       "options": [
+        "two",
+        "twelve",
+        "twenty"
+       ],
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "The school in the talk used rainwater for _______.",
+       "options": [
+        "drinking",
+        "its trees"
+       ],
+       "key": 1
+      },
+      {
+       "n": 6,
+       "stem": "What should people fix at once at home?",
+       "key": "leaking taps",
+       "key_text": "leaking taps"
+      },
+      {
+       "n": 7,
+       "stem": "What should we turn off while we brush our teeth?",
+       "key": "the tap",
+       "key_text": "the tap"
+      },
+      {
+       "n": 8,
+       "stem": "Where can students collect rainwater at school?",
+       "key": "(in) tanks",
+       "key_text": "(in) tanks"
+      },
+      {
+       "n": 9,
+       "stem": "What kind of showers should we take?",
+       "key": "short",
+       "key_text": "short"
+      },
+      {
+       "n": 10,
+       "stem": "What makes droughts worse, according to the talk?",
+       "key": "climate change",
+       "key_text": "climate change"
+      }
+     ]
+    },
+    {
+     "id": "1.Exam3",
+     "page": 25,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You _______ swim in the sea during a storm. It is forbidden.",
+       "options": [
+        "needn't",
+        "mustn't",
+        "should",
+        "need to"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "He asked me _______ I had seen the volcano.",
+       "options": [
+        "did",
+        "if",
+        "that",
+        "what time is"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The guide told us _______ the coral.",
+       "options": [
+        "not touch",
+        "to not touching",
+        "not to touch",
+        "don't touch"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "We _______ wear boots in the mountains. It is necessary.",
+       "options": [
+        "need to",
+        "needn't",
+        "shouldn't",
+        "mustn't"
+       ],
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "Sara asked where _______.",
+       "options": [
+        "is the centre",
+        "the centre was",
+        "was the centre",
+        "the centre is yesterday"
+       ],
+       "key": 1
+      }
+     ]
+    },
+    {
+     "id": "1.Exam4",
+     "page": 26,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Rain fell many times during the hot summer two years True ○ False ○ _______"
+      },
+      {
+       "n": 2,
+       "stem": "The river became so low that only stones and dry mud True ○ False ○ _______"
+      },
+      {
+       "n": 3,
+       "stem": "The farmers' trees needed water every day."
+      },
+      {
+       "n": 4,
+       "stem": "Buying water in tanks was cheap for the families."
+      },
+      {
+       "n": 5,
+       "stem": "Students in the project taught younger children to take True ○ False ○ _______"
+      },
+      {
+       "n": 6,
+       "stem": "The village built three tanks to catch rainwater.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "This summer, the farmers used the saved water for _______",
+       "key": "True",
+       "key_text": "True"
+      }
+     ]
+    },
+    {
+     "id": "1.Exam5",
+     "page": 27,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": null,
+     "type": "choice",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The students arrived at the beach at _______.",
+       "options": [
+        "six o'clock",
+        "ten o'clock"
+       ]
+      },
+      {
+       "n": 2,
+       "stem": "The students went to the beach to _______.",
+       "options": [
+        "swim",
+        "clean it"
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "Green turtles lay their _______ on this beach.",
+       "options": [
+        "eggs",
+        "food"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "A turtle can mistake a plastic bag for _______.",
+       "options": [
+        "a fish",
+        "a jellyfish"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "One team put up signs asking visitors to _______.",
+       "options": [
+        "feed the turtles",
+        "take their litter home"
+       ]
+      },
+      {
+       "n": 6,
+       "stem": "The students filled _______ large bags.",
+       "options": [
+        "forty",
+        "sixty-three"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "The biggest surprise in the sand was _______.",
+       "options": [
+        "a boat",
+        "an old bicycle"
+       ]
+      },
+      {
+       "n": 8,
+       "stem": "The school plans to visit the beach _______.",
+       "options": [
+        "every week",
+        "every term"
+       ]
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "1.Extra1",
+     "page": 28,
+     "title": "Extra A",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "choice",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Ice at the poles is melting. This is _______ sea levels to rise.",
+       "options": [
+        "causing",
+        "caused by",
+        "instead of",
+        "because"
+       ],
+       "key": 0,
+       "key_text": "causing"
+      },
+      {
+       "n": 2,
+       "stem": "She asked me _______ I had planted the tree.",
+       "options": [
+        "did",
+        "if",
+        "that I",
+        "what time"
+       ],
+       "key": 1,
+       "key_text": "if"
+      },
+      {
+       "n": 3,
+       "stem": "The ranger told visitors _______ fires in the forest.",
+       "options": [
+        "not light",
+        "to not lighting",
+        "not to light",
+        "don't light"
+       ],
+       "key": 2,
+       "key_text": "not to light"
+      },
+      {
+       "n": 4,
+       "stem": "During a _______, the sky is full of sand and you cannot see the road.",
+       "options": [
+        "hailstorm",
+        "sandstorm",
+        "snowstorm",
+        "heatwave"
+       ],
+       "key": 1,
+       "key_text": "sandstorm"
+      },
+      {
+       "n": 5,
+       "stem": "You _______ use your phone during the exam. It is not allowed.",
+       "options": [
+        "mustn't",
+        "needn't",
+        "should",
+        "need to"
+       ],
+       "key": 0,
+       "key_text": "mustn't"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra2",
+     "page": 29,
+     "title": "Extra B",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "There are about 65,000 _______ of trees in the world.",
+       "key": "species",
+       "key_text": "species"
+      },
+      {
+       "n": 2,
+       "stem": "Eight million _______ of plastic enter the sea every year.",
+       "key": "tonnes",
+       "key_text": "tonnes"
+      },
+      {
+       "n": 3,
+       "stem": "Plants cannot grow in this dry _______.",
+       "key": "soil",
+       "key_text": "soil"
+      },
+      {
+       "n": 4,
+       "stem": "Please _______ the computer when you finish.",
+       "key": "switch off",
+       "key_text": "switch off"
+      },
+      {
+       "n": 5,
+       "stem": "This happens _______ of the burning of fossil fuels.",
+       "key": "because",
+       "key_text": "because"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra3",
+     "page": 29,
+     "title": "Extra C",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "\"Where does the river start?\" Huda asked. → Huda asked _______",
+       "key": "Huda asked where the river started",
+       "key_text": "Huda asked where the river started"
+      },
+      {
+       "n": 2,
+       "stem": "\"Did you see the sandstorm?\" Omar asked me. → Omar asked me _______",
+       "key": "Omar asked me if I had seen the sandstorm",
+       "key_text": "Omar asked me if I had seen the sandstorm"
+      },
+      {
+       "n": 3,
+       "stem": "\"Don't pick the flowers.\" The guide told us _______",
+       "key": "The guide told us not to pick the flowers",
+       "key_text": "The guide told us not to pick the flowers"
+      },
+      {
+       "n": 4,
+       "stem": "\"Bring your gloves for the clean-up.\" Mr. Ayman told us _______",
+       "key": "Mr. Ayman told us to bring our gloves for the clean-up",
+       "key_text": "Mr. Ayman told us to bring our gloves for the clean-up"
+      },
+      {
+       "n": 5,
+       "stem": "\"How many turtles are there?\" The boy asked. → The boy asked _______",
+       "key": "The boy asked how many turtles there were",
+       "key_text": "The boy asked how many turtles there were"
+      }
+     ]
+    },
+    {
+     "id": "1.Extra4",
+     "page": 29,
+     "title": "Extra D",
+     "titleAr": "تدريب إضافي",
+     "marks": 5,
+     "type": "typed",
+     "shape": "extra",
+     "items": [
+      {
+       "n": 1,
+       "stem": "8,000,000 tonnes → _______",
+       "key": "eight million tonnes",
+       "key_text": "eight million tonnes"
+      },
+      {
+       "n": 2,
+       "stem": "200 leopards → _______",
+       "key": "two hundred leopards",
+       "key_text": "two hundred leopards"
+      },
+      {
+       "n": 3,
+       "stem": "1,500 students → _______",
+       "key": "one thousand five hundred students",
+       "key_text": "one thousand five hundred students"
+      },
+      {
+       "n": 4,
+       "stem": "63 bags → _______",
+       "key": "sixty-three bags",
+       "key_text": "sixty-three bags"
+      },
+      {
+       "n": 5,
+       "stem": "2050 (the year) → _______",
+       "key": "twenty fifty",
+       "key_text": "twenty fifty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "title": "Unit 2",
+   "titleAr": "الوحدة 2",
+   "exercises": [
+    {
+     "id": "2.box31_9",
+     "page": 31,
+     "title": "1 Vocabulary",
+     "titleAr": "المفردات",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "1 Vocabulary"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p31_1_vocabulary.png"
+    },
+    {
+     "id": "2.Vocabu3",
+     "page": 32,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "sandboarding",
+        "diving",
+        "water skiing"
+       ],
+       "key": 0,
+       "key_text": "sandboarding"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "sunset",
+        "sunrise",
+        "tide"
+       ],
+       "key": 1,
+       "key_text": "sunrise"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "scenery",
+        "helmet",
+        "compass"
+       ],
+       "key": 0,
+       "key_text": "scenery"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "valley",
+        "campsite",
+        "bay"
+       ],
+       "key": 1,
+       "key_text": "campsite"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "adventure",
+        "equipment",
+        "goal"
+       ],
+       "key": 0
+      }
+     ],
+     "passage": "the correct option. Last weekend, Sami went (1) ______ in the desert with his cousin. They woke up very early to watch the (2) ______, then climbed a high sand dune. The (3) ______ all around them was beautiful — sand, sky and silence. In the afternoon the wind became strong, so they went back to their (4) ______ beside a small wood. Sami said it was the best (5) ______ of his life!"
+    },
+    {
+     "id": "2.Vocabu1",
+     "page": 32,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "In _______, you go down a high rock or cliff on a rope.",
+       "options": [
+        "abseiling",
+        "caving",
+        "diving",
+        "go-karting"
+       ],
+       "key": 0,
+       "key_text": "abseiling"
+      },
+      {
+       "n": 2,
+       "stem": "We watched the _______ from the top of the hill — the sky turned gold and",
+       "options": [
+        "tide",
+        "sunset",
+        "scenery",
+        "valley"
+       ],
+       "key": 1,
+       "key_text": "sunset"
+      },
+      {
+       "n": 3,
+       "stem": "A _______ is a small book or leaflet that tries to sell you something.",
+       "options": [
+        "compass",
+        "brochure",
+        "helmet",
+        "guidebook"
+       ],
+       "key": 1,
+       "key_text": "brochure"
+      },
+      {
+       "n": 4,
+       "stem": "The boat sailed across the quiet _______ and stopped near the beach.",
+       "options": [
+        "field",
+        "dune",
+        "bay",
+        "wood"
+       ],
+       "key": 2,
+       "key_text": "bay"
+      },
+      {
+       "n": 5,
+       "stem": "Before the climb, the instructor checked all our _______ twice.",
+       "options": [
+        "equipment",
+        "scenery",
+        "habitat",
+        "competition"
+       ],
+       "key": 0,
+       "key_text": "equipment"
+      }
+     ]
+    },
+    {
+     "id": "2.Vocabu2",
+     "page": 32,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We slept in a _______ at the campsite beside the wood.",
+       "key": "tent",
+       "key_text": "tent"
+      },
+      {
+       "n": 2,
+       "stem": "Always wear a _______ when you go mountain biking.",
+       "key": "helmet",
+       "key_text": "helmet"
+      },
+      {
+       "n": 3,
+       "stem": "With a _______, you always know which way is north.",
+       "key": "compass",
+       "key_text": "compass"
+      },
+      {
+       "n": 4,
+       "stem": "We could not swim in the morning because the _______ was too low.",
+       "key": "tide",
+       "key_text": "tide"
+      },
+      {
+       "n": 5,
+       "stem": "The climbers stood at the top of the _______ and looked down at the sea.",
+       "key": "cliff",
+       "key_text": "cliff"
+      }
+     ]
+    },
+    {
+     "id": "2.box33_10",
+     "page": 33,
+     "title": "3 Listening",
+     "titleAr": "الاستماع",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "3 Listening"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p33_3_listening.png"
+    },
+    {
+     "id": "2.Listen1",
+     "page": 33,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Fahad's class is going to camp _______.",
+       "options": [
+        "beside a wadi, near a big field",
+        "beside the sea",
+        "in the middle of a desert",
+        "inside a wood"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Before the trip, Fahad has already _______.",
+       "options": [
+        "bought a new compass",
+        "put up his tent in the garden",
+        "cooked dinner outside",
+        "climbed the hill"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Fahad is going to borrow _______ from his grandfather.",
+       "options": [
+        "a warm jacket",
+        "a torch",
+        "an old compass",
+        "a tent"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "The bus leaves at _______ in the morning.",
+       "options": [
+        "five",
+        "six",
+        "seven",
+        "eight"
+       ],
+       "key": 1,
+       "key_text": "six"
+      },
+      {
+       "n": 5,
+       "stem": "Last year, Fahad hurt himself because he _______.",
+       "options": [
+        "fell off his bike",
+        "ran in the dark and cut himself on a",
+        "fell down a cliff",
+        "burnt his hand cooking"
+       ],
+       "key": 1
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "2.Readin1",
+     "page": 34,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The brochure was written to _______.",
+       "options": [
+        "teach readers about animals",
+        "get readers to book an adventure",
+        "tell a story about a holiday",
+        "warn readers about dangerous"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "On a safari adventure, you can see oryx in _______.",
+       "options": [
+        "India",
+        "Africa",
+        "Oman",
+        "Australia"
+       ],
+       "key": 2,
+       "key_text": "Oman"
+      },
+      {
+       "n": 3,
+       "stem": "The safari tour groups are _______, so you can get close to the animals.",
+       "options": [
+        "small",
+        "large",
+        "very fast",
+        "for experts only"
+       ],
+       "key": 0,
+       "key_text": "small"
+      },
+      {
+       "n": 4,
+       "stem": "According to the brochure, you can go diving in _______.",
+       "options": [
+        "Mexico",
+        "Oman",
+        "Spain",
+        "Australia"
+       ],
+       "key": 3,
+       "key_text": "Australia"
+      },
+      {
+       "n": 5,
+       "stem": "The brochure offers sandboarding in _______.",
+       "options": [
+        "Oman",
+        "Mexico",
+        "Nepal",
+        "India"
+       ],
+       "key": 0,
+       "key_text": "Oman"
+      },
+      {
+       "n": 6,
+       "stem": "All the climbing adventures are run by _______.",
+       "options": [
+        "local farmers",
+        "expert climbers",
+        "the visitors themselves",
+        "tour guides from Spain"
+       ],
+       "key": "b (expert",
+       "key_text": "b (expert"
+      },
+      {
+       "n": 7,
+       "stem": "You can try gentle hill climbing in _______.",
+       "options": [
+        "the Himalayas in Nepal",
+        "Spain",
+        "the Salalah Mountains in Oman",
+        "Mexico"
+       ],
+       "key": 2,
+       "key_text": "the Salalah Mountains"
+      },
+      {
+       "n": 8,
+       "stem": "On a polar adventure, penguins keep themselves warm in _______.",
+       "options": [
+        "the Arctic",
+        "the Antarctic",
+        "Africa",
+        "India"
+       ],
+       "key": 1,
+       "key_text": "the Antarctic"
+      }
+     ]
+    },
+    {
+     "id": "2.Listen2",
+     "page": 34,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The first activity of the week, on Monday, is _______.",
+       "options": [
+        "caving",
+        "rock climbing",
+        "abseiling",
+        "paragliding"
+       ],
+       "key": 1,
+       "key_text": "rock climbing"
+      },
+      {
+       "n": 2,
+       "stem": "For caving on Tuesday, you must bring _______.",
+       "options": [
+        "a swimsuit",
+        "skis",
+        "a torch",
+        "a camera"
+       ],
+       "key": 2,
+       "key_text": "a torch"
+      },
+      {
+       "n": 3,
+       "stem": "Diving happens on _______.",
+       "options": [
+        "Wednesday morning",
+        "Thursday afternoon",
+        "Friday morning",
+        "Monday afternoon"
+       ],
+       "key": 1,
+       "key_text": "Thursday afternoon"
+      },
+      {
+       "n": 4,
+       "stem": "Where do they watch the sunrise on Friday?",
+       "key": "From",
+       "key_text": "From"
+      },
+      {
+       "n": 5,
+       "stem": "What must you never do by yourself?",
+       "key": "(Do) an extreme sport — accept “an extreme sport”",
+       "key_text": "(Do) an extreme sport — accept “an extreme sport”"
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "2.Listen3",
+     "page": 34,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Bilal would rather go _______.",
+       "options": [
+        "sandboarding",
+        "mountain biking",
+        "diving",
+        "caving"
+       ],
+       "key": 1,
+       "key_text": "mountain biking"
+      },
+      {
+       "n": 2,
+       "stem": "Bilal does not want to go sandboarding because he _______.",
+       "options": [
+        "has no board",
+        "hurt himself when he fell off the",
+        "is scared of the desert",
+        "went last weekend"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The bike track is _______.",
+       "options": [
+        "in the south of the valley",
+        "beside the bay",
+        "in the north of the valley, near the",
+        "on top of a hill"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "They are going to start at _______.",
+       "options": [
+        "eight in the morning",
+        "nine in the morning",
+        "ten in the morning",
+        "midday"
+       ],
+       "key": 1,
+       "key_text": "nine"
+      },
+      {
+       "n": 5,
+       "stem": "Bilal is going to bring _______.",
+       "options": [
+        "the sandwiches",
+        "a tent and a torch",
+        "the water and fruit",
+        "a compass"
+       ],
+       "key": 2,
+       "key_text": "the water and fruit"
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "2.Gramma1",
+     "page": 35,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I fell off my bike and hurt _______.",
+       "options": [
+        "me",
+        "myself",
+        "himself",
+        "mine"
+       ],
+       "key": 1,
+       "key_text": "myself"
+      },
+      {
+       "n": 2,
+       "stem": "The children made the sandwiches _______ — nobody helped them.",
+       "options": [
+        "themselves",
+        "theirselves",
+        "them",
+        "himself"
+       ],
+       "key": 0,
+       "key_text": "themselves"
+      },
+      {
+       "n": 3,
+       "stem": "Sara taught _______ to surfboard by watching videos.",
+       "options": [
+        "her",
+        "herself",
+        "himself",
+        "itself"
+       ],
+       "key": 1,
+       "key_text": "herself"
+      },
+      {
+       "n": 4,
+       "stem": "“Did you build this tent alone?” — “Yes, I put it up all by _______.”",
+       "options": [
+        "me",
+        "myself",
+        "itself",
+        "ourselves"
+       ],
+       "key": 1,
+       "key_text": "myself"
+      },
+      {
+       "n": 5,
+       "stem": "The cat hurt _______ when it fell out of the tree.",
+       "options": [
+        "itself",
+        "himself",
+        "herself",
+        "themselves"
+       ],
+       "key": 0,
+       "key_text": "itself"
+      }
+     ]
+    },
+    {
+     "id": "2.box35_11",
+     "page": 35,
+     "title": "5 Grammar — Reflexive Pronouns & the Past Perfect",
+     "titleAr": "القواعد",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "5 Grammar — Reflexive Pronouns & the Past Perfect"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p35_5_grammar_reflexive_pronouns_the_past_perfect.png"
+    },
+    {
+     "id": "2.Gramma2",
+     "page": 36,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We really enjoyed _______ on the adventure holiday.",
+       "key": "ourselves",
+       "key_text": "ourselves"
+      },
+      {
+       "n": 2,
+       "stem": "He cut _______ while he was cooking dinner at the campsite.",
+       "key": "himself",
+       "key_text": "himself"
+      },
+      {
+       "n": 3,
+       "stem": "Boys, please look after _______ on the cliff path.",
+       "key": "yourselves",
+       "key_text": "yourselves"
+      },
+      {
+       "n": 4,
+       "stem": "My little sister dressed _______ this morning — she is only four!",
+       "key": "herself",
+       "key_text": "herself"
+      },
+      {
+       "n": 5,
+       "stem": "I made this poster all by _______.",
+       "key": "myself",
+       "key_text": "myself"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma3",
+     "page": 36,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "After they _______ (eat) breakfast, they looked in their guidebook.",
+       "key": "had eaten",
+       "key_text": "had eaten"
+      },
+      {
+       "n": 2,
+       "stem": "The man _______ (fall) down the cliff before the children found him.",
+       "key": "had fallen",
+       "key_text": "had fallen"
+      },
+      {
+       "n": 3,
+       "stem": "We hadn't got very far before the rain _______ (start).",
+       "key": "had started",
+       "key_text": "had started"
+      },
+      {
+       "n": 4,
+       "stem": "By the time the bus arrived, we _______ (pack) all our bags.",
+       "key": "had packed",
+       "key_text": "had packed"
+      },
+      {
+       "n": 5,
+       "stem": "She felt proud because she _______ (climb) to the top by herself.",
+       "key": "had climbed",
+       "key_text": "had climbed"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma4",
+     "page": 36,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "We watched the sunset. Then we went to bed. → After we _______",
+       "key": "After we had watched the sunset, we went to bed",
+       "key_text": "After we had watched the sunset, we went to bed"
+      },
+      {
+       "n": 2,
+       "stem": "He finished his game. Then he went home. → After he _______",
+       "key": "After he had",
+       "key_text": "After he had"
+      },
+      {
+       "n": 3,
+       "stem": "They paraglided. Then they ate lunch. → After they _______",
+       "key": "After they had paraglided, they ate",
+       "key_text": "After they had paraglided, they ate"
+      },
+      {
+       "n": 4,
+       "stem": "I walked up the hill. Then I saw the bay. → After I _______",
+       "key": "After I had walked up the hill, I saw the bay",
+       "key_text": "After I had walked up the hill, I saw the bay"
+      },
+      {
+       "n": 5,
+       "stem": "She checked her equipment. Then she started climbing. → After she _______",
+       "key": "After she had",
+       "key_text": "After she had"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma5",
+     "page": 37,
+     "title": "Grammar E",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A: “_______ go water skiing or diving on Saturday?” B: “I'd rather go",
+       "key": "Would you rather",
+       "key_text": "Would you rather"
+      },
+      {
+       "n": 2,
+       "stem": "A: “Would you prefer to go horse riding or go-karting?” B:",
+       "key": "I'd prefer to",
+       "key_text": "I'd prefer to"
+      },
+      {
+       "n": 3,
+       "stem": "A: “Should we go caving or mountain biking?” B: “_______ go",
+       "key": "I think we should",
+       "key_text": "I think we should"
+      },
+      {
+       "n": 4,
+       "stem": "A: “Would you rather watch the sunrise or the sunset?” B:",
+       "key": "I'd rather",
+       "key_text": "I'd rather"
+      },
+      {
+       "n": 5,
+       "stem": "A: “_______ to stay at a campsite or in a hotel?” B: “I'd prefer to",
+       "key": "Would you prefer",
+       "key_text": "Would you prefer"
+      }
+     ]
+    },
+    {
+     "id": "2.Gramma6",
+     "page": 37,
+     "title": "Grammar F",
+     "titleAr": "القواعد",
+     "marks": 4,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "(go diving / go caving) _______ →",
+       "key": "Would you rather go diving or go caving? → I'd",
+       "key_text": "Would you rather go diving or go caving? → I'd"
+      },
+      {
+       "n": 2,
+       "stem": "(watch the sunrise / watch the sunset) _______ →",
+       "key": "Would you rather watch the sunrise or the sunset?",
+       "key_text": "Would you rather watch the sunrise or the sunset?"
+      },
+      {
+       "n": 3,
+       "stem": "(camp in a wood / camp beside a bay) _______ →",
+       "key": "Would you rather camp in a wood or",
+       "key_text": "Would you rather camp in a wood or"
+      },
+      {
+       "n": 4,
+       "stem": "(try paragliding / try abseiling) _______ →",
+       "key": "Would you rather try",
+       "key_text": "Would you rather try"
+      }
+     ]
+    },
+    {
+     "id": "2.Challe1",
+     "page": 37,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": 6,
+     "type": "typed",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I hurt me when I fell off my bike.",
+       "key": "I hurt myself when I fell off my bike",
+       "key_text": "I hurt myself when I fell off my bike"
+      },
+      {
+       "n": 2,
+       "stem": "She enjoyed himself at the adventure park.",
+       "key": "She enjoyed herself at the",
+       "key_text": "She enjoyed herself at the"
+      },
+      {
+       "n": 3,
+       "stem": "After we had ate lunch, we went caving.",
+       "key": "After we had eaten lunch, we went caving",
+       "key_text": "After we had eaten lunch, we went caving"
+      },
+      {
+       "n": 4,
+       "stem": "They taught themself to dive last summer.",
+       "key": "They",
+       "key_text": "They"
+      },
+      {
+       "n": 5,
+       "stem": "Before the trip, I have packed my bag yesterday.",
+       "key": "Before the trip, I had",
+       "key_text": "Before the trip, I had"
+      },
+      {
+       "n": 6,
+       "stem": "We looked at ourself in the photo of the race.",
+       "key": "We looked at ourselves in the photo of",
+       "key_text": "We looked at ourselves in the photo of"
+      }
+     ]
+    },
+    {
+     "id": "2.box38_12",
+     "page": 38,
+     "title": "6 Speaking — Talking about a Camping Trip",
+     "titleAr": "المحادثة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "6 Speaking — Talking about a Camping Trip"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p38_6_speaking_talking_about_a_camping_trip.png"
+    },
+    {
+     "id": "2.box38_13",
+     "page": 38,
+     "title": "7 Writing — A Brochure about an Extreme Sport",
+     "titleAr": "الكتابة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "7 Writing — A Brochure about an Extreme Sport"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p38_7_writing_a_brochure_about_an_extreme_sport.png"
+    },
+    {
+     "id": "2.UnitQu1",
+     "page": 39,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "In _______, you slide down a sand dune on a board.",
+       "options": [
+        "caving",
+        "sandboarding",
+        "diving",
+        "motor racing"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "The time of day when the sun goes down is the _______.",
+       "options": [
+        "sunrise",
+        "tide",
+        "sunset",
+        "scenery"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "He hurt _______ when he fell off the wall.",
+       "options": [
+        "himself",
+        "him",
+        "herself",
+        "itself"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "After we _______ our lunch, we went for a walk.",
+       "options": [
+        "eat",
+        "had eaten",
+        "are eating",
+        "eats"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "“Would you rather go caving or abseiling?” — “_______ go caving.”",
+       "options": [
+        "I'd rather",
+        "I rathering",
+        "Me rather",
+        "I am rather go"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Write the reflexive pronoun: They did all the work by _______ .",
+       "key": "themselves",
+       "key_text": "themselves"
+      },
+      {
+       "n": 7,
+       "stem": "Complete with a word from the unit: Penguins live on the _______ in",
+       "key": "sea ice",
+       "key_text": "sea ice"
+      },
+      {
+       "n": 8,
+       "stem": "Write in the past perfect: She (finish) _______ her homework before",
+       "key": "had finished",
+       "key_text": "had finished"
+      },
+      {
+       "n": 9,
+       "stem": "Which word means “a small, curved area of sea and land”? _______",
+       "key": "bay",
+       "key_text": "bay"
+      },
+      {
+       "n": 10,
+       "stem": "Which phrase ASKS about a preference? (I'd prefer to go diving. / Would _______",
+       "key": "Would you prefer to go diving?",
+       "key_text": "Would you prefer to go diving?"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu3",
+     "page": 40,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You wear a _______ on your head to stay safe when you climb.",
+       "options": [
+        "helmet",
+        "compass",
+        "tent",
+        "rope"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "The _______ is the land at the bottom of two hills or mountains.",
+       "options": [
+        "bay",
+        "valley",
+        "dune",
+        "tide"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "In _______, you fly through the air under a large piece of cloth.",
+       "options": [
+        "caving",
+        "paragliding",
+        "go-karting",
+        "horse riding"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "An _______ climber has climbed for many years and knows the mountains",
+       "options": [
+        "expert",
+        "scared",
+        "gentle",
+        "proud"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "We put up our tent at the _______ near the river.",
+       "options": [
+        "habitat",
+        "campsite",
+        "brochure",
+        "competition"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu2",
+     "page": 40,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Khalid went on the adventure holiday with _______.",
+       "options": [
+        "his father",
+        "his uncle",
+        "his cousins",
+        "his friends"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "On the first day, Khalid went _______.",
+       "options": [
+        "go-karting",
+        "paragliding",
+        "horse riding",
+        "diving"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "In the go-karting race, Khalid _______.",
+       "options": [
+        "finished first",
+        "finished second",
+        "hurt himself",
+        "stopped at the first corner"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Before the paragliding jump, the instructor checked _______ twice.",
+       "options": [
+        "the weather and the wind",
+        "their helmets and ropes",
+        "their cameras",
+        "the map and compass"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "On the last day, they stayed in the village because _______.",
+       "options": [
+        "they were tired",
+        "the museum was closed",
+        "it rained",
+        "the bus was late"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Where were the mountains?",
+       "key": "themselves",
+       "key_text": "themselves"
+      },
+      {
+       "n": 7,
+       "stem": "How did Khalid feel before the trip?",
+       "key": "sea ice",
+       "key_text": "sea ice"
+      },
+      {
+       "n": 8,
+       "stem": "What was Khalid's horse like? (two adjectives) _______",
+       "key": "had finished",
+       "key_text": "had finished"
+      },
+      {
+       "n": 9,
+       "stem": "What did they visit on the last day?",
+       "key": "bay",
+       "key_text": "bay"
+      },
+      {
+       "n": 10,
+       "stem": "What does Khalid want to try next year?",
+       "key": "Would you prefer to go diving?",
+       "key_text": "Would you prefer to go diving?"
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu5",
+     "page": 41,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Dana and Omar went rock climbing last Saturday.",
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "The instructor checked their helmets and ropes.",
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Omar reached the top in ten minutes.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Dana climbed to the top very quickly and easily.",
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Omar waited for Dana at the bottom of the cliff.",
+       "key": "themselves",
+       "key_text": "themselves"
+      },
+      {
+       "n": 7,
+       "stem": "Dana felt proud at the end of the day.",
+       "key": "sea ice",
+       "key_text": "sea ice"
+      }
+     ],
+     "passage": "Their instructor, Mr Fahad, checked their helmets and ropes carefully before they started. “Look after yourselves,” he said, “and never climb by yourselves.” Omar climbed first. He was fast and confident, Then it was Dana's turn. Halfway up, she stopped. The sea below looked very far away, and her hands were shaking. But she took a deep breath, remembered her indoor lessons, and climbed slowly to the top. When she arrived, Omar was waiting with a big smile. “You did it by yourself!” he said. Dana felt proud — it was the best day of"
+    },
+    {
+     "id": "2.UnitQu4",
+     "page": 41,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 3,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She hurt _______ (reflexive) when she fell off her horse. 2. We",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "After he _______ (finish) the race, he drank some water. 4. The",
+       "key": 0
+      },
+      {
+       "n": 5,
+       "stem": "“Would you rather go diving?” — “I'd rather _______ (go) caving.”",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "2.UnitQu6",
+     "page": 42,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Underwater hockey is played _______.",
+       "options": [
+        "in a river",
+        "at the bottom of a swimming pool",
+        "on ice",
+        "on a beach"
+       ],
+       "key": 1
+      },
+      {
+       "n": 2,
+       "stem": "Underwater hockey was first played in _______.",
+       "options": [
+        "China",
+        "America",
+        "the UK",
+        "Oman"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "In underwater hockey, the flat ball is called a _______.",
+       "options": [
+        "puck",
+        "bamboo",
+        "goal",
+        "stick"
+       ],
+       "key": 0
+      },
+      {
+       "n": 4,
+       "stem": "Each half of an underwater hockey game lasts _______.",
+       "options": [
+        "nine minutes",
+        "fifteen minutes",
+        "thirty minutes",
+        "six minutes"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Bamboo drifting comes from _______.",
+       "options": [
+        "the UK",
+        "China",
+        "America",
+        "India"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "In bamboo drifting, the bamboo is about _______ long.",
+       "options": [
+        "two metres",
+        "six metres",
+        "nine metres",
+        "fifteen metres"
+       ],
+       "key": "themselves",
+       "key_text": "themselves"
+      },
+      {
+       "n": 7,
+       "stem": "In cycleball, players move the ball with _______.",
+       "options": [
+        "their feet",
+        "their hands",
+        "a stick",
+        "their bike"
+       ],
+       "key": "sea ice",
+       "key_text": "sea ice"
+      },
+      {
+       "n": 8,
+       "stem": "Cycleball started in _______.",
+       "options": [
+        "1893",
+        "the 1950s",
+        "a thousand years ago",
+        "1983"
+       ],
+       "key": "had finished",
+       "key_text": "had finished"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "title": "Unit 3",
+   "titleAr": "الوحدة 3",
+   "exercises": [
+    {
+     "id": "3.box46_14",
+     "page": 46,
+     "title": "1 Vocabulary",
+     "titleAr": "المفردات",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "1 Vocabulary"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p46_1_vocabulary.png"
+    },
+    {
+     "id": "3.Vocabu3",
+     "page": 47,
+     "title": "Vocabulary Exercises C",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "save",
+        "borrow",
+        "sell"
+       ],
+       "key": 0,
+       "key_text": "save"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "invisible",
+        "on sale",
+        "second-hand"
+       ],
+       "key": 1,
+       "key_text": "on sale"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "queue",
+        "receipt",
+        "discount"
+       ],
+       "key": 2,
+       "key_text": "discount"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "price",
+        "wallet",
+        "till"
+       ],
+       "key": 0,
+       "key_text": "price"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "lend",
+        "afford",
+        "earn"
+       ],
+       "key": 1,
+       "key_text": "afford"
+      }
+     ],
+     "passage": "the correct option. Maha wanted new headphones, but they cost thirty rials. “If I (1) ______ two rials of my pocket money every week,” she thought, “I will have enough in fifteen weeks.” She put the money in a small box and never spent it. Then, one Saturday, she saw the same headphones in a shop window. They were (2) ______ with a big (3) ______, so the new (4) ______ was only twenty-four rials. Maha had saved twenty-six rials, so she could (5) ______ them — and she still had two rials left!"
+    },
+    {
+     "id": "3.Vocabu1",
+     "page": 47,
+     "title": "Vocabulary Exercises A",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The machine in a shop that adds up the prices of everything you buy is the _______",
+       "options": [
+        "till",
+        "queue",
+        "wallet",
+        "market"
+       ],
+       "key": 0,
+       "key_text": "till"
+      },
+      {
+       "n": 2,
+       "stem": "Keep your _______ — if the shoes are the wrong size, you will need it to",
+       "options": [
+        "bank card",
+        "receipt",
+        "discount",
+        "bargain"
+       ],
+       "key": 1,
+       "key_text": "receipt"
+      },
+      {
+       "n": 3,
+       "stem": "These trainers were forty rials last week, but today they are _______ — only",
+       "options": [
+        "second-hand",
+        "free",
+        "on sale",
+        "expensive"
+       ],
+       "key": 2,
+       "key_text": "on sale"
+      },
+      {
+       "n": 4,
+       "stem": "The _______ helped me find a jacket in my size and answered all my",
+       "options": [
+        "shop assistant",
+        "customer",
+        "inventor",
+        "principal"
+       ],
+       "key": 0,
+       "key_text": "shop assistant"
+      },
+      {
+       "n": 5,
+       "stem": "A _______ bike is not new — somebody owned it before you.",
+       "options": [
+        "contactless",
+        "rich",
+        "online",
+        "second-hand"
+       ],
+       "key": "d (second-",
+       "key_text": "d (second-"
+      }
+     ]
+    },
+    {
+     "id": "3.Vocabu2",
+     "page": 47,
+     "title": "Vocabulary Exercises B",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "typed",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "There was a long _______ at the till because the shop was very busy.",
+       "key": "queue",
+       "key_text": "queue"
+      },
+      {
+       "n": 2,
+       "stem": "The radio didn't work, so Dad took it back and got a _______.",
+       "key": "refund",
+       "key_text": "refund"
+      },
+      {
+       "n": 3,
+       "stem": "I don't carry cash — I always pay with _______.",
+       "key": "contactless",
+       "key_text": "contactless"
+      },
+      {
+       "n": 4,
+       "stem": "These trousers are too small. Can I _______ them for a bigger size?",
+       "key": "exchange",
+       "key_text": "exchange"
+      },
+      {
+       "n": 5,
+       "stem": "A good shop assistant is always polite to every _______.",
+       "key": "customer",
+       "key_text": "customer"
+      }
+     ]
+    },
+    {
+     "id": "3.Vocabu4",
+     "page": 48,
+     "title": "Vocabulary Exercises D",
+     "titleAr": "تمارين المفردات",
+     "marks": 5,
+     "type": "choice",
+     "shape": "vocabulary-exercises",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If I had a wish, I would _______ to a charity in my town.",
+       "options": [
+        "donate",
+        "queue",
+        "exchange",
+        "spend a till"
+       ],
+       "key": 0,
+       "key_text": "donate"
+      },
+      {
+       "n": 2,
+       "stem": "He is very _______ — he owns three houses and two cars.",
+       "options": [
+        "poor",
+        "cheap",
+        "rich",
+        "free"
+       ],
+       "key": 2,
+       "key_text": "rich"
+      },
+      {
+       "n": 3,
+       "stem": "Can I _______ five rials from you? I'll give them back tomorrow.",
+       "options": [
+        "lend",
+        "borrow",
+        "sell",
+        "save"
+       ],
+       "key": 1,
+       "key_text": "borrow"
+      },
+      {
+       "n": 4,
+       "stem": "She _______ money by helping her uncle in his shop at weekends.",
+       "options": [
+        "earns",
+        "queues",
+        "refunds",
+        "wishes"
+       ],
+       "key": 0,
+       "key_text": "earns"
+      },
+      {
+       "n": 5,
+       "stem": "A school _______ is the person who is in charge of a whole school.",
+       "options": [
+        "assistant",
+        "customer",
+        "inventor",
+        "principal"
+       ],
+       "key": 3,
+       "key_text": "principal"
+      }
+     ]
+    },
+    {
+     "id": "3.box48_15",
+     "page": 48,
+     "title": "3 Listening",
+     "titleAr": "الاستماع",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "3 Listening"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p48_3_listening.png"
+    },
+    {
+     "id": "3.Listen1",
+     "page": 49,
+     "title": "Listening 1",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If Fahad had a lot of money, he would _______.",
+       "options": [
+        "travel the world",
+        "buy a big house",
+        "go into space",
+        "become an inventor"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "If Rashid could travel back in time, he would meet _______.",
+       "options": [
+        "a famous inventor",
+        "his grandfather as a young sailor",
+        "his teachers",
+        "a book character"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "If Rashid were invisible for one day, he would _______.",
+       "options": [
+        "listen in the staff room all day",
+        "visit a big library and read all night",
+        "travel to Japan",
+        "play football"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Rashid would NOT be happy to pass his exams without studying because _______",
+       "options": [
+        "exams are easy",
+        "he would learn nothing",
+        "his mother would be angry",
+        "wishes are free"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "If Fahad won a cup with his football team, he would give the prize money _______",
+       "options": [
+        "to his mother",
+        "to a library",
+        "to the children's hospital",
+        "to his school"
+       ],
+       "key": 2
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "3.Listen2",
+     "page": 49,
+     "title": "Listening 2",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Noura's complaint is about a jacket with _______.",
+       "options": [
+        "a broken zip",
+        "the wrong colour",
+        "a hole in the pocket",
+        "no price tag"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Noura paid for the jacket _______.",
+       "options": [
+        "in cash",
+        "with contactless",
+        "with her bank card",
+        "with pocket money"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "In the end, Noura chooses _______.",
+       "options": [
+        "a refund",
+        "an exchange",
+        "a discount",
+        "a different shop"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "What colour and size is the new jacket?",
+       "key": "dark blue, (size) medium",
+       "key_text": "dark blue, (size) medium"
+      },
+      {
+       "n": 5,
+       "stem": "What is missing from the old jacket, besides the broken zip?",
+       "key": "a (one) button",
+       "key_text": "a (one) button"
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "3.Listen3",
+     "page": 50,
+     "title": "Listening 3",
+     "titleAr": "الاستماع",
+     "marks": 5,
+     "type": "choice",
+     "shape": "listening",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Laila's new headphones were _______ online than in the",
+       "options": [
+        "thirty percent cheaper",
+        "half the price",
+        "more expensive",
+        "the same price"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "If something you buy online is wrong, the refund money goes back to _______",
+       "options": [
+        "your wallet",
+        "the till",
+        "your bank card",
+        "the shop assistant"
+       ],
+       "key": 2
+      },
+      {
+       "n": 3,
+       "stem": "Dana's online shoes _______.",
+       "options": [
+        "never arrived",
+        "were too small, and the exchange",
+        "were a bargain",
+        "were second-hand"
+       ],
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Laila only buys online from shops _______.",
+       "options": [
+        "with low prices",
+        "near her house",
+        "with good customer reviews",
+        "that sell second-hand things"
+       ],
+       "key": 2
+      },
+      {
+       "n": 5,
+       "stem": "If the girls order Sara's present today, it will arrive _______.",
+       "options": [
+        "in two weeks",
+        "at midnight",
+        "next month",
+        "before her birthday on Friday"
+       ],
+       "key": 3
+      }
+     ],
+     "audio": true,
+     "audioUrl": null
+    },
+    {
+     "id": "3.Readin1",
+     "page": 50,
+     "title": "Reading",
+     "titleAr": "القراءة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "reading",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Kamla is going to visit Zainab next weekend.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "Kamla needs to buy a present for her father.",
+       "key": "False (the present is for her mother)",
+       "key_text": "False (the present is for her mother)"
+      },
+      {
+       "n": 3,
+       "stem": "Kamla will have time to buy the present before next _______",
+       "key": "False (she won't have",
+       "key_text": "False (she won't have"
+      },
+      {
+       "n": 4,
+       "stem": "Kamla asks what the shops are like where Zainab lives."
+      },
+      {
+       "n": 5,
+       "stem": "Kamla says that she hates shopping."
+      },
+      {
+       "n": 6,
+       "stem": "Kamla wants to know Zainab's favourite shop and the _______"
+      },
+      {
+       "n": 7,
+       "stem": "Kamla suggests doing something fun in town after _______"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma3",
+     "page": 51,
+     "title": "Grammar C",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I saved all the money _______ — nobody helped me.",
+       "key": "by myself",
+       "key_text": "by myself"
+      },
+      {
+       "n": 2,
+       "stem": "Careful! Did you carry that heavy box _______, Sami?",
+       "key": "by yourself",
+       "key_text": "by yourself"
+      },
+      {
+       "n": 3,
+       "stem": "Yusuf bought the bike _______: he saved for months and months.",
+       "key": "by himself",
+       "key_text": "by himself"
+      },
+      {
+       "n": 4,
+       "stem": "Noura exchanged the jacket _______ — she didn't take her mother",
+       "key": "by herself",
+       "key_text": "by herself"
+      },
+      {
+       "n": 5,
+       "stem": "The twins chose their presents _______ at the market.",
+       "key": "by themselves",
+       "key_text": "by themselves"
+      }
+     ]
+    },
+    {
+     "id": "3.box51_16",
+     "page": 51,
+     "title": "5 Grammar — Conditionals & by + Reflexive Pronouns",
+     "titleAr": "القواعد",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "5 Grammar — Conditionals & by + Reflexive Pronouns"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p51_5_grammar_conditionals_by_reflexive_pronouns.png"
+    },
+    {
+     "id": "3.Gramma1",
+     "page": 51,
+     "title": "Grammar A",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "choice",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If you _______ ice, it melts.",
+       "options": [
+        "heat",
+        "will heat",
+        "heated",
+        "would heat"
+       ],
+       "key": 0,
+       "key_text": "heat — zero"
+      },
+      {
+       "n": 2,
+       "stem": "If it _______ tomorrow, we will stay at home.",
+       "options": [
+        "rains",
+        "will rain",
+        "rained",
+        "would rain"
+       ],
+       "key": 0,
+       "key_text": "rains — first"
+      },
+      {
+       "n": 3,
+       "stem": "If I need something, I _______ my parents to buy it online.",
+       "options": [
+        "will asked",
+        "ask",
+        "asked yesterday",
+        "would ask tomorrow"
+       ],
+       "key": 1,
+       "key_text": "ask — zero"
+      },
+      {
+       "n": 4,
+       "stem": "If something isn't big enough, you _______ it back.",
+       "options": [
+        "can send",
+        "sends yesterday",
+        "will sent",
+        "would sends"
+       ],
+       "key": "a (can send —",
+       "key_text": "a (can send —"
+      },
+      {
+       "n": 5,
+       "stem": "“I won't finish unless I start now” means: If I _______ start now, I won't finish.",
+       "options": [
+        "do",
+        "will",
+        "don't",
+        "would"
+       ],
+       "key": 2,
+       "key_text": "don't"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma2",
+     "page": 51,
+     "title": "Grammar B",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If I _______ (have) a lot of money, I _______ (travel) the world.",
+       "key": "had",
+       "key_text": "had"
+      },
+      {
+       "n": 2,
+       "stem": "If she _______ (be) invisible, she _______ (listen) to everyone's",
+       "key": "were",
+       "key_text": "were"
+      },
+      {
+       "n": 3,
+       "stem": "We _______ (donate) to a charity if we _______ (win) a cup.",
+       "key": "would donate",
+       "key_text": "would donate"
+      },
+      {
+       "n": 4,
+       "stem": "If he _______ (can) travel back in time, he _______ (meet) his"
+      },
+      {
+       "n": 5,
+       "stem": "If I _______ (be) an inventor, I _______ (invent) a homework",
+       "key": "were",
+       "key_text": "were"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma4",
+     "page": 52,
+     "title": "Grammar D",
+     "titleAr": "القواعد",
+     "marks": 3,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Customer: Excuse me. I'm afraid I _______ these",
+       "key": "have a complaint about",
+       "key_text": "have a complaint about"
+      },
+      {
+       "n": 2,
+       "stem": "Assistant: I'm _______ to hear that. Do you have the receipt?",
+       "key": "sorry",
+       "key_text": "sorry"
+      },
+      {
+       "n": 3,
+       "stem": "Customer: Yes, here it is. Please could I _______?",
+       "key": "have a refund",
+       "key_text": "have a refund"
+      }
+     ]
+    },
+    {
+     "id": "3.Gramma5",
+     "page": 52,
+     "title": "Grammar E",
+     "titleAr": "القواعد",
+     "marks": 5,
+     "type": "typed",
+     "shape": "grammar",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If we _______ (order) the present today, it _______ (arrive) on",
+       "key": "order",
+       "key_text": "order"
+      },
+      {
+       "n": 2,
+       "stem": "If a shop _______ (have) bad reviews, I never _______ (buy)",
+       "key": "has",
+       "key_text": "has"
+      },
+      {
+       "n": 3,
+       "stem": "If I _______ (be) a school principal, I _______ (start) lessons at",
+       "key": "were",
+       "key_text": "were"
+      },
+      {
+       "n": 4,
+       "stem": "Water _______ (boil) if you _______ (heat) it to a hundred",
+       "key": "boils",
+       "key_text": "boils"
+      },
+      {
+       "n": 5,
+       "stem": "If they _______ (save) every week, they _______ (have) enough"
+      }
+     ]
+    },
+    {
+     "id": "3.Challe1",
+     "page": 53,
+     "title": "Challenge",
+     "titleAr": "تحدٍّ",
+     "marks": null,
+     "type": "choice",
+     "shape": "challenge",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If I had a wish, _______"
+      },
+      {
+       "n": 2,
+       "stem": "If we won a cup, _______",
+       "options": [
+        "I would wish for good health for my family."
+       ]
+      },
+      {
+       "n": 3,
+       "stem": "If he were an inventor, _______",
+       "options": [
+        "we would donate the prize money to a charity."
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "If she could travel back in time, _______",
+       "options": [
+        "he would invent a car that cleans the air."
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "If I became a book character, _______"
+      },
+      {
+       "n": 6,
+       "stem": "If they had a lot of money, _______"
+      },
+      {
+       "n": 7,
+       "stem": "If you were invisible for a day, _______"
+      },
+      {
+       "n": 8,
+       "stem": "If my sister passed all her _______"
+      }
+     ],
+     "noKey": true
+    },
+    {
+     "id": "3.box53_17",
+     "page": 53,
+     "title": "6 Speaking — Shopping & Making a Complaint",
+     "titleAr": "المحادثة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "6 Speaking — Shopping & Making a Complaint"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p53_6_speaking_shopping_making_a_complaint.png"
+    },
+    {
+     "id": "3.box53_18",
+     "page": 53,
+     "title": "7 Writing — An Informal Email Reply",
+     "titleAr": "الكتابة",
+     "type": "study",
+     "blocks": [
+      {
+       "k": "note",
+       "t": [
+        "7 Writing — An Informal Email Reply"
+       ]
+      }
+     ],
+     "img": "workbook/img/g08s1c/g08s1c_p53_7_writing_an_informal_email_reply.png"
+    },
+    {
+     "id": "3.UnitQu1",
+     "page": 54,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 6,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You pay for things at the _______.",
+       "options": [
+        "till",
+        "queue",
+        "charity",
+        "receipt"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "If a thing is _______, it is not new.",
+       "options": [
+        "invisible",
+        "second-hand",
+        "contactless",
+        "rich"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "If I _______ a wish, I would travel into space.",
+       "options": [
+        "have",
+        "will have",
+        "had",
+        "has"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "If it snows tomorrow, school _______ closed.",
+       "options": [
+        "would be",
+        "will be",
+        "is yesterday",
+        "was"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "She did all the shopping _______ — nobody went with her.",
+       "options": [
+        "by herself",
+        "by himself",
+        "by myself",
+        "by themselves"
+       ],
+       "key": 0
+      },
+      {
+       "n": 10,
+       "stem": ""
+      }
+     ],
+     "passage": "Answer all questions. (10 marks)"
+    },
+    {
+     "id": "3.UnitQu2",
+     "page": 55,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 10,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The bike in the shop window was _______.",
+       "options": [
+        "blue",
+        "green",
+        "red",
+        "black"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "At first, the bike cost _______ rials.",
+       "options": [
+        "eighty-five",
+        "eighty-eight",
+        "ninety-five",
+        "three"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Yusuf's mother told him to save _______ of his pocket money every week.",
+       "options": [
+        "all",
+        "half",
+        "none",
+        "a quarter"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "Yusuf's brother gave him two rials every Friday because Yusuf _______.",
+       "options": [
+        "washed his car",
+        "did his homework",
+        "cleaned his room",
+        "cooked lunch"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "In the end, Yusuf paid _______ rials for the bike.",
+       "options": [
+        "ninety-five",
+        "eighty-eight",
+        "eighty-five",
+        "ninety"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "How much pocket money does Yusuf get every week?",
+       "key": "sale",
+       "key_text": "sale"
+      },
+      {
+       "n": 7,
+       "stem": "How much money had Yusuf saved last week?",
+       "key": "cash",
+       "key_text": "cash"
+      },
+      {
+       "n": 8,
+       "stem": "How much money did Yusuf have left after buying the bike?",
+       "key": "bank card",
+       "key_text": "bank card"
+      },
+      {
+       "n": 9,
+       "stem": "What did Yusuf buy with the money he had left?",
+       "key": "assistant",
+       "key_text": "assistant"
+      },
+      {
+       "n": 10,
+       "stem": "What will Yusuf buy next year if he keeps saving? (name two things = four _______"
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu5",
+     "page": 56,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The night market opens every Thursday evening.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Everything in the market comes from other countries.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The market is busiest at about eight o'clock.",
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "People can pay with bank cards at the night market.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Khalid sells new books at his stall.",
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "Khalid's books cost one rial each.",
+       "key": "sale",
+       "key_text": "sale"
+      },
+      {
+       "n": 7,
+       "stem": "Khalid's stall is the most popular in the market.",
+       "key": "cash",
+       "key_text": "cash"
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu3",
+     "page": 56,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Twenty rials for a nearly new phone? That's a real _______!",
+       "options": [
+        "bargain",
+        "queue",
+        "refund",
+        "wish"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "I can't _______ a new laptop — it costs more than I earn in a year.",
+       "options": [
+        "afford",
+        "exchange",
+        "donate",
+        "lend"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "Please stand in the _______ and wait for your turn at the till.",
+       "options": [
+        "market",
+        "wallet",
+        "queue",
+        "bank"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "The shop assistant gave me a _______ with all the prices on it.",
+       "options": [
+        "receipt",
+        "discount",
+        "gift",
+        "cup"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "This shirt is too big. I'd like to _______ it for a smaller one.",
+       "options": [
+        "borrow",
+        "exchange",
+        "spend",
+        "save"
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu4",
+     "page": 56,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "If it rains this afternoon, we _______ (stay) at home.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "If I _______ (be) rich, I would buy a boat.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "She carried all the shopping bags by _______ .",
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "If you heat water to a hundred degrees, it _______ (boil).",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "If I had a wish, I _______ (wish) for a library in our village.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "3.UnitQu6",
+     "page": 57,
+     "title": "Unit Quiz",
+     "titleAr": "اختبار الوحدة",
+     "marks": 8,
+     "type": "choice",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Spenders buy things _______.",
+       "options": [
+        "only when they need them",
+        "immediately, even if they don't need",
+        "once a year",
+        "only online"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "Savers keep most of their money _______.",
+       "options": [
+        "in a shop window",
+        "for the future",
+        "in their school bags",
+        "at the market"
+       ],
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The teachers asked _______ students about their pocket money.",
+       "options": [
+        "fifty",
+        "a hundred",
+        "two hundred",
+        "ten"
+       ],
+       "key": 2
+      },
+      {
+       "n": 4,
+       "stem": "Half of the students spent all their money _______.",
+       "options": [
+        "on books",
+        "on a school trip",
+        "in the first week of the month",
+        "on bikes"
+       ],
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "The spenders usually bought _______.",
+       "options": [
+        "games, sweets and phone cards",
+        "dates and honey",
+        "dresses and bags",
+        "vegetables"
+       ],
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "The savers were saving for _______.",
+       "options": [
+        "sweets",
+        "something special, like a bike or a",
+        "phone cards",
+        "nothing at all"
+       ],
+       "key": "sale",
+       "key_text": "sale"
+      },
+      {
+       "n": 7,
+       "stem": "According to the teacher in the text, if you save everything, _______.",
+       "options": [
+        "you will be rich",
+        "life is boring",
+        "you will buy a bike",
+        "experts will be happy"
+       ],
+       "key": "cash",
+       "key_text": "cash"
+      },
+      {
+       "n": 8,
+       "stem": "The “good plan” in the text is to _______.",
+       "options": [
+        "spend everything",
+        "never go shopping",
+        "save half of your money and enjoy",
+        "borrow money from friends"
+       ],
+       "key": "bank card",
+       "key_text": "bank card"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "title": "Mock Exam 1",
+   "titleAr": "الامتحان التجريبي 1",
+   "exercises": [
+    {
+     "id": "E1.Listening1",
+     "page": 62,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What animal did Salim see in the sea?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What was the weather like after lunch?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "How does Omar travel to school?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "hunt"
+      },
+      {
+       "n": 4,
+       "stem": "What present did Dana get for her birthday?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 4,
+       "key_text": "energy"
+      },
+      {
+       "n": 5,
+       "stem": "Where did Youssef go last weekend?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "polluted"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+    },
+    {
+     "id": "E1.Listening2",
+     "page": 63,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Layla and Tariq are working on a project about saving water. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "They asked thirty-five students in their survey. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Half of the students in the class take long showers. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Miss Rana wants the project on Saturday morning. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Tariq will bring the drawings to finish the project. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+    },
+    {
+     "id": "E1.GrammarVocab",
+     "page": 63,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. was",
+       "key_text": "c. was"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. got",
+       "key_text": "b. got"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. to",
+       "key_text": "a. to"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. so",
+       "key_text": "c. so"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. showed",
+       "key_text": "b. showed"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Last summer, we visited a mountain village. The weather 1 cool and the air was fresh. Every morning, we 2 up early and walked to the river. My brother tried 3 catch fish, but the water was too cold. In the village, people grow vegetables, 4 they do not buy much food. An old man 5 us how to make bread. It tasted better 6 any bread at home. We stayed 7 ten days. I will never forget the holiday, 8 everyone was kind. If I 9 the chance, I will return. It was the 10 holiday of my life. a. were b. are c. was a. gets b. got c. get a. to b. for c. of a. but b. because c. so 63 63 ENGLISH, GRADE 8, SEMESTER ONE a. showing b. showed c. shows a. than b. then c. that a. since b. from c. for a. unless b. because c. although a. have b. had c. having a. better b. good c. best"
+    },
+    {
+     "id": "E1.Reading1",
+     "page": 64,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "On Saturday morning, Ali went to",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 2,
+       "stem": "Sara was very excited when she",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 3,
+       "stem": "The school trip to the desert was",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Omar saved his money for three",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Huda planted small trees in the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E1.Reading2",
+     "page": 64,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "When does Jassim walk along the beach?",
+       "key": "At sunrise / every morning at sunrise",
+       "key_text": "At sunrise / every morning at sunrise"
+      },
+      {
+       "n": 2,
+       "stem": "How did Jassim catch fish when he was young?",
+       "key": "With his father in a wooden boat",
+       "key_text": "With his father in a wooden boat"
+      },
+      {
+       "n": 3,
+       "stem": "Why does Jassim pick up plastic bags from the beach?",
+       "key": "Because turtles can eat plastic and become ill",
+       "key_text": "Because turtles can eat plastic and become ill"
+      },
+      {
+       "n": 4,
+       "stem": "How many nests did they count last year?",
+       "key": "Ninety-three (93)",
+       "key_text": "Ninety-three (93)"
+      },
+      {
+       "n": 5,
+       "stem": "What has opened near the beach?",
+       "key": "A small visitor centre",
+       "key_text": "A small visitor centre"
+      }
+     ]
+    },
+    {
+     "id": "E1.W1",
+     "page": 66,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How do you usually travel to school?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the best way to travel to school. How Grade 8 students travel to school 45 30 15 10 Bus Car Walking Bicycle Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 66 66 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E1.W2",
+     "page": 67,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Fahad. Then write an email to reply to him. Hi, I am moving to your town next month, and I will join your school. I feel nervous because I do not know anybody there. What is your school like? What should I bring on the first day? Please write soon. Fahad Write an email to Fahad. Welcome him, describe your school, and give him advice for his first day. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 67 67 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "title": "Mock Exam 2",
+   "titleAr": "الامتحان التجريبي 2",
+   "exercises": [
+    {
+     "id": "E2.Listening1",
+     "page": 71,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What was the weather like in Nasser's village last night?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What present did Reem buy for her sister?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "Which animal is Khalid describing?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 3,
+       "key_text": "dangerous"
+      },
+      {
+       "n": 4,
+       "stem": "How will Salwa's class travel to the island?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "guide"
+      },
+      {
+       "n": 5,
+       "stem": "Which sport does Adam play?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 0,
+       "key_text": "afraid"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+    },
+    {
+     "id": "E2.Listening2",
+     "page": 72,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The camping trip starts on Friday morning. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "The students will sleep in tents for two nights. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "Four teachers are going on the trip. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students must bring their own meals. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Students cannot use phones during activities. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+    },
+    {
+     "id": "E2.GrammarVocab",
+     "page": 72,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. taught",
+       "key_text": "c. taught"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "yesterday"
+       ],
+       "key": null,
+       "key_text": "b. swims"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. at",
+       "key_text": "a. at"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. but",
+       "key_text": "c. but"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. him",
+       "key_text": "b. him"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Ahmed has always loved the sea. When he was five, his father 1 him to swim in the harbour. Now Ahmed 2 in the school swimming team. Last month, he won a gold medal 3 a big competition. He trains four times a week, 4 he still helps his brother with homework. Swimming makes 5 strong and patient. His coach believes Ahmed 6 become famous one day. Next summer, he hopes 7 join a national camp. Only twenty swimmers 8 chosen every year. Ahmed is working harder 9 ever. His family is proud 10 him. a. teach b. teaches c. taught a. swimming b. swims c. swim a. at b. on c. of 72 72 ENGLISH, GRADE 8, SEMESTER ONE a. because of b. so that c. but a. his b. him c. he a. will b. would yesterday c. is yesterday a. for b. of c. to a. am b. are c. is a. than b. then c. that a. from b. with c. of"
+    },
+    {
+     "id": "E2.Reading1",
+     "page": 73,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Fatima always takes a cloth bag",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "The students cleaned the beach",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 3,
+       "stem": "Bilal cycles to school every day",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Our teacher asked us to turn off",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Mariam planted a tree in her",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E2.Reading2",
+     "page": 73,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How long did the group drive before the road ended?",
+       "key": "Three hours",
+       "key_text": "Three hours"
+      },
+      {
+       "n": 2,
+       "stem": "How many tents did the group put up?",
+       "key": "Six",
+       "key_text": "Six"
+      },
+      {
+       "n": 3,
+       "stem": "When do desert foxes hunt?",
+       "key": "At night",
+       "key_text": "At night"
+      },
+      {
+       "n": 4,
+       "stem": "What did Mr Rashid teach the students to find using the stars?",
+       "key": "Directions",
+       "key_text": "Directions"
+      },
+      {
+       "n": 5,
+       "stem": "Where did the group watch the sunrise?",
+       "key": "On the highest dune",
+       "key_text": "On the highest dune"
+      }
+     ]
+    },
+    {
+     "id": "E2.W1",
+     "page": 75,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'What do you do with your pocket money?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the best way to use pocket money. What Grade 8 students do with their pocket money 40 35 15 10 Save it Snacks Games Books Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 75 75 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E2.W2",
+     "page": 76,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your cousin Dana. Then write an email to reply to her. Hi, Next week is my little brother's birthday. He is ten years old and he loves animals and reading. I have saved 15 rials, but I do not know what present to buy him. What do you suggest? Where can I buy it? Dana Write an email to Dana. Suggest a present for her brother, say where she can buy it, and explain why it is a good present. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 76 76 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "title": "Mock Exam 3",
+   "titleAr": "الامتحان التجريبي 3",
+   "exercises": [
+    {
+     "id": "E3.Listening1",
+     "page": 80,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What wakes Hind up every morning?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What did Faisal buy?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 3,
+       "stem": "What is Aisha's hobby equipment?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 2,
+       "key_text": "cash"
+      },
+      {
+       "n": 4,
+       "stem": "What does Tariq do with his grandfather?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "refund"
+      },
+      {
+       "n": 5,
+       "stem": "What is Lama's mother making?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "spend"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+    },
+    {
+     "id": "E3.Listening2",
+     "page": 81,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Sara is writing an article about sports for the school magazine. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "Mr Adel sometimes drinks fizzy drinks for breakfast. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Mr Adel says students who skip breakfast feel tired. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students should drink at least six glasses of water a day. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Mr Adel thinks eating while watching television is a good idea. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+    },
+    {
+     "id": "E3.GrammarVocab",
+     "page": 81,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. was",
+       "key_text": "c. was"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. to",
+       "key_text": "a. to"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. that",
+       "key_text": "c. that"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Our school has a garden behind the library. Two years ago, it 1 empty and full of stones. Then Miss Noor asked the students 2 help her change it. Every Thursday, twenty students take turns 3 water the plants. Last spring, it produced so many vegetables 4 the cook used them in lunches. It teaches students 5 be patient. Sara has learned more there 6 in any book. This year, the school plans 7 build a pond. If students look 8 the garden, it will become more beautiful. It is the 9 place in the school. Everyone who visits 10 happy and relaxed. a. were b. are c. was a. of b. to c. for 81 81 ENGLISH, GRADE 8, SEMESTER ONE a. to b. for c. of a. than b. then c. that a. of b. to c. for a. than b. then c. that a. for b. of c. to a. between b. after c. before a. best b. better c. good a. feel b. feeling c. feels"
+    },
+    {
+     "id": "E3.Reading1",
+     "page": 82,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The swimming pool will be closed A. there are no drinks for sale inside",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 2,
+       "stem": "Students who want to join the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "Please bring your own water",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "The football competition will start D. the school buses arrive at three",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "If you lose your sports shoes,",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E3.Reading2",
+     "page": 82,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where was Mariam going when she saw the water?",
+       "key": "Home (from school)",
+       "key_text": "Home (from school)"
+      },
+      {
+       "n": 2,
+       "stem": "Who lived two streets away from the library?",
+       "key": "The librarian, Mr Sami",
+       "key_text": "The librarian, Mr Sami"
+      },
+      {
+       "n": 3,
+       "stem": "How many neighbours helped inside the library?",
+       "key": "Twelve",
+       "key_text": "Twelve"
+      },
+      {
+       "n": 4,
+       "stem": "How many books were damaged?",
+       "key": "Thirty (30)",
+       "key_text": "Thirty (30)"
+      },
+      {
+       "n": 5,
+       "stem": "What did the town council give the library?",
+       "key": "New shelves",
+       "key_text": "New shelves"
+      }
+     ]
+    },
+    {
+     "id": "E3.W1",
+     "page": 84,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How many hours a week do you spend on sports and exercise?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about exercise for students. Hours of sport per week (Grade 8 students) 40 25 20 15 0–1 hours 2–3 hours 4–5 hours 6+ hours Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 84 84 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E3.W2",
+     "page": 85,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Jonas, who lives in another country. Then write an email to reply to him. Hi, In your last email you said you love adventure sports. Which adventure sport do you like most? Is it dangerous? Where do you do it? I would love to try it one day. Jonas Write an email to Jonas. Tell him about your favourite adventure sport, explain if it is dangerous, and invite him to try it with you. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 85 85 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "title": "Mock Exam 4",
+   "titleAr": "الامتحان التجريبي 4",
+   "exercises": [
+    {
+     "id": "E4.Listening1",
+     "page": 89,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What did Waleed build for the science fair?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What will Amina receive at the ceremony?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 0,
+       "key_text": "a"
+      },
+      {
+       "n": 3,
+       "stem": "What can Joseph see from his window?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 5,
+       "key_text": "finish"
+      },
+      {
+       "n": 4,
+       "stem": "What shape can Salma see in the sky tonight?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "mark"
+      },
+      {
+       "n": 5,
+       "stem": "What does Peter's uncle sell?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "science"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+    },
+    {
+     "id": "E4.Listening2",
+     "page": 90,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The Environment Club's project is called 'One Student, One Tree'. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "There are six hundred teachers in the school. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "The town council will sell the young trees to the school. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "Students need to bring their own tools. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "Each class will look after its own trees. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+    },
+    {
+     "id": "E4.GrammarVocab",
+     "page": 90,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. shining",
+       "key_text": "c. shining"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. for",
+       "key_text": "b. for"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. with",
+       "key_text": "a. with"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. to",
+       "key_text": "c. to"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. so",
+       "key_text": "b. so"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": ""
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. My uncle works in a lighthouse on an island. He keeps the light 1 at night for ships. He lives there 2 two weeks, then goes home for a week. There are no shops, so he takes food 3 him by boat. In the evenings, he reads and listens 4 the radio. In winter, the sea is 5 rough that boats cannot reach him. He never feels lonely 6 the sea is always different. Last year, he saved a boat that 7 lost in a storm. He has 8 most interesting job in our family. I 9 like to work by the sea too, as a captain 10 a big ship. a. shine b. shines yesterday c. shining a. from b. for c. since a. with b. by c. of 90 90 ENGLISH, GRADE 8, SEMESTER ONE a. for b. of c. to a. too many b. so c. such a. because b. although c. unless a. were b. are c. was a. an b. the c. a a. would b. will yesterday c. am a. from b. with c. of"
+    },
+    {
+     "id": "E4.Reading1",
+     "page": 91,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I love science lessons most",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 2,
+       "stem": "Geography is my favourite",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "I enjoy art lessons because",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "Maths is the subject I like best",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "I look forward to history lessons",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E4.Reading2",
+     "page": 91,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the floating market?",
+       "key": "In Thailand (in a town in Thailand)",
+       "key_text": "In Thailand (in a town in Thailand)"
+      },
+      {
+       "n": 2,
+       "stem": "How many boats fill the canals every morning?",
+       "key": "More than two hundred",
+       "key_text": "More than two hundred"
+      },
+      {
+       "n": 3,
+       "stem": "What do most of the sellers wear?",
+       "key": "Wide straw hats",
+       "key_text": "Wide straw hats"
+      },
+      {
+       "n": 4,
+       "stem": "When is the market busiest?",
+       "key": "Between seven and nine (in the morning)",
+       "key_text": "Between seven and nine (in the morning)"
+      },
+      {
+       "n": 5,
+       "stem": "How long have local people traded at the market?",
+       "key": "More than a hundred years",
+       "key_text": "More than a hundred years"
+      }
+     ]
+    },
+    {
+     "id": "E4.W1",
+     "page": 93,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'What is your favourite free-time activity?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about the activities. Favourite free-time activities (Grade 8 students) 35 30 20 15 Sport Reading Video games Music Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 93 93 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E4.W2",
+     "page": 94,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Emma. Then write an email to reply to her. Hi, My family is visiting your country next month for one week. We want to see the most beautiful natural places. Where should we go? What can we do there? Please give me your advice! Emma Write an email to Emma. Suggest two natural places in your country, say what her family can do there, and give her one piece of advice for the trip. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 94 94 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "title": "Mock Exam 5",
+   "titleAr": "الامتحان التجريبي 5",
+   "exercises": [
+    {
+     "id": "E5.Listening1",
+     "page": 98,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What does George water in the garden?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 1,
+       "key_text": "b"
+      },
+      {
+       "n": 2,
+       "stem": "What did Noura lose?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 2,
+       "key_text": "c"
+      },
+      {
+       "n": 3,
+       "stem": "When does Said start work?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "rubbish"
+      },
+      {
+       "n": 4,
+       "stem": "What has the weather been like this week?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": null,
+       "key_text": "temperature"
+      },
+      {
+       "n": 5,
+       "stem": "What pet does Faisal have?",
+       "options": [
+        "a.",
+        "b."
+       ],
+       "key": 4,
+       "key_text": "endangered"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+    },
+    {
+     "id": "E5.Listening2",
+     "page": 99,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Ali needs a photo to join the library. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Members can borrow six books at one time. True",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Books can be kept for two weeks. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "The computers are free for students for two hours a day. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "The library is closed on Fridays. True",
+       "options": [
+        "True",
+        "False"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+    },
+    {
+     "id": "E5.GrammarVocab",
+     "page": 99,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "key": "c. gave",
+       "key_text": "c. gave"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "key": "b. to",
+       "key_text": "b. to"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "key": "a. enough",
+       "key_text": "a. enough"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "key": "c. when",
+       "key_text": "c. when"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "key": "b. is not",
+       "key_text": "b. is not"
+      },
+      {
+       "n": 6,
+       "stem": ""
+      },
+      {
+       "n": 7,
+       "stem": ""
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "key": "False",
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "key": "True",
+       "key_text": "True"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. When Dina was ten, she found a bird with a broken wing. She put it in a box and 1 it water and seeds. Every day, she talked 2 it softly. After three weeks, it was strong 3 to fly. Dina felt sad 4 she opened the box. A year later, a bird built a nest in a tree nearby. It 5 afraid of her. It taught her 6 be gentle. Now she wants 7 become a vet and help animals 8 day. Her parents promised 9 buy her a book about birds. Helping animals is the 10 job in the world. a. give b. gives yesterday c. gave a. of b. to c. for a. enough b. too c. so that a. which b. who c. when 99 99 ENGLISH, GRADE 8, SEMESTER ONE a. not is b. is not c. are not a. to b. for c. of a. for b. of c. to a. much b. every c. all of a. to b. for c. of a. better b. good c. best"
+    },
+    {
+     "id": "E5.Reading1",
+     "page": 100,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Join the chess club on Tuesdays if A. learn how to make your own",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 2,
+       "stem": "The art club is looking for",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      },
+      {
+       "n": 3,
+       "stem": "Come to the coding club if you",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 4,
+       "stem": "The school choir needs singers",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "Join the gardening club on",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "E5.Reading2",
+     "page": 100,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where does Temba live?",
+       "key": "In a small village in Nepal",
+       "key_text": "In a small village in Nepal"
+      },
+      {
+       "n": 2,
+       "stem": "How old was Temba when he started climbing the local paths?",
+       "key": "Six years old",
+       "key_text": "Six years old"
+      },
+      {
+       "n": 3,
+       "stem": "How many languages does Temba speak?",
+       "key": "Three",
+       "key_text": "Three"
+      },
+      {
+       "n": 4,
+       "stem": "How far can Temba walk in one day?",
+       "key": "Up to twenty kilometres",
+       "key_text": "Up to twenty kilometres"
+      },
+      {
+       "n": 5,
+       "stem": "What is Temba's dream job?",
+       "key": "A full mountain guide",
+       "key_text": "A full mountain guide"
+      }
+     ]
+    },
+    {
+     "id": "E5.W1",
+     "page": 102,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) A survey of 100 Grade 8 students asked: 'How do you spend most of your time on the internet?' Look at the chart and write a survey report. Describe the results, compare the numbers, and give your opinion about using the internet. How Grade 8 students spend most of their internet time 40 25 20 15 Videos Games Homework Chatting Number of students Write a survey report of at least 80 words. Your writing should be clear and organised. 102 102 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    },
+    {
+     "id": "E5.W2",
+     "page": 103,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the email from your friend Lily. Then write an email to reply to her. Hi, Our teacher asked us to write about an endangered animal. I chose the Arabian leopard, but I know very little about it. Can you tell me about it? Where does it live? Why is it in danger? Lily Write an email to Lily. Tell her about the Arabian leopard: where it lives, what it eats, and why it is in danger. Complete the following task. Write at least 80 words. Your writing should be clear and organised. 103 103 ENGLISH, GRADE 8, SEMESTER ONE Average"
+    }
+   ]
+  }
+ ]
+}
