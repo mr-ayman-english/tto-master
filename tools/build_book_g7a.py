@@ -12,13 +12,16 @@ exercise is marked as needing its recording.
 """
 import argparse, json, os, re
 
-UNIT_NAME = {'Welcome': 'الوحدة التمهيدية', 'Unit 1': 'الوحدة 1', 'Unit 2': 'الوحدة 2', 'Unit 3': 'الوحدة 3'}
+UNIT_NAME = {'Welcome': 'الوحدة التمهيدية', 'Unit 1': 'الوحدة 1', 'Unit 2': 'الوحدة 2', 'Unit 3': 'الوحدة 3',
+             'Unit 4': 'الوحدة 4', 'Unit 5': 'الوحدة 5', 'Unit 6': 'الوحدة 6'}
 SECTION_AR = {'Vocabulary': 'المفردات', 'Vocabulary Exercises': 'تمارين المفردات', 'Listening': 'الاستماع',
               'Reading': 'القراءة', 'Grammar': 'القواعد', 'Speaking': 'المحادثة', 'Writing': 'الكتابة',
               'Unit Quiz': 'اختبار الوحدة', 'Exam': 'امتحان الوحدة', 'Challenge': 'تحدٍّ', 'Extra': 'تدريب إضافي'}
 
 def unit_code(u):
-    return {'Welcome': 'W', 'Unit 1': '1', 'Unit 2': '2', 'Unit 3': '3'}[u]
+    if u == 'Welcome':
+        return 'W'
+    return u.split()[-1]
 
 def main():
     ap = argparse.ArgumentParser()
@@ -36,9 +39,11 @@ def main():
     for e in items:
         if not e['items']:
             continue
-        u = e.get('_unit') or ''
         page = e['page']
-        unit = 'Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3'))
+        if e.get('unit'):
+            unit = 'Unit %d' % e['unit']
+        else:
+            unit = 'Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3'))
         if e.get('name') == 'Exam' or e['kind'].startswith('quiz'):
             unit = unit
         sec = (e.get('name') or 'Section').strip()
@@ -87,7 +92,7 @@ def main():
     # where the book prints it, before the exercises that practise it
     for b in boxes:
         page = b['page']
-        unit = 'Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3'))
+        unit = ('Unit %d' % b['unit']) if b.get('unit') else ('Welcome' if page < 18 else ('Unit 1' if page < 34 else ('Unit 2' if page < 49 else 'Unit 3')))
         if unit not in units:
             continue
         sec = b.get('section') or ''
@@ -101,7 +106,7 @@ def main():
         for e in u['exercises']:
             e.pop('_y', None)
 
-    book = {'book': 'g07s1', 'units': [units[u] for u in order]}
+    book = {'book': a.book, 'units': [units[u] for u in order]}
     if a.tables:
         tbl = {t['exercise']: t for t in json.load(open(a.tables))}
         for u in book['units']:

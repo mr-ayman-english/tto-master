@@ -37,6 +37,10 @@ def gate_no_gap(data):
                 if not s or it.get('img') or '_' in s:
                     continue
                 k = it.get('key')
+                # choosing the right response to a prompt is not a gap-fill: its options are
+                # whole sentences, and the blank would be the whole answer
+                if opts and all((' ' in o) for o in opts):
+                    continue
                 # a sentence answer ("He has worked here since 2020") needs no printed blank;
                 # a single-word or option answer does, because the blank is where it goes.
                 single = isinstance(k, str) and k and ' ' not in k.strip()
@@ -91,6 +95,8 @@ def gate_repeated_options(data):
             items = e.get('items', [])
             if len(items) < 3:
                 continue
+            if not items[0].get('options'):
+                continue          # a typed cloze has no options to repeat
             if all(not it.get('img') and not (it.get('stem') or '').strip() for it in items) \
                and all(it.get('options') == items[0].get('options') for it in items):
                 bad.append((e['id'], e.get('shape'), len(items)))

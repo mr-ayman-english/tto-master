@@ -10,7 +10,11 @@ answer keeps its word. An exercise with no printed key is reported, never filled
 """
 import argparse, json, re
 
-def unit_of(page):
+def unit_of(page, stamped=None):
+    # a book that stamps its unit on every heading (Grade 7B prints "Unit 4 — City life")
+    # is read from that stamp; Grade 7A has no stamps and is read from its page ranges
+    if stamped:
+        return 'Unit %d' % stamped
     if page < 18: return 'Welcome'
     if page < 34: return 'Unit 1'
     if page < 49: return 'Unit 2'
@@ -88,7 +92,7 @@ def main():
     for e in ex:
         if not e['items']:
             continue
-        u = unit_of(e['page'])
+        u = unit_of(e['page'], e.get('unit'))
         sec = (e.get('name') or '').strip()
         letter = e.get('letter')
         if sec in ('Grammar', 'Vocabulary Exercises', 'Extra'):
