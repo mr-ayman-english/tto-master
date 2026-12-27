@@ -24,12 +24,12 @@ narrow it and say so in the commit.
 
 | book | items | keyed | unmarkable | wrong answer | coverage |
 |------|-------|-------|------------|--------------|----------|
-| g07s1c | 462 | 98% | 15 | 9 | 98% |
-| g07s2c | 358 | 96% | 18 | 5 | 96% |
-| g08s1c | 451 | 98% | 10 | 16 | 98% |
+| g07s1c | 462 | 98% | 12 | 3 | 98% |
+| g07s2c | 358 | 96% | 15 | 5 | 96% |
+| g08s1c | 451 | 98% | 6 | 2 | 98% |
 
-(Measured 2026-12-27 late. Semester 2 also has three matching-task items that fail the
-out-of-range gate.)
+(Measured 2026-12-28 early. Semester 2 also has three matching-task items that fail the
+out-of-range gate, and its 15 include three more from the same matching exercise.)
 
 ## What is still wrong, by shape
 
