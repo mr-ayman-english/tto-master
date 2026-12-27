@@ -1,0 +1,3092 @@
+[
+ {
+  "exam": 1,
+  "pages": [
+   63,
+   75
+  ],
+  "sections": [
+   {
+    "page": 63,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7A Mastery with Mr. Ayman",
+     "63 63"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 64,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "What does Khalid do on Friday mornings?",
+      "page": 64,
+      "y": 134.4,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 220.4
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 220.4
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 220.4
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Where does Muna go after lunch?",
+      "page": 64,
+      "y": 260.6,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 346.6
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 346.6
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 346.6
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What animal does Omar have?",
+      "page": 64,
+      "y": 386.7,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 472.8
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 472.8
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 472.8
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What are the students going to bake next week?",
+      "page": 64,
+      "y": 512.9,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 598.9
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 598.9
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 598.9
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "text": "How does Yusuf travel to school?",
+      "page": 64,
+      "y": 639.1,
+      "option_cells": []
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short talks by students about",
+     "free time and school life. Listen, and shade in the bubble",
+     "(",
+     ") under the correct option.",
+     "Audio: G7A_M1_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "64 64"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 220.4,
+      "page": 64
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 220.4,
+      "page": 64
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 220.4,
+      "page": 64
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 346.6,
+      "page": 64
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 346.6,
+      "page": 64
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 346.6,
+      "page": 64
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 472.8,
+      "page": 64
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 472.8,
+      "page": 64
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 472.8,
+      "page": 64
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 598.9,
+      "page": 64
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 598.9,
+      "page": 64
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 598.9,
+      "page": 64
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 106.4,
+      "page": 65
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 106.4,
+      "page": 65
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 106.4,
+      "page": 65
+     }
+    ]
+   },
+   {
+    "page": 65,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "",
+      "page": 65,
+      "y": 265.3
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 65,
+      "y": 324.4
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 65,
+      "y": 383.5
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 65,
+      "y": 442.7
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 65,
+      "y": 501.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear a conversation between Miss Amal,",
+     "a teacher, and Tariq, a student, about the school play.",
+     "Are the statements True or False? For each item, shade",
+     "in the bubble (",
+     ") under the correct option.",
+     "Audio: G7A_M1_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "The school play is about a young farmer.",
+     "True",
+     "False",
+     "Twelve actors are needed for the play.",
+     "True",
+     "False",
+     "The auditions are on Sunday and Monday.",
+     "True",
+     "False",
+     "Practices are in the sports hall.",
+     "True",
+     "False",
+     "Families must pay for their tickets.",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 65,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 66,
+      "y": 224.8
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 66,
+      "y": 259.9
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 66,
+      "y": 294.9
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 66,
+      "y": 330.0
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 66,
+      "y": 365.0
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 66,
+      "y": 400.0
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 66,
+      "y": 435.1
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 66,
+      "y": 470.1
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 66,
+      "y": 505.2
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 66,
+      "y": 540.2
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "65 65",
+     "A School Trip to the Museum",
+     "Last month, our class visited the National Museum in Muscat. We",
+     "(1)",
+     "(2)",
+     "travelled",
+     "bus and arrived",
+     "nine o'clock. Our",
+     "(3)",
+     "teacher told us to stay",
+     "our groups. In the museum, we",
+     "(4)",
+     "old boats, silver jewellery and beautiful doors. I was",
+     "(5)",
+     "interested in the old maps. After the visit, we",
+     "(6)",
+     "lunch in the museum garden. Then our guide",
+     "(7)",
+     "(8)",
+     "us questions about the visit, and my group",
+     "(9)",
+     "all of them correctly! I bought a small book",
+     "Omani ships",
+     "(10)",
+     "in the shop. It was the",
+     "school trip of the year.",
+     "by",
+     "with",
+     "on",
+     "in",
+     "at",
+     "on",
+     "with",
+     "between",
+     "under",
+     "see",
+     "sees",
+     "saw",
+     "very",
+     "much",
+     "many",
+     "eat",
+     "ate",
+     "eats",
+     "asked",
+     "asks",
+     "ask",
+     "answer",
+     "answered",
+     "answering",
+     "about",
+     "from",
+     "into",
+     "good",
+     "better",
+     "best"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 66,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Are you interested in science?",
+      "page": 67,
+      "y": 104.2
+     },
+     {
+      "n": 2,
+      "text": "Do you want to be fit and",
+      "page": 67,
+      "y": 160.1
+     },
+     {
+      "n": 3,
+      "text": "If you love drawing and",
+      "page": 67,
+      "y": 230.9
+     },
+     {
+      "n": 4,
+      "text": "The Music Club is looking for",
+      "page": 67,
+      "y": 286.8
+     },
+     {
+      "n": 5,
+      "text": "Do you enjoy taking photos of",
+      "page": 67,
+      "y": 342.7
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "66 66",
+     "Read the five short texts (1–5). Then read the six continuations (A–F).",
+     "Match each text with the continuation that follows it. There is ONE extra",
+     "continuation you do not need. Write your answers in the boxes: 1 □ 2 □",
+     "3 □ 4 □ 5 □",
+     "A. We meet in Room 5 on Mondays",
+     "Our Science Club meets every",
+     "and we learn how to play famous",
+     "Wednesday in Lab 2.",
+     "songs together.",
+     "B. We bring our cameras on",
+     "strong? Join the Sports Club and",
+     "Fridays and walk around the town",
+     "play football, basketball and",
+     "to find interesting pictures.",
+     "tennis with us.",
+     "C. We do fun experiments and",
+     "build small robots with our",
+     "painting, the Art Club is the right",
+     "teacher, Mr Said.",
+     "place for you.",
+     "D. We train on Tuesdays and",
+     "Thursdays and we play matches",
+     "new singers and guitar players",
+     "against other schools.",
+     "this term.",
+     "E. We meet on Sundays and use",
+     "bright colours to paint pictures of",
+     "people and places? Then come to",
+     "animals and nature.",
+     "the Photography Club.",
+     "F. We visit old castles and",
+     "museums and learn about the",
+     "history of our country."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 67,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where did Ahmed and Layla go last Saturday?",
+      "page": 68,
+      "y": 267.8
+     },
+     {
+      "n": 2,
+      "text": "What colour was Ahmed's kite?",
+      "page": 68,
+      "y": 306.8
+     },
+     {
+      "n": 3,
+      "text": "Who stayed at home?",
+      "page": 68,
+      "y": 345.8
+     },
+     {
+      "n": 4,
+      "text": "Where did the red kite land?",
+      "page": 68,
+      "y": 384.8
+     },
+     {
+      "n": 5,
+      "text": "What did Ahmed offer the fisherman?",
+      "page": 68,
+      "y": 423.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "The Lost Kite",
+     "Last Saturday, Ahmed and his little sister Layla went to the beach",
+     "near their house in Sur. The weather was warm and windy, perfect",
+     "for flying kites. Ahmed carried a big red kite, and Layla carried a",
+     "small blue one. Their father stayed at home because he had to",
+     "finish some work, but their mother came with them and brought",
+     "sandwiches and water.",
+     "67 67",
+     "At first, everything was wonderful. The two kites flew high above",
+     "the sea, and many people on the beach stopped to watch them.",
+     "Suddenly, a very strong wind pulled Ahmed's kite out of his hands.",
+     "The red kite flew over the water and landed on a small boat far",
+     "from the beach. Ahmed felt sad and thought his kite was lost",
+     "forever.",
+     "Just then, an old fisherman on the boat saw the kite. He picked it",
+     "up carefully and waved to the children. Ten minutes later, he",
+     "brought his boat to the beach and gave the kite back to Ahmed.",
+     "Ahmed thanked him warmly and offered him a sandwich. The",
+     "fisherman smiled and said that helping others is always a pleasure.",
+     "The children went home happy, with a wonderful story they will",
+     "never forget, and Ahmed kept his red kite safe in his room."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 68,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a text about the Arabian oryx. Use ALL the information points below",
+     "in your text.",
+     "• lives in the deserts of Oman and Arabia",
+     "• is white with long, straight horns",
+     "• eats grass and desert plants",
+     "• can live for a long time without water",
+     "• moves in groups of about ten animals",
+     "• was in danger in the past, but is protected now",
+     "68 68",
+     "• is a famous symbol of Oman",
+     "Your writing should be clear and organised.",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 69,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Hi! Next month I am visiting Oman for the first time with my family.",
+     "We are staying in Muscat for five days. What places should we",
+     "visit? What is the weather like in December? What food should we",
+     "try? Write back soon! — Adam",
+     "Write an email to Adam. Answer all his questions and give him your",
+     "advice. Write at least 80 words.",
+     "Your writing should be clear and organised.",
+     "69 69",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 2,
+  "pages": [
+   76,
+   87
+  ],
+  "sections": [
+   {
+    "page": 76,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7A Mastery with Mr. Ayman",
+     "76 76"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 77,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where did Huda sit in the cinema?",
+      "page": 77,
+      "y": 134.4,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 220.4
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 220.4
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 220.4
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Who does Bilal go to the circus with?",
+      "page": 77,
+      "y": 260.6,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 346.6
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 346.6
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 346.6
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What instrument does Aisha play?",
+      "page": 77,
+      "y": 386.7,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 472.8
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 472.8
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 472.8
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What did Faisal see a model of in the museum?",
+      "page": 77,
+      "y": 512.9,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 598.9
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 598.9
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 598.9
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "text": "What are Layla's uncle's puppets made from?",
+      "page": 77,
+      "y": 639.1,
+      "option_cells": []
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short talks about entertainment.",
+     "Listen, and shade in the bubble (",
+     ") under the correct",
+     "option.",
+     "Audio: G7A_M2_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "77 77"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 220.4,
+      "page": 77
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 220.4,
+      "page": 77
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 220.4,
+      "page": 77
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 346.6,
+      "page": 77
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 346.6,
+      "page": 77
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 346.6,
+      "page": 77
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 472.8,
+      "page": 77
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 472.8,
+      "page": 77
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 472.8,
+      "page": 77
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 598.9,
+      "page": 77
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 598.9,
+      "page": 77
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 598.9,
+      "page": 77
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 106.4,
+      "page": 78
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 106.4,
+      "page": 78
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 106.4,
+      "page": 78
+     }
+    ]
+   },
+   {
+    "page": 78,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "",
+      "page": 78,
+      "y": 265.1
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 78,
+      "y": 324.2
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 78,
+      "y": 383.3
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 78,
+      "y": 442.4
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 78,
+      "y": 501.6
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear a conversation between Sara and a",
+     "clerk at a theatre box office. Are the statements True or",
+     "False? For each item, shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7A_M2_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "Saturday's show starts at half past seven.",
+     "True",
+     "False",
+     "Front tickets cost three rials each.",
+     "True",
+     "False",
+     "Sara buys tickets at the back of the theatre.",
+     "True",
+     "False",
+     "Visitors can take photos during the show.",
+     "True",
+     "False",
+     "The doors open at seven o'clock.",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 78,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 79,
+      "y": 224.6
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 79,
+      "y": 259.6
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 79,
+      "y": 294.7
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 79,
+      "y": 329.7
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 79,
+      "y": 364.8
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 79,
+      "y": 399.8
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 79,
+      "y": 434.8
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 79,
+      "y": 469.9
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 79,
+      "y": 504.9
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 79,
+      "y": 540.0
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "78 78",
+     "Our School Film Festival",
+     "Next week, our school is holding a film festival. Students",
+     "(1)",
+     "every class are making short films. My group is making",
+     "(2)",
+     "a film",
+     "a clever cat. We started filming two weeks",
+     "(3)",
+     "(4)",
+     ", and we",
+     "almost finished. Our teacher helps",
+     "(5)",
+     "(6)",
+     "with the camera. The films will be shown",
+     "(7)",
+     "Friday evening in the school hall. Parents",
+     "invited to",
+     "(8)",
+     "watch them. A famous actor will choose the",
+     "film, and",
+     "(9)",
+     "(10)",
+     "the winners will",
+     "a small prize. I hope",
+     "film",
+     "wins, but all the films are great.",
+     "from",
+     "of",
+     "at",
+     "about",
+     "with",
+     "for",
+     "ago",
+     "before",
+     "last",
+     "has",
+     "have",
+     "having",
+     "we",
+     "us",
+     "our",
+     "in",
+     "at",
+     "on",
+     "is",
+     "are",
+     "be",
+     "good",
+     "best",
+     "better",
+     "get",
+     "gets",
+     "getting",
+     "we",
+     "us",
+     "our"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 79,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Come and see the amazing",
+      "page": 80,
+      "y": 104.2
+     },
+     {
+      "n": 2,
+      "text": "The Puppet Theatre presents a",
+      "page": 80,
+      "y": 160.1
+     },
+     {
+      "n": 3,
+      "text": "Music lovers! The Oman Youth",
+      "page": 80,
+      "y": 216.0
+     },
+     {
+      "n": 4,
+      "text": "Visit the Science Museum's new",
+      "page": 80,
+      "y": 271.9
+     },
+     {
+      "n": 5,
+      "text": "Book your seats now for the",
+      "page": 80,
+      "y": 327.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "79 79",
+     "Read the five short texts (1–5). Then read the six continuations (A–F).",
+     "Match each text with the continuation that follows it. There is ONE extra",
+     "continuation you do not need. Write your answers in the boxes: 1 □ 2 □",
+     "3 □ 4 □ 5 □",
+     "A. Shows are at eleven and three",
+     "Dolphin Show this weekend at City",
+     "o'clock, and children under five go",
+     "Aquarium!",
+     "free.",
+     "B. Tickets cost five rials and the",
+     "new story: The Brave Little",
+     "concert begins at eight o'clock in",
+     "Fisherman.",
+     "the town hall.",
+     "C. The story is full of songs and",
+     "Orchestra plays famous film music",
+     "jokes, and it is perfect for children",
+     "on Friday night.",
+     "aged five to ten.",
+     "D. You can try an old camera and",
+     "exhibition and discover how films",
+     "make your own short film with our",
+     "are made.",
+     "guides.",
+     "E. The comedy is on at the Royal",
+     "funniest play of the year: A Night",
+     "Theatre every evening this week",
+     "at the Market.",
+     "at seven thirty.",
+     "F. Learn to cook delicious Omani",
+     "dishes with our famous chef every",
+     "Saturday morning."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 80,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "How many parents came to the concert?",
+      "page": 81,
+      "y": 251.0
+     },
+     {
+      "n": 2,
+      "text": "What time did the first song begin?",
+      "page": 81,
+      "y": 290.0
+     },
+     {
+      "n": 3,
+      "text": "Who had the clever idea?",
+      "page": 81,
+      "y": 329.0
+     },
+     {
+      "n": 4,
+      "text": "What did the parents switch on?",
+      "page": 81,
+      "y": 368.0
+     },
+     {
+      "n": 5,
+      "text": "How long did everybody clap at the end?",
+      "page": 81,
+      "y": 407.0
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "The Night the Lights Went Out",
+     "Nobody in Greenhill School will forget the night of the big school",
+     "concert last December. Two hundred parents came to watch fifty",
+     "students sing, dance and act on the stage. The hall looked",
+     "beautiful, with colourful lights and flowers everywhere. Everything",
+     "was ready, and the first song began at seven o'clock exactly.",
+     "The children sang two songs and the parents clapped loudly. Then,",
+     "suddenly, all the lights in the hall went out. The hall became",
+     "80 80",
+     "completely dark and quiet. Some little children felt afraid, but the",
+     "teachers stayed calm. Miss Amal, the music teacher, asked",
+     "everyone to sit down and wait. Two minutes later, she had a clever",
+     "idea. She asked all the parents to switch on the torches on their",
+     "phones.",
+     "Hundreds of small lights shone in the dark hall, like stars in the sky.",
+     "Under those lights, the children finished their concert, and their",
+     "last song sounded more beautiful than ever. When the electricity",
+     "came back at the end, everybody stood up and clapped for five",
+     "minutes. It was a night of problems, quick thinking and wonderful",
+     "music. The head teacher thanked everyone warmly — and the",
+     "children agreed it was the best concert in the school's history."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 81,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a text about a new cinema in your town. Use ALL the information",
+     "points below in your text.",
+     "• opened last month in the city centre",
+     "• has six big screens and 400 seats",
+     "• shows films in Arabic and English",
+     "• tickets cost three rials for students",
+     "• has a small café selling juice and popcorn",
+     "• is open every day from 10 a.m. to midnight",
+     "• students can book tickets online or at the door",
+     "81 81",
+     "Your writing should be clear and organised.",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 82,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Hi! My school is having a talent show next Friday, but I am too shy",
+     "to sing in front of people. Did you ever sing or act in a show? How",
+     "did you feel? Have you got any advice for me? — Tom",
+     "Write an email to Tom. Answer all his questions and give him your advice.",
+     "Write at least 80 words.",
+     "Your writing should be clear and organised.",
+     "82 82",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 3,
+  "pages": [
+   88,
+   98
+  ],
+  "sections": [
+   {
+    "page": 88,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7A Mastery with Mr. Ayman",
+     "88 88"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 89,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "When does the desert fox look for food?",
+      "page": 89,
+      "y": 134.4,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 220.4
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 220.4
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 220.4
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Where do the turtles lay their eggs?",
+      "page": 89,
+      "y": 260.6,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 346.6
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 346.6
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 346.6
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What does Said's grandfather feed his falcon?",
+      "page": 89,
+      "y": 386.7,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 472.8
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 472.8
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 472.8
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What colour is the smallest goat?",
+      "page": 89,
+      "y": 512.9,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 598.9
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 598.9
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 598.9
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "text": "What did Hamid see near the boat?",
+      "page": 89,
+      "y": 639.1,
+      "option_cells": []
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short talks about animals.",
+     "Listen, and shade in the bubble (",
+     ") under the correct",
+     "option.",
+     "Audio: G7A_M3_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "89 89"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 220.4,
+      "page": 89
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 220.4,
+      "page": 89
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 220.4,
+      "page": 89
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 346.6,
+      "page": 89
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 346.6,
+      "page": 89
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 346.6,
+      "page": 89
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 472.8,
+      "page": 89
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 472.8,
+      "page": 89
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 472.8,
+      "page": 89
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 598.9,
+      "page": 89
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 598.9,
+      "page": 89
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 598.9,
+      "page": 89
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 106.4,
+      "page": 90
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 106.4,
+      "page": 90
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 106.4,
+      "page": 90
+     }
+    ]
+   },
+   {
+    "page": 90,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "",
+      "page": 90,
+      "y": 265.1
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 90,
+      "y": 324.2
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 90,
+      "y": 383.3
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 90,
+      "y": 442.4
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 90,
+      "y": 501.6
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear a conversation between a guide and",
+     "Lina, a visitor, at a wildlife park. Are the statements True",
+     "or False? For each item, shade in the bubble (",
+     ") under",
+     "the correct option.",
+     "Audio: G7A_M3_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "There are twenty-three oryx in the park.",
+     "True",
+     "False",
+     "The monkeys are fed at ten o'clock.",
+     "True",
+     "False",
+     "Visitors can give bananas to the monkeys.",
+     "True",
+     "False",
+     "The café is near the lake.",
+     "True",
+     "False",
+     "The little train costs two rials.",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 90,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 91,
+      "y": 224.8
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 91,
+      "y": 259.9
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 91,
+      "y": 294.9
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 91,
+      "y": 330.0
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 91,
+      "y": 365.0
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 91,
+      "y": 400.0
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 91,
+      "y": 435.1
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 91,
+      "y": 470.1
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 91,
+      "y": 505.2
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 91,
+      "y": 540.2
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "90 90",
+     "Looking After a Pet",
+     "(1)",
+     "Many children dream",
+     "having a pet. A pet can be a",
+     "(2)",
+     "wonderful friend,",
+     "you must look after it every day. Give",
+     "your pet clean water and the right food. Dogs need a long walk",
+     "(3)",
+     "morning and evening. Cats are quieter, but they",
+     "(4)",
+     "(5)",
+     "need love and play. Keep your pet",
+     "bed",
+     "(6)",
+     "clean. If your pet is ill, take it to the animal doctor",
+     "once.",
+     "(7)",
+     "A pet is a living animal",
+     "feelings, not a toy. When you",
+     "(8)",
+     "(9)",
+     "kind to your pet, it will love you",
+     "many years.",
+     "(10)",
+     "Enjoy",
+     "time together.",
+     "of",
+     "for",
+     "with",
+     "but",
+     "so",
+     "or",
+     "every",
+     "all",
+     "any",
+     "still",
+     "yet",
+     "ever",
+     "it",
+     "its",
+     "it's",
+     "at",
+     "in",
+     "on",
+     "with",
+     "of",
+     "by",
+     "is",
+     "are",
+     "be",
+     "since",
+     "for",
+     "from",
+     "you",
+     "your",
+     "yours"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 91,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "The Arabian sand cat is a small",
+      "page": 92,
+      "y": 104.2
+     },
+     {
+      "n": 2,
+      "text": "Sea turtles travel thousands of",
+      "page": 92,
+      "y": 160.1
+     },
+     {
+      "n": 3,
+      "text": "The falcon is one of the fastest",
+      "page": 92,
+      "y": 216.0
+     },
+     {
+      "n": 4,
+      "text": "Mountain goats climb high rocks",
+      "page": 92,
+      "y": 257.1
+     },
+     {
+      "n": 5,
+      "text": "Dolphins are famous for being",
+      "page": 92,
+      "y": 298.1
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "91 91",
+     "Read the five short texts (1–5). Then read the six continuations (A–F).",
+     "Match each text with the continuation that follows it. There is ONE extra",
+     "continuation you do not need. Write your answers in the boxes: 1 □ 2 □",
+     "3 □ 4 □ 5 □",
+     "A. It can fly faster than a racing",
+     "wild cat that lives in the deserts of",
+     "car when it dives down to catch its",
+     "Oman.",
+     "food.",
+     "B. It sleeps in the day and hunts at",
+     "kilometres across the oceans",
+     "night, and it almost never needs",
+     "every year.",
+     "to drink water.",
+     "C. They come back to the same",
+     "birds in the world.",
+     "beaches every year to lay their",
+     "eggs in the sand.",
+     "easily with their strong legs.",
+     "D. They can jump and swim with",
+     "people, and they talk to each",
+     "other with special sounds.",
+     "friendly and intelligent sea",
+     "animals.",
+     "E. They eat mountain plants and",
+     "can stand safely on very small",
+     "rocks.",
+     "F. It has four long legs and carries",
+     "people and things across the hot",
+     "desert."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 92,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "In which month did Salim find the bird?",
+      "page": 93,
+      "y": 217.4
+     },
+     {
+      "n": 2,
+      "text": "Where was the bird?",
+      "page": 93,
+      "y": 256.4
+     },
+     {
+      "n": 3,
+      "text": "What was wrong with the bird?",
+      "page": 93,
+      "y": 295.4
+     },
+     {
+      "n": 4,
+      "text": "Who helped Salim with the bird?",
+      "page": 93,
+      "y": 334.4
+     },
+     {
+      "n": 5,
+      "text": "What did Salim give the bird every morning?",
+      "page": 93,
+      "y": 373.4
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "Salim and the Injured Bird",
+     "One cold morning in January, Salim was walking to school through",
+     "the park near his house. The park was quiet and empty. Suddenly,",
+     "he heard a small sound under a tree. He stopped and looked",
+     "carefully. Under the tree, there was a little bird with a broken wing.",
+     "The bird tried to fly, but it could not move its wing.",
+     "Salim picked up the bird very gently and put it inside his warm",
+     "jacket. He did not go to school that morning. Instead, he took the",
+     "92 92",
+     "bird to Mr Rashid, an old man in his street who knows a lot about",
+     "animals. Mr Rashid cleaned the bird's wing and put a small",
+     "bandage on it. 'Keep it in a box for two weeks,' he said, 'and give it",
+     "water and small seeds every day.'",
+     "Salim looked after the bird carefully for fifteen days. Every morning",
+     "he gave it clean water, and every evening he talked to it quietly.",
+     "On the fifteenth day, the bird began to move its wing again. A",
+     "week later, Salim opened his window and the bird flew out into the",
+     "blue sky. Salim felt sad and happy at the same time. He still looks",
+     "for his little friend whenever he walks through the park."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 93,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a text about the Arabian leopard. Use ALL the information points",
+     "below in your text.",
+     "• lives in the mountains of Dhofar in the south of Oman",
+     "• is smaller than African leopards",
+     "• has golden fur with dark spots",
+     "• hunts at night and sleeps in caves in the day",
+     "• eats mountain goats, birds and small animals",
+     "• there are very few left in the wild",
+     "• is protected by law in Oman",
+     "Your writing should be clear and organised.",
+     "93 93",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 94,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Hi! Yesterday my class visited a farm and I held a baby goat! Do",
+     "you like animals? Have you got a pet, or would you like one? Which",
+     "animal would you choose and why? — Emma",
+     "Write an email to Emma. Answer all her questions. Write at least 80",
+     "words.",
+     "Your writing should be clear and organised.",
+     "94 94",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 4,
+  "pages": [
+   99,
+   109
+  ],
+  "sections": [
+   {
+    "page": 99,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7A Mastery with Mr. Ayman",
+     "99 99"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 100,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "How long was Rashid's train journey?",
+      "page": 100,
+      "y": 134.4,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 220.4
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 220.4
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 220.4
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Where does Amal's family stay at the beach?",
+      "page": 100,
+      "y": 260.6,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 346.6
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 346.6
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 346.6
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What time did Nasser start climbing?",
+      "page": 100,
+      "y": 386.7,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 472.8
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 472.8
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 472.8
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What swam under Dana's boat?",
+      "page": 100,
+      "y": 512.9,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 598.9
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 598.9
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 598.9
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "text": "What do Khalid and his cousins count at night?",
+      "page": 100,
+      "y": 639.1,
+      "option_cells": []
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short talks about travel and",
+     "journeys. Listen, and shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7A_M4_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "100 100"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 220.4,
+      "page": 100
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 220.4,
+      "page": 100
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 220.4,
+      "page": 100
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 346.6,
+      "page": 100
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 346.6,
+      "page": 100
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 346.6,
+      "page": 100
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 472.8,
+      "page": 100
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 472.8,
+      "page": 100
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 472.8,
+      "page": 100
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 598.9,
+      "page": 100
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 598.9,
+      "page": 100
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 598.9,
+      "page": 100
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 106.4,
+      "page": 101
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 106.4,
+      "page": 101
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 106.4,
+      "page": 101
+     }
+    ]
+   },
+   {
+    "page": 101,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "",
+      "page": 101,
+      "y": 265.1
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 101,
+      "y": 324.2
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 101,
+      "y": 383.3
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 101,
+      "y": 442.4
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 101,
+      "y": 501.6
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear a conversation between a clerk and",
+     "Mr Hamed at a bus station. Are the statements True or",
+     "False? For each item, shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7A_M4_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "The next bus to Nizwa leaves at two o'clock.",
+     "True",
+     "False",
+     "The journey to Nizwa takes about two hours.",
+     "True",
+     "False",
+     "Mr Hamed's ticket costs four rials.",
+     "True",
+     "False",
+     "Mr Hamed chooses an aisle seat.",
+     "True",
+     "False",
+     "Passengers must go to Gate Three.",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 101,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 102,
+      "y": 224.8
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 102,
+      "y": 259.9
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 102,
+      "y": 294.9
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 102,
+      "y": 330.0
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 102,
+      "y": 365.0
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 102,
+      "y": 400.0
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 102,
+      "y": 435.1
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 102,
+      "y": 470.1
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 102,
+      "y": 505.2
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 102,
+      "y": 540.2
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "101 101",
+     "Packing for a Trip",
+     "(1)",
+     "Tomorrow, our family is travelling to Salalah",
+     "car. Today,",
+     "we are packing our bags. Mum told me to pack warm clothes",
+     "(2)",
+     "the evenings are cool there. I have packed two shirts, a",
+     "(3)",
+     "(4)",
+     "jacket",
+     "my camera. My sister",
+     "packed her",
+     "(5)",
+     "swimming things already. Dad",
+     "the map and water in the",
+     "(6)",
+     "car an hour ago. We are leaving",
+     "five o'clock in the",
+     "(7)",
+     "morning, so I must",
+     "to bed early. The journey will take",
+     "(8)",
+     "(9)",
+     "eight hours. I am looking",
+     "to the green",
+     "(10)",
+     "mountains. I hope the weather",
+     "be sunny!",
+     "by",
+     "with",
+     "in",
+     "because",
+     "but",
+     "or",
+     "and",
+     "so",
+     "if",
+     "has",
+     "have",
+     "is",
+     "put",
+     "puts",
+     "putting",
+     "in",
+     "at",
+     "on",
+     "go",
+     "goes",
+     "went",
+     "about",
+     "between",
+     "under",
+     "forward",
+     "after",
+     "for",
+     "will",
+     "would",
+     "is"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 102,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Hi Mum! Our plane landed",
+      "page": 103,
+      "y": 104.2
+     },
+     {
+      "n": 2,
+      "text": "Dear Uncle, thank you for the",
+      "page": 103,
+      "y": 160.1
+     },
+     {
+      "n": 3,
+      "text": "Hello Sara! I am writing from",
+      "page": 103,
+      "y": 216.0
+     },
+     {
+      "n": 4,
+      "text": "Hi Grandpa! We are on the boat",
+      "page": 103,
+      "y": 271.9
+     },
+     {
+      "n": 5,
+      "text": "Dear Teacher, I am sorry I was",
+      "page": 103,
+      "y": 327.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "102 102",
+     "Read the five short texts (1–5). Then read the six continuations (A–F).",
+     "Match each text with the continuation that follows it. There is ONE extra",
+     "continuation you do not need. Write your answers in the boxes: 1 □ 2 □",
+     "3 □ 4 □ 5 □",
+     "A. I am wearing my warm coat and",
+     "safely an hour ago. The flight was",
+     "gloves, and we are going to visit",
+     "long but comfortable.",
+     "the old palace tomorrow.",
+     "B. Tomorrow we will swim and look",
+     "train tickets. The journey through",
+     "for shells on the beach. Love,",
+     "the mountains was beautiful.",
+     "Dana.",
+     "C. I will do all the homework this",
+     "our hotel in Istanbul. It is snowing",
+     "evening and bring it to school",
+     "here today!",
+     "tomorrow. From Ali.",
+     "D. I slept for three hours and",
+     "now, sailing to the island. The sea",
+     "watched two films. See you at the",
+     "is calm and blue.",
+     "airport at nine!",
+     "E. We saw green valleys and small",
+     "absent yesterday. Our car broke",
+     "villages from the window. I took",
+     "down on the way home from our",
+     "lots of photos.",
+     "trip.",
+     "F. Please come and visit us soon —",
+     "the baby is growing fast and asks",
+     "about you."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 103,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where was Majid travelling to?",
+      "page": 104,
+      "y": 234.2
+     },
+     {
+      "n": 2,
+      "text": "What time was Majid's train?",
+      "page": 104,
+      "y": 273.2
+     },
+     {
+      "n": 3,
+      "text": "From which platform did his train really leave?",
+      "page": 104,
+      "y": 312.2
+     },
+     {
+      "n": 4,
+      "text": "Who did Majid phone?",
+      "page": 104,
+      "y": 351.2
+     },
+     {
+      "n": 5,
+      "text": "Who took Majid home in the end?",
+      "page": 104,
+      "y": 390.2
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "The Wrong Train",
+     "Majid was very excited. It was the first day of the holidays, and he",
+     "was travelling alone by train to visit his cousins in the city. His",
+     "mother took him to the station, bought his ticket and showed him",
+     "the big board with all the train times. 'Your train is at ten o'clock,",
+     "from Platform Two,' she said. 'Do not get on any other train!'",
+     "At the station, Majid bought a sandwich and sat down to wait. At",
+     "ten o'clock, a train arrived at Platform Two, and Majid got on",
+     "103 103",
+     "quickly and found a seat. The train started moving. After twenty",
+     "minutes, Majid looked out of the window. The road signs had a",
+     "different city name! He felt worried and asked the man next to",
+     "him, 'Excuse me, is this the train to River City?' The man smiled",
+     "sadly. 'No,' he said. 'This train goes to Hill Town. The River City",
+     "train left from Platform Three today because of repairs.'",
+     "Majid's face went red, but the kind man helped him. At the next",
+     "station, Majid got off and phoned his mother. She was not angry —",
+     "she laughed and told him to wait there. Two hours later, his uncle",
+     "drove to the station and took him home. Majid learned an",
+     "important lesson: always check the platform number twice!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 104,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a text about Salalah. Use ALL the information points below in your",
+     "text.",
+     "• a city in Dhofar, in the south of Oman",
+     "• famous for the khareef season from June to September",
+     "• in khareef it rains and the mountains become green",
+     "• visitors enjoy waterfalls, bananas and coconuts there",
+     "• has beautiful beaches and old frankincense markets",
+     "• people travel there by car, bus or plane",
+     "• the weather in khareef is cool, about 25 degrees",
+     "Your writing should be clear and organised.",
+     "104 104",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 105,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Hi! In August I am going camping with my family for the first time.",
+     "Have you ever been camping? Where did you go and what did you",
+     "do? What should I take with me? — Leo",
+     "Write an email to Leo. Answer all his questions and give him your advice.",
+     "Write at least 80 words.",
+     "Your writing should be clear and organised.",
+     "105 105",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 5,
+  "pages": [
+   110,
+   121
+  ],
+  "sections": [
+   {
+    "page": 110,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7A Mastery with Mr. Ayman",
+     "110 110"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 111,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "What instrument does Maha play?",
+      "page": 111,
+      "y": 134.4,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 220.4
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 220.4
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 220.4
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Where did Tariq's teacher put his painting?",
+      "page": 111,
+      "y": 260.6,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 346.6
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 346.6
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 346.6
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What did Jana win last month?",
+      "page": 111,
+      "y": 386.7,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 472.8
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 472.8
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 472.8
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What does Adil look at the stars with?",
+      "page": 111,
+      "y": 512.9,
+      "option_cells": [
+       {
+        "label": "A",
+        "x": 99.9,
+        "y": 598.9
+       },
+       {
+        "label": "B",
+        "x": 245.3,
+        "y": 598.9
+       },
+       {
+        "label": "C",
+        "x": 390.7,
+        "y": 598.9
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "text": "Where does Reem's team practise?",
+      "page": 111,
+      "y": 639.1,
+      "option_cells": []
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short talks about hobbies and",
+     "free time. Listen, and shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7A_M5_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "111 111"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 220.4,
+      "page": 111
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 220.4,
+      "page": 111
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 220.4,
+      "page": 111
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 346.6,
+      "page": 111
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 346.6,
+      "page": 111
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 346.6,
+      "page": 111
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 472.8,
+      "page": 111
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 472.8,
+      "page": 111
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 472.8,
+      "page": 111
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 598.9,
+      "page": 111
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 598.9,
+      "page": 111
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 598.9,
+      "page": 111
+     },
+     {
+      "label": "A",
+      "x": 99.9,
+      "y": 106.4,
+      "page": 112
+     },
+     {
+      "label": "B",
+      "x": 245.3,
+      "y": 106.4,
+      "page": 112
+     },
+     {
+      "label": "C",
+      "x": 390.7,
+      "y": 106.4,
+      "page": 112
+     }
+    ]
+   },
+   {
+    "page": 112,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "",
+      "page": 112,
+      "y": 280.9
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 112,
+      "y": 340.0
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 112,
+      "y": 399.1
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 112,
+      "y": 458.3
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 112,
+      "y": 517.4
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear a conversation between Hiba, a",
+     "student, and Mr Fahad, a teacher, planning the school",
+     "entertainment evening. Are the statements True or False?",
+     "For each item, shade in the bubble (",
+     ") under the correct",
+     "option.",
+     "عامتسالل حسما",
+     "Audio: G7A_M5_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "Each class can perform for twenty minutes.",
+     "True",
+     "False",
+     "Hiba's class can practise in the hall on",
+     "True",
+     "False",
+     "Wednesday.",
+     "Parents need tickets for the evening.",
+     "True",
+     "False",
+     "The entertainment evening finishes at half past",
+     "True",
+     "False",
+     "eight.",
+     "Performers must wear school uniform.",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 112,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 113,
+      "y": 224.8
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 113,
+      "y": 259.9
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 113,
+      "y": 294.9
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 113,
+      "y": 330.0
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 113,
+      "y": 365.0
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 113,
+      "y": 400.0
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 113,
+      "y": 435.1
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 113,
+      "y": 470.1
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 113,
+      "y": 505.2
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 113,
+      "y": 540.2
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "112 112",
+     "Sports Day at Our School",
+     "(1)",
+     "(2)",
+     "Sports Day is the",
+     "exciting day of the year. It",
+     "place next Thursday in the school field. There will be races for",
+     "(3)",
+     "class, and parents can watch. I am running in the 200-",
+     "(4)",
+     "metre race, and Omar is",
+     "the long jump. Our teacher has",
+     "(5)",
+     "trained",
+     "for three weeks. The winners will get medals",
+     "(6)",
+     "(7)",
+     "the end of the day. Last year, our class",
+     "the",
+     "(8)",
+     "football competition. This year we hope",
+     "win the running",
+     "(9)",
+     "cup too. Bring water and a hat — the sun",
+     "be very hot.",
+     "(10)",
+     "Good luck",
+     "everyone!",
+     "more",
+     "most",
+     "much",
+     "takes",
+     "take",
+     "taking",
+     "every",
+     "all",
+     "any",
+     "do",
+     "does",
+     "doing",
+     "we",
+     "us",
+     "our",
+     "in",
+     "at",
+     "on",
+     "win",
+     "won",
+     "wins",
+     "to",
+     "for",
+     "of",
+     "can",
+     "cans",
+     "is can",
+     "for",
+     "to",
+     "with"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 113,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Are you free on Saturday",
+      "page": 114,
+      "y": 104.2
+     },
+     {
+      "n": 2,
+      "text": "Join the Young Readers' Club at",
+      "page": 114,
+      "y": 175.0
+     },
+     {
+      "n": 3,
+      "text": "Do you want to learn a new",
+      "page": 114,
+      "y": 230.9
+     },
+     {
+      "n": 4,
+      "text": "Calling all young artists! Bring",
+      "page": 114,
+      "y": 301.6
+     },
+     {
+      "n": 5,
+      "text": "The Chess Club meets every",
+      "page": 114,
+      "y": 357.5
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "113 113",
+     "Read the five short texts (1–5). Then read the six continuations (A–F).",
+     "Match each text with the continuation that follows it. There is ONE extra",
+     "continuation you do not need. Write your answers in the boxes: 1 □ 2 □",
+     "3 □ 4 □ 5 □",
+     "A. We read a new adventure story",
+     "morning? Come and learn to make",
+     "together each week and talk",
+     "bread and cakes at the Town",
+     "about our favourite characters.",
+     "Cooking School.",
+     "B. Lessons are in the small pool at",
+     "ten o'clock, and all children must",
+     "the city library every Friday",
+     "bring a towel.",
+     "afternoon.",
+     "C. Our teacher shows you how to",
+     "make delicious food safely, and",
+     "sport? The Swimming Centre",
+     "you take your cakes home.",
+     "offers lessons for beginners this",
+     "D. We will give prizes for the three",
+     "month.",
+     "best pictures at the end of the day.",
+     "E. You do not need to bring a",
+     "your paints and draw the sea with",
+     "chess board — we have ten",
+     "us on the beach on Sunday.",
+     "boards ready for you.",
+     "F. We meet at the bus station at",
+     "Tuesday in Room 12. New players",
+     "eight and travel together to the",
+     "are always welcome.",
+     "mountains for a picnic."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 114,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "What time do the fishermen leave the house?",
+      "page": 115,
+      "y": 267.8
+     },
+     {
+      "n": 2,
+      "text": "How old is Yasir?",
+      "page": 115,
+      "y": 306.8
+     },
+     {
+      "n": 3,
+      "text": "What animals swam next to the boat?",
+      "page": 115,
+      "y": 345.8
+     },
+     {
+      "n": 4,
+      "text": "How long did they fish?",
+      "page": 115,
+      "y": 384.8
+     },
+     {
+      "n": 5,
+      "text": "Who taught Yasir to sail the boat?",
+      "page": 115,
+      "y": 423.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "A Day at the Sea",
+     "Yasir lives in a small fishing village with his family. His father and",
+     "grandfather are fishermen, and every morning they leave the",
+     "house at four o'clock and sail out to sea. Yasir usually stays at",
+     "home and helps his mother, but last Friday was different. His father",
+     "said, 'Tomorrow you are coming with us, Yasir. You are twelve now,",
+     "and it is time to learn.' Yasir was so excited that he could not sleep",
+     "that night.",
+     "114 114",
+     "The next morning, Yasir woke up at half past three. The three of",
+     "them walked quietly to the boat in the dark. Yasir helped his",
+     "grandfather put the nets in the boat, and then they sailed away",
+     "from the village. The sea was calm, and the sky changed from",
+     "black to orange. 'Look,' said his father, pointing at the water. A",
+     "group of dolphins was swimming next to the boat, jumping and",
+     "playing in the waves.",
+     "They fished for five hours and caught many sardines. On the way",
+     "home, Yasir's grandfather gave him the wheel and taught him to",
+     "sail the boat. Yasir felt proud and happy. When they arrived home,",
+     "his mother cooked the fresh fish for lunch. 'Next Friday,' said his",
+     "father with a smile, 'you are coming with us again.' Yasir knew that",
+     "he would never forget his first day at sea."
+    ],
+    "piccols": []
+   },
+   {
+    "page": 115,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a text about a famous TV presenter. Use ALL the information points",
+     "below in your text.",
+     "• his name is Khalid Al Balushi and he is 35 years old",
+     "• was born in Muscat and studied at university there",
+     "• presents a popular morning show about travel in Oman",
+     "• travels to a different Omani town every week",
+     "• interviews local people and tries their food",
+     "• speaks Arabic and English very well",
+     "115 115",
+     "• wants to make a programme for children next year",
+     "Your writing should be clear and organised.",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 116,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Hi! Summer is coming and I have no plans yet! What are you going",
+     "to do in the summer holidays? Are you travelling anywhere? Who",
+     "are you spending the holidays with? — Mia",
+     "Write an email to Mia. Answer all her questions. Write at least 80 words.",
+     "Your writing should be clear and organised.",
+     "116 116",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ }
+]
