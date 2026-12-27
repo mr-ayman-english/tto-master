@@ -173,10 +173,6 @@ def main():
         if sec == 'Exam':
             parts = [p for p in exam_parts(u) if p]
             nums = {str(it['n']) for it in e['items']}
-            # the printed parts are always in the same order (Listening, Vocabulary, Grammar,
-            # Reading Text 1, Reading Text 2) and the entries are the same parts, so the k-th
-            # entry in print order takes the k-th part. Print order is page then the first
-            # item's y; the entry list itself is not in that order.
             best, score = None, -1
             # the k-th exam entry in a unit is the k-th printed part: a tie-break, so that two
             # parts whose answers are bare letters ("1 b 2 c ...") do not both look like the

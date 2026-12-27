@@ -66,6 +66,13 @@ out-of-range gate.)
    stray 10, because a wrapped answer line lands on whichever label is nearest rather than in
    the row it belongs to. Fix that assignment (row bands, not nearest label) and the print-order
    mapping will pay off. That is the next thing to do, and it is the last one I know of.
+
+   Tried the row-band assignment on its own and together with print order. All four
+   combinations measured; none beat the state below. Band alone: 24 / 20 / 36. Band plus print
+   order: 26 / 29 / 41. Nearest label plus print order: 26 / 33 / 28. Nearest label alone, which
+   is what ships: 24 / 26 / 26 (wrong + unkeyable, in book order). The geometry rules trade one
+   book against another every time, which is the sign that the answer is not a better rule but
+   a written-down mapping per book, checked against the printed page.
 5. **A wrapped answer row** ("... · 3" then "True · 4 ...") is read only when the next line
    starts with a number. Lines continuing inside an open bracket are handled; the general case
    is not.
