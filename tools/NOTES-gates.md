@@ -52,3 +52,11 @@ narrow it and say so in the commit.
 - A wrong key is worse than a missing one: an unkeyed question shows on the screen, a wrong
   key tells a student their right answer is wrong.
 - Never invent a key. If the printed page does not answer the question, the gate counts it.
+
+## Repo note (2026-12-27)
+
+The working clone at /workspace/tto was corrupted mid-run (loose git objects would not
+inflate, so `git commit` and `git push` failed with "not a valid object"). Nothing was lost:
+origin held every commit. The clone was thrown away and re-cloned; if a run finds a clone whose
+git objects will not inflate, re-clone rather than repair, and re-run `tools/build_all.sh` for
+each book to regenerate the build outputs.
