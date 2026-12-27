@@ -69,7 +69,7 @@ def main():
             ex['passage'] = e['passage']
         if sec == 'Listening':
             ex['audio'] = True
-            path = 'audio/g07s1/%s.mp3' % ex_id
+            path = 'audio/%s/%s.mp3' % (a.book.replace('c', ''), ex_id)
             ex['audioUrl'] = path if os.path.exists(path) else None
         for it in e['items']:
             row = {'n': it['n'], 'stem': it['stem']}

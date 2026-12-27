@@ -1,0 +1,32 @@
+[
+ {
+  "exam": 1,
+  "item": 5,
+  "page": 57,
+  "img": "workbook/img/g07s2c/exam1_i5.png"
+ },
+ {
+  "exam": 2,
+  "item": 5,
+  "page": 68,
+  "img": "workbook/img/g07s2c/exam2_i5.png"
+ },
+ {
+  "exam": 3,
+  "item": 5,
+  "page": 78,
+  "img": "workbook/img/g07s2c/exam3_i5.png"
+ },
+ {
+  "exam": 4,
+  "item": 5,
+  "page": 90,
+  "img": "workbook/img/g07s2c/exam4_i5.png"
+ },
+ {
+  "exam": 5,
+  "item": 5,
+  "page": 100,
+  "img": "workbook/img/g07s2c/exam5_i5.png"
+ }
+]

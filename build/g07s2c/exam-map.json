@@ -1,0 +1,217 @@
+[
+ {
+  "exam": 1,
+  "from": 56,
+  "to": 66,
+  "sections": [
+   [
+    56,
+    "GRAMMAR / VOCABULARY"
+   ],
+   [
+    57,
+    "LISTENING 1 (Items 1–5)"
+   ],
+   [
+    57,
+    "LISTENING 2 (Items 6–10)"
+   ],
+   [
+    58,
+    "GRAMMAR / VOCABULARY (Items 1–10)"
+   ],
+   [
+    59,
+    "GRAMMAR / VOCABULARY — SCORE / 10"
+   ],
+   [
+    59,
+    "READING 1 (Items 1–5)"
+   ],
+   [
+    60,
+    "READING 2 (Items 1–5)"
+   ],
+   [
+    61,
+    "WRITING 1"
+   ],
+   [
+    62,
+    "WRITING 2"
+   ]
+  ]
+ },
+ {
+  "exam": 2,
+  "from": 67,
+  "to": 76,
+  "sections": [
+   [
+    67,
+    "GRAMMAR / VOCABULARY"
+   ],
+   [
+    68,
+    "LISTENING 1 (Items 1–5)"
+   ],
+   [
+    68,
+    "LISTENING 2 (Items 6–10)"
+   ],
+   [
+    69,
+    "GRAMMAR / VOCABULARY (Items 1–10)"
+   ],
+   [
+    70,
+    "GRAMMAR / VOCABULARY — SCORE / 10"
+   ],
+   [
+    70,
+    "READING 1 (Items 1–5)"
+   ],
+   [
+    71,
+    "READING 2 (Items 1–5)"
+   ],
+   [
+    72,
+    "WRITING 1"
+   ],
+   [
+    73,
+    "WRITING 2"
+   ]
+  ]
+ },
+ {
+  "exam": 3,
+  "from": 77,
+  "to": 88,
+  "sections": [
+   [
+    77,
+    "GRAMMAR / VOCABULARY"
+   ],
+   [
+    78,
+    "LISTENING 1 (Items 1–5)"
+   ],
+   [
+    78,
+    "LISTENING 2 (Items 6–10)"
+   ],
+   [
+    79,
+    "GRAMMAR / VOCABULARY (Items 1–10)"
+   ],
+   [
+    80,
+    "GRAMMAR / VOCABULARY — SCORE / 10"
+   ],
+   [
+    80,
+    "READING 1 (Items 1–5)"
+   ],
+   [
+    81,
+    "READING 2 (Items 1–5)"
+   ],
+   [
+    82,
+    "WRITING 1"
+   ],
+   [
+    84,
+    "WRITING 2"
+   ]
+  ]
+ },
+ {
+  "exam": 4,
+  "from": 89,
+  "to": 98,
+  "sections": [
+   [
+    89,
+    "GRAMMAR / VOCABULARY"
+   ],
+   [
+    90,
+    "LISTENING 1 (Items 1–5)"
+   ],
+   [
+    90,
+    "LISTENING 2 (Items 6–10)"
+   ],
+   [
+    91,
+    "GRAMMAR / VOCABULARY (Items 1–10)"
+   ],
+   [
+    92,
+    "GRAMMAR / VOCABULARY — SCORE / 10"
+   ],
+   [
+    92,
+    "READING 1 (Items 1–5)"
+   ],
+   [
+    93,
+    "READING 2 (Items 1–5)"
+   ],
+   [
+    94,
+    "WRITING 1"
+   ],
+   [
+    95,
+    "WRITING 2"
+   ]
+  ]
+ },
+ {
+  "exam": 5,
+  "from": 99,
+  "to": 109,
+  "sections": [
+   [
+    99,
+    "GRAMMAR / VOCABULARY"
+   ],
+   [
+    100,
+    "LISTENING 1 (Items 1–5)"
+   ],
+   [
+    100,
+    "LISTENING 2 (Items 6–10)"
+   ],
+   [
+    101,
+    "GRAMMAR / VOCABULARY (Items 1–10)"
+   ],
+   [
+    102,
+    "GRAMMAR / VOCABULARY — SCORE / 10"
+   ],
+   [
+    102,
+    "READING 1 (Items 1–5)"
+   ],
+   [
+    103,
+    "READING 2 (Items 1–5)"
+   ],
+   [
+    104,
+    "WRITING 1"
+   ],
+   [
+    106,
+    "WRITING 2"
+   ]
+  ]
+ }
+]

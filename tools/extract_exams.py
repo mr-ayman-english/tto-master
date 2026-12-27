@@ -59,7 +59,7 @@ def main():
                     continue
                 # the grammar/vocabulary cloze prints its three options in a row of cells
                 # under each gap number (x ~ 48 / 203 / 358)
-                if cur['kind'] == 'grammar' and cur['items'] and len(t) < 40 and \
+                if cur['kind'] in ('grammar', 'listening') and cur['items'] and len(t) < 60 and \
                         any(abs(ln['x0'] - x) < 14 for x in (47.7, 202.7, 357.7)):
                     it = cur['items'][-1]
                     it.setdefault('options', [])
@@ -73,8 +73,14 @@ def main():
             for i, it in enumerate(sec['items']):
                 if it['text'] or sec['kind'] == 'grammar':
                     continue          # a grammar gap's words live in the passage, not here
-                nxt = sec['items'][i + 1]['y'] if i + 1 < len(sec['items']) else 10 ** 6
-                cand = [l for l in pages.get(it['page'], [])
+                nx = sec['items'][i + 1] if i + 1 < len(sec['items']) else None
+                nxt = nx['y'] if nx and nx['page'] == it['page'] else 10 ** 6
+                # a statement can also fall on the next page
+                pool = pages.get(it['page'], [])
+                if nx and nx['page'] != it['page']:
+                    pool = pool + [dict(l, y=l['y'] + 1000) for l in pages.get(nx['page'], [])]
+                    nxt = 10 ** 6
+                cand = [l for l in pool
                         if l['y'] > it['y'] + 2 and l['y'] < nxt
                         and len(l['text'].strip()) > 12
                         and not l['text'].strip() in ('A', 'B', 'C', 'True', 'False')

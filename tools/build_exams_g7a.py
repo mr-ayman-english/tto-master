@@ -69,8 +69,13 @@ def main():
                 item = {'n': it['n'], 'stem': norm(it['text'])}
                 opts = it.get('options') or []
                 if name == 'Listening 1':
-                    item['img'] = imgs.get((n, it['n']))
-                    item['options'] = ['A', 'B', 'C']
+                    # 7A prints three pictures (A/B/C); 7B prints three phrases in a row,
+                    # which are read as the options in their own right
+                    if opts:
+                        item['options'] = opts
+                    else:
+                        item['img'] = imgs.get((n, it['n']))
+                        item['options'] = ['A', 'B', 'C']
                 elif name == 'Listening 2':
                     item['options'] = ['True', 'False']
                 elif name == 'Reading 1':

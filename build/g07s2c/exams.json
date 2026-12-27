@@ -1,0 +1,1947 @@
+{
+ "book": "g07s1",
+ "units": [
+  {
+   "id": "E1",
+   "title": "Mock Exam 1",
+   "titleAr": "الامتحان التجريبي 1",
+   "exercises": [
+    {
+     "id": "E1.Listening1",
+     "page": 57,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the National Museum?",
+       "options": [
+        "in the city centre",
+        "by the sea",
+        "near the airport"
+       ],
+       "key": null,
+       "key_text": "in the city centre"
+      },
+      {
+       "n": 2,
+       "stem": "Which bus goes to the market?",
+       "options": [
+        "bus number ten",
+        "bus number twelve",
+        "bus number twenty"
+       ],
+       "key": 1,
+       "key_text": "bus number twelve"
+      },
+      {
+       "n": 3,
+       "stem": "What time does the city tour start?",
+       "options": [
+        "at nine o'clock",
+        "at ten o'clock",
+        "at eleven o'clock"
+       ],
+       "key": 0,
+       "key_text": "at ten o'clock"
+      },
+      {
+       "n": 4,
+       "stem": "On which floor is Omar's room?",
+       "options": [
+        "the first floor",
+        "the second floor",
+        "the third floor"
+       ],
+       "key": null,
+       "key_text": "the"
+      },
+      {
+       "n": 5,
+       "stem": "How much does Lina pay for the bracelet?",
+       "options": [
+        "fifteen rials",
+        "ten rials",
+        "twelve rials"
+       ],
+       "key": null,
+       "key_text": "twelve rials"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+    },
+    {
+     "id": "E1.Listening2",
+     "page": 57,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Central Park opened in 1960.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Visitors can rent boats until eight in the",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "The children's garden is on the west side of the",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "The café is near the main gate.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 10,
+       "stem": "Bicycles are allowed inside the park.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+    },
+    {
+     "id": "E1.GrammarVocab",
+     "page": 58,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "ago",
+        "before",
+        "last"
+       ],
+       "key": 0,
+       "key_text": "ago"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "are"
+       ],
+       "key": 1,
+       "key_text": "were"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "by",
+        "with",
+        "on"
+       ],
+       "key": 0,
+       "key_text": "by"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 0,
+       "key_text": "in"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "next",
+        "near to",
+        "next to"
+       ],
+       "key": 2,
+       "key_text": "next to"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "borrow",
+        "borrows",
+        "borrowed"
+       ],
+       "key": 0,
+       "key_text": "borrow"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "will"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "become",
+        "becomes",
+        "became"
+       ]
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "for",
+        "to",
+        "of"
+       ],
+       "key": 1,
+       "key_text": "to"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "more",
+        "most",
+        "much"
+       ],
+       "key": 1,
+       "key_text": "most"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Life in Our City (1) Our city is growing quickly. Ten years , only 5,000 people lived here, but today there are more than 20,000. New schools and (2) hospitals built last year. People travel to work (3) (4) bus or car, and the roads are busy the (5) morning. Last week, the city opened a new library to (6) the park. Children can books there for free. In the (7) future, the city have a metro station. I think our city (8) become more beautiful every year. We are proud (9) (10) live here, and visitors always say it is the friendly city in the country. 58 58"
+    },
+    {
+     "id": "E1.Reading1",
+     "page": 59,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "You can buy fresh fish, fruit and vegetables here early in the morning.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "This tall building is the newest in the city. From the top floor, you can",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 3,
+       "stem": "Cars and buses cross the river on this every day. At night, hundreds of",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 4,
+       "stem": "Families come here at the weekend to sit on the grass, play games and",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Trains leave from here every hour to cities all over the country.",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E1.Reading2",
+     "page": 60,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How long is Noura staying in River City?",
+       "key": "Three days",
+       "key_text": "Three days"
+      },
+      {
+       "n": 2,
+       "stem": "When was the Old Fort built?",
+       "key": "In 1650",
+       "key_text": "In 1650"
+      },
+      {
+       "n": 3,
+       "stem": "How much is a child's ticket for the fort?",
+       "key": "Half a rial",
+       "key_text": "Half a rial"
+      },
+      {
+       "n": 4,
+       "stem": "Which restaurant does FoodLover like best?",
+       "key": "The Sea Star",
+       "key_text": "The Sea Star"
+      },
+      {
+       "n": 5,
+       "stem": "How much does a one-day bus ticket cost?",
+       "key": "Two rials",
+       "key_text": "Two rials"
+      }
+     ]
+    },
+    {
+     "id": "E1.W1",
+     "page": 61,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the following topic: “Living in a big city is better than living in a village.” Do you agree or not? Give your opinion and your reasons. Write at least 80 words. Your writing should be clear and organised. 61 61 Average"
+    },
+    {
+     "id": "E1.W2",
+     "page": 62,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) D E F Useful vocabulary: suddenly · heavy rain · wait · share · kind · wet · thank · finally 62 62 Look at the six pictures. They show a story. Write the story. Use the useful vocabulary to help you. Write at least 80 words. Average"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "title": "Mock Exam 2",
+   "titleAr": "الامتحان التجريبي 2",
+   "exercises": [
+    {
+     "id": "E2.Listening1",
+     "page": 68,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What job does Maha want?",
+       "options": [
+        "a teacher",
+        "a doctor",
+        "an engineer"
+       ],
+       "key": 0,
+       "key_text": "a doctor"
+      },
+      {
+       "n": 2,
+       "stem": "Why doesn't Sami want to be a pilot?",
+       "options": [
+        "he is afraid of high",
+        "he cannot cook",
+        "he hates travelling",
+        "places"
+       ],
+       "key": null,
+       "key_text": "he is afraid of high places"
+      },
+      {
+       "n": 3,
+       "stem": "What will Omar's job be?",
+       "options": [
+        "a car builder",
+        "a teacher",
+        "a computer programmer"
+       ],
+       "key": 0,
+       "key_text": "a computer programmer"
+      },
+      {
+       "n": 4,
+       "stem": "What is Jana going to study?",
+       "options": [
+        "medicine",
+        "engineering",
+        "law"
+       ]
+      },
+      {
+       "n": 5,
+       "stem": "What will Adil do if football doesn't work?",
+       "options": [
+        "become a sports teacher",
+        "stop studying",
+        "become a pilot"
+       ],
+       "key": 1,
+       "key_text": "become a sports teacher"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+    },
+    {
+     "id": "E2.Listening2",
+     "page": 68,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "All experts think children will learn only at home",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 7,
+       "stem": "Students will carry heavy books in future",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Virtual reality will help students 'visit' places in",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "Robots will teach all the lessons in future",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "Future school days might finish at two o'clock.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+    },
+    {
+     "id": "E2.GrammarVocab",
+     "page": 69,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "will"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "on",
+        "in",
+        "at"
+       ],
+       "key": 0,
+       "key_text": "on"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "safe",
+        "safer",
+        "safest"
+       ],
+       "key": 1,
+       "key_text": "safer"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "are"
+       ],
+       "key": 0,
+       "key_text": "will"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "instead",
+        "because",
+        "without"
+       ],
+       "key": 0,
+       "key_text": "instead"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "instead",
+        "in front",
+        "next"
+       ],
+       "key": 0,
+       "key_text": "instead"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "think",
+        "thinks",
+        "thinking"
+       ],
+       "key": 0,
+       "key_text": "think"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "work",
+        "works",
+        "worked"
+       ],
+       "key": 0,
+       "key_text": "work"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "and",
+        "but",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "and"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "live",
+        "lives",
+        "living"
+       ],
+       "key": 1,
+       "key_text": "lives"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. A City of the Future (1) In 2050, our city will look very different. Tall buildings (2) be made of glass, and gardens will grow their roofs. (3) Cars will drive themselves, so roads will be than today. (4) People work from home more often, and robots will do (5) dangerous jobs. Children will learn with tablets of heavy books. The air will be cleaner because buses will use electricity (6) of petrol. Some people worry about these changes, but (7) (8) I the future will be exciting. If we hard (9) today, we can build a city that is safe, clean beautiful (10) for everyone who there. 69 69"
+    },
+    {
+     "id": "E2.Reading1",
+     "page": 70,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "She works in a hospital and looks after sick people. She wears a white",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "He stands in front of thirty children every day. He explains new lessons,",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 3,
+       "stem": "She designs bridges and tall buildings on her computer. Before building",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 4,
+       "stem": "He works in a busy restaurant kitchen. He wears a tall white hat, cooks",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "He flies planes to countries all over the world. Before every flight, he",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E2.Reading2",
+     "page": 71,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What time did the chat start?",
+       "key": "At six o'clock",
+       "key_text": "At six o'clock"
+      },
+      {
+       "n": 2,
+       "stem": "How old will Hiba be in fifteen years?",
+       "key": "Twenty-seven",
+       "key_text": "Twenty-seven"
+      },
+      {
+       "n": 3,
+       "stem": "What does Rashid hope to design?",
+       "key": "Video games",
+       "key_text": "Video games"
+      },
+      {
+       "n": 4,
+       "stem": "Which country does Rashid want to visit?",
+       "key": "Japan",
+       "key_text": "Japan"
+      },
+      {
+       "n": 5,
+       "stem": "What will robots do in future houses?",
+       "key": "Clean",
+       "key_text": "Clean"
+      }
+     ]
+    },
+    {
+     "id": "E2.W1",
+     "page": 72,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the following topic: “Robots will do all the jobs in the future.” Do you agree or not? Give your opinion and your reasons. Write at least 80 words. Your writing should be clear and organised. 72 72 Average"
+    },
+    {
+     "id": "E2.W2",
+     "page": 73,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a story about a young inventor. Write at least 80 words. • Your story must be about a young inventor. • Include: a strange machine, a problem in the town, and a clever solution. • Say how the story ends and how the inventor feels. 73 73 Average"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "title": "Mock Exam 3",
+   "titleAr": "الامتحان التجريبي 3",
+   "exercises": [
+    {
+     "id": "E3.Listening1",
+     "page": 78,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What kind of book does Karl want?",
+       "options": [
+        "an adventure book",
+        "a cookery book",
+        "a history book"
+       ],
+       "key": 0,
+       "key_text": "an adventure book"
+      },
+      {
+       "n": 2,
+       "stem": "What did the detective just find?",
+       "options": [
+        "a secret key",
+        "a secret letter",
+        "a secret map"
+       ],
+       "key": 0,
+       "key_text": "a secret letter"
+      },
+      {
+       "n": 3,
+       "stem": "What is Lina's story about?",
+       "options": [
+        "a girl who flies to the",
+        "a girl who sails the sea",
+        "a girl who climbs a",
+        "moon",
+        "mountain"
+       ],
+       "key": 0,
+       "key_text": "a girl who flies to the moon"
+      },
+      {
+       "n": 4,
+       "stem": "Who is Omar's favourite inventor?",
+       "options": [
+        "Thomas Edison",
+        "Albert Einstein",
+        "Isaac Newton"
+       ],
+       "key": null,
+       "key_text": "Thomas Edison"
+      },
+      {
+       "n": 5,
+       "stem": "Who is the present for?",
+       "options": [
+        "her friend",
+        "her little brother",
+        "her teacher"
+       ],
+       "key": null,
+       "key_text": "her little brother"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+    },
+    {
+     "id": "E3.Listening2",
+     "page": 78,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "People in Egypt wrote on a material made from a",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "In the past, every book was copied by hand.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 8,
+       "stem": "Books in the past were cheap, and everyone",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 9,
+       "stem": "The printing machine was built about sixty years",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "A tablet can carry about a thousand books.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+    },
+    {
+     "id": "E3.GrammarVocab",
+     "page": 79,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "was"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "is",
+        "are",
+        "was"
+       ],
+       "key": 1,
+       "key_text": "are"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "in",
+        "at",
+        "on"
+       ],
+       "key": 1,
+       "key_text": "at"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "read",
+        "reads",
+        "reading"
+       ],
+       "key": 0,
+       "key_text": "read"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "so",
+        "such",
+        "very"
+       ],
+       "key": 0,
+       "key_text": "so"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "help",
+        "helps",
+        "helping"
+       ],
+       "key": 1,
+       "key_text": "helps"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "every",
+        "all",
+        "any"
+       ],
+       "key": 0,
+       "key_text": "every"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "will"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "get",
+        "gets",
+        "got"
+       ],
+       "key": 0,
+       "key_text": "get"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "because",
+        "but",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "because"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. Our School Library (1) Our school library is my favourite place. It opened five (2) years ago by our head teacher. Every week, new books (3) brought to the library. Students can borrow two books a (4) time. Last month, I a fantastic book about explorers. (5) The library is quiet that you can hear every small (6) sound. Our librarian, Mrs Noor, us choose books. She (7) knows student in the school! Next term, a reading (8) competition be held in the library. The winner will (9) (10) ten new books. I hope I win, I read every single day. 79 79"
+    },
+    {
+     "id": "E3.Reading1",
+     "page": 80,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "A brave sailor with a black hat sails across the ocean looking for",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "A clever man with a big magnifying glass follows a thief through the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 3,
+       "stem": "Two children put on silver suits and climb into a rocket. They are going",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 4,
+       "stem": "A king and queen live in a huge stone building on a hill. Hundreds of",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "A huge, friendly animal with wings and a long tail lives in a mountain",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 5,
+       "key_text": "F"
+      }
+     ]
+    },
+    {
+     "id": "E3.Reading2",
+     "page": 81,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How many chapters must students read before Thursday?",
+       "key": "Five chapters",
+       "key_text": "Five chapters"
+      },
+      {
+       "n": 2,
+       "stem": "What time is Thursday's meeting?",
+       "key": "At one o'clock",
+       "key_text": "At one o'clock"
+      },
+      {
+       "n": 3,
+       "stem": "Who is Dana's favourite character?",
+       "key": "Mr Bell",
+       "key_text": "Mr Bell"
+      },
+      {
+       "n": 4,
+       "stem": "What happens in chapter 3?",
+       "key": "Sara hears a voice",
+       "key_text": "Sara hears a voice"
+      },
+      {
+       "n": 5,
+       "stem": "Which book will Dana vote for next week?"
+      }
+     ]
+    },
+    {
+     "id": "E3.W1",
+     "page": 82,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the following topic: “Reading books is better than watching films.” Do you agree or not? Give your opinion and your reasons. Write at least 80 words. Your writing should be clear and organised. 82 82 Average 83 83"
+    },
+    {
+     "id": "E3.W2",
+     "page": 84,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) D E F Useful vocabulary: locked · suddenly · whisper · behind · statue · brave · slowly · secret Look at the six pictures. They show a story. Write the story. Use the useful vocabulary to help you. Write at least 80 words. 84 84 Average"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "title": "Mock Exam 4",
+   "titleAr": "الامتحان التجريبي 4",
+   "exercises": [
+    {
+     "id": "E4.Listening1",
+     "page": 90,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "What did Grandfather listen to in the evening?",
+       "options": [
+        "the radio",
+        "the television",
+        "music"
+       ],
+       "key": null,
+       "key_text": "the radio"
+      },
+      {
+       "n": 2,
+       "stem": "What did people use at night in the old house?",
+       "options": [
+        "electric lights",
+        "oil lamps",
+        "torches on phones"
+       ],
+       "key": null,
+       "key_text": "oil lamps"
+      },
+      {
+       "n": 3,
+       "stem": "How did Mother travel to school?",
+       "options": [
+        "by bus",
+        "by car",
+        "on foot"
+       ],
+       "key": null,
+       "key_text": "on foot"
+      },
+      {
+       "n": 4,
+       "stem": "How did people travel in the town in 1950?",
+       "options": [
+        "by car and bus",
+        "by donkey, camel and",
+        "by train",
+        "boat"
+       ],
+       "key": 1,
+       "key_text": "by donkey, camel and boat"
+      },
+      {
+       "n": 5,
+       "stem": "How old was Uncle when he started work?",
+       "options": [
+        "fourteen",
+        "sixteen",
+        "eighteen"
+       ]
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+    },
+    {
+     "id": "E4.Listening2",
+     "page": 90,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "Nizwa was important for learning and trade.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Nizwa Fort was built in the 1750s.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Guards watched from the top of the tower.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "The animal market happens every Saturday.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "Visitors can buy silver jewellery in the souq.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+    },
+    {
+     "id": "E4.GrammarVocab",
+     "page": 91,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "key": 0,
+       "key_text": "in"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "was"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "go",
+        "went",
+        "gone"
+       ],
+       "key": 1,
+       "key_text": "went"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "are"
+       ],
+       "key": 0,
+       "key_text": "was"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "used",
+        "use",
+        "uses"
+       ],
+       "key": 0,
+       "key_text": "used"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "has",
+        "have",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "has"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "and",
+        "but",
+        "or"
+       ],
+       "key": 0,
+       "key_text": "and"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "happy",
+        "happier",
+        "happiest"
+       ],
+       "key": 1,
+       "key_text": "happier"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "for",
+        "to",
+        "with"
+       ]
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "meet",
+        "met",
+        "meeting"
+       ],
+       "key": 1,
+       "key_text": "met"
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. My Grandmother's Village (1) My grandmother lives in a small village the mountains. (2) When she was young, there no electricity in the village. (3) People to bed early and woke up with the sun. Water (4) carried from a well every morning. My grandmother (5) to walk two kilometres to school. Today, the village (6) (7) changed a lot. There are lights, phones a (8) new school. But my grandmother says life was in the (9) past in some ways. People had more time each other, (10) and neighbours every evening to talk and drink coffee together. 91 91"
+    },
+    {
+     "id": "E4.Reading1",
+     "page": 92,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "In the past, people used this at night to see in their houses. It burned",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "This strong desert animal carried people and heavy things across the",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 3,
+       "stem": "Families sat around this in the evening to listen to news, music and",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 4,
+       "stem": "Every morning, women walked to this place with pots and pulled up",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "Farmers used this wooden vehicle, pulled by a donkey, to carry",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E4.Reading2",
+     "page": 93,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "How old is Grandfather Rashid?",
+       "key": "Ninety years old",
+       "key_text": "Ninety years old"
+      },
+      {
+       "n": 2,
+       "stem": "At what age did he become a sailor?",
+       "key": "At fifteen",
+       "key_text": "At fifteen"
+      },
+      {
+       "n": 3,
+       "stem": "Which two places did his ship sail to?",
+       "key": "India and East Africa",
+       "key_text": "India and East Africa"
+      },
+      {
+       "n": 4,
+       "stem": "What did the ship bring from India?",
+       "key": "Rice,",
+       "key_text": "Rice,"
+      },
+      {
+       "n": 5,
+       "stem": "Who taught him to read the sky?",
+       "key": "The captain",
+       "key_text": "The captain"
+      }
+     ]
+    },
+    {
+     "id": "E4.W1",
+     "page": 94,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the following topic: “Life was better in the past than it is today.” Do you agree or not? Give your opinion and your reasons. Write at least 80 words. Your writing should be clear and organised. 94 94 Average"
+    },
+    {
+     "id": "E4.W2",
+     "page": 95,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Write a story about a trip into the past or the future. Write at least 80 words. • Your story must be about a trip into the past or the future. • Include: how the journey happens, one amazing thing the traveller sees, and a problem. • Say how the traveller returns home and what he/she learns. 95 95 Average"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "title": "Mock Exam 5",
+   "titleAr": "الامتحان التجريبي 5",
+   "exercises": [
+    {
+     "id": "E5.Listening1",
+     "page": 100,
+     "title": "Listening 1",
+     "titleAr": "الاستماع 1",
+     "shape": "listening-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the children's book hall?",
+       "options": [
+        "on the first floor",
+        "on the ground floor",
+        "next to the gate"
+       ],
+       "key": null,
+       "key_text": "on the first floor"
+      },
+      {
+       "n": 2,
+       "stem": "What is the famous writer's new book about?",
+       "options": [
+        "a desert fox",
+        "the sea",
+        "a mountain"
+       ],
+       "key": 0,
+       "key_text": "a desert fox"
+      },
+      {
+       "n": 3,
+       "stem": "When does the boy's group read?",
+       "options": [
+        "on Friday morning",
+        "on Saturday morning",
+        "on Sunday morning"
+       ],
+       "key": null,
+       "key_text": "on Saturday morning"
+      },
+      {
+       "n": 4,
+       "stem": "What picture was on the bookmark?",
+       "options": [
+        "an owl",
+        "a cat",
+        "a fish"
+       ],
+       "key": 0,
+       "key_text": "an owl"
+      },
+      {
+       "n": 5,
+       "stem": "Where is the oldest book?",
+       "options": [
+        "in a glass box",
+        "in the café",
+        "by the door"
+       ],
+       "key": null,
+       "key_text": "in a glass box"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+    },
+    {
+     "id": "E5.Listening2",
+     "page": 100,
+     "title": "Listening 2",
+     "titleAr": "الاستماع 2",
+     "shape": "listening-2",
+     "items": [
+      {
+       "n": 6,
+       "stem": "The festival lasts for five days.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "More than fifty writers are visiting this year.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 8,
+       "stem": "Children can make their own books at the",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      },
+      {
+       "n": 9,
+       "stem": "The evening talks are free.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 1,
+       "key_text": "False"
+      },
+      {
+       "n": 10,
+       "stem": "Money from the talks helps build libraries in",
+       "options": [
+        "True",
+        "False"
+       ],
+       "key": 0,
+       "key_text": "True"
+      }
+     ],
+     "audio": true,
+     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+    },
+    {
+     "id": "E5.GrammarVocab",
+     "page": 101,
+     "title": "Grammar/Vocab",
+     "titleAr": "القواعد والمفردات",
+     "shape": "grammar-vocab",
+     "items": [
+      {
+       "n": 1,
+       "stem": "",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "key": 0,
+       "key_text": "in"
+      },
+      {
+       "n": 2,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "was"
+      },
+      {
+       "n": 3,
+       "stem": "",
+       "options": [
+        "is",
+        "are",
+        "was"
+       ],
+       "key": 1,
+       "key_text": "are"
+      },
+      {
+       "n": 4,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "was"
+      },
+      {
+       "n": 5,
+       "stem": "",
+       "options": [
+        "was",
+        "were",
+        "are"
+       ],
+       "key": 1,
+       "key_text": "were"
+      },
+      {
+       "n": 6,
+       "stem": "",
+       "options": [
+        "will",
+        "would",
+        "is"
+       ],
+       "key": 0,
+       "key_text": "will"
+      },
+      {
+       "n": 7,
+       "stem": "",
+       "options": [
+        "be",
+        "is",
+        "are"
+       ],
+       "key": 0,
+       "key_text": "be"
+      },
+      {
+       "n": 8,
+       "stem": "",
+       "options": [
+        "the",
+        "a",
+        "an"
+       ],
+       "key": 0,
+       "key_text": "the"
+      },
+      {
+       "n": 9,
+       "stem": "",
+       "options": [
+        "all",
+        "every",
+        "any"
+       ],
+       "key": 0,
+       "key_text": "all"
+      },
+      {
+       "n": 10,
+       "stem": "",
+       "options": [
+        "and",
+        "but",
+        "or"
+       ]
+      }
+     ],
+     "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. The Festival in Our City (1) Every year, our city holds a festival March. The festival (2) started twenty years ago by a group of teachers. (3) Streets decorated with lights and flags. Last year, a (4) famous story told by an old sailor in the square. (5) Children sitting around him, listening quietly. This year, (6) a new library bus visit every school in the city. Students (7) will able to borrow books from the bus. I think the (8) festival is best week of the year because it brings (9) people together. Everyone is invited, so bring your (10) family enjoy the stories! 101 101"
+    },
+    {
+     "id": "E5.Reading1",
+     "page": 102,
+     "title": "Reading 1",
+     "titleAr": "القراءة 1",
+     "shape": "reading-1",
+     "items": [
+      {
+       "n": 1,
+       "stem": "On this raised area in the square, singers and actors perform in front of",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 0,
+       "key_text": "A"
+      },
+      {
+       "n": 2,
+       "stem": "At this long table in the market, you can buy new and old books very",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 1,
+       "key_text": "B"
+      },
+      {
+       "n": 3,
+       "stem": "This man stands alone with a microphone and reads his beautiful",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 2,
+       "key_text": "C"
+      },
+      {
+       "n": 4,
+       "stem": "In this room, children sit around a big table and learn to make things",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 3,
+       "key_text": "D"
+      },
+      {
+       "n": 5,
+       "stem": "This special vehicle carries hundreds of books to small villages. It stops",
+       "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+       ],
+       "key": 4,
+       "key_text": "E"
+      }
+     ]
+    },
+    {
+     "id": "E5.Reading2",
+     "page": 103,
+     "title": "Reading 2",
+     "titleAr": "القراءة 2",
+     "shape": "reading-2",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Where is the Young Writers' Tent?",
+       "key": "Behind the main hall",
+       "key_text": "Behind the main hall"
+      },
+      {
+       "n": 2,
+       "stem": "When is the poetry competition?",
+       "key": "On Friday",
+       "key_text": "On Friday"
+      },
+      {
+       "n": 3,
+       "stem": "What does the competition winner get?",
+       "key": "Twenty new books",
+       "key_text": "Twenty new books"
+      },
+      {
+       "n": 4,
+       "stem": "How often do the free buses travel?",
+       "key": "Every",
+       "key_text": "Every"
+      },
+      {
+       "n": 5,
+       "stem": "What do the first hundred children get?",
+       "key": "A free bookmark",
+       "key_text": "A free bookmark"
+      }
+     ]
+    },
+    {
+     "id": "E5.W1",
+     "page": 104,
+     "type": "open",
+     "title": "WRITING 1",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) Read the following topic: “Every student should read for thirty minutes every day.” Do you agree or not? Give your opinion and your reasons. Write at least 80 words. Your writing should be clear and organised. 104 104 Average 105 105"
+    },
+    {
+     "id": "E5.W2",
+     "page": 106,
+     "type": "open",
+     "title": "WRITING 2",
+     "titleAr": "الكتابة",
+     "shape": "writing",
+     "prompt": "(5 marks) D E F Useful vocabulary: journey · suddenly · heavy snow · worried · help · stranger · warm · finally Look at the six pictures. They show a story. Write the story. Use the useful vocabulary to help you. Write at least 80 words. 106 106 Average"
+    }
+   ]
+  }
+ ]
+}

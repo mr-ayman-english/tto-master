@@ -1,0 +1,2623 @@
+[
+ {
+  "exam": 1,
+  "pages": [
+   56,
+   66
+  ],
+  "sections": [
+   {
+    "page": 56,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7B Mastery with Mr. Ayman",
+     "56 56"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 57,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where is the National Museum?",
+      "page": 57,
+      "y": 118.8,
+      "options": [
+       "in the city centre",
+       "by the sea",
+       "near the airport"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Which bus goes to the market?",
+      "page": 57,
+      "y": 163.3,
+      "options": [
+       "bus number ten",
+       "bus number twelve",
+       "bus number twenty"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What time does the city tour start?",
+      "page": 57,
+      "y": 198.3,
+      "options": [
+       "at nine o'clock",
+       "at ten o'clock",
+       "at eleven o'clock"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "On which floor is Omar's room?",
+      "page": 57,
+      "y": 233.4,
+      "options": [
+       "the first floor",
+       "the second floor",
+       "the third floor"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "How much does Lina pay for the bracelet?",
+      "page": 57,
+      "y": 268.4,
+      "options": [
+       "fifteen rials",
+       "ten rials",
+       "twelve rials"
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short dialogues in a city. Listen,",
+     "and shade in the bubble (",
+     ") next to the correct option.",
+     "Audio: G7B_M1_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 57,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "Central Park opened in 1960.",
+      "page": 57,
+      "y": 423.5,
+      "options": [
+       "Central Park opened in 1960."
+      ]
+     },
+     {
+      "n": 7,
+      "text": "Visitors can rent boats until eight in the",
+      "page": 57,
+      "y": 482.6,
+      "options": [
+       "Visitors can rent boats until eight in the",
+       "evening."
+      ]
+     },
+     {
+      "n": 8,
+      "text": "The children's garden is on the west side of the",
+      "page": 57,
+      "y": 541.7,
+      "options": [
+       "The children's garden is on the west side of the",
+       "park."
+      ]
+     },
+     {
+      "n": 9,
+      "text": "The café is near the main gate.",
+      "page": 57,
+      "y": 600.9,
+      "options": [
+       "The café is near the main gate."
+      ]
+     },
+     {
+      "n": 10,
+      "text": "Bicycles are allowed inside the park.",
+      "page": 58,
+      "y": 34.9,
+      "options": [
+       "Bicycles are allowed inside the park."
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear an informative talk by a guide about",
+     "Central Park in the city. Are the statements True or",
+     "False? For each item, shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7B_M1_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "True",
+     "False",
+     "True",
+     "False",
+     "True",
+     "False",
+     "True",
+     "False",
+     "57 57",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 58,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 58,
+      "y": 390.9,
+      "options": [
+       "ago",
+       "before",
+       "last"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 58,
+      "y": 425.9,
+      "options": [
+       "was",
+       "were",
+       "are"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 58,
+      "y": 461.0,
+      "options": [
+       "by",
+       "with",
+       "on"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 58,
+      "y": 496.0,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 58,
+      "y": 531.0,
+      "options": [
+       "next",
+       "near to",
+       "next to"
+      ]
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 58,
+      "y": 566.1,
+      "options": [
+       "borrow",
+       "borrows",
+       "borrowed"
+      ]
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 58,
+      "y": 601.1,
+      "options": [
+       "will",
+       "would",
+       "is"
+      ]
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 58,
+      "y": 636.2,
+      "options": [
+       "become",
+       "becomes",
+       "became"
+      ]
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 59,
+      "y": 34.9,
+      "options": [
+       "for",
+       "to",
+       "of"
+      ]
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 59,
+      "y": 69.9,
+      "options": [
+       "more",
+       "most",
+       "much"
+      ]
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "Life in Our City",
+     "(1)",
+     "Our city is growing quickly. Ten years",
+     ", only 5,000 people",
+     "lived here, but today there are more than 20,000. New schools and",
+     "(2)",
+     "hospitals",
+     "built last year. People travel to work",
+     "(3)",
+     "(4)",
+     "bus or car, and the roads are busy",
+     "the",
+     "(5)",
+     "morning. Last week, the city opened a new library",
+     "to",
+     "(6)",
+     "the park. Children can",
+     "books there for free. In the",
+     "(7)",
+     "future, the city",
+     "have a metro station. I think our city",
+     "(8)",
+     "become more beautiful every year. We are proud",
+     "(9)",
+     "(10)",
+     "live here, and visitors always say it is the",
+     "friendly city in the country.",
+     "58 58"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 59,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "You can buy fresh fish, fruit and vegetables here early in the morning.",
+      "page": 59,
+      "y": 213.1
+     },
+     {
+      "n": 2,
+      "text": "This tall building is the newest in the city. From the top floor, you can",
+      "page": 59,
+      "y": 254.2
+     },
+     {
+      "n": 3,
+      "text": "Cars and buses cross the river on this every day. At night, hundreds of",
+      "page": 59,
+      "y": 295.2
+     },
+     {
+      "n": 4,
+      "text": "Families come here at the weekend to sit on the grass, play games and",
+      "page": 59,
+      "y": 336.3
+     },
+     {
+      "n": 5,
+      "text": "Trains leave from here every hour to cities all over the country.",
+      "page": 59,
+      "y": 377.3
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the five short texts (1–5). Then look at the six pictures (A–F). Match",
+     "each text with the correct picture. There is ONE extra picture you do not",
+     "need. Write your answers in the boxes: 1 □ 2 □ 3 □ 4 □ 5 □",
+     "The sellers shout and smile, and the place is full of colours and smells.",
+     "see the sea, the mountains and all the streets below you.",
+     "lights shine on it and it looks like a line of stars.",
+     "eat lunch under the big trees. Children love the lake and the ducks.",
+     "Passengers wait on long platforms and buy tickets from machines.",
+     "59 59",
+     "D",
+     "E",
+     "F"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 106.7,
+      "page": 60
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 106.7,
+      "page": 60
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 209.1,
+      "page": 60
+     }
+    ]
+   },
+   {
+    "page": 60,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "How long is Noura staying in River City?",
+      "page": 61,
+      "y": 150.2
+     },
+     {
+      "n": 2,
+      "text": "When was the Old Fort built?",
+      "page": 61,
+      "y": 189.2
+     },
+     {
+      "n": 3,
+      "text": "How much is a child's ticket for the fort?",
+      "page": 61,
+      "y": 228.2
+     },
+     {
+      "n": 4,
+      "text": "Which restaurant does FoodLover like best?",
+      "page": 61,
+      "y": 267.2
+     },
+     {
+      "n": 5,
+      "text": "How much does a one-day bus ticket cost?",
+      "page": 61,
+      "y": 306.2
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "Visiting River City — Messages from a Travel Forum",
+     "Noura (Monday): Hello everyone! I am visiting River City next",
+     "week with my parents. We are staying for three days. What should",
+     "we see first? We love history and good food. Thank you!",
+     "CityGuide (Monday): Welcome to River City, Noura! You must",
+     "start at the Old Fort. It was built in 1650 and it is the oldest",
+     "building in the city. From the top, you can take amazing photos of",
+     "the harbour. The fort is open from eight in the morning, and tickets",
+     "cost one rial for adults and half a rial for children.",
+     "FoodLover (Tuesday): For food, go to Harbour Street. There are",
+     "twenty small restaurants there, and they all serve fresh fish. My",
+     "favourite is the Sea Star restaurant — their fish soup is famous!",
+     "But be careful: the restaurants are very busy on Friday evenings,",
+     "so book a table first.",
+     "60 60",
+     "Noura (Tuesday): Thank you both! One more question — how can",
+     "we travel around the city? Is it easy?",
+     "CityGuide (Tuesday): Very easy. The city buses are cheap and",
+     "clean, and a one-day ticket costs only two rials. You can also rent",
+     "bicycles near the park. Have a great trip, and write to us again",
+     "after your visit!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 61,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Read the following topic:",
+     "“Living in a big city is better than living in a village.”",
+     "Do you agree or not? Give your opinion and your reasons. Write at least",
+     "80 words. Your writing should be clear and organised.",
+     "61 61",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 62,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "D",
+     "E",
+     "F",
+     "Useful vocabulary: suddenly · heavy rain · wait · share · kind ·",
+     "wet · thank · finally",
+     "62 62",
+     "Look at the six pictures. They show a story. Write the story. Use the useful",
+     "vocabulary to help you. Write at least 80 words.",
+     "Average"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 361.3,
+      "page": 62
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 361.3,
+      "page": 62
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 463.6,
+      "page": 62
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "exam": 2,
+  "pages": [
+   67,
+   76
+  ],
+  "sections": [
+   {
+    "page": 67,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7B Mastery with Mr. Ayman",
+     "67 67"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 68,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "What job does Maha want?",
+      "page": 68,
+      "y": 134.4,
+      "options": [
+       "a teacher",
+       "a doctor",
+       "an engineer"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "Why doesn't Sami want to be a pilot?",
+      "page": 68,
+      "y": 169.4,
+      "options": [
+       "he is afraid of high",
+       "he cannot cook",
+       "he hates travelling",
+       "places"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What will Omar's job be?",
+      "page": 68,
+      "y": 219.0,
+      "options": [
+       "a car builder",
+       "a teacher",
+       "a computer programmer"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What is Jana going to study?",
+      "page": 68,
+      "y": 268.6,
+      "options": [
+       "medicine",
+       "engineering",
+       "law"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "What will Adil do if football doesn't work?",
+      "page": 68,
+      "y": 303.6,
+      "options": [
+       "become a sports teacher",
+       "stop studying",
+       "become a pilot"
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short dialogues about jobs and",
+     "the future. Listen, and shade in the bubble (",
+     ") next to",
+     "the correct option.",
+     "Audio: G7B_M2_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 68,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "All experts think children will learn only at home",
+      "page": 68,
+      "y": 457.6,
+      "options": [
+       "All experts think children will learn only at home",
+       "True",
+       "in 2050."
+      ]
+     },
+     {
+      "n": 7,
+      "text": "Students will carry heavy books in future",
+      "page": 68,
+      "y": 516.7,
+      "options": [
+       "Students will carry heavy books in future",
+       "schools."
+      ]
+     },
+     {
+      "n": 8,
+      "text": "Virtual reality will help students 'visit' places in",
+      "page": 68,
+      "y": 575.9,
+      "options": [
+       "Virtual reality will help students 'visit' places in",
+       "True",
+       "lessons."
+      ]
+     },
+     {
+      "n": 9,
+      "text": "Robots will teach all the lessons in future",
+      "page": 69,
+      "y": 34.9,
+      "options": [
+       "Robots will teach all the lessons in future",
+       "schools."
+      ]
+     },
+     {
+      "n": 10,
+      "text": "Future school days might finish at two o'clock.",
+      "page": 69,
+      "y": 94.0,
+      "options": [
+       "Future school days might finish at two o'clock."
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear an informative talk about schools in",
+     "the future. Are the statements True or False? For each",
+     "item, shade in the bubble (",
+     ") under the correct option.",
+     "Audio: G7B_M2_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما",
+     "False",
+     "True",
+     "False",
+     "False",
+     "68 68",
+     "True",
+     "False",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 69,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 69,
+      "y": 450.2,
+      "options": [
+       "will",
+       "would",
+       "is"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 69,
+      "y": 485.3,
+      "options": [
+       "on",
+       "in",
+       "at"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 69,
+      "y": 520.3,
+      "options": [
+       "safe",
+       "safer",
+       "safest"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 69,
+      "y": 555.4,
+      "options": [
+       "will",
+       "would",
+       "are"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 69,
+      "y": 590.4,
+      "options": [
+       "instead",
+       "because",
+       "without"
+      ]
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 69,
+      "y": 625.4,
+      "options": [
+       "instead",
+       "in front",
+       "next"
+      ]
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 70,
+      "y": 34.9,
+      "options": [
+       "think",
+       "thinks",
+       "thinking"
+      ]
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 70,
+      "y": 69.9,
+      "options": [
+       "work",
+       "works",
+       "worked"
+      ]
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 70,
+      "y": 105.0,
+      "options": [
+       "and",
+       "but",
+       "or"
+      ]
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 70,
+      "y": 140.0,
+      "options": [
+       "live",
+       "lives",
+       "living"
+      ]
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "A City of the Future",
+     "(1)",
+     "In 2050, our city will look very different. Tall buildings",
+     "(2)",
+     "be made of glass, and gardens will grow",
+     "their roofs.",
+     "(3)",
+     "Cars will drive themselves, so roads will be",
+     "than today.",
+     "(4)",
+     "People",
+     "work from home more often, and robots will do",
+     "(5)",
+     "dangerous jobs. Children will learn with tablets",
+     "of heavy",
+     "books. The air will be cleaner because buses will use electricity",
+     "(6)",
+     "of petrol. Some people worry about these changes, but",
+     "(7)",
+     "(8)",
+     "I",
+     "the future will be exciting. If we",
+     "hard",
+     "(9)",
+     "today, we can build a city that is safe, clean",
+     "beautiful",
+     "(10)",
+     "for everyone who",
+     "there.",
+     "69 69"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 70,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "She works in a hospital and looks after sick people. She wears a white",
+      "page": 70,
+      "y": 283.2
+     },
+     {
+      "n": 2,
+      "text": "He stands in front of thirty children every day. He explains new lessons,",
+      "page": 70,
+      "y": 339.1
+     },
+     {
+      "n": 3,
+      "text": "She designs bridges and tall buildings on her computer. Before building",
+      "page": 70,
+      "y": 380.2
+     },
+     {
+      "n": 4,
+      "text": "He works in a busy restaurant kitchen. He wears a tall white hat, cooks",
+      "page": 70,
+      "y": 436.1
+     },
+     {
+      "n": 5,
+      "text": "He flies planes to countries all over the world. Before every flight, he",
+      "page": 70,
+      "y": 477.1
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the five short texts (1–5). Then look at the six pictures (A–F). Match",
+     "each text with the correct picture. There is ONE extra picture you do not",
+     "need. Write your answers in the boxes: 1 □ 2 □ 3 □ 4 □ 5 □",
+     "coat and uses special instruments to listen to their hearts and check their",
+     "health.",
+     "asks questions and helps his students learn to read, write and count well.",
+     "starts, she checks every number carefully to make sure everything is",
+     "strong and safe.",
+     "delicious meals for hundreds of guests and tastes every dish carefully.",
+     "checks the weather and the plane, and he speaks to the passengers.",
+     "70 70",
+     "D",
+     "E",
+     "F"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 106.7,
+      "page": 71
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 106.7,
+      "page": 71
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 209.1,
+      "page": 71
+     }
+    ]
+   },
+   {
+    "page": 71,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "What time did the chat start?",
+      "page": 72,
+      "y": 186.8
+     },
+     {
+      "n": 2,
+      "text": "How old will Hiba be in fifteen years?",
+      "page": 72,
+      "y": 225.8
+     },
+     {
+      "n": 3,
+      "text": "What does Rashid hope to design?",
+      "page": 72,
+      "y": 264.8
+     },
+     {
+      "n": 4,
+      "text": "Which country does Rashid want to visit?",
+      "page": 72,
+      "y": 303.8
+     },
+     {
+      "n": 5,
+      "text": "What will robots do in future houses?",
+      "page": 72,
+      "y": 342.8
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "Our Future — An Online Class Chat",
+     "Mr Salem (18:00): Good evening, Class 7B! Tonight's chat",
+     "question is: What will your life be like in fifteen years? Write your",
+     "ideas, please!",
+     "Hiba (18:02): In fifteen years, I will be twenty-seven. I think I will",
+     "be a vet, because I love animals. I will live in a small town near my",
+     "family, and I will have a garden with chickens and a cat!",
+     "Rashid (18:05): I believe I will work with computers. Maybe I will",
+     "design video games. I hope I will live in a big city, in a flat near the",
+     "sea. I will travel to Japan one day to visit game companies.",
+     "Mr Salem (18:08): Great ideas! What about homes? Will we live",
+     "in normal houses?",
+     "71 71",
+     "Mariam (18:10): I think houses will be clever. Lights and doors",
+     "will work with our voices, and robots will clean the floors. But",
+     "families will still eat together and talk — that will never change!",
+     "Hiba (18:11): I agree with Mariam. Also, I think we will still read",
+     "books — but the books will talk to us and show us films!",
+     "Mr Salem (18:12): Wonderful answers, everyone. Work hard at",
+     "school, be kind to each other, and your dreams can come true. See",
+     "you in class tomorrow morning!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 72,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Read the following topic:",
+     "“Robots will do all the jobs in the future.”",
+     "Do you agree or not? Give your opinion and your reasons. Write at least",
+     "80 words. Your writing should be clear and organised.",
+     "72 72",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 73,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a story about a young inventor. Write at least 80 words.",
+     "• Your story must be about a young inventor.",
+     "• Include: a strange machine, a problem in the town, and a clever",
+     "solution.",
+     "• Say how the story ends and how the inventor feels.",
+     "73 73",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 3,
+  "pages": [
+   77,
+   88
+  ],
+  "sections": [
+   {
+    "page": 77,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7B Mastery with Mr. Ayman",
+     "77 77"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 78,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "What kind of book does Karl want?",
+      "page": 78,
+      "y": 134.4,
+      "options": [
+       "an adventure book",
+       "a cookery book",
+       "a history book"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "What did the detective just find?",
+      "page": 78,
+      "y": 169.4,
+      "options": [
+       "a secret key",
+       "a secret letter",
+       "a secret map"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "What is Lina's story about?",
+      "page": 78,
+      "y": 204.5,
+      "options": [
+       "a girl who flies to the",
+       "a girl who sails the sea",
+       "a girl who climbs a",
+       "moon",
+       "mountain"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "Who is Omar's favourite inventor?",
+      "page": 78,
+      "y": 254.0,
+      "options": [
+       "Thomas Edison",
+       "Albert Einstein",
+       "Isaac Newton"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "Who is the present for?",
+      "page": 78,
+      "y": 289.1,
+      "options": [
+       "her friend",
+       "her little brother",
+       "her teacher"
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short dialogues about books",
+     "and reading. Listen, and shade in the bubble (",
+     ") next to",
+     "the correct option.",
+     "Audio: G7B_M3_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 78,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "People in Egypt wrote on a material made from a",
+      "page": 78,
+      "y": 444.2,
+      "options": [
+       "People in Egypt wrote on a material made from a",
+       "True",
+       "plant."
+      ]
+     },
+     {
+      "n": 7,
+      "text": "In the past, every book was copied by hand.",
+      "page": 78,
+      "y": 503.3,
+      "options": [
+       "In the past, every book was copied by hand."
+      ]
+     },
+     {
+      "n": 8,
+      "text": "Books in the past were cheap, and everyone",
+      "page": 78,
+      "y": 562.4,
+      "options": [
+       "Books in the past were cheap, and everyone",
+       "True",
+       "owned them."
+      ]
+     },
+     {
+      "n": 9,
+      "text": "The printing machine was built about sixty years",
+      "page": 79,
+      "y": 34.9,
+      "options": [
+       "The printing machine was built about sixty years",
+       "ago."
+      ]
+     },
+     {
+      "n": 10,
+      "text": "A tablet can carry about a thousand books.",
+      "page": 79,
+      "y": 94.0,
+      "options": [
+       "A tablet can carry about a thousand books."
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear an informative talk by a librarian",
+     "about the history of books. Are the statements True or",
+     "False? For each item, shade in the bubble (",
+     ") under the",
+     "correct option.",
+     "Audio: G7B_M3_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "False",
+     "True",
+     "False",
+     "False",
+     "78 78",
+     "True",
+     "False",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 79,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 79,
+      "y": 450.2,
+      "options": [
+       "was",
+       "were",
+       "is"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 79,
+      "y": 485.3,
+      "options": [
+       "is",
+       "are",
+       "was"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 79,
+      "y": 520.3,
+      "options": [
+       "in",
+       "at",
+       "on"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 79,
+      "y": 555.4,
+      "options": [
+       "read",
+       "reads",
+       "reading"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 79,
+      "y": 590.4,
+      "options": [
+       "so",
+       "such",
+       "very"
+      ]
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 79,
+      "y": 625.4,
+      "options": [
+       "help",
+       "helps",
+       "helping"
+      ]
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 80,
+      "y": 34.9,
+      "options": [
+       "every",
+       "all",
+       "any"
+      ]
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 80,
+      "y": 69.9,
+      "options": [
+       "will",
+       "would",
+       "is"
+      ]
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 80,
+      "y": 105.0,
+      "options": [
+       "get",
+       "gets",
+       "got"
+      ]
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 80,
+      "y": 140.0,
+      "options": [
+       "because",
+       "but",
+       "or"
+      ]
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "Our School Library",
+     "(1)",
+     "Our school library is my favourite place. It",
+     "opened five",
+     "(2)",
+     "years ago by our head teacher. Every week, new books",
+     "(3)",
+     "brought to the library. Students can borrow two books",
+     "a",
+     "(4)",
+     "time. Last month, I",
+     "a fantastic book about explorers.",
+     "(5)",
+     "The library is",
+     "quiet that you can hear every small",
+     "(6)",
+     "sound. Our librarian, Mrs Noor,",
+     "us choose books. She",
+     "(7)",
+     "knows",
+     "student in the school! Next term, a reading",
+     "(8)",
+     "competition",
+     "be held in the library. The winner will",
+     "(9)",
+     "(10)",
+     "ten new books. I hope I win,",
+     "I read every",
+     "single day.",
+     "79 79"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 80,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "A brave sailor with a black hat sails across the ocean looking for",
+      "page": 80,
+      "y": 283.2
+     },
+     {
+      "n": 2,
+      "text": "A clever man with a big magnifying glass follows a thief through the",
+      "page": 80,
+      "y": 339.1
+     },
+     {
+      "n": 3,
+      "text": "Two children put on silver suits and climb into a rocket. They are going",
+      "page": 80,
+      "y": 395.0
+     },
+     {
+      "n": 4,
+      "text": "A king and queen live in a huge stone building on a hill. Hundreds of",
+      "page": 80,
+      "y": 436.1
+     },
+     {
+      "n": 5,
+      "text": "A huge, friendly animal with wings and a long tail lives in a mountain",
+      "page": 80,
+      "y": 477.1
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the five short texts (1–5). Then look at the six pictures (A–F). Match",
+     "each text with the correct picture. There is ONE extra picture you do not",
+     "need. Write your answers in the boxes: 1 □ 2 □ 3 □ 4 □ 5 □",
+     "treasure. His ship is fast, and his parrot sits on his shoulder and shouts",
+     "funny words.",
+     "dark streets of London. He looks for clues and asks everyone difficult",
+     "questions.",
+     "to fly past the moon and visit a space station far from Earth.",
+     "years ago, strong walls and tall towers protected them from enemies.",
+     "cave. It can breathe fire, but it only wants to make friends.",
+     "80 80",
+     "D",
+     "E",
+     "F"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 106.7,
+      "page": 81
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 106.7,
+      "page": 81
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 209.1,
+      "page": 81
+     }
+    ]
+   },
+   {
+    "page": 81,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "How many chapters must students read before Thursday?",
+      "page": 82,
+      "y": 237.2
+     },
+     {
+      "n": 2,
+      "text": "What time is Thursday's meeting?",
+      "page": 82,
+      "y": 276.2
+     },
+     {
+      "n": 3,
+      "text": "Who is Dana's favourite character?",
+      "page": 82,
+      "y": 315.2
+     },
+     {
+      "n": 4,
+      "text": "What happens in chapter 3?",
+      "page": 82,
+      "y": 354.2
+     },
+     {
+      "n": 5,
+      "text": "Which book will Dana vote for next week?",
+      "page": 82,
+      "y": 393.2
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "Book Club Messages — This Week's Book",
+     "Book Club Notice (Sunday): This week we are reading 'The",
+     "Secret Garden Door', a mystery story by H. Karim. Please read",
+     "chapters 1–5 before Thursday's meeting in the library at 1 o'clock.",
+     "New members are welcome!",
+     "Dana: I finished chapter 5 last night — I could not stop reading!",
+     "My favourite character is the gardener, Mr Bell. He knows",
+     "something about the locked door, I am sure. What do you think is",
+     "behind the door?",
+     "Yusuf: I think there is a hidden garden behind it, full of old statues.",
+     "But why was it locked for ten years? My favourite part was chapter",
+     "3, when Sara hears a voice in the empty house at night. That was",
+     "really scary!",
+     "81 81",
+     "Club Leader (Mrs Rana): Great comments! On Thursday, please",
+     "bring one question about the book to ask the group. Also, next",
+     "week we will choose our next book. The choices are a space",
+     "adventure or a story about a young footballer. You can vote in the",
+     "library.",
+     "Yusuf: And I will vote for the footballer story! May the best book",
+     "win. Do not forget: on Thursday, Mrs Rana will also tell us about",
+     "the writer's visit next month — a real author is coming to our",
+     "school to sign books!",
+     "Dana: I will vote for the space adventure! See you all on Thursday",
+     "— and arrive early, because the library gets full quickly!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 82,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Read the following topic:",
+     "“Reading books is better than watching films.”",
+     "Do you agree or not? Give your opinion and your reasons. Write at least",
+     "80 words. Your writing should be clear and organised.",
+     "82 82",
+     "Average",
+     "83 83"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 84,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "D",
+     "E",
+     "F",
+     "Useful vocabulary: locked · suddenly · whisper · behind · statue ·",
+     "brave · slowly · secret",
+     "Look at the six pictures. They show a story. Write the story. Use the useful",
+     "vocabulary to help you. Write at least 80 words.",
+     "84 84",
+     "Average"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 127.1,
+      "page": 84
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 127.1,
+      "page": 84
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 229.4,
+      "page": 84
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "exam": 4,
+  "pages": [
+   89,
+   98
+  ],
+  "sections": [
+   {
+    "page": 89,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7B Mastery with Mr. Ayman",
+     "89 89"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 90,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "What did Grandfather listen to in the evening?",
+      "page": 90,
+      "y": 134.4,
+      "options": [
+       "the radio",
+       "the television",
+       "music"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "What did people use at night in the old house?",
+      "page": 90,
+      "y": 169.4,
+      "options": [
+       "electric lights",
+       "oil lamps",
+       "torches on phones"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "How did Mother travel to school?",
+      "page": 90,
+      "y": 204.5,
+      "options": [
+       "by bus",
+       "by car",
+       "on foot"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "How did people travel in the town in 1950?",
+      "page": 90,
+      "y": 239.5,
+      "options": [
+       "by car and bus",
+       "by donkey, camel and",
+       "by train",
+       "boat"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "How old was Uncle when he started work?",
+      "page": 90,
+      "y": 289.1,
+      "options": [
+       "fourteen",
+       "sixteen",
+       "eighteen"
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short dialogues about life in the",
+     "past. Listen, and shade in the bubble (",
+     ") next to the",
+     "correct option.",
+     "Audio: G7B_M4_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 90,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "Nizwa was important for learning and trade.",
+      "page": 90,
+      "y": 444.2,
+      "options": [
+       "Nizwa was important for learning and trade."
+      ]
+     },
+     {
+      "n": 7,
+      "text": "Nizwa Fort was built in the 1750s.",
+      "page": 90,
+      "y": 503.3,
+      "options": [
+       "Nizwa Fort was built in the 1750s."
+      ]
+     },
+     {
+      "n": 8,
+      "text": "Guards watched from the top of the tower.",
+      "page": 90,
+      "y": 562.4,
+      "options": [
+       "Guards watched from the top of the tower."
+      ]
+     },
+     {
+      "n": 9,
+      "text": "The animal market happens every Saturday.",
+      "page": 91,
+      "y": 34.9,
+      "options": [
+       "The animal market happens every Saturday."
+      ]
+     },
+     {
+      "n": 10,
+      "text": "Visitors can buy silver jewellery in the souq.",
+      "page": 91,
+      "y": 94.0,
+      "options": [
+       "Visitors can buy silver jewellery in the souq."
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear an informative talk about the old",
+     "town of Nizwa. Are the statements True or False? For",
+     "each item, shade in the bubble (",
+     ") under the correct",
+     "option.",
+     "Audio: G7B_M4_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "True",
+     "False",
+     "True",
+     "False",
+     "True",
+     "False",
+     "90 90",
+     "True",
+     "False",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 91,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 91,
+      "y": 450.2,
+      "options": [
+       "in",
+       "on",
+       "at"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 91,
+      "y": 485.3,
+      "options": [
+       "was",
+       "were",
+       "is"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 91,
+      "y": 520.3,
+      "options": [
+       "go",
+       "went",
+       "gone"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 91,
+      "y": 555.4,
+      "options": [
+       "was",
+       "were",
+       "are"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 91,
+      "y": 590.4,
+      "options": [
+       "used",
+       "use",
+       "uses"
+      ]
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 91,
+      "y": 625.4,
+      "options": [
+       "has",
+       "have",
+       "is"
+      ]
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 92,
+      "y": 34.9,
+      "options": [
+       "and",
+       "but",
+       "or"
+      ]
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 92,
+      "y": 69.9,
+      "options": [
+       "happy",
+       "happier",
+       "happiest"
+      ]
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 92,
+      "y": 105.0,
+      "options": [
+       "for",
+       "to",
+       "with"
+      ]
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 92,
+      "y": 140.0,
+      "options": [
+       "meet",
+       "met",
+       "meeting"
+      ]
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "My Grandmother's Village",
+     "(1)",
+     "My grandmother lives in a small village",
+     "the mountains.",
+     "(2)",
+     "When she was young, there",
+     "no electricity in the village.",
+     "(3)",
+     "People",
+     "to bed early and woke up with the sun. Water",
+     "(4)",
+     "carried from a well every morning. My grandmother",
+     "(5)",
+     "to walk two kilometres to school. Today, the village",
+     "(6)",
+     "(7)",
+     "changed a lot. There are lights, phones",
+     "a",
+     "(8)",
+     "new school. But my grandmother says life was",
+     "in the",
+     "(9)",
+     "past in some ways. People had more time",
+     "each other,",
+     "(10)",
+     "and neighbours",
+     "every evening to talk and drink coffee",
+     "together.",
+     "91 91"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 92,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "In the past, people used this at night to see in their houses. It burned",
+      "page": 92,
+      "y": 283.2
+     },
+     {
+      "n": 2,
+      "text": "This strong desert animal carried people and heavy things across the",
+      "page": 92,
+      "y": 324.3
+     },
+     {
+      "n": 3,
+      "text": "Families sat around this in the evening to listen to news, music and",
+      "page": 92,
+      "y": 380.2
+     },
+     {
+      "n": 4,
+      "text": "Every morning, women walked to this place with pots and pulled up",
+      "page": 92,
+      "y": 421.2
+     },
+     {
+      "n": 5,
+      "text": "Farmers used this wooden vehicle, pulled by a donkey, to carry",
+      "page": 92,
+      "y": 462.3
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the five short texts (1–5). Then look at the six pictures (A–F). Match",
+     "each text with the correct picture. There is ONE extra picture you do not",
+     "need. Write your answers in the boxes: 1 □ 2 □ 3 □ 4 □ 5 □",
+     "oil and gave a small, warm light, but you had to be careful with the fire.",
+     "sand for thousands of years. It can walk for many days without drinking",
+     "any water.",
+     "stories. It worked without pictures, so people used their imagination a lot.",
+     "cold, clean water for drinking, cooking and washing for their families.",
+     "vegetables and fruit from their farms to the market in the town.",
+     "92 92",
+     "D",
+     "E",
+     "F"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 106.7,
+      "page": 93
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 106.7,
+      "page": 93
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 209.1,
+      "page": 93
+     }
+    ]
+   },
+   {
+    "page": 93,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "How old is Grandfather Rashid?",
+      "page": 94,
+      "y": 220.4
+     },
+     {
+      "n": 2,
+      "text": "At what age did he become a sailor?",
+      "page": 94,
+      "y": 259.4
+     },
+     {
+      "n": 3,
+      "text": "Which two places did his ship sail to?",
+      "page": 94,
+      "y": 298.4
+     },
+     {
+      "n": 4,
+      "text": "What did the ship bring from India?",
+      "page": 94,
+      "y": 337.4
+     },
+     {
+      "n": 5,
+      "text": "Who taught him to read the sky?",
+      "page": 94,
+      "y": 376.4
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "An Interview with Grandfather Rashid",
+     "Interviewer: Grandfather Rashid, you are ninety years old. Can",
+     "you tell our readers about your life as a young man?",
+     "Grandfather Rashid: Of course! I was born in a small village near",
+     "the sea. When I was fifteen, I became a sailor on a wooden ship.",
+     "We sailed to India and East Africa. The journeys took many weeks,",
+     "and we used the wind and the stars to find our way.",
+     "Interviewer: What did your ship carry?",
+     "Grandfather Rashid: We carried frankincense, dried fish and",
+     "dates from Oman. From India, we brought rice, wood and beautiful",
+     "cloth. Life at sea was hard, but I loved it. The captain taught me to",
+     "read the sky like a book.",
+     "Interviewer: What is your advice for young people today?",
+     "93 93",
+     "Interviewer: Did you ever feel afraid at sea?",
+     "Grandfather Rashid: Oh yes! One night, a huge storm hit our",
+     "ship near India. The waves were as high as houses, and we worked",
+     "all night to keep the ship safe. In the morning, the sea was calm",
+     "again, and we thanked God. That night taught me to be brave and",
+     "to trust my friends.",
+     "Grandfather Rashid: Work hard, respect your parents, and never",
+     "stop learning. The world changes, but good people are always",
+     "needed. And visit your grandparents — we have many stories to",
+     "tell you!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 94,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Read the following topic:",
+     "“Life was better in the past than it is today.”",
+     "Do you agree or not? Give your opinion and your reasons. Write at least",
+     "80 words. Your writing should be clear and organised.",
+     "94 94",
+     "Average"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 95,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Write a story about a trip into the past or the future. Write at least 80",
+     "words.",
+     "• Your story must be about a trip into the past or the future.",
+     "• Include: how the journey happens, one amazing thing the",
+     "traveller sees, and a problem.",
+     "• Say how the traveller returns home and what he/she learns.",
+     "95 95",
+     "Average"
+    ],
+    "piccols": []
+   }
+  ]
+ },
+ {
+  "exam": 5,
+  "pages": [
+   99,
+   109
+  ],
+  "sections": [
+   {
+    "page": 99,
+    "heading": "GRAMMAR / VOCABULARY",
+    "kind": "grammar",
+    "items": [],
+    "lines": [
+     "10",
+     "Ten",
+     "READING",
+     "10",
+     "Ten",
+     "WRITING",
+     "10",
+     "Ten",
+     "TOTAL",
+     "40",
+     "Forty",
+     "First Marker",
+     "Second Marker",
+     "Practice paper · Grade 7B Mastery with Mr. Ayman",
+     "99 99"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 100,
+    "heading": "LISTENING 1 (Items 1–5)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where is the children's book hall?",
+      "page": 100,
+      "y": 134.4,
+      "options": [
+       "on the first floor",
+       "on the ground floor",
+       "next to the gate"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "What is the famous writer's new book about?",
+      "page": 100,
+      "y": 169.4,
+      "options": [
+       "a desert fox",
+       "the sea",
+       "a mountain"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "When does the boy's group read?",
+      "page": 100,
+      "y": 204.5,
+      "options": [
+       "on Friday morning",
+       "on Saturday morning",
+       "on Sunday morning"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "What picture was on the bookmark?",
+      "page": 100,
+      "y": 239.5,
+      "options": [
+       "an owl",
+       "a cat",
+       "a fish"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "Where is the oldest book?",
+      "page": 100,
+      "y": 274.6,
+      "options": [
+       "in a glass box",
+       "in the café",
+       "by the door"
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear five short dialogues about a reading",
+     "festival in the city. Listen, and shade in the bubble (",
+     ")",
+     "next to the correct option.",
+     "Audio: G7B_M5_listening1.mp3 — scan the code to listen. You will hear the recording",
+     "twice.",
+     "عامتسالل حسما"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 100,
+    "heading": "LISTENING 2 (Items 6–10)",
+    "kind": "listening",
+    "items": [
+     {
+      "n": 6,
+      "text": "The festival lasts for five days.",
+      "page": 100,
+      "y": 429.7,
+      "options": [
+       "The festival lasts for five days."
+      ]
+     },
+     {
+      "n": 7,
+      "text": "More than fifty writers are visiting this year.",
+      "page": 100,
+      "y": 488.8,
+      "options": [
+       "More than fifty writers are visiting this year."
+      ]
+     },
+     {
+      "n": 8,
+      "text": "Children can make their own books at the",
+      "page": 100,
+      "y": 547.9,
+      "options": [
+       "Children can make their own books at the",
+       "festival."
+      ]
+     },
+     {
+      "n": 9,
+      "text": "The evening talks are free.",
+      "page": 100,
+      "y": 607.0,
+      "options": [
+       "The evening talks are free."
+      ]
+     },
+     {
+      "n": 10,
+      "text": "Money from the talks helps build libraries in",
+      "page": 101,
+      "y": 34.9,
+      "options": [
+       "Money from the talks helps build libraries in",
+       "villages."
+      ]
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "You are going to hear an informative talk about the City",
+     "Reading Festival. Are the statements True or False? For",
+     "each item, shade in the bubble (",
+     ") under the correct",
+     "option.",
+     "Audio: G7B_M5_listening2.mp3 — scan the code to listen. You will hear the recording",
+     "عامتسالل حسما",
+     "twice.",
+     "True",
+     "False",
+     "True",
+     "False",
+     "True",
+     "False",
+     "True",
+     "False",
+     "100 100",
+     "True",
+     "False"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 101,
+    "heading": "GRAMMAR / VOCABULARY (Items 1–10)",
+    "kind": "grammar",
+    "items": [
+     {
+      "n": 1,
+      "text": "",
+      "page": 101,
+      "y": 391.4,
+      "options": [
+       "in",
+       "on",
+       "at"
+      ]
+     },
+     {
+      "n": 2,
+      "text": "",
+      "page": 101,
+      "y": 426.4,
+      "options": [
+       "was",
+       "were",
+       "is"
+      ]
+     },
+     {
+      "n": 3,
+      "text": "",
+      "page": 101,
+      "y": 461.4,
+      "options": [
+       "is",
+       "are",
+       "was"
+      ]
+     },
+     {
+      "n": 4,
+      "text": "",
+      "page": 101,
+      "y": 496.5,
+      "options": [
+       "was",
+       "were",
+       "is"
+      ]
+     },
+     {
+      "n": 5,
+      "text": "",
+      "page": 101,
+      "y": 531.5,
+      "options": [
+       "was",
+       "were",
+       "are"
+      ]
+     },
+     {
+      "n": 6,
+      "text": "",
+      "page": 101,
+      "y": 566.6,
+      "options": [
+       "will",
+       "would",
+       "is"
+      ]
+     },
+     {
+      "n": 7,
+      "text": "",
+      "page": 101,
+      "y": 601.6,
+      "options": [
+       "be",
+       "is",
+       "are"
+      ]
+     },
+     {
+      "n": 8,
+      "text": "",
+      "page": 101,
+      "y": 636.6,
+      "options": [
+       "the",
+       "a",
+       "an"
+      ]
+     },
+     {
+      "n": 9,
+      "text": "",
+      "page": 102,
+      "y": 34.9,
+      "options": [
+       "all",
+       "every",
+       "any"
+      ]
+     },
+     {
+      "n": 10,
+      "text": "",
+      "page": 102,
+      "y": 69.9,
+      "options": [
+       "and",
+       "but",
+       "or"
+      ]
+     }
+    ],
+    "lines": [
+     "(10 marks)",
+     "Read the text. For each item, shade in the bubble (",
+     ") next to the correct",
+     "option.",
+     "The Festival in Our City",
+     "(1)",
+     "Every year, our city holds a festival",
+     "March. The festival",
+     "(2)",
+     "started twenty years ago by a group of teachers.",
+     "(3)",
+     "Streets",
+     "decorated with lights and flags. Last year, a",
+     "(4)",
+     "famous story",
+     "told by an old sailor in the square.",
+     "(5)",
+     "Children",
+     "sitting around him, listening quietly. This year,",
+     "(6)",
+     "a new library bus",
+     "visit every school in the city. Students",
+     "(7)",
+     "will",
+     "able to borrow books from the bus. I think the",
+     "(8)",
+     "festival is",
+     "best week of the year because it brings",
+     "(9)",
+     "people together. Everyone is invited, so bring your",
+     "(10)",
+     "family",
+     "enjoy the stories!",
+     "101 101"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 102,
+    "heading": "READING 1 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "On this raised area in the square, singers and actors perform in front of",
+      "page": 102,
+      "y": 213.1
+     },
+     {
+      "n": 2,
+      "text": "At this long table in the market, you can buy new and old books very",
+      "page": 102,
+      "y": 269.0
+     },
+     {
+      "n": 3,
+      "text": "This man stands alone with a microphone and reads his beautiful",
+      "page": 102,
+      "y": 310.1
+     },
+     {
+      "n": 4,
+      "text": "In this room, children sit around a big table and learn to make things",
+      "page": 102,
+      "y": 366.0
+     },
+     {
+      "n": 5,
+      "text": "This special vehicle carries hundreds of books to small villages. It stops",
+      "page": 102,
+      "y": 407.0
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the five short texts (1–5). Then look at the six pictures (A–F). Match",
+     "each text with the correct picture. There is ONE extra picture you do not",
+     "need. Write your answers in the boxes: 1 □ 2 □ 3 □ 4 □ 5 □",
+     "hundreds of people. Bright lights shine on them, and the audience claps",
+     "after every song.",
+     "cheaply. The seller knows every book and can help you find a good story.",
+     "verses aloud. The crowd listens quietly because his words are about love,",
+     "the sea and home.",
+     "with paper, colours and glue, helped by friendly teachers.",
+     "at every school, and children run to it happily when it arrives.",
+     "102 102",
+     "D",
+     "E",
+     "F"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 106.7,
+      "page": 103
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 106.7,
+      "page": 103
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 209.1,
+      "page": 103
+     }
+    ]
+   },
+   {
+    "page": 103,
+    "heading": "READING 2 (Items 1–5)",
+    "kind": "reading",
+    "items": [
+     {
+      "n": 1,
+      "text": "Where is the Young Writers' Tent?",
+      "page": 104,
+      "y": 257.0
+     },
+     {
+      "n": 2,
+      "text": "When is the poetry competition?",
+      "page": 104,
+      "y": 296.0
+     },
+     {
+      "n": 3,
+      "text": "What does the competition winner get?",
+      "page": 104,
+      "y": 335.0
+     },
+     {
+      "n": 4,
+      "text": "How often do the free buses travel?",
+      "page": 104,
+      "y": 374.0
+     },
+     {
+      "n": 5,
+      "text": "What do the first hundred children get?",
+      "page": 104,
+      "y": 413.0
+     }
+    ],
+    "lines": [
+     "(5 marks)",
+     "Read the text. Then complete the task.",
+     "For each question, write a short answer (not more than FOUR WORDS or",
+     "a NUMBER).",
+     "Festival Webpage — Questions and Answers",
+     "Question from Ahmed: I am thirteen. Is the Reading Festival",
+     "good for teenagers, or is it only for little children?",
+     "Festival Team: Great question, Ahmed! The festival is for",
+     "everyone. For teenagers, there is a special Young Writers' Tent",
+     "behind the main hall. There, you can meet young writers, join a",
+     "poetry competition and learn to write your own stories. The poetry",
+     "competition is on Friday at four o'clock, and the winner gets twenty",
+     "new books.",
+     "Question from Mrs Said: We are visiting from a village far away.",
+     "Where can we stay, and how do we reach the festival?",
+     "Festival Team: Welcome! There are three hotels near the festival",
+     "square, and free festival buses travel from the main bus station",
+     "every thirty minutes. The buses start at eight in the morning.",
+     "103 103",
+     "Please also visit the festival café, where students from the cooking",
+     "school serve cheap, delicious lunches.",
+     "Question from Salim: Can schools book group visits? Our teacher",
+     "wants to bring thirty students on Thursday.",
+     "Festival Team: Yes, Salim! Teachers can book group visits on the",
+     "festival website. Groups of more than twenty students get free",
+     "entry to all the talks, and each student receives a festival",
+     "notebook. Please book at least two days before your visit, because",
+     "Thursday is our busiest day.",
+     "Festival Team (final note): The festival opens this Wednesday at",
+     "nine in the morning. The first hundred children to arrive will get a",
+     "free bookmark. We hope to see you all there — happy reading!"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 104,
+    "heading": "WRITING 1",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "Read the following topic:",
+     "“Every student should read for thirty minutes every day.”",
+     "Do you agree or not? Give your opinion and your reasons. Write at least",
+     "80 words. Your writing should be clear and organised.",
+     "104 104",
+     "Average",
+     "105 105"
+    ],
+    "piccols": []
+   },
+   {
+    "page": 106,
+    "heading": "WRITING 2",
+    "kind": "writing",
+    "items": [],
+    "lines": [
+     "(5 marks)",
+     "D",
+     "E",
+     "F",
+     "Useful vocabulary: journey · suddenly · heavy snow · worried ·",
+     "help · stranger · warm · finally",
+     "Look at the six pictures. They show a story. Write the story. Use the useful",
+     "vocabulary to help you. Write at least 80 words.",
+     "106 106",
+     "Average"
+    ],
+    "piccols": [
+     {
+      "label": "A",
+      "x": 105.5,
+      "y": 127.1,
+      "page": 106
+     },
+     {
+      "label": "B",
+      "x": 262.1,
+      "y": 127.1,
+      "page": 106
+     },
+     {
+      "label": "C",
+      "x": 105.5,
+      "y": 229.4,
+      "page": 106
+     }
+    ]
+   }
+  ]
+ }
+]
