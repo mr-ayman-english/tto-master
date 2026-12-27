@@ -1052,7 +1052,11 @@
    {
     "n": 3,
     "stem": "",
-    "options": [],
+    "options": [
+     "see",
+     "saw",
+     "sees"
+    ],
     "page": 10,
     "y": 647.0
    },
@@ -1465,14 +1469,22 @@
      "T-shirts",
      "swimming clothes",
      "warm sweatshirts",
-     "school uniforms",
+     "school uniforms"
+    ],
+    "page": 13,
+    "y": 617.1
+   },
+   {
+    "n": 7,
+    "stem": "On Saturday, it rained for _______.",
+    "options": [
      "ten minutes",
      "one hour",
      "three hours",
      "all day"
     ],
     "page": 13,
-    "y": 617.1
+    "y": 663.9
    },
    {
     "n": 8,
@@ -1491,7 +1503,7 @@
   "name": "Unit Quiz",
   "letter": null,
   "unit": null,
-  "numbered_ok": false
+  "numbered_ok": true
  },
  {
   "page": 18,
@@ -1933,6 +1945,16 @@
   "heading": "Listening 1 — An interview with a stunt performer",
   "items": [
    {
+    "n": 1,
+    "stem": "Omar does the _______ scenes in films.",
+    "options": [
+     "funny",
+     "dangerous"
+    ],
+    "page": 20,
+    "y": 661.4
+   },
+   {
     "n": 2,
     "stem": "Omar has been a stunt performer for _______ years.",
     "options": [
@@ -1985,11 +2007,9 @@
    "عامتسالل حسما"
   ],
   "body": [
-   "next to",
-   "a) funny",
-   "b) dangerous"
+   "next to"
   ],
-  "numbered_ok": false
+  "numbered_ok": true
  },
  {
   "page": 21,
@@ -2112,7 +2132,10 @@
    {
     "n": 5,
     "stem": "Dana is bringing _______.",
-    "options": [],
+    "options": [
+     "her camera",
+     "her cousin"
+    ],
     "page": 21,
     "y": 647.7
    }
@@ -2285,6 +2308,13 @@
     "y": 643.8
    },
    {
+    "n": 2,
+    "stem": "I haven't seen a clown _______ I was five.",
+    "options": [],
+    "page": 22,
+    "y": 660.4
+   },
+   {
     "n": 3,
     "stem": "The presenter has worked on TV _______ twelve years.",
     "options": [],
@@ -2310,7 +2340,7 @@
   "name": "Grammar",
   "letter": null,
   "unit": 1,
-  "numbered_ok": false
+  "numbered_ok": true
  },
  {
   "page": 23,
@@ -3463,6 +3493,9 @@
    "فحاز",
    "mammal",
    "ورف",
+   "feathers",
+   "شير wings",
+   "ةحنجأ",
    "tail",
    "ليذ teeth",
    "نانسأ",
@@ -3787,6 +3820,8 @@
     "n": 5,
     "stem": "The animal often stands _______.",
     "options": [
+     "on two legs",
+     "on one leg",
      "on its tail",
      "in a tree"
     ],
@@ -5995,6 +6030,13 @@
     "y": 645.7
    },
    {
+    "n": 2,
+    "stem": "Hurry up! The bus _______ )leave( in fifteen minutes.",
+    "options": [],
+    "page": 54,
+    "y": 662.3
+   },
+   {
     "n": 3,
     "stem": "I _______ )phone( the hotel now and ask about the rooms. (deciding",
     "options": [],
@@ -6023,7 +6065,7 @@
   "body": [
    "future form."
   ],
-  "numbered_ok": false
+  "numbered_ok": true
  },
  {
   "page": 55,
@@ -6292,6 +6334,8 @@
     "n": 3,
     "stem": "The train arrives in Ibri at _______.",
     "options": [
+     "half past six",
+     "a quarter past ten",
      "four o'clock",
      "half past ten"
     ],

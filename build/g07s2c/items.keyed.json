@@ -498,6 +498,20 @@
   "heading": "Listening 1 — What life used to be like",
   "items": [
    {
+    "n": 1,
+    "stem": "Grandad grew up in _______.",
+    "options": [
+     "a big city",
+     "a small village",
+     "a seaside town"
+    ],
+    "page": 6,
+    "y": 661.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
     "n": 2,
     "stem": "How did Grandad use to travel to school?",
     "options": [
@@ -562,17 +576,14 @@
    "You are going to hear Salim talking to his grandfather about",
    "life in the past. Listen, and shade in the bubble (",
    "the correct option.",
-   "عامتسالل حسما",
-   "a) a big city",
-   "b) a small village",
-   "c) a seaside town"
+   "عامتسالل حسما"
   ],
   "body": [
    ") next to"
   ],
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 7,
@@ -963,7 +974,9 @@
     "stem": "My dad used to _______ a tour guide in the capital city.",
     "options": [
      "was",
-     "is"
+     "is",
+     "being",
+     "be"
     ],
     "page": 9,
     "y": 631.7,
@@ -1364,7 +1377,8 @@
    "should visit). Check your facts, and use unit words: capital city, monument, fountain,",
    "neighbourhood, statue…",
    "Write an article (about 100 words) about where you live. Write about:",
-   "where you live · your favourite place there · the best time of year · why"
+   "where you live · your favourite place there · the best time of year · why",
+   "tourists should come. Your writing should be clear and organised."
   ],
   "numbered_ok": false
  },
@@ -1393,7 +1407,9 @@
     "stem": "I _______ ride a bike when I was five, but I can ride one now.",
     "options": [
      "didn't used to",
-     "don't use to"
+     "don't use to",
+     "didn't use to",
+     "not use to"
     ],
     "page": 12,
     "y": 633.2,
@@ -1971,6 +1987,21 @@
   "heading": "Extra A. Choose the correct answer.",
   "items": [
    {
+    "n": 1,
+    "stem": "A _______ travels cheaply with a big bag on his or her back.",
+    "options": [
+     "tour guide",
+     "backpacker",
+     "teenager",
+     "tourist"
+    ],
+    "page": 17,
+    "y": 661.0,
+    "key_raw": "b (backpacker)",
+    "key": 1,
+    "key_text": "backpacker"
+   },
+   {
     "n": 2,
     "stem": "If you lose your bag in the city, go to the _______.",
     "options": [
@@ -2035,17 +2066,9 @@
   "name": "Extra",
   "unit": 4,
   "letter": "A",
-  "pre": [
-   "a) tour guide",
-   "b) backpacker"
-  ],
-  "body": [
-   "c) teenager",
-   "d) tourist"
-  ],
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 18,
@@ -2570,12 +2593,13 @@
   "pre": [
    "When Ahmed grows up, he wants an interesting life. First, he will )1(",
    "______ and study English and computers. Then he will )2( ______ in",
+   "technology. Ahmed loves drawing on his tablet, so he might become",
    "a )3( ______. His sister Huda has a different dream. She wants to help",
    "people smile, so she will be a )4( ______. Both of them want to )5(",
    "______ one day and see the world before they start work."
   ],
   "numbered_ok": true,
-  "passage": "When Ahmed grows up, he wants an interesting life. First, he will (1) ______ and study English and computers. Then he will (2) ______ in a (3) ______. His sister Huda has a different dream. She wants to help people smile, so she will be a (4) ______. Both of them want to (5) ______ one day and see the world before they start work.",
+  "passage": "When Ahmed grows up, he wants an interesting life. First, he will (1) ______ and study English and computers. Then he will (2) ______ in technology. Ahmed loves drawing on his tablet, so he might become a (3) ______. His sister Huda has a different dream. She wants to help people smile, so she will be a (4) ______. Both of them want to (5) ______ one day and see the world before they start work.",
   "keyed": 5,
   "total": 5
  },
@@ -3763,16 +3787,27 @@
      "will",
      "will to",
      "are will yesterday",
-     "willing to yesterday",
+     "willing to yesterday"
+    ],
+    "page": 29,
+    "y": 612.2,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "She _______ be an architect, but she isn't sure yet.",
+    "options": [
      "mights",
      "might",
      "might to",
      "is might"
     ],
     "page": 29,
-    "y": 612.2,
-    "key_raw": "a",
-    "key": 0,
+    "y": 662.1,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -3825,9 +3860,9 @@
   "name": "Exam",
   "letter": null,
   "unit": 5,
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 30,
@@ -4643,17 +4678,28 @@
      "huge",
      "steep",
      "tiny",
-     "bright",
-     "castle",
-     "tunnel",
-     "sign",
-     "league"
+     "bright"
     ],
     "page": 37,
     "y": 614.9,
     "key_raw": "c (tiny)",
     "key": 2,
     "key_text": "tiny"
+   },
+   {
+    "n": 4,
+    "stem": "A _______ is a long, narrow space under the ground.",
+    "options": [
+     "castle",
+     "tunnel",
+     "sign",
+     "league"
+    ],
+    "page": 37,
+    "y": 661.6,
+    "key_raw": "b (tunnel)",
+    "key": 1,
+    "key_text": "tunnel"
    },
    {
     "n": 5,
@@ -4723,9 +4769,9 @@
   "pre": [
    "i). Other adjective forms:"
   ],
-  "numbered_ok": false,
-  "keyed": 7,
-  "total": 7
+  "numbered_ok": true,
+  "keyed": 8,
+  "total": 8
  },
  {
   "page": 38,

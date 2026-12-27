@@ -225,10 +225,20 @@
      "page": 6,
      "title": "Listening 1",
      "titleAr": "الاستماع",
-     "marks": 4,
+     "marks": 5,
      "type": "choice",
      "shape": "listening",
      "items": [
+      {
+       "n": 1,
+       "stem": "Grandad grew up in _______.",
+       "options": [
+        "a big city",
+        "a small village",
+        "a seaside town"
+       ],
+       "key": 1
+      },
       {
        "n": 2,
        "stem": "How did Grandad use to travel to school?",
@@ -608,7 +618,9 @@
        "stem": "My dad used to _______ a tour guide in the capital city.",
        "options": [
         "was",
-        "is"
+        "is",
+        "being",
+        "be"
        ],
        "key": "d (be — base",
        "key_text": "d (be — base"
@@ -918,7 +930,9 @@
        "stem": "I _______ ride a bike when I was five, but I can ride one now.",
        "options": [
         "didn't used to",
-        "don't use to"
+        "don't use to",
+        "didn't use to",
+        "not use to"
        ],
        "key": 2,
        "key_text": "didn't use to"
@@ -1327,10 +1341,22 @@
      "page": 17,
      "title": "Extra A",
      "titleAr": "تدريب إضافي",
-     "marks": 4,
+     "marks": 5,
      "type": "choice",
      "shape": "extra",
      "items": [
+      {
+       "n": 1,
+       "stem": "A _______ travels cheaply with a big bag on his or her back.",
+       "options": [
+        "tour guide",
+        "backpacker",
+        "teenager",
+        "tourist"
+       ],
+       "key": 1,
+       "key_text": "backpacker"
+      },
       {
        "n": 2,
        "stem": "If you lose your bag in the city, go to the _______.",
@@ -1584,7 +1610,7 @@
        "key_text": "travel abroad"
       }
      ],
-     "passage": "When Ahmed grows up, he wants an interesting life. First, he will (1) ______ and study English and computers. Then he will (2) ______ in a (3) ______. His sister Huda has a different dream. She wants to help people smile, so she will be a (4) ______. Both of them want to (5) ______ one day and see the world before they start work."
+     "passage": "When Ahmed grows up, he wants an interesting life. First, he will (1) ______ and study English and computers. Then he will (2) ______ in technology. Ahmed loves drawing on his tablet, so he might become a (3) ______. His sister Huda has a different dream. She wants to help people smile, so she will be a (4) ______. Both of them want to (5) ______ one day and see the world before they start work."
     },
     {
      "id": "5.Vocabu1",
@@ -2398,7 +2424,7 @@
      "page": 29,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": 4,
+     "marks": 5,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -2409,13 +2435,20 @@
         "will",
         "will to",
         "are will yesterday",
-        "willing to yesterday",
+        "willing to yesterday"
+       ],
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "She _______ be an architect, but she isn't sure yet.",
+       "options": [
         "mights",
         "might",
         "might to",
         "is might"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 3,
@@ -2956,7 +2989,7 @@
      "page": 37,
      "title": "Vocabulary Exercises A",
      "titleAr": "تمارين المفردات",
-     "marks": 7,
+     "marks": 8,
      "type": "choice",
      "shape": "vocabulary-exercises",
      "items": [
@@ -2991,14 +3024,22 @@
         "huge",
         "steep",
         "tiny",
-        "bright",
+        "bright"
+       ],
+       "key": 2,
+       "key_text": "tiny"
+      },
+      {
+       "n": 4,
+       "stem": "A _______ is a long, narrow space under the ground.",
+       "options": [
         "castle",
         "tunnel",
         "sign",
         "league"
        ],
-       "key": 2,
-       "key_text": "tiny"
+       "key": 1,
+       "key_text": "tunnel"
       },
       {
        "n": 5,

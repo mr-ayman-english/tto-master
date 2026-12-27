@@ -7,8 +7,82 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": null,
+  "body": [
+   "who",
+   "ن م َ what",
+   "اذام / ام",
+   "where",
+   "نيأ when",
+   "ىتم",
+   "why",
+   "اذامل how",
+   "فيك",
+   "how old",
+   ")ددعلا( مك",
+   "favourite",
+   "ةياوه",
+   "free time",
+   "ةيسارد ةدام",
+   "magazine",
+   "ةلجم team",
+   "قيرف",
+   "مييختلا",
+   "taste",
+   "smell",
+   "everyone",
+   "ءيش لك",
+   "مسوم / لصف",
+   "smart",
+   "قينأ casual",
+   "يمسر ريغ",
+   "baggy",
+   "ةدامض",
+   "bracelet",
+   "مييختلا دقوم",
+   "checked",
+   "ع طقي ّ",
+   "colourful",
+   "ةلصوب",
+   "يلقي",
+   "تازا فق ّ",
+   "fry",
+   "gloves",
+   "pepper",
+   "لفلف plain",
+   "طيسب / ةداس",
+   "rucksack",
+   "مونلا ةريصح",
+   "striped",
+   "ةيضاير ةزنك",
+   "tidy up",
+   "ب ت ّ ري tie",
+   "ةطبر / طبري",
+   "classroom",
+   "ةيضرألا سنكي",
+   "dentist",
+   "يرامعم سدنهم",
+   "ةحابسلا"
+  ],
   "pre": [
+   "رمعلا مك how many",
+   "ل ضف َّ م ُ hobby",
+   "غارفلا تقو subject",
+   "first-aid kit",
    "ةيلوألا تافاعسإلا ةبيقح camping",
+   "معط / ق وذتي ّ",
+   "ةحئار / مشي ّ",
+   "عيمجلا everything",
+   "entertainment",
+   "هيفرتلا season",
+   "ضافضف / عساو bandage",
+   "راوس camping stove",
+   "تاهوراك / تاع ب ّ رم chop",
+   "ن ول َّ م ُ compass",
+   "رهظ ةبيقح sleeping mat",
+   "ط طخ َّ م ُ sweatshirt",
+   "يسارد لصف sweep the floor",
+   "نانسأ بيبط architect",
+   "vacuum the carpet",
    "ةسنكملاب ةداجسلا سنكي swimming"
   ],
   "numbered_ok": false
@@ -153,6 +227,12 @@
   "name": "Vocabulary Exercises",
   "unit": null,
   "letter": "A",
+  "pre": [
+   "next to the correct"
+  ],
+  "body": [
+   "option."
+  ],
   "numbered_ok": true,
   "keyed": 8,
   "total": 8
@@ -340,7 +420,8 @@
   "name": "Listening",
   "unit": null,
   "pre": [
-   "Two new recordings. Listen carefully — you will hear each recording twice. (Practice listening — exam-"
+   "Two new recordings. Listen carefully — you will hear each recording twice. (Practice listening — exam-",
+   "style questions.)"
   ],
   "numbered_ok": false
  },
@@ -435,6 +516,11 @@
   "pre": [
    "Four students introduce themselves. Complete the table, then choose the correct",
    "Comes from Favourite subject / thing"
+  ],
+  "body": [
+   "answers.",
+   "Student Age",
+   "Noura"
   ],
   "numbered_ok": true,
   "keyed": 7,
@@ -828,6 +914,12 @@
   "name": "Grammar",
   "unit": null,
   "letter": "A",
+  "pre": [
+   "next to the correct"
+  ],
+  "body": [
+   "option."
+  ],
   "numbered_ok": true,
   "keyed": 8,
   "total": 8
@@ -1008,6 +1100,9 @@
   "pre": [
    "Find the English word hidden in each row of letters. The first one is done for you."
   ],
+  "body": [
+   "Example: x x M A G A Z I N E x x → magazine"
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
@@ -1023,14 +1118,21 @@
   "unit": null,
   "pre": [
    "Work with a partner. Introduce yourself and ask about your",
+   "partner. Use the panel:",
    "Smile, say your name clearly,",
    "and add ONE interesting fact —",
    "a hobby, a favourite food, or a",
    "Hello! I'm … / Hi, I'm … It's nice to meet you. · Great to meet you. ·",
+   "place you have visited.",
    "Hello, I'm … I'm pleased to meet you, too.",
    "Ask: What's your name? How old are you? Where do you",
    "come from? What's your favourite subject / sport / food? What do you like doing in your free",
-   "Then introduce your partner to the class: “This is … She is twelve and she comes from … Her"
+   "Then introduce your partner to the class: “This is … She is twelve and she comes from … Her",
+   "favourite … is …”"
+  ],
+  "body": [
+   "TIP",
+   "time?"
   ],
   "numbered_ok": false
  },
@@ -1045,7 +1147,8 @@
   "pre": [
    "Write a paragraph about yourself and your favourites. Write about: your name, age and where",
    "you come from · what you look like and what you like wearing · your family · your favourite",
-   "subject, food and free-time activities · one thing you want to do this year. Your writing should"
+   "subject, food and free-time activities · one thing you want to do this year. Your writing should",
+   "be clear and organised."
   ],
   "numbered_ok": false
  },
@@ -1178,7 +1281,11 @@
    {
     "n": 3,
     "stem": "",
-    "options": [],
+    "options": [
+     "see",
+     "saw",
+     "sees"
+    ],
     "page": 10,
     "y": 647.0,
     "key_raw": "b (saw)",
@@ -1684,14 +1791,23 @@
      "T-shirts",
      "swimming clothes",
      "warm sweatshirts",
-     "school uniforms",
+     "school uniforms"
+    ],
+    "page": 13,
+    "y": 617.1,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "On Saturday, it rained for _______.",
+    "options": [
      "ten minutes",
      "one hour",
      "three hours",
      "all day"
     ],
     "page": 13,
-    "y": 617.1,
+    "y": 663.9,
     "key_raw": null
    },
    {
@@ -1712,9 +1828,9 @@
   "name": "Exam",
   "letter": null,
   "unit": null,
-  "numbered_ok": false,
+  "numbered_ok": true,
   "keyed": 0,
-  "total": 7
+  "total": 8
  },
  {
   "page": 18,
@@ -1744,11 +1860,100 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 1,
+  "body": [
+   "presenter",
+   "performer",
+   "comedian",
+   "ج رهم ّ",
+   "puppeteer",
+   "sound editor",
+   "animator",
+   "writer",
+   "مولعلا فحتم",
+   "3D cinema",
+   "ي ن ّ ف ضرعم",
+   "planetarium",
+   "كريسلا",
+   "aquarium",
+   "ice rink",
+   "adventure",
+   "safari park",
+   "playground",
+   "ticket",
+   "ةركذت adult",
+   "غلاب صخش",
+   "child",
+   "لفط show",
+   "ضرع",
+   "performance",
+   "حرسملا ةبشخ",
+   "audience",
+   "روهمجلا seat",
+   "دعقم",
+   "exciting",
+   "ق وشم ّ",
+   "روهشم",
+   "January",
+   "رياربف",
+   "March",
+   "سرام April",
+   "ليربأ",
+   "May",
+   "ويام June",
+   "وينوي",
+   "July",
+   "ويلوي August",
+   "سطسغأ",
+   "September",
+   "ربوتكأ",
+   "November",
+   "ربمسيد",
+   "spring",
+   "فيصلا",
+   "autumn",
+   "ءاتشلا",
+   "sound",
+   "توصلا light",
+   "ءوضلا",
+   "heat",
+   "ءابرهكلا",
+   "need",
+   "ىلإ جاتحي ال",
+   "ENERGY WORDS"
+  ],
   "pre": [
+   "جمارب م دقم ّ",
+   "يئادأ نا ن ّ ف – دؤم ٍّ",
+   "يديموك لثمم clown",
+   "ىمدلا ك رحم ّ",
+   "توصلا ر رحم ّ",
+   "stunt performer",
+   "ةرطخلا دهاشملا ي دؤم ّ",
+   "ةكرحتملا موسرلا ما سر ّ",
+   "بتاك costume designer",
+   "ءايزألا م مصم ّ",
+   "make-up artist",
    "جايكملا نا ن ّ ف camera operator",
+   "اريماكلا ل غشم ّ",
+   "soft play centre",
    "ةن ّيللا باعلألا زكرم science museum",
    "داعبألا ةيثالث امنيس art gallery",
+   "ةيوامسلا ةبقلا circus",
+   "كامسألا ضوح bowling alley",
+   "غنيلوبلا ةلاص",
    "ديلجلا ىلع ج لزتلا ةبلح theme park",
+   "يهالملا ةنيدم",
+   "تارماغملا بعلم",
+   "يرافسلا ةقيدح",
+   "ضرع – ءادأ stage",
+   "– ريثم famous",
+   "رياني February",
+   "ربمتبس October",
+   "ربمفون December",
+   "عيبرلا summer",
+   "فيرخلا winter",
+   "ةرارحلا electricity",
+   "ىلإ جاتحي doesn't need",
    "Months and seasons: in Oman, the hottest months are in summer",
    "(June, July, August). Many shows and festivals happen in winter,",
    "Places of entertainment need",
@@ -2135,6 +2340,19 @@
   "heading": "Listening 1 — An interview with a stunt performer",
   "items": [
    {
+    "n": 1,
+    "stem": "Omar does the _______ scenes in films.",
+    "options": [
+     "funny",
+     "dangerous"
+    ],
+    "page": 20,
+    "y": 661.4,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
     "n": 2,
     "stem": "Omar has been a stunt performer for _______ years.",
     "options": [
@@ -2194,11 +2412,16 @@
   "letter": "1",
   "pre": [
    "You are going to hear an interview with a stunt performer",
-   "about his job. Listen, and shade in the bubble"
+   "about his job. Listen, and shade in the bubble",
+   "the correct option.",
+   "عامتسالل حسما"
   ],
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "body": [
+   "next to"
+  ],
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 21,
@@ -2280,7 +2503,11 @@
   "pre": [
    "You are going to hear a conversation at a ticket office. A",
    "woman is buying tickets for a show. Listen, and shade in",
-   "next to the correct option."
+   "next to the correct option.",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "the bubble"
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -2346,7 +2573,10 @@
    {
     "n": 5,
     "stem": "Dana is bringing _______.",
-    "options": [],
+    "options": [
+     "her camera",
+     "her cousin"
+    ],
     "page": 21,
     "y": 647.7,
     "key_raw": "a",
@@ -2361,7 +2591,8 @@
   "pre": [
    "You are going to hear two friends arranging to visit an",
    "entertainment place. Listen, and shade in the bubble",
-   "next to the correct option."
+   "next to the correct option.",
+   "عامتسالل حسما"
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -2542,6 +2773,7 @@
    "since 2020 / since September / since) ةيادب ةطقن + for: sinceو since عم ماتلا عراضملا",
    "رمتسملا عراضملا امأ .(for nine years / for a long time) ةينمز ةدم + forو ،)I was eight",
    "on Saturday: I'mو tomorrowو tonight لثم تاملك عم ةدكؤملا ةيلبقتسملا تابيترتلل مدختس ُيف",
+   ".seeing friends tonight",
    "A. Present perfect with since and for — choose the correct answer."
   ],
   "numbered_ok": true,
@@ -2560,6 +2792,16 @@
     "options": [],
     "page": 22,
     "y": 643.8,
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
+   },
+   {
+    "n": 2,
+    "stem": "I haven't seen a clown _______ I was five.",
+    "options": [],
+    "page": 22,
+    "y": 660.4,
     "key_raw": "since",
     "key": "since",
     "key_text": "since"
@@ -2599,9 +2841,9 @@
   "name": "Grammar",
   "letter": "B",
   "unit": 1,
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 23,
@@ -2821,7 +3063,8 @@
    "“Last winter, I saw a show at ______. It was about ______. The performers were",
    "______. My favourite part was ______. I have wanted to see it since ______. Next",
    "month, I am seeing ______ with my friends.”",
-   "At the ticket office, practise the panel: Can I have two tickets, please? · One adult and one child. · How"
+   "At the ticket office, practise the panel: Can I have two tickets, please? · One adult and one child. · How",
+   "much is that?"
   ],
   "numbered_ok": false
  },
@@ -3058,10 +3301,16 @@
   "unit": 1,
   "pre": [
    "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15",
+   "LISTENING (10 marks)",
    "You are going to hear a radio interview with a theme park",
    "manager. Listen. Questions 1–5: for each item, shade in the",
    "next to the correct option. Questions 6–10: For",
-   "each question, write a short answer (not more than FOUR"
+   "each question, write a short answer (not more than FOUR",
+   "WORDS or a NUMBER).",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "bubble"
   ],
   "numbered_ok": true,
   "letter": null,
@@ -3935,8 +4184,102 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 2,
+  "body": [
+   "beak",
+   "راقنم tongue",
+   "ناسل",
+   "hump",
+   "antennae",
+   "كاوشأ",
+   "scales",
+   "روشق fin",
+   "ةفنعز",
+   "paws",
+   "بلاخم",
+   "flippers",
+   "نورق",
+   "ضعي ّ",
+   "غدلي",
+   "bite",
+   "sting",
+   "roar",
+   "رأزي fight",
+   "dive",
+   "صوغي dig",
+   "رفحي",
+   "hide",
+   "ضيبلا عضي",
+   "curl up",
+   "ر وكتي ّ",
+   "fly away",
+   "اديعب ً",
+   "ريطي",
+   "run away",
+   "برهي die",
+   "تومي",
+   "camel",
+   "لمج seal",
+   "ةمقف",
+   "duck",
+   "ةطب bee",
+   "ةلحن",
+   "hedgehog",
+   "ذفنق snake",
+   "نابعث",
+   "lizard",
+   "ةيلحس frog",
+   "عدفض",
+   "lion",
+   "دسأ platypus",
+   "ءاملا دلخ",
+   "lemur",
+   "روميل oryx",
+   "اهملا",
+   "desert",
+   "ءارحص forest",
+   "ةباغ",
+   "pond",
+   "ةكرب garden",
+   "ةقيدح",
+   "vertebrate",
+   "يراقفال",
+   "insect",
+   "ةرشح reptile",
+   "فحاز",
+   "mammal",
+   "ورف",
+   "feathers",
+   "شير wings",
+   "ةحنجأ",
+   "tail",
+   "ليذ teeth",
+   "نانسأ",
+   "wild",
+   "ط طخم ّ",
+   "scared",
+   "فئاخ cute",
+   "فيرظ",
+   "amazing",
+   "clever",
+   "ةشارف"
+  ],
   "pre": [
+   "مانس whiskers",
+   "براشلا تاريعش",
+   "راعشتسا انرق spines",
+   "ناويحلا مادقأ claws",
+   "ةضيرع فناعز horns",
+   "كراعتي – لتاقي",
+   "ئبتخي lay eggs",
+   "Komodo dragon",
    "ودوموك نينت national animal",
+   "ينطولا ناويحلا",
+   "يراقف invertebrate",
+   "ييدث ناويح fur",
+   "ي رب ّ striped",
+   "شهدم interesting",
+   "مامتهالل ريثم",
+   "يكذ butterfly",
    "Animal groups: a mammal has fur and gives milk to its babies (a camel, a lion) · a bird has",
    "feathers, wings and a beak, and lays eggs (a duck) · a reptile has scales (a snake, a lizard) ·",
    "an insect has six legs and antennae (a bee, a butterfly) · a fish has fins and scales. Animals",
@@ -4193,7 +4536,12 @@
   "name": "Vocabulary Exercises",
   "unit": 2,
   "letter": "C",
+  "body": [
+   "next to the",
+   "spring."
+  ],
   "pre": [
+   "correct option.",
    "The hedgehog is a small, cute animal with sharp (1) ______ all over its",
    "back. When a fox comes near, the hedgehog (2) ______ into a tight",
    "ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at",
@@ -4203,7 +4551,7 @@
    "protection. In cold weather, it (5) ______ under leaves and sleeps until"
   ],
   "numbered_ok": true,
-  "passage": "The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until",
+  "passage": "correct option. The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until",
   "keyed": 5,
   "total": 5
  },
@@ -4216,7 +4564,8 @@
   "name": "Listening",
   "unit": 2,
   "pre": [
-   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —"
+   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —",
+   "exam-style questions.)"
   ],
   "numbered_ok": false
  },
@@ -4289,6 +4638,8 @@
     "n": 5,
     "stem": "The animal often stands _______.",
     "options": [
+     "on two legs",
+     "on one leg",
      "on its tail",
      "in a tree"
     ],
@@ -4304,7 +4655,11 @@
   "unit": 2,
   "letter": "1",
   "pre": [
-   "For each item, shade in the bubble"
+   "For each item, shade in the bubble",
+   "next to the correct"
+  ],
+  "body": [
+   "option."
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -4386,7 +4741,11 @@
   "pre": [
    "Questions 1–3: for each item, shade in the bubble",
    "the correct option. Questions 4–5: For each question, write a",
-   "short answer (not more than FOUR WORDS or a NUMBER)."
+   "short answer (not more than FOUR WORDS or a NUMBER).",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "next to"
   ],
   "numbered_ok": true,
   "keyed": 4,
@@ -4478,7 +4837,11 @@
   "unit": 2,
   "letter": "3",
   "pre": [
-   "For each item, shade in the bubble"
+   "For each item, shade in the bubble",
+   "next to the correct"
+  ],
+  "body": [
+   "option."
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -4616,6 +4979,7 @@
   "pre": [
    "Read the two information texts — about the giant prickly stick insect and the mata mata turtle — on",
    "pages 54–55 of your Student's Book again, then answer. (The texts are in your course book — they are",
+   "not reprinted here.)",
    "For each item, shade in the bubble",
    "next to the correct option."
   ],
@@ -4860,6 +5224,9 @@
   "name": "Grammar",
   "unit": 2,
   "letter": "C",
+  "pre": [
+   "the verbs in brackets."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -4922,6 +5289,9 @@
   "name": "Grammar",
   "unit": 2,
   "letter": "D",
+  "body": [
+   "conditional."
+  ],
   "numbered_ok": true,
   "keyed": 4,
   "total": 5
@@ -5145,10 +5515,14 @@
    "Work in pairs. Talk about your favourite animal, like the WOW! Team. Tell your partner:",
    "(a) What is it? (b) What does it look like — its body parts, colour and size? (c) Where does it",
    "live and what does it eat? (d) Why do you like it? Use the likes panel to react to your",
+   "partner's animal.",
    "My favourite animal is the … · It has … and it can … · It lives in … and it eats … · I'm crazy about it because",
    "… · Do you like …? · I find them really interesting. · I can't stand …!",
    "Model dialogue — favourite animals:",
+   "Give a reason with every",
    "A: What's your favourite animal, Mariam?",
+   "opinion: “I'm crazy about",
+   "dolphins because they are",
    "clever and friendly” is always",
    "B: I'm crazy about sea turtles. They have",
    "stronger than the phrase alone.",
@@ -5156,9 +5530,14 @@
    "can swim for very long distances.",
    "A: I find them really interesting, too. Do you like jellyfish?",
    "B: No, I don't like them at all. They can sting you! What about you —",
+   "what animals do you like?",
    "A: I quite like frogs, and I don't mind spiders. But I can't stand",
    "Extra practice: play the guessing game from Listening 1 with your partner. Describe an animal with",
    "clues — It might be… / It can't be… / It must be… — and let your partner guess."
+  ],
+  "body": [
+   "TIP",
+   "snakes!"
   ],
   "numbered_ok": false
  },
@@ -5170,6 +5549,9 @@
   "section": 7,
   "name": "Writing",
   "unit": 2,
+  "body": [
+   "WRITING TASK"
+  ],
   "pre": [
    "Write an information text (about 100 words) about an animal of your",
    "choice. First complete a fact file, then turn it into full sentences. Your",
@@ -5318,6 +5700,9 @@
   "pre": [
    "Answer all questions. For each item, shade in the bubble",
    "correct option. (10 marks)"
+  ],
+  "body": [
+   "next to the"
   ],
   "numbered_ok": true,
   "letter": null,
@@ -5860,8 +6245,83 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 3,
+  "body": [
+   "passport",
+   "يحايس ليلد",
+   "charger",
+   "رفس ةبيقح",
+   "raincoat",
+   "ءاود",
+   "umbrella",
+   "بشبش",
+   "pillow",
+   "toothbrush",
+   "نوباص",
+   "pack your",
+   "ةلحر يف بهذي",
+   "suitcase",
+   "get on",
+   "لزني",
+   "take off",
+   "طبهت",
+   "arrive",
+   "لصي leave",
+   "رداغي",
+   "explore",
+   "ذخأي",
+   "rucksack",
+   "ةركذت",
+   "wallet",
+   "ةظفحم camera",
+   "اريماك",
+   "toothpaste",
+   "وبماش",
+   "sunglasses",
+   "يضاير ءاذح",
+   "swimsuit",
+   "سمش ةعبق",
+   "torch",
+   "ةيناطب",
+   "train",
+   "راطق plane",
+   "ةرئاط",
+   "coach",
+   "راطم",
+   "station",
+   "ةطحم journey",
+   "ةلحر",
+   "holiday",
+   "ةلطع trip",
+   "ةريصق ةلحر",
+   "seat",
+   "ديعاوم لودج",
+   "express",
+   "ةرماغم",
+   "new place."
+  ],
   "pre": [
+   "رفس زاوج guidebook",
+   "نحاش suitcase",
+   "رطم فطعم medicine",
+   "ة لظم flip-flops",
+   "ةداسو washbag",
+   "مامحتسالا تاودأ ةبيقح",
+   "نانسأ ةاشرف soap",
    "هرفس ةبيقح مزحي go on a journey",
+   "travel by train",
+   "راطقلاب رفاسي catch a bus",
+   "ةلفاحلاب قحلي",
+   "دعصي – بكري get off",
+   ")ةرئاطلا( علقت land",
+   "فشكتسي take a seat",
+   "سلجي – ادعقم ً",
+   "رهظ ةبيقح ticket",
+   "نانسأ نوجعم shampoo",
+   "ةيسمش ةراظن trainers",
+   "ةحابس سبالم sunhat",
+   "يودي حابصم blanket",
+   "تالحر ةلفاح airport",
+   "دعقم timetable",
    ")ةلفاح وأ راطق( عيرس adventure",
    "Before you travel: pack your suitcase the night before! Put your passport, ticket and",
    "money in a safe place. In your washbag you need a toothbrush, toothpaste, shampoo and",
@@ -6119,16 +6579,21 @@
   "name": "Vocabulary Exercises",
   "unit": 3,
   "letter": "C",
+  "body": [
+   "next to the"
+  ],
   "pre": [
+   "correct option.",
    "Next week, Huda is going on a school trip to the mountains. First, she",
    "is going to )1( ______ her suitcase with warm clothes. The weather will",
    "be cold and wet, so she will take a )2( ______ and an umbrella. On",
    "Monday, the class is going to )3( ______ a bus at the school gate at",
    "seven o'clock. In the mountains, they are going to )4( ______ old",
-   "villages and a famous fort. Huda is very excited: “I )5( ______ for this"
+   "villages and a famous fort. Huda is very excited: “I )5( ______ for this",
+   "trip!” she says."
   ],
   "numbered_ok": true,
-  "passage": "Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this",
+  "passage": "correct option. Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this trip!” she says.",
   "keyed": 5,
   "total": 5
  },
@@ -6217,6 +6682,12 @@
   "name": "Vocabulary Exercises",
   "unit": 3,
   "letter": "D",
+  "body": [
+   "next"
+  ],
+  "pre": [
+   "to the correct option."
+  ],
   "numbered_ok": true,
   "keyed": 5,
   "total": 5
@@ -6230,7 +6701,8 @@
   "name": "Listening",
   "unit": 3,
   "pre": [
-   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —"
+   "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —",
+   "exam-style questions.)"
   ],
   "numbered_ok": false
  },
@@ -6312,7 +6784,11 @@
   "pre": [
    "Questions 1–3: for each item, shade in the bubble",
    "the correct option. Questions 4–5: For each question, write a",
-   "short answer (not more than FOUR WORDS or a NUMBER)."
+   "short answer (not more than FOUR WORDS or a NUMBER).",
+   "عامتسالل حسما"
+  ],
+  "body": [
+   "next to"
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -6404,7 +6880,11 @@
   "unit": 3,
   "letter": "2",
   "pre": [
-   "For each item, shade in the bubble"
+   "For each item, shade in the bubble",
+   "next to the correct"
+  ],
+  "body": [
+   "option."
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -6473,7 +6953,11 @@
   "pre": [
    "Complete the notes. For each question, write a short answer",
    "(not more than FOUR WORDS or a NUMBER).",
+   "عامتسالل حسما",
    "Notes — the girls' summer trip"
+  ],
+  "body": [
+   "Answer"
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -6573,6 +7057,9 @@
    "to swim in the sea. · will — we decide now, a promise or an offer: I'll take a small bag, too. ·",
    "I won't be late, I promise. · I'll help you with your suitcase. · Present simple for the future",
    "— timetables and fixed times: The train leaves in 15 minutes. · What time does the flight"
+  ],
+  "body": [
+   "land?"
   ],
   "numbered_ok": false
  },
@@ -6795,9 +7282,20 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "C",
+  "body": [
+   "simple.",
+   "Journey",
+   "Leaves",
+   "Arrives"
+  ],
   "pre": [
+   "Coach to Bahla",
    "leaves school 4.30 p.m. arrives Bahla 6.30 p.m.",
-   "Flight to Salalah takes off 8.00 a.m."
+   "Train to Sohar",
+   "leaves 9.15 a.m.",
+   "arrives 11.00 a.m.",
+   "Flight to Salalah takes off 8.00 a.m.",
+   "lands 9.40 a.m."
   ],
   "numbered_ok": true,
   "keyed": 5,
@@ -6853,6 +7351,9 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "D",
+  "body": [
+   "PHRASES"
+  ],
   "pre": [
    "I can't wait for · I'm excited about · I'm worried about · I'm really looking forward to it"
   ],
@@ -6874,6 +7375,16 @@
     "key_raw": "is going to take",
     "key": "is going to take",
     "key_text": "is going to take"
+   },
+   {
+    "n": 2,
+    "stem": "Hurry up! The bus _______ )leave( in fifteen minutes.",
+    "options": [],
+    "page": 54,
+    "y": 662.3,
+    "key_raw": "leaves",
+    "key": "leaves",
+    "key_text": "leaves"
    },
    {
     "n": 3,
@@ -6910,9 +7421,12 @@
   "name": "Grammar",
   "unit": 3,
   "letter": "E",
-  "numbered_ok": false,
-  "keyed": 4,
-  "total": 4
+  "body": [
+   "future form."
+  ],
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 55,
@@ -7009,6 +7523,10 @@
    "Match each sentence beginning )1–8( with its correct ending )a–h(. Each",
    "ending is used once. How many perfect future sentences can you make?"
   ],
+  "body": [
+   "Beginning",
+   "Ending"
+  ],
   "numbered_ok": true,
   "letter": null,
   "keyed": 0,
@@ -7041,6 +7559,10 @@
    "looking forward to it! Then",
    "other people will be interested,"
   ],
+  "body": [
+   "TIP",
+   "too."
+  ],
   "numbered_ok": false
  },
  {
@@ -7051,6 +7573,9 @@
   "section": 7,
   "name": "Writing",
   "unit": 3,
+  "body": [
+   "WRITING TASK"
+  ],
   "pre": [
    "Write an email to your friend (at least 100 words). Tell your friend",
    "about a trip you are going to take: where you are going to go, how you are",
@@ -7158,6 +7683,9 @@
    "Answer all questions. For each item, shade in the bubble",
    "correct option. (10 marks)"
   ],
+  "body": [
+   "next to the"
+  ],
   "numbered_ok": false,
   "passage": "Answer all questions. For each item, shade in the bubble correct option. (10 marks)",
   "letter": null,
@@ -7203,6 +7731,8 @@
     "n": 3,
     "stem": "The train arrives in Ibri at _______.",
     "options": [
+     "half past six",
+     "a quarter past ten",
      "four o'clock",
      "half past ten"
     ],

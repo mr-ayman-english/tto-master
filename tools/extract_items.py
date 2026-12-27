@@ -52,7 +52,7 @@ def main():
         n = p['n']
         if n < a.lo or n > a.hi:
             continue
-        lines = [l for l in p['lines'] if l['y'] < 660]      # drop the running footer
+        lines = [l for l in p['lines'] if l['y'] < 675]      # drop the running footer
         lines.sort(key=lambda l: (l['y'], l['x0']))
         i = 0
         while i < len(lines):

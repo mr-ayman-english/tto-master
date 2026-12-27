@@ -39,8 +39,8 @@ def gate_no_gap(data):
                 k = it.get('key')
                 # choosing the right response to a prompt is not a gap-fill: its options are
                 # whole sentences, and the blank would be the whole answer
-                if opts and all((' ' in o) for o in opts):
-                    continue
+                if opts and sum(1 for o in opts if ' ' in o) >= 2:
+                    continue          # responses, not words to fill in
                 # a sentence answer ("He has worked here since 2020") needs no printed blank;
                 # a single-word or option answer does, because the blank is where it goes.
                 single = isinstance(k, str) and k and ' ' not in k.strip()

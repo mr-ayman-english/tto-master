@@ -1,5 +1,5 @@
 {
- "book": "g07s1",
+ "book": "g07s1c",
  "units": [
   {
    "id": "W",
@@ -805,6 +805,11 @@
       {
        "n": 3,
        "stem": "",
+       "options": [
+        "see",
+        "saw",
+        "sees"
+       ],
        "key": 1,
        "key_text": "saw"
       },
@@ -1247,7 +1252,13 @@
         "T-shirts",
         "swimming clothes",
         "warm sweatshirts",
-        "school uniforms",
+        "school uniforms"
+       ]
+      },
+      {
+       "n": 7,
+       "stem": "On Saturday, it rained for _______.",
+       "options": [
         "ten minutes",
         "one hour",
         "three hours",
@@ -1494,10 +1505,19 @@
      "page": 20,
      "title": "Listening 1",
      "titleAr": "الاستماع",
-     "marks": 4,
+     "marks": 5,
      "type": "choice",
      "shape": "listening",
      "items": [
+      {
+       "n": 1,
+       "stem": "Omar does the _______ scenes in films.",
+       "options": [
+        "funny",
+        "dangerous"
+       ],
+       "key": 1
+      },
       {
        "n": 2,
        "stem": "Omar has been a stunt performer for _______ years.",
@@ -1717,6 +1737,10 @@
       {
        "n": 5,
        "stem": "Dana is bringing _______.",
+       "options": [
+        "her camera",
+        "her cousin"
+       ],
        "key": 0
       }
      ],
@@ -1728,13 +1752,19 @@
      "page": 22,
      "title": "Grammar B",
      "titleAr": "القواعد",
-     "marks": 4,
+     "marks": 5,
      "type": "typed",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
        "stem": "They have had the tickets _______ September.",
+       "key": "since",
+       "key_text": "since"
+      },
+      {
+       "n": 2,
+       "stem": "I haven't seen a clown _______ I was five.",
        "key": "since",
        "key_text": "since"
       },
@@ -2904,7 +2934,7 @@
        "key_text": "hides"
       }
      ],
-     "passage": "The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until"
+     "passage": "correct option. The hedgehog is a small, cute animal with sharp (1) ______ all over its back. When a fox comes near, the hedgehog (2) ______ into a tight ball, so the fox cannot bite it. In the day, the hedgehog sleeps, but at night it walks through gardens and (3) ______ in the ground with its small paws, looking for insects to eat. A hedgehog cannot run fast, so it cannot (4) ______ from a big animal — its spines are its only protection. In cold weather, it (5) ______ under leaves and sleeps until"
     },
     {
      "id": "2.Vocabu1",
@@ -3095,6 +3125,8 @@
        "n": 5,
        "stem": "The animal often stands _______.",
        "options": [
+        "on two legs",
+        "on one leg",
         "on its tail",
         "in a tree"
        ],
@@ -4253,7 +4285,7 @@
        "key_text": "can't wait"
       }
      ],
-     "passage": "Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this"
+     "passage": "correct option. Next week, Huda is going on a school trip to the mountains. First, she is going to (1) ______ her suitcase with warm clothes. The weather will be cold and wet, so she will take a (2) ______ and an umbrella. On Monday, the class is going to (3) ______ a bus at the school gate at seven o'clock. In the mountains, they are going to (4) ______ old villages and a famous fort. Huda is very excited: “I (5) ______ for this trip!” she says."
     },
     {
      "id": "3.Vocabu1",
@@ -4762,7 +4794,7 @@
      "page": 54,
      "title": "Grammar E",
      "titleAr": "القواعد",
-     "marks": 4,
+     "marks": 5,
      "type": "typed",
      "shape": "grammar",
      "items": [
@@ -4771,6 +4803,12 @@
        "stem": "He _______ )take( a guidebook on the trip. He bought it yesterday.",
        "key": "is going to take",
        "key_text": "is going to take"
+      },
+      {
+       "n": 2,
+       "stem": "Hurry up! The bus _______ )leave( in fifteen minutes.",
+       "key": "leaves",
+       "key_text": "leaves"
       },
       {
        "n": 3,
@@ -5103,6 +5141,8 @@
        "n": 3,
        "stem": "The train arrives in Ibri at _______.",
        "options": [
+        "half past six",
+        "a quarter past ten",
         "four o'clock",
         "half past ten"
        ],
