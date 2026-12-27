@@ -440,6 +440,20 @@
       '<div class="s">صفحة ' + ex.page + ' · شرح من الكتاب</div></div>' +
       '<button class="ico txt" id="exPage">صفحة الكتاب</button></div>';
     var body;
+    if (ex.img) {
+      // a study screen that is the book's own box: show the box itself
+      body = '<div class="wbbody wr"><div class="study">' +
+        '<img class="boximg" src="' + esc(ex.img) + '" alt="">' +
+        '<button class="btn" id="studyDone" style="margin-top:14px">تم — قرأت الشرح</button></div></div>';
+      exEl.innerHTML = head + body;
+      $('exBack').onclick = backToList;
+      $('exPage').onclick = function () { if (window.openReader) window.openReader(state.book, ex.page, true); };
+      $('studyDone').onclick = function () {
+        try { LS.setItem(doneKey(ex.id), JSON.stringify({ study: true, t: Date.now() })); } catch (e) {}
+        backToList();
+      };
+      return;
+    }
     if (ex.blocks && ex.blocks.length) {
       var LAB = STUDY_LABEL;
       var blocksHtml = ex.blocks.map(function (b) {

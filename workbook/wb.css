@@ -187,3 +187,5 @@ html[dir="rtl"] .qpage{float:left}
 .sblk.k-careful{border-right-color:#A33B2A;background:#FDF3F1}
 .sblk.k-careful .slab{color:#A33B2A}
 .sblk.k-dialogue ul.sln li,.sblk.k-pattern ul.sln li{line-height:1.9}
+
+.study .boximg{width:100%;max-width:100%;height:auto;display:block;border:1px solid #E8DFD2;border-radius:10px;background:#fff}
