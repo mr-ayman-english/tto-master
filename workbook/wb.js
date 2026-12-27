@@ -111,6 +111,10 @@
       '<button class="ico txt" id="exPage">صفحة الكتاب</button></div>' +
       '<div class="wbbody" id="exBody">';
 
+    var PLACEHOLDER = 'مفيش بنود بتتصحح';
+    if ((ex.prompt || ex.instr) && String(ex.prompt || ex.instr).indexOf(PLACEHOLDER) === -1) {
+      html += '<div class="prompt exinstr" dir="auto">' + esc(ex.prompt || ex.instr) + '</div>';
+    }
     if (ex.audio) {
       html += '<div class="audiobar"><button class="play" id="playBtn">&#9654;</button>' +
         '<div><div class="lbl">استمع للتسجيل ثم أجب</div><div class="tm" id="atime">0:00</div></div></div>';
