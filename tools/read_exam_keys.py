@@ -100,13 +100,22 @@ def main():
             best = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))
             if best[1] is None:
                 continue
+            sec = best[1]
+            # a key split across two lines: "... 8. best · 9." then "get · 10. our". The word
+            # before the first middot on this line is answer 9's, printed below its number.
+            pend = sec.pop('pending', None)
+            if pend:
+                lead = re.match(r'^([^·\d][^·]*)', t)
+                if lead:
+                    sec['answers'].setdefault(pend, lead.group(1).strip(' .·'))
+                    t = t[lead.end():]
             for mm in ANS.finditer(t):
                 v = mm.group(2).strip(' ·.')
                 if v:
-                    best[1]['answers'][mm.group(1)] = v
+                    sec['answers'][mm.group(1)] = v
             tail = re.search(r'(\d{1,2})\.\s*$', t)
             if tail:
-                best[1]['pending'] = tail.group(1)
+                sec['pending'] = tail.group(1)
 
     # the same section can be read twice (its label line and its table); keep the reading
     # that actually carries the answers, and merge rather than pick one

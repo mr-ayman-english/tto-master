@@ -11,9 +11,9 @@ set -e
 b="$1"
 [ -n "$b" ] || { echo "usage: sh tools/build_all.sh <book>"; exit 2; }
 case "$b" in
-  g07s1c) CONTENT_TO=122; KEY_FROM=123; KEY_TO=141; MODELS_FROM=107; MODELS_TO=141 ;;
-  g07s2c) CONTENT_TO=50;  KEY_FROM=112; KEY_TO=119; MODELS_FROM=107; MODELS_TO=120 ;;
-  g08s1c) CONTENT_TO=57;  KEY_FROM=111; KEY_TO=119; MODELS_FROM=107; MODELS_TO=141 ;;
+  g07s1c) AUDIO=g07s1; CONTENT_TO=122; KEY_FROM=123; KEY_TO=141; MODELS_FROM=107; MODELS_TO=141; EXAMS_FROM=142; EXAMS_TO=157 ;;
+  g07s2c) AUDIO=g07s2; CONTENT_TO=50;  KEY_FROM=112; KEY_TO=119; MODELS_FROM=107; MODELS_TO=120; EXAMS_FROM=126; EXAMS_TO=141 ;;
+  g08s1c) AUDIO=g08s1; CONTENT_TO=57;  KEY_FROM=111; KEY_TO=119; MODELS_FROM=107; MODELS_TO=141; EXAMS_FROM=95;  EXAMS_TO=145 ;;
   *) echo "unknown book $b: add its page ranges to tools/build_all.sh"; exit 2 ;;
 esac
 if [ "$2" = "--from-pdf" ]; then
@@ -27,7 +27,9 @@ TB="--tables build/$b/tables.json"
 python3 tools/extract_items.py --book "$b" --to "$CONTENT_TO"
 python3 tools/read_keys_g7a.py --book "$b" --from "$KEY_FROM" --to "$KEY_TO"
 python3 tools/read_models_g7a.py --book "$b" --from "$MODELS_FROM" --to "$MODELS_TO"
+python3 tools/read_exam_keys.py --book "$b" --from "$EXAMS_FROM" --to "$EXAMS_TO"
 python3 tools/join_g7a.py --book "$b"
+python3 tools/build_exams_g7a.py --book "$b" --out "build/$b/exams.json" --audio-dir "audio/$AUDIO"
 python3 tools/build_book_g7a.py --book "$b" --out "build/$b/book.json" \
     --boxes "build/$b/boxes.json" --exams "build/$b/exams.json" $TB
 python3 tools/gates.py --book "$b" --data "build/$b/book.json" --raw "build/$b/items.raw.json"
