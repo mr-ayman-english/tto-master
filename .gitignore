@@ -1,0 +1,2 @@
+# local scratch only; build/ output IS committed so a book can be traced to what produced it
+*.tmp

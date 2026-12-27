@@ -1,0 +1,24 @@
+[
+  {
+    "id": "g07s1",
+    "grade": 7,
+    "gradeName": "الصف السابع",
+    "sem": 1,
+    "title": "TTO Master — Grade 7",
+    "series": "Team Together Oman 7A",
+    "pages": 161,
+    "status": "live",
+    "source": {"drive_id": "191k9pcYST6h7ExQFoqh0twANC0B6q2L6", "name": "Grade 7A Mastery with Mr. Ayman (corrected edition, Dec 2026).pdf"}
+  },
+  {
+    "id": "g07s2",
+    "grade": 7,
+    "gradeName": "الصف السابع",
+    "sem": 2,
+    "title": "TTO Master — Grade 7",
+    "series": "Team Together Oman 7B",
+    "pages": 146,
+    "status": "in progress",
+    "source": {"drive_id": "1_bYEMmRde967KI20IbyG1CIxstDOsj1K", "name": "Grade 7B Mastery with Mr. Ayman.pdf"}
+  }
+]
