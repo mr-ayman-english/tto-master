@@ -42,6 +42,7 @@ def main():
 
     pages = json.load(open('build/%s/lines.json' % a.book))
     out, cur = [], None
+    sect, name, unit = None, None, None
     for p in pages:
         n = p['n']
         if n < a.lo or n > a.hi:
@@ -64,13 +65,20 @@ def main():
                     cur = None
                     i += 1
                     continue
-                cur = {'page': n, 'kind': k, 'heading': t[:160], 'items': []}
                 if k == 'section':
-                    cur['section'] = int(m.group(1)); cur['name'] = m.group(2)
-                if k == 'exercise': cur['letter'] = m.group(1)
-                if k == 'extra': cur['letter'] = m.group(1)
-                if k == 'listen': cur['letter'] = m.group(1)
-                if k == 'unit': cur['unit'] = int(m.group(1)); cur['name'] = m.group(2)
+                    sect, name = int(m.group(1)), m.group(2)
+                if k == 'unit':
+                    unit, sect, name = int(m.group(1)), None, m.group(2)
+                cur = {'page': n, 'kind': k, 'heading': t[:160], 'items': [],
+                       'section': sect, 'name': name, 'unit': unit}
+                if k in ('exercise', 'extra', 'listen'):
+                    cur['letter'] = m.group(1)
+                if k == 'challenge':
+                    cur['section'], cur['name'] = None, 'Challenge'
+                if k == 'extra':
+                    cur['section'], cur['name'] = None, 'Extra'
+                if k in ('quiz', 'mock'):
+                    cur['section'], cur['name'] = None, 'Exam'
                 out.append(cur)
                 i += 1
                 continue
@@ -83,7 +91,7 @@ def main():
                 if cur['items'] and num <= max(it['n'] for it in cur['items']):
                     cur = {'page': n, 'kind': cur['kind'] + '_cont', 'heading': cur['heading'],
                            'items': [], 'section': cur.get('section'), 'name': cur.get('name'),
-                           'letter': cur.get('letter'), 'unit': cur.get('unit')}
+                           'letter': None, 'unit': cur.get('unit')}
                     out.append(cur)
                 stem = (m.group(2) if m.lastindex and m.lastindex >= 2 else '') or ''
                 it = {'n': num, 'stem': blankify(stem.strip()), 'options': [], 'page': n, 'y': ln['y']}

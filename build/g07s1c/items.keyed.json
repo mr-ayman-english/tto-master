@@ -1,0 +1,7278 @@
+[
+ {
+  "page": 4,
+  "kind": "section",
+  "heading": "1 Vocabulary",
+  "items": [],
+  "section": 1,
+  "name": "Vocabulary",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 4,
+  "kind": "section",
+  "heading": "2 Vocabulary Exercises",
+  "items": [],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 4,
+  "kind": "exercise",
+  "heading": "Exercise A — For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "“_______ do you live?” — “In Muscat.”",
+    "options": [
+     "Who",
+     "Where",
+     "Why",
+     "When"
+    ],
+    "page": 4,
+    "y": 636.1,
+    "key_raw": "b (Where)",
+    "key": 1,
+    "key_text": "Where"
+   },
+   {
+    "n": 2,
+    "stem": "You should always take a _______ when you go camping, in case someone",
+    "options": [
+     "sleeping mat",
+     "first-aid kit",
+     "camping stove",
+     "compass"
+    ],
+    "page": 5,
+    "y": 46.3,
+    "key_raw": "b (first-aid kit)",
+    "key": 1,
+    "key_text": "first-aid kit"
+   },
+   {
+    "n": 3,
+    "stem": "In my _______, I love reading and playing football.",
+    "options": [
+     "subject",
+     "season",
+     "free time",
+     "team"
+    ],
+    "page": 5,
+    "y": 107.0,
+    "key_raw": "c (free time)",
+    "key": 2,
+    "key_text": "free time"
+   },
+   {
+    "n": 4,
+    "stem": "Egyptian food _______ like Spanish food.",
+    "options": [
+     "smells",
+     "tastes",
+     "looks",
+     "sounds"
+    ],
+    "page": 5,
+    "y": 153.8,
+    "key_raw": "b (tastes)",
+    "key": 1,
+    "key_text": "tastes"
+   },
+   {
+    "n": 5,
+    "stem": "She usually wears _______ clothes at the weekend — jeans and a T-shirt.",
+    "options": [
+     "smart",
+     "checked",
+     "casual",
+     "striped"
+    ],
+    "page": 5,
+    "y": 200.6,
+    "key_raw": "c (casual)",
+    "key": 2,
+    "key_text": "casual"
+   },
+   {
+    "n": 6,
+    "stem": "_______ in my class knows what to do in first aid.",
+    "options": [
+     "Everything",
+     "Everyone",
+     "Someone",
+     "Anything"
+    ],
+    "page": 5,
+    "y": 247.4,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 7,
+    "stem": "A _______ designs buildings and houses.",
+    "options": [
+     "dentist",
+     "writer",
+     "architect",
+     "teacher"
+    ],
+    "page": 5,
+    "y": 294.2,
+    "key_raw": "c (architect)",
+    "key": 2,
+    "key_text": "architect"
+   },
+   {
+    "n": 8,
+    "stem": "His shirt is not plain — it is _______, with blue and white lines.",
+    "options": [
+     "striped",
+     "baggy",
+     "colourful",
+     "smart"
+    ],
+    "page": 5,
+    "y": 341.0,
+    "key_raw": "a (striped)",
+    "key": 0,
+    "key_text": "striped"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": null,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 5,
+  "kind": "exercise",
+  "heading": "Exercise B — Complete the sentences with words from the box.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "WOW! is a _______ full of articles for young readers.",
+    "options": [],
+    "page": 5,
+    "y": 430.6,
+    "key_raw": "magazine",
+    "key": "magazine",
+    "key_text": "magazine"
+   },
+   {
+    "n": 2,
+    "stem": "Films, music and games are all kinds of _______.",
+    "options": [],
+    "page": 5,
+    "y": 447.2,
+    "key_raw": "entertainment",
+    "key": "entertainment",
+    "key_text": "entertainment"
+   },
+   {
+    "n": 3,
+    "stem": "Winter is my favourite _______ of the year.",
+    "options": [],
+    "page": 5,
+    "y": 463.8,
+    "key_raw": "season",
+    "key": "season",
+    "key_text": "season"
+   },
+   {
+    "n": 4,
+    "stem": "Wear _______ to keep your hands warm in cold weather.",
+    "options": [],
+    "page": 5,
+    "y": 480.4,
+    "key_raw": "gloves",
+    "key": "gloves",
+    "key_text": "gloves"
+   },
+   {
+    "n": 5,
+    "stem": "Add a little salt and _______ to the soup.",
+    "options": [],
+    "page": 5,
+    "y": 497.0,
+    "key_raw": "pepper",
+    "key": "pepper",
+    "key_text": "pepper"
+   },
+   {
+    "n": 6,
+    "stem": "He carried his tent and food in a big _______.",
+    "options": [],
+    "page": 5,
+    "y": 513.6,
+    "key_raw": "rucksack",
+    "key": "rucksack",
+    "key_text": "rucksack"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": null,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 6,
+  "total": 6
+ },
+ {
+  "page": 5,
+  "kind": "exercise",
+  "heading": "Exercise C — Read the passage and choose the correct word for each gap.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "page": 5,
+    "y": 648.7,
+    "key_raw": "a (in)",
+    "key": 0,
+    "key_text": "in"
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "by",
+     "with",
+     "from"
+    ],
+    "page": 6,
+    "y": 46.3,
+    "key_raw": "b (with)",
+    "key": 1,
+    "key_text": "with"
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [
+     "because",
+     "but",
+     "or"
+    ],
+    "page": 6,
+    "y": 78.3,
+    "key_raw": "a (because)",
+    "key": 0,
+    "key_text": "because"
+   },
+   {
+    "n": 4,
+    "stem": "",
+    "options": [
+     "go",
+     "goes",
+     "went"
+    ],
+    "page": 6,
+    "y": 110.4,
+    "key_raw": "c (went)",
+    "key": 2,
+    "key_text": "went"
+   },
+   {
+    "n": 5,
+    "stem": "",
+    "options": [
+     "join",
+     "joins",
+     "joined"
+    ],
+    "page": 6,
+    "y": 142.5,
+    "key_raw": "a (join)",
+    "key": 0,
+    "key_text": "join"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": null,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 6,
+  "kind": "section",
+  "heading": "3 Listening",
+  "items": [],
+  "section": 3,
+  "name": "Listening",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 6,
+  "kind": "listen",
+  "heading": "Listening 1 — Four New Voices",
+  "items": [
+   {
+    "n": 1,
+    "stem": "_______ Muscat",
+    "options": [],
+    "page": 6,
+    "y": 286.9,
+    "key_raw": "twelve (12)",
+    "key": "twelve (12)",
+    "key_text": "twelve (12)"
+   },
+   {
+    "n": 2,
+    "stem": "_______",
+    "options": [],
+    "page": 6,
+    "y": 286.9,
+    "key_raw": "English",
+    "key": "English",
+    "key_text": "English"
+   },
+   {
+    "n": 3,
+    "stem": "_______",
+    "options": [],
+    "page": 6,
+    "y": 302.7,
+    "key_raw": "Sohar",
+    "key": "Sohar",
+    "key_text": "Sohar"
+   },
+   {
+    "n": 4,
+    "stem": "_______",
+    "options": [],
+    "page": 6,
+    "y": 320.2,
+    "key_raw": "camping (near the beach)",
+    "key": "camping (near the beach)",
+    "key_text": "camping (near the beach)"
+   },
+   {
+    "n": 5,
+    "stem": "_______ Rustaq",
+    "options": [],
+    "page": 6,
+    "y": 337.8,
+    "key_raw": "twelve (12)",
+    "key": "twelve (12)",
+    "key_text": "twelve (12)"
+   },
+   {
+    "n": 6,
+    "stem": "Khalid plays football _______.",
+    "options": [
+     "every day",
+     "every Friday",
+     "every Sunday"
+    ],
+    "page": 6,
+    "y": 357.9,
+    "key_raw": "b (every Friday)",
+    "key": 1,
+    "key_text": "every Friday"
+   },
+   {
+    "n": 7,
+    "stem": "This year, Omar is going to learn _______.",
+    "options": [
+     "to cook",
+     "to take photos",
+     "to ride a horse"
+    ],
+    "page": 6,
+    "y": 389.9,
+    "key_raw": "c (to ride a horse)",
+    "key": 2,
+    "key_text": "to ride a horse"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": null,
+  "letter": "1",
+  "numbered_ok": true,
+  "keyed": 7,
+  "total": 7
+ },
+ {
+  "page": 6,
+  "kind": "listen",
+  "heading": "Listening 2 — Free Time and Favourites",
+  "items": [
+   {
+    "n": 1,
+    "stem": "At the weekend, Hamed went _______ with his brother.",
+    "options": [
+     "swimming",
+     "cycling",
+     "fishing"
+    ],
+    "page": 6,
+    "y": 462.9,
+    "key_raw": "b (cycling)",
+    "key": 1,
+    "key_text": "cycling"
+   },
+   {
+    "n": 2,
+    "stem": "Laila baked a cake with _______.",
+    "options": [
+     "her sister",
+     "her friend",
+     "her mother"
+    ],
+    "page": 6,
+    "y": 520.8,
+    "key_raw": "c (her mother)",
+    "key": 2,
+    "key_text": "her mother"
+   },
+   {
+    "n": 3,
+    "stem": "Hamed plays basketball _______.",
+    "options": [
+     "once a week",
+     "twice a week",
+     "every day"
+    ],
+    "page": 6,
+    "y": 552.8,
+    "key_raw": "b (twice a week)",
+    "key": 1,
+    "key_text": "twice a week"
+   },
+   {
+    "n": 4,
+    "stem": "Laila's favourite free-time activity is _______.",
+    "options": [
+     "reading",
+     "painting",
+     "cooking"
+    ],
+    "page": 6,
+    "y": 584.9,
+    "key_raw": "b (painting)",
+    "key": 1,
+    "key_text": "painting"
+   },
+   {
+    "n": 5,
+    "stem": "Next weekend, Hamed is going to _______.",
+    "options": [
+     "go camping",
+     "paint a picture",
+     "watch a football match"
+    ],
+    "page": 6,
+    "y": 617.0,
+    "key_raw": "c (watch a",
+    "key": "c (watch a",
+    "key_text": "c (watch a"
+   },
+   {
+    "n": 6,
+    "stem": "What is Hamed's team's match next weekend? Write a short answer.",
+    "options": [],
+    "page": 7,
+    "y": 28.9,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "Who is Laila going to paint a picture for?",
+    "options": [],
+    "page": 7,
+    "y": 59.5,
+    "key_raw": null
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": null,
+  "letter": "2",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 7
+ },
+ {
+  "page": 7,
+  "kind": "section",
+  "heading": "4 Reading",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Who is NOT one of the new WOW! Team members?",
+    "options": [
+     "Majid",
+     "Bayan",
+     "Reem",
+     "Emily"
+    ],
+    "page": 7,
+    "y": 136.5,
+    "key_raw": "c (Reem — she was in last year's team)",
+    "key": 2,
+    "key_text": "Reem — she was in last year's team"
+   },
+   {
+    "n": 2,
+    "stem": "Last year, the magazine looked at all of these topics EXCEPT _______.",
+    "options": [
+     "happy homes",
+     "different clothes",
+     "keeping safe outdoors",
+     "famous animals"
+    ],
+    "page": 7,
+    "y": 183.2,
+    "key_raw": "d (famous animals)",
+    "key": 3,
+    "key_text": "famous animals"
+   },
+   {
+    "n": 3,
+    "stem": "Razan went to the zoo and wants to learn more about _______.",
+    "options": [
+     "parts of animals",
+     "jobs in theatres",
+     "writers and poets",
+     "trains and metros"
+    ],
+    "page": 7,
+    "y": 230.0,
+    "key_raw": "a (parts of animals)",
+    "key": 0,
+    "key_text": "parts of animals"
+   },
+   {
+    "n": 4,
+    "stem": "Basim is going to fly to _______ next summer.",
+    "options": [
+     "Egypt",
+     "Oman",
+     "Spain",
+     "Italy"
+    ],
+    "page": 7,
+    "y": 276.8,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Eliza's family are going to move _______.",
+    "options": [
+     "from the city to the country",
+     "from the country to the city",
+     "to Egypt",
+     "to a new school"
+    ],
+    "page": 7,
+    "y": 323.6,
+    "key_raw": "b (from the country to the city)",
+    "key": 1,
+    "key_text": "from the country to the city"
+   },
+   {
+    "n": 6,
+    "stem": "According to her profile, Emily does not usually wear her long coat because",
+    "options": [
+     "it is too old",
+     "it is not cold enough in Oman",
+     "she lost it",
+     "it is too small"
+    ],
+    "page": 7,
+    "y": 370.4,
+    "key_raw": "b (it is not cold enough in Oman)",
+    "key": 1,
+    "key_text": "it is not cold enough in Oman"
+   },
+   {
+    "n": 7,
+    "stem": "Who learned about first aid at school?",
+    "options": [
+     "Frank",
+     "Emily",
+     "Majid",
+     "Bayan"
+    ],
+    "page": 7,
+    "y": 431.1,
+    "key_raw": "c (Majid)",
+    "key": 2,
+    "key_text": "Majid"
+   },
+   {
+    "n": 8,
+    "stem": "Bayan was hungry when she went camping before because _______.",
+    "options": [
+     "the shops were closed",
+     "they did not take enough food",
+     "her sleeping mat was uncomfortable",
+     "it rained all day"
+    ],
+    "page": 7,
+    "y": 477.9,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   }
+  ],
+  "section": 4,
+  "name": "Reading",
+  "unit": null,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 7,
+  "kind": "section",
+  "heading": "5 Grammar — Grade 6 Revision",
+  "items": [],
+  "section": 5,
+  "name": "Grammar",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 7,
+  "kind": "exercise",
+  "heading": "Exercise A — For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "She _______ to school by bus every day.",
+    "options": [
+     "go",
+     "goes",
+     "went",
+     "going"
+    ],
+    "page": 8,
+    "y": 28.9,
+    "key_raw": "b (goes)",
+    "key": 1,
+    "key_text": "goes"
+   },
+   {
+    "n": 2,
+    "stem": "We _______ a great film last night.",
+    "options": [
+     "watch",
+     "watches",
+     "watched",
+     "watching"
+    ],
+    "page": 8,
+    "y": 75.7,
+    "key_raw": "c (watched)",
+    "key": 2,
+    "key_text": "watched"
+   },
+   {
+    "n": 3,
+    "stem": "At 8 pm yesterday, I _______ my homework.",
+    "options": [
+     "do",
+     "did",
+     "was doing",
+     "have done"
+    ],
+    "page": 8,
+    "y": 122.5,
+    "key_raw": "c (was doing)",
+    "key": 2,
+    "key_text": "was doing"
+   },
+   {
+    "n": 4,
+    "stem": "I _______ never _______ to Salalah.",
+    "options": [
+     "has / been",
+     "have / been",
+     "have / be",
+     "did / been"
+    ],
+    "page": 8,
+    "y": 169.3,
+    "key_raw": "b (have / been)",
+    "key": 1,
+    "key_text": "have / been"
+   },
+   {
+    "n": 5,
+    "stem": "Watch out! You _______ drop your phone!",
+    "options": [
+     "are going to",
+     "goes",
+     "went",
+     "has gone"
+    ],
+    "page": 8,
+    "y": 216.1,
+    "key_raw": "a (are going to)",
+    "key": 0,
+    "key_text": "are going to"
+   },
+   {
+    "n": 6,
+    "stem": "I think it _______ rain tomorrow.",
+    "options": [
+     "will",
+     "is",
+     "did",
+     "has"
+    ],
+    "page": 8,
+    "y": 262.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 7,
+    "stem": "_______ brothers and sisters do you have?",
+    "options": [
+     "How much",
+     "How many",
+     "What",
+     "Why"
+    ],
+    "page": 8,
+    "y": 309.6,
+    "key_raw": "b (How many)",
+    "key": 1,
+    "key_text": "How many"
+   },
+   {
+    "n": 8,
+    "stem": "_______ is your favourite subject?",
+    "options": [
+     "Where",
+     "When",
+     "What",
+     "Who"
+    ],
+    "page": 8,
+    "y": 356.4,
+    "key_raw": "c (What)",
+    "key": 2,
+    "key_text": "What"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": null,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 8,
+  "kind": "exercise",
+  "heading": "Exercise B — Complete with the correct form of the verb in brackets.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "He usually _______ )wear( casual clothes at the weekend.",
+    "options": [],
+    "page": 8,
+    "y": 420.3,
+    "key_raw": "wears",
+    "key": "wears",
+    "key_text": "wears"
+   },
+   {
+    "n": 2,
+    "stem": "They _______ )travel( to Egypt last summer.",
+    "options": [],
+    "page": 8,
+    "y": 436.9,
+    "key_raw": "travelled",
+    "key": "travelled",
+    "key_text": "travelled"
+   },
+   {
+    "n": 3,
+    "stem": "While I _______ )read(, my brother was playing outside.",
+    "options": [],
+    "page": 8,
+    "y": 453.5,
+    "key_raw": "was reading",
+    "key": "was reading",
+    "key_text": "was reading"
+   },
+   {
+    "n": 4,
+    "stem": "She _______ )visit( the zoo twice this year.",
+    "options": [],
+    "page": 8,
+    "y": 470.1,
+    "key_raw": "has visited",
+    "key": "has visited",
+    "key_text": "has visited"
+   },
+   {
+    "n": 5,
+    "stem": "Next Friday, we _______ )go( camping with our family.",
+    "options": [],
+    "page": 8,
+    "y": 486.7,
+    "key_raw": "are going to go (are going)",
+    "key": "are going to go (are going)",
+    "key_text": "are going to go (are going)"
+   },
+   {
+    "n": 6,
+    "stem": "_______ )be( you at school yesterday?",
+    "options": [],
+    "page": 8,
+    "y": 503.3,
+    "key_raw": "",
+    "key": "",
+    "key_text": ""
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": null,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 6,
+  "total": 6
+ },
+ {
+  "page": 9,
+  "kind": "challenge",
+  "heading": "★ Challenge — Hidden Words",
+  "items": [],
+  "section": null,
+  "name": "Challenge",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 9,
+  "kind": "challenge",
+  "heading": "★ CHALLENGE",
+  "items": [
+   {
+    "n": 1,
+    "stem": "p p H O B B Y p p → _______",
+    "options": [],
+    "page": 9,
+    "y": 123.2,
+    "key_raw": "HOBBY",
+    "key": "HOBBY",
+    "key_text": "HOBBY"
+   },
+   {
+    "n": 2,
+    "stem": "s s T E A M s s → _______",
+    "options": [],
+    "page": 9,
+    "y": 139.8,
+    "key_raw": "TEAM",
+    "key": "TEAM",
+    "key_text": "TEAM"
+   },
+   {
+    "n": 3,
+    "stem": "k k S E A S O N k k → _______",
+    "options": [],
+    "page": 9,
+    "y": 156.4,
+    "key_raw": "SEASON",
+    "key": "SEASON",
+    "key_text": "SEASON"
+   },
+   {
+    "n": 4,
+    "stem": "m m G L O V E S m m → _______",
+    "options": [],
+    "page": 9,
+    "y": 173.0,
+    "key_raw": "GLOVES",
+    "key": "GLOVES",
+    "key_text": "GLOVES"
+   },
+   {
+    "n": 5,
+    "stem": "t t P E P P E R t t → _______",
+    "options": [],
+    "page": 9,
+    "y": 189.6,
+    "key_raw": "PEPPER",
+    "key": "PEPPER",
+    "key_text": "PEPPER"
+   },
+   {
+    "n": 6,
+    "stem": "w w C A S U A L w w → _______",
+    "options": [],
+    "page": 9,
+    "y": 206.2,
+    "key_raw": "CASUAL",
+    "key": "CASUAL",
+    "key_text": "CASUAL"
+   },
+   {
+    "n": 7,
+    "stem": "r r S M A R T r r → _______",
+    "options": [],
+    "page": 9,
+    "y": 222.8,
+    "key_raw": "SMART",
+    "key": "SMART",
+    "key_text": "SMART"
+   },
+   {
+    "n": 8,
+    "stem": "b b T A S T E b b → _______",
+    "options": [],
+    "page": 9,
+    "y": 239.4,
+    "key_raw": "TASTE",
+    "key": "TASTE",
+    "key_text": "TASTE"
+   }
+  ],
+  "section": null,
+  "name": "Challenge",
+  "unit": null,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 9,
+  "kind": "section",
+  "heading": "6 Speaking — Introducing Yourself",
+  "items": [],
+  "section": 6,
+  "name": "Speaking",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 9,
+  "kind": "section",
+  "heading": "7 Writing — A Paragraph About Yourself",
+  "items": [],
+  "section": 7,
+  "name": "Writing",
+  "unit": null,
+  "numbered_ok": false
+ },
+ {
+  "page": 10,
+  "kind": "section",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "“_______ are you learning English?” — “Because I love languages.”",
+    "options": [
+     "What",
+     "Why",
+     "Who",
+     "Where"
+    ],
+    "page": 10,
+    "y": 247.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Put a _______ on the cut on your finger.",
+    "options": [
+     "bracelet",
+     "bandage",
+     "compass",
+     "gloves"
+    ],
+    "page": 10,
+    "y": 294.0,
+    "key_raw": "b (loves)",
+    "key": 1,
+    "key_text": "loves"
+   },
+   {
+    "n": 3,
+    "stem": "He _______ football every Friday.",
+    "options": [
+     "play",
+     "plays",
+     "played yesterday only",
+     "playing"
+    ],
+    "page": 10,
+    "y": 340.8,
+    "key_raw": "b (saw)",
+    "key": 1,
+    "key_text": "saw"
+   },
+   {
+    "n": 4,
+    "stem": "They _______ in a tent last weekend.",
+    "options": [
+     "sleep",
+     "sleeps",
+     "slept",
+     "sleeping now"
+    ],
+    "page": 10,
+    "y": 387.6,
+    "key_raw": "b (is reading)",
+    "key": 1,
+    "key_text": "is reading"
+   },
+   {
+    "n": 5,
+    "stem": "I _______ my homework. Now I can play!",
+    "options": [
+     "finish",
+     "have finished",
+     "finishes",
+     "finishing"
+    ],
+    "page": 10,
+    "y": 434.4,
+    "key_raw": "a (learn)",
+    "key": 0,
+    "key_text": "learn"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "unit": null,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 10,
+  "kind": "section_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "from",
+     "of",
+     "at"
+    ],
+    "page": 10,
+    "y": 582.8,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "love",
+     "loves",
+     "loved yesterday"
+    ],
+    "page": 10,
+    "y": 614.9,
+    "key_raw": "b (loves)",
+    "key": 1,
+    "key_text": "loves"
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [],
+    "page": 10,
+    "y": 647.0,
+    "key_raw": "b (saw)",
+    "key": 1,
+    "key_text": "saw"
+   },
+   {
+    "n": 4,
+    "stem": "",
+    "options": [
+     "reads",
+     "is reading",
+     "read yesterday"
+    ],
+    "page": 11,
+    "y": 28.9,
+    "key_raw": "b (is reading)",
+    "key": 1,
+    "key_text": "is reading"
+   },
+   {
+    "n": 5,
+    "stem": "",
+    "options": [
+     "learn",
+     "learns",
+     "learned"
+    ],
+    "page": 11,
+    "y": 61.0,
+    "key_raw": "a (learn)",
+    "key": 0,
+    "key_text": "learn"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 11,
+  "kind": "section_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Yasmin has just moved from _______.",
+    "options": [
+     "Muscat",
+     "Nizwa",
+     "Sohar"
+    ],
+    "page": 11,
+    "y": 270.9,
+    "key_raw": "b (Nizwa)",
+    "key": 1,
+    "key_text": "Nizwa"
+   },
+   {
+    "n": 2,
+    "stem": "Yasmin is _______ years old.",
+    "options": [
+     "eleven",
+     "twelve",
+     "thirteen"
+    ],
+    "page": 11,
+    "y": 303.0,
+    "key_raw": "b (twelve)",
+    "key": 1,
+    "key_text": "twelve"
+   },
+   {
+    "n": 3,
+    "stem": "Her class is _______.",
+    "options": [
+     "Seven One",
+     "Seven Two",
+     "Seven Three"
+    ],
+    "page": 11,
+    "y": 335.0,
+    "key_raw": "c (Seven Three)",
+    "key": 2,
+    "key_text": "Seven Three"
+   },
+   {
+    "n": 4,
+    "stem": "Her favourite subjects are English and _______.",
+    "options": [
+     "maths",
+     "science",
+     "art"
+    ],
+    "page": 11,
+    "y": 367.1,
+    "key_raw": "c (art)",
+    "key": 2,
+    "key_text": "art"
+   },
+   {
+    "n": 5,
+    "stem": "Yasmin wants to join the school _______ club.",
+    "options": [
+     "reading",
+     "football",
+     "music"
+    ],
+    "page": 11,
+    "y": 399.2,
+    "key_raw": "a (reading)",
+    "key": 0,
+    "key_text": "reading"
+   },
+   {
+    "n": 6,
+    "stem": "What is Yasmin's family name?",
+    "options": [],
+    "page": 11,
+    "y": 431.2,
+    "key_raw": "Al-Balushi",
+    "key": "Al-Balushi",
+    "key_text": "Al-Balushi"
+   },
+   {
+    "n": 7,
+    "stem": "What is her first lesson today?",
+    "options": [],
+    "page": 11,
+    "y": 447.8,
+    "key_raw": null
+   },
+   {
+    "n": 8,
+    "stem": "What sport does Yasmin play with her friends?",
+    "options": [],
+    "page": 11,
+    "y": 464.4,
+    "key_raw": null
+   },
+   {
+    "n": 9,
+    "stem": "How old is her brother Tariq's grade? )Which grade is he in?(",
+    "options": [],
+    "page": 11,
+    "y": 481.0,
+    "key_raw": null
+   },
+   {
+    "n": 10,
+    "stem": "Where does her older sister study?",
+    "options": [],
+    "page": 11,
+    "y": 511.6,
+    "key_raw": null
+   }
+  ],
+  "section": 8,
+  "name": "Exam",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": true,
+  "keyed": 6,
+  "total": 10
+ },
+ {
+  "page": 11,
+  "kind": "section_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "You use a _______ to find north when you are camping.",
+    "options": [
+     "compass",
+     "bracelet",
+     "stove",
+     "mat"
+    ],
+    "page": 11,
+    "y": 565.8,
+    "key_raw": "a (compass)",
+    "key": 0,
+    "key_text": "compass"
+   },
+   {
+    "n": 2,
+    "stem": "Please _______ the vegetables into small pieces.",
+    "options": [
+     "fry",
+     "chop",
+     "tie",
+     "taste"
+    ],
+    "page": 11,
+    "y": 612.5,
+    "key_raw": "b (chop)",
+    "key": 1,
+    "key_text": "chop"
+   },
+   {
+    "n": 3,
+    "stem": "It is cold — wear a warm _______.",
+    "options": [
+     "sweatshirt",
+     "bracelet",
+     "bandage",
+     "pepper"
+    ],
+    "page": 11,
+    "y": 659.3,
+    "key_raw": "a (sweatshirt)",
+    "key": 0,
+    "key_text": "sweatshirt"
+   },
+   {
+    "n": 4,
+    "stem": "_______ the floor, please — it is dirty.",
+    "options": [
+     "Empty",
+     "Sweep",
+     "Fry",
+     "Chop"
+    ],
+    "page": 12,
+    "y": 61.0,
+    "key_raw": "b (Sweep)",
+    "key": 1,
+    "key_text": "Sweep"
+   },
+   {
+    "n": 5,
+    "stem": "Her dress is _______, with red and yellow flowers.",
+    "options": [
+     "plain",
+     "baggy",
+     "colourful",
+     "empty"
+    ],
+    "page": 12,
+    "y": 107.8,
+    "key_raw": "c (colourful)",
+    "key": 2,
+    "key_text": "colourful"
+   }
+  ],
+  "section": 8,
+  "name": "Exam",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 12,
+  "kind": "section_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "He _______ his ankle while he was playing football.",
+    "options": [
+     "hurt",
+     "hurts",
+     "hurting now",
+     "has hurt yesterday"
+    ],
+    "page": 12,
+    "y": 192.1,
+    "key_raw": "a (hurt)",
+    "key": 0,
+    "key_text": "hurt"
+   },
+   {
+    "n": 2,
+    "stem": "We _______ camping twice before.",
+    "options": [
+     "has been",
+     "have been",
+     "is",
+     "was yesterday"
+    ],
+    "page": 12,
+    "y": 238.9,
+    "key_raw": "b (have been)",
+    "key": 1,
+    "key_text": "have been"
+   },
+   {
+    "n": 3,
+    "stem": "Be careful! You _______ burn your hand!",
+    "options": [
+     "will yesterday",
+     "are going to",
+     "goes",
+     "did"
+    ],
+    "page": 12,
+    "y": 285.7,
+    "key_raw": "b (are going to)",
+    "key": 1,
+    "key_text": "are going to"
+   },
+   {
+    "n": 4,
+    "stem": "_______ does the lesson start? — At eight o'clock.",
+    "options": [
+     "What time / When",
+     "Who",
+     "Why",
+     "How many"
+    ],
+    "page": 12,
+    "y": 332.5,
+    "key_raw": "a (When / What time)",
+    "key": 0,
+    "key_text": "When / What time"
+   },
+   {
+    "n": 5,
+    "stem": "She _______ wear a long coat because it is hot today.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't yesterday",
+     "hasn't yesterday"
+    ],
+    "page": 12,
+    "y": 379.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Exam",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 13,
+  "kind": "section_cont_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The Garden Club meets every Wednesday.",
+    "options": [],
+    "page": 13,
+    "y": 30.8,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 2,
+    "stem": "Twelve students are in the club this year.",
+    "options": [],
+    "page": 13,
+    "y": 49.2,
+    "key_raw": "False (twenty students)",
+    "key": "False (twenty students)",
+    "key_text": "False (twenty students)"
+   },
+   {
+    "n": 3,
+    "stem": "The students grow tomatoes and peppers.",
+    "options": [],
+    "page": 13,
+    "y": 67.6,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 4,
+    "stem": "The club earned forty rials at the school market.",
+    "options": [],
+    "page": 13,
+    "y": 85.9,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 5,
+    "stem": "They spent the money on new books.",
+    "options": [],
+    "page": 13,
+    "y": 104.3,
+    "key_raw": "False (gloves, seeds",
+    "key": "False (gloves, seeds",
+    "key_text": "False (gloves, seeds"
+   },
+   {
+    "n": 6,
+    "stem": "Mr Said teaches the Garden Club.",
+    "options": [],
+    "page": 13,
+    "y": 122.7,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "Next month, the club is going to cut down ten trees.",
+    "options": [],
+    "page": 13,
+    "y": 141.1,
+    "key_raw": null
+   }
+  ],
+  "section": 8,
+  "name": "Exam",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 7
+ },
+ {
+  "page": 13,
+  "kind": "section_cont_cont_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Fahad's family travelled to _______.",
+    "options": [
+     "the beach",
+     "the mountains",
+     "the desert",
+     "the city"
+    ],
+    "page": 13,
+    "y": 383.2,
+    "key_raw": null
+   },
+   {
+    "n": 2,
+    "stem": "They arrived at _______.",
+    "options": [
+     "seven o'clock",
+     "eight o'clock",
+     "nine o'clock",
+     "ten o'clock"
+    ],
+    "page": 13,
+    "y": 430.0,
+    "key_raw": null
+   },
+   {
+    "n": 3,
+    "stem": "Who put up the tent?",
+    "options": [
+     "Fahad",
+     "his mother",
+     "his sister",
+     "his father"
+    ],
+    "page": 13,
+    "y": 476.8,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "His mother cooked lunch _______.",
+    "options": [
+     "on a camping stove",
+     "in a restaurant",
+     "at home",
+     "on a fire"
+    ],
+    "page": 13,
+    "y": 523.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "In the afternoon, Fahad and his sister _______.",
+    "options": [
+     "swam in a river",
+     "climbed a hill",
+     "played football",
+     "read books"
+    ],
+    "page": 13,
+    "y": 570.3,
+    "key_raw": null
+   },
+   {
+    "n": 6,
+    "stem": "At night, they wore _______ because it was cold.",
+    "options": [
+     "T-shirts",
+     "swimming clothes",
+     "warm sweatshirts",
+     "school uniforms",
+     "ten minutes",
+     "one hour",
+     "three hours",
+     "all day"
+    ],
+    "page": 13,
+    "y": 617.1,
+    "key_raw": null
+   },
+   {
+    "n": 8,
+    "stem": "After the rain, the sky was _______.",
+    "options": [
+     "cloudy",
+     "stormy",
+     "clear and full of stars",
+     "dark and foggy"
+    ],
+    "page": 14,
+    "y": 61.0,
+    "key_raw": null
+   }
+  ],
+  "section": 8,
+  "name": "Exam",
+  "letter": null,
+  "unit": null,
+  "numbered_ok": false,
+  "keyed": 0,
+  "total": 7
+ },
+ {
+  "page": 18,
+  "kind": "unit",
+  "heading": "Unit 1 — Entertainment",
+  "items": [],
+  "section": null,
+  "name": "Entertainment",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 18,
+  "kind": "section",
+  "heading": "1 Vocabulary",
+  "items": [],
+  "section": 1,
+  "name": "Vocabulary",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 19,
+  "kind": "section",
+  "heading": "2 Vocabulary Exercises",
+  "items": [],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 19,
+  "kind": "exercise",
+  "heading": "Exercise A. Choose the correct answer.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ makes people laugh at the circus with",
+    "options": [
+     "clown",
+     "writer",
+     "camera operator",
+     "presenter"
+    ],
+    "page": 19,
+    "y": 188.4,
+    "key_raw": "a (clown)",
+    "key": 0,
+    "key_text": "clown"
+   },
+   {
+    "n": 2,
+    "stem": "You can watch fish and turtles at a(n) _______.",
+    "options": [
+     "ice rink",
+     "aquarium",
+     "bowling alley",
+     "art gallery"
+    ],
+    "page": 19,
+    "y": 249.2,
+    "key_raw": "b (aquarium)",
+    "key": 1,
+    "key_text": "aquarium"
+   },
+   {
+    "n": 3,
+    "stem": "A _______ moves puppets and speaks for them in a show.",
+    "options": [
+     "animator",
+     "puppeteer",
+     "sound editor",
+     "comedian"
+    ],
+    "page": 19,
+    "y": 296.0,
+    "key_raw": "b (puppeteer)",
+    "key": 1,
+    "key_text": "puppeteer"
+   },
+   {
+    "n": 4,
+    "stem": "At a _______, you can learn about the planets and the stars.",
+    "options": [
+     "planetarium",
+     "safari park",
+     "soft play centre",
+     "circus"
+    ],
+    "page": 19,
+    "y": 342.8,
+    "key_raw": "a (planetarium)",
+    "key": 0,
+    "key_text": "planetarium"
+   },
+   {
+    "n": 5,
+    "stem": "The _______ designs the clothes that actors wear in a film.",
+    "options": [
+     "make-up artist",
+     "stunt performer",
+     "costume designer",
+     "presenter"
+    ],
+    "page": 19,
+    "y": 389.6,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 1,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 19,
+  "kind": "exercise",
+  "heading": "Exercise B. Complete the sentences with words from the box.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "We bought our _______ online before the show.",
+    "options": [],
+    "page": 19,
+    "y": 486.0,
+    "key_raw": "tickets",
+    "key": "tickets",
+    "key_text": "tickets"
+   },
+   {
+    "n": 2,
+    "stem": "The _______ clapped loudly at the end of the performance.",
+    "options": [],
+    "page": 19,
+    "y": 502.6,
+    "key_raw": "audience",
+    "key": "audience",
+    "key_text": "audience"
+   },
+   {
+    "n": 3,
+    "stem": "Children love the fast rides at the _______.",
+    "options": [],
+    "page": 19,
+    "y": 519.2,
+    "key_raw": "theme park",
+    "key": "theme park",
+    "key_text": "theme park"
+   },
+   {
+    "n": 4,
+    "stem": "At the _______, you can touch models and do fun experiments.",
+    "options": [],
+    "page": 19,
+    "y": 535.8,
+    "key_raw": "science museum",
+    "key": "science museum",
+    "key_text": "science museum"
+   },
+   {
+    "n": 5,
+    "stem": "Winter is my favourite _______ because the weather is cool.",
+    "options": [],
+    "page": 19,
+    "y": 552.4,
+    "key_raw": "season",
+    "key": "season",
+    "key_text": "season"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 1,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 19,
+  "kind": "exercise",
+  "heading": "Exercise C. Read the passage and choose the correct answer for each gap.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "theme park",
+     "winter",
+     "ticket",
+     "sound"
+    ],
+    "page": 20,
+    "y": 72.5,
+    "key_raw": "a (theme park)",
+    "key": 0,
+    "key_text": "theme park"
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "camera operator",
+     "comedian",
+     "costume designer",
+     "writer"
+    ],
+    "page": 20,
+    "y": 119.3,
+    "key_raw": "b (comedian)",
+    "key": 1,
+    "key_text": "comedian"
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [
+     "ice rink",
+     "planetarium",
+     "soft play centre",
+     "aquarium"
+    ],
+    "page": 20,
+    "y": 166.1,
+    "key_raw": "c (soft play centre)",
+    "key": 2,
+    "key_text": "soft play centre"
+   },
+   {
+    "n": 4,
+    "stem": "",
+    "options": [
+     "art gallery",
+     "bowling alley",
+     "safari park",
+     "stage"
+    ],
+    "page": 20,
+    "y": 212.9,
+    "key_raw": "a (art",
+    "key": "a (art",
+    "key_text": "a (art"
+   },
+   {
+    "n": 5,
+    "stem": "",
+    "options": [
+     "presenters",
+     "stunt performers",
+     "make-up artists",
+     "animators"
+    ],
+    "page": 20,
+    "y": 259.7,
+    "key_raw": "b (stunt performers)",
+    "key": 1,
+    "key_text": "stunt performers"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 1,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 20,
+  "kind": "exercise",
+  "heading": "Exercise D — Extra practice. Choose the correct answer.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ films the actors with a big camera.",
+    "options": [
+     "sound editor",
+     "camera operator",
+     "clown",
+     "writer"
+    ],
+    "page": 20,
+    "y": 318.4,
+    "key_raw": "b (camera operator)",
+    "key": 1,
+    "key_text": "camera operator"
+   },
+   {
+    "n": 2,
+    "stem": "You need special shoes with a blade to skate at a(n) _______.",
+    "options": [
+     "ice rink",
+     "aquarium",
+     "circus",
+     "science museum"
+    ],
+    "page": 20,
+    "y": 365.2,
+    "key_raw": "a (ice rink)",
+    "key": 0,
+    "key_text": "ice rink"
+   },
+   {
+    "n": 3,
+    "stem": "A cinema needs _______ to make the film bright on the screen.",
+    "options": [
+     "heat",
+     "light",
+     "winter",
+     "seats"
+    ],
+    "page": 20,
+    "y": 412.0,
+    "key_raw": "b (light)",
+    "key": 1,
+    "key_text": "light"
+   },
+   {
+    "n": 4,
+    "stem": "The month after September is _______.",
+    "options": [
+     "August",
+     "November",
+     "October",
+     "December"
+    ],
+    "page": 20,
+    "y": 458.7,
+    "key_raw": "c (October)",
+    "key": 2,
+    "key_text": "October"
+   },
+   {
+    "n": 5,
+    "stem": "A street parade _______ need electricity.",
+    "options": [
+     "doesn't",
+     "need",
+     "needs to",
+     "don't"
+    ],
+    "page": 20,
+    "y": 505.5,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 1,
+  "letter": "D",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 20,
+  "kind": "section",
+  "heading": "3 Listening",
+  "items": [],
+  "section": 3,
+  "name": "Listening",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 20,
+  "kind": "listen",
+  "heading": "Listening 1 — An interview with a stunt performer",
+  "items": [
+   {
+    "n": 2,
+    "stem": "Omar has been a stunt performer for _______ years.",
+    "options": [
+     "six",
+     "nine"
+    ],
+    "page": 21,
+    "y": 46.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Before this job, Omar was a _______.",
+    "options": [
+     "gymnast",
+     "driver"
+    ],
+    "page": 21,
+    "y": 78.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Omar has appeared in _______ films since 2019.",
+    "options": [
+     "nine",
+     "six",
+     "fourteen"
+    ],
+    "page": 21,
+    "y": 110.4,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Omar has _______ broken a bone.",
+    "options": [
+     "never",
+     "once"
+    ],
+    "page": 21,
+    "y": 142.5,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 1,
+  "letter": "1",
+  "numbered_ok": false,
+  "keyed": 4,
+  "total": 4
+ },
+ {
+  "page": 21,
+  "kind": "listen",
+  "heading": "Listening 2 — At the ticket office",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The woman wants tickets for _______.",
+    "options": [
+     "a film",
+     "an ice show"
+    ],
+    "page": 21,
+    "y": 259.8,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "She buys _______ tickets.",
+    "options": [
+     "two",
+     "three",
+     "four"
+    ],
+    "page": 21,
+    "y": 291.9,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The show starts at _______.",
+    "options": [
+     "four o'clock",
+     "five o'clock"
+    ],
+    "page": 21,
+    "y": 324.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "An adult ticket costs _______ rials.",
+    "options": [
+     "two",
+     "four"
+    ],
+    "page": 21,
+    "y": 356.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "The woman pays _______ rials altogether.",
+    "options": [
+     "eight",
+     "ten",
+     "twelve"
+    ],
+    "page": 21,
+    "y": 388.1,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 1,
+  "letter": "2",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 21,
+  "kind": "listen",
+  "heading": "Listening 3 — Arranging a visit",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Salma is visiting the planetarium _______.",
+    "options": [
+     "on Friday afternoon",
+     "on Saturday morning"
+    ],
+    "page": 21,
+    "y": 505.4,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "“We are meeting at the entrance at three o'clock” means _______.",
+    "options": [
+     "the show starts at three",
+     "they will be at the entrance at three"
+    ],
+    "page": 21,
+    "y": 537.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The planet show starts at _______.",
+    "options": [
+     "three o'clock",
+     "half past three"
+    ],
+    "page": 21,
+    "y": 583.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "After the show, the girls are _______.",
+    "options": [
+     "going home at once",
+     "having ice cream at a café"
+    ],
+    "page": 21,
+    "y": 615.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Dana is bringing _______.",
+    "options": [],
+    "page": 21,
+    "y": 647.7,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 1,
+  "letter": "3",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 22,
+  "kind": "section",
+  "heading": "4 Reading",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The family arrived in Muscat on Saturday evening.",
+    "options": [],
+    "page": 22,
+    "y": 119.9,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 2,
+    "stem": "They went to the cinema on Saturday evening.",
+    "options": [],
+    "page": 22,
+    "y": 138.2,
+    "key_raw": "False (they went to the cinema on Sunday evening)",
+    "key": "False (they went to the cinema on Sunday evening)",
+    "key_text": "False (they went to the cinema on Sunday evening)"
+   },
+   {
+    "n": 3,
+    "stem": "The writer was a bit tired at the art gallery.",
+    "options": [],
+    "page": 22,
+    "y": 156.6,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 4,
+    "stem": "The family went out on Monday evening.",
+    "options": [],
+    "page": 22,
+    "y": 175.0,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "Dad bought the Opera House tickets in December.",
+    "options": [],
+    "page": 22,
+    "y": 193.4,
+    "key_raw": "False (Dad has had",
+    "key": "False (Dad has had",
+    "key_text": "False (Dad has had"
+   },
+   {
+    "n": 6,
+    "stem": "The younger children fell asleep in the taxi after the",
+    "options": [],
+    "page": 22,
+    "y": 211.7,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 7,
+    "stem": "The family is flying home to Salalah.",
+    "options": [],
+    "page": 22,
+    "y": 244.3,
+    "key_raw": "False (they are flying home to",
+    "key": "False (they are flying home to",
+    "key_text": "False (they are flying home to"
+   }
+  ],
+  "section": 4,
+  "name": "Reading",
+  "unit": 1,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 6,
+  "total": 7
+ },
+ {
+  "page": 22,
+  "kind": "section",
+  "heading": "5 Grammar",
+  "items": [
+   {
+    "n": 1,
+    "stem": "I have lived in Salalah _______ 2019.",
+    "options": [
+     "for",
+     "since",
+     "from",
+     "at"
+    ],
+    "page": 22,
+    "y": 392.8,
+    "key_raw": "b (since)",
+    "key": 1,
+    "key_text": "since"
+   },
+   {
+    "n": 2,
+    "stem": "She has been a comedian _______ a long time.",
+    "options": [
+     "since",
+     "for",
+     "until",
+     "by"
+    ],
+    "page": 22,
+    "y": 439.5,
+    "key_raw": "b (for)",
+    "key": 1,
+    "key_text": "for"
+   },
+   {
+    "n": 3,
+    "stem": "We haven't been to the cinema _______ we were seven.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "last"
+    ],
+    "page": 22,
+    "y": 486.3,
+    "key_raw": "b (since)",
+    "key": 1,
+    "key_text": "since"
+   },
+   {
+    "n": 4,
+    "stem": "He has worked at the circus _______ ten years.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "in"
+    ],
+    "page": 22,
+    "y": 533.1,
+    "key_raw": "c (for)",
+    "key": 2,
+    "key_text": "for"
+   },
+   {
+    "n": 5,
+    "stem": "Mum has wanted to see this show _______ years.",
+    "options": [
+     "for",
+     "since",
+     "at",
+     "on"
+    ],
+    "page": 22,
+    "y": 579.9,
+    "key_raw": "a (for)",
+    "key": 0,
+    "key_text": "for"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 1,
+  "numbered_ok": true,
+  "letter": "A",
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 22,
+  "kind": "section_cont",
+  "heading": "5 Grammar",
+  "items": [
+   {
+    "n": 1,
+    "stem": "They have had the tickets _______ September.",
+    "options": [],
+    "page": 22,
+    "y": 643.8,
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
+   },
+   {
+    "n": 3,
+    "stem": "The presenter has worked on TV _______ twelve years.",
+    "options": [],
+    "page": 23,
+    "y": 28.9,
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
+   },
+   {
+    "n": 4,
+    "stem": "We have known the puppeteer _______ a long time.",
+    "options": [],
+    "page": 23,
+    "y": 45.5,
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
+   },
+   {
+    "n": 5,
+    "stem": "She has played the piano _______ she was six.",
+    "options": [],
+    "page": 23,
+    "y": 62.1,
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "letter": "B",
+  "unit": 1,
+  "numbered_ok": false,
+  "keyed": 4,
+  "total": 4
+ },
+ {
+  "page": 23,
+  "kind": "section_cont_cont",
+  "heading": "5 Grammar",
+  "items": [
+   {
+    "n": 1,
+    "stem": "We _______ the science museum tomorrow.",
+    "options": [
+     "are visiting",
+     "visits",
+     "visited",
+     "visit yesterday"
+    ],
+    "page": 23,
+    "y": 95.8,
+    "key_raw": "a (are visiting)",
+    "key": 0,
+    "key_text": "are visiting"
+   },
+   {
+    "n": 2,
+    "stem": "I _______ my friends tonight at the bowling alley.",
+    "options": [
+     "am meeting",
+     "meets",
+     "met",
+     "meet last night"
+    ],
+    "page": 23,
+    "y": 142.6,
+    "key_raw": "a (am meeting)",
+    "key": 0,
+    "key_text": "am meeting"
+   },
+   {
+    "n": 3,
+    "stem": "They _______ out this evening. They are staying at home.",
+    "options": [
+     "aren't going",
+     "goes",
+     "go yesterday",
+     "is going"
+    ],
+    "page": 23,
+    "y": 189.4,
+    "key_raw": "a (aren't going)",
+    "key": 0,
+    "key_text": "aren't going"
+   },
+   {
+    "n": 4,
+    "stem": "She _______ in the school show on Friday.",
+    "options": [
+     "are performing",
+     "is performing",
+     "perform last week",
+     "performs yesterday"
+    ],
+    "page": 23,
+    "y": 236.2,
+    "key_raw": "b (is",
+    "key": "b (is",
+    "key_text": "b (is"
+   },
+   {
+    "n": 5,
+    "stem": "_______ you _______ to the theme park on Saturday?",
+    "options": [
+     "Are … going",
+     "Did … goes",
+     "Is … went",
+     "Do … went"
+    ],
+    "page": 23,
+    "y": 282.9,
+    "key_raw": "a (Are … going)",
+    "key": 0,
+    "key_text": "Are … going"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "letter": "C",
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 23,
+  "kind": "section_cont_cont_cont",
+  "heading": "5 Grammar",
+  "items": [
+   {
+    "n": 1,
+    "stem": "“Can I have three tickets, please?” — “_______”",
+    "options": [
+     "Of course. For adults or children?",
+     "The show was great."
+    ],
+    "page": 23,
+    "y": 398.1,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "“How much is that?” — “_______”",
+    "options": [
+     "It starts at six.",
+     "That's nine rials, please."
+    ],
+    "page": 23,
+    "y": 430.2,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "“What time does the show start?” — “_______”",
+    "options": [
+     "Two adults and a child.",
+     "At half past five."
+    ],
+    "page": 23,
+    "y": 462.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "letter": "D",
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 3,
+  "total": 3
+ },
+ {
+  "page": 23,
+  "kind": "challenge",
+  "heading": "★ CHALLENGE",
+  "items": [
+   {
+    "n": 1,
+    "stem": "clown · comedian · puppeteer · planetarium",
+    "options": [],
+    "page": 23,
+    "y": 551.8,
+    "key_raw": "planetarium (the others are people with entertainment jobs)",
+    "key": "planetarium (the others are people with entertainment jobs)",
+    "key_text": "planetarium (the others are people with entertainment jobs)"
+   },
+   {
+    "n": 2,
+    "stem": "aquarium · ice rink · bowling alley · writer",
+    "options": [],
+    "page": 23,
+    "y": 568.4,
+    "key_raw": "writer",
+    "key": "writer",
+    "key_text": "writer"
+   },
+   {
+    "n": 3,
+    "stem": "January · March · winter · June",
+    "options": [],
+    "page": 23,
+    "y": 585.0,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "sound · light · heat · ticket",
+    "options": [],
+    "page": 23,
+    "y": 601.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "since · for · tonight · because",
+    "options": [],
+    "page": 23,
+    "y": 618.2,
+    "key_raw": null
+   }
+  ],
+  "section": null,
+  "name": "Challenge",
+  "unit": 1,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 2,
+  "total": 5
+ },
+ {
+  "page": 24,
+  "kind": "section",
+  "heading": "6 Speaking",
+  "items": [],
+  "section": 6,
+  "name": "Speaking",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 24,
+  "kind": "section",
+  "heading": "7 Writing — An advert",
+  "items": [],
+  "section": 7,
+  "name": "Writing",
+  "unit": 1,
+  "numbered_ok": false
+ },
+ {
+  "page": 25,
+  "kind": "section",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ works with puppets in a show.",
+    "options": [
+     "puppeteer",
+     "clown",
+     "animator",
+     "presenter"
+    ],
+    "page": 25,
+    "y": 49.8,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "I have known my best friend _______ 2021.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "until"
+    ],
+    "page": 25,
+    "y": 96.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "We _______ a show at the opera house this evening.",
+    "options": [
+     "are watching",
+     "watches",
+     "watched yesterday evening",
+     "watch last night"
+    ],
+    "page": 25,
+    "y": 143.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "You can skate on ice at a(n) _______.",
+    "options": [
+     "aquarium",
+     "ice rink",
+     "art gallery",
+     "safari park"
+    ],
+    "page": 25,
+    "y": 190.1,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "“How much is that?” asks about the _______.",
+    "options": [
+     "time",
+     "place",
+     "price",
+     "date"
+    ],
+    "page": 25,
+    "y": 236.9,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "unit": 1,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 25,
+  "kind": "quiz",
+  "heading": "Unit 1 Exam — Entertainment",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Hana Khalil is the manager of _______.",
+    "options": [
+     "a cinema",
+     "Adventure World theme park"
+    ],
+    "page": 25,
+    "y": 581.1,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Hana has worked at the park since _______.",
+    "options": [
+     "2016",
+     "2019"
+    ],
+    "page": 25,
+    "y": 615.5,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Hana's first job at the park was _______.",
+    "options": [
+     "a clown",
+     "a presenter"
+    ],
+    "page": 25,
+    "y": 649.8,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "The new water ride is called _______.",
+    "options": [
+     "Splash Mountain",
+     "Star Tower"
+    ],
+    "page": 26,
+    "y": 47.6,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "A family ticket costs _______ rials.",
+    "options": [
+     "twelve",
+     "twenty"
+    ],
+    "page": 26,
+    "y": 82.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "What are the park's new evening shows this Friday?",
+    "options": [],
+    "page": 26,
+    "y": 116.4,
+    "key_raw": "(evening shows with) clowns and puppeteers",
+    "key": "(evening shows with) clowns and puppeteers",
+    "key_text": "(evening shows with) clowns and puppeteers"
+   },
+   {
+    "n": 7,
+    "stem": "What time does the park close at the weekend?",
+    "options": [],
+    "page": 26,
+    "y": 134.4,
+    "key_raw": "(at) ten (o'clock at night)",
+    "key": "(at) ten (o'clock at night)",
+    "key_text": "(at) ten (o'clock at night)"
+   },
+   {
+    "n": 8,
+    "stem": "Who does not need a ticket at the park?",
+    "options": [],
+    "page": 26,
+    "y": 152.4,
+    "key_raw": "children under five",
+    "key": "children under five",
+    "key_text": "children under five"
+   },
+   {
+    "n": 9,
+    "stem": "What three things should visitors bring?",
+    "options": [],
+    "page": 26,
+    "y": 170.4,
+    "key_raw": "comfortable shoes,",
+    "key": "comfortable shoes,",
+    "key_text": "comfortable shoes,"
+   },
+   {
+    "n": 10,
+    "stem": "What is the new place for little children called?",
+    "options": [],
+    "page": 26,
+    "y": 188.4,
+    "key_raw": "a soft play centre",
+    "key": "a soft play centre",
+    "key_text": "a soft play centre"
+   }
+  ],
+  "section": null,
+  "name": "Exam",
+  "unit": 1,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 10,
+  "total": 10
+ },
+ {
+  "page": 26,
+  "kind": "quiz_cont",
+  "heading": "Unit 1 Exam — Entertainment",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ tells jokes and makes the audience laugh.",
+    "options": [
+     "comedian",
+     "animator",
+     "sound editor",
+     "camera operator"
+    ],
+    "page": 26,
+    "y": 244.0,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "At a _______, you can drive around and watch wild animals.",
+    "options": [
+     "planetarium",
+     "safari park",
+     "3D cinema",
+     "ice rink"
+    ],
+    "page": 26,
+    "y": 294.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The _______ puts make-up on the actors' faces before a show.",
+    "options": [
+     "writer",
+     "presenter",
+     "make-up artist",
+     "stunt performer"
+    ],
+    "page": 26,
+    "y": 343.9,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "A theatre needs _______ so the audience can hear the actors.",
+    "options": [
+     "sound",
+     "winter",
+     "seats",
+     "tickets"
+    ],
+    "page": 26,
+    "y": 393.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "The first month of the year is _______.",
+    "options": [
+     "December",
+     "February",
+     "January",
+     "June"
+    ],
+    "page": 26,
+    "y": 443.9,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": null,
+  "name": "Exam",
+  "letter": null,
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 26,
+  "kind": "quiz_cont_cont",
+  "heading": "Unit 1 Exam — Entertainment",
+  "items": [
+   {
+    "n": 1,
+    "stem": "I haven't been to a theme park _______ last summer.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "by"
+    ],
+    "page": 26,
+    "y": 531.4,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "They have had their dog _______ five years.",
+    "options": [
+     "since",
+     "for",
+     "until",
+     "from"
+    ],
+    "page": 26,
+    "y": 581.4,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "We _______ our grandparents this weekend.",
+    "options": [
+     "are visiting",
+     "visits",
+     "visited next week",
+     "visit last weekend"
+    ],
+    "page": 26,
+    "y": 631.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "He _______ football tonight. He is staying at home.",
+    "options": [
+     "isn't playing",
+     "plays",
+     "played tonight",
+     "is playing always"
+    ],
+    "page": 27,
+    "y": 47.6,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "She has been a writer _______ she was twenty.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "last"
+    ],
+    "page": 27,
+    "y": 97.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   }
+  ],
+  "section": null,
+  "name": "Exam",
+  "letter": null,
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 27,
+  "kind": "quiz_cont_cont_cont",
+  "heading": "Unit 1 Exam — Entertainment",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The museum opened at night on Friday.",
+    "options": [],
+    "page": 27,
+    "y": 472.8,
+    "key_raw": null
+   },
+   {
+    "n": 2,
+    "stem": "Three hundred children came to the event.",
+    "options": [],
+    "page": 27,
+    "y": 492.0,
+    "key_raw": null
+   },
+   {
+    "n": 3,
+    "stem": "The event finished at seven o'clock.",
+    "options": [],
+    "page": 27,
+    "y": 511.3,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "The children watched a film about animals.",
+    "options": [],
+    "page": 27,
+    "y": 530.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "The experiments were about light and sound.",
+    "options": [],
+    "page": 27,
+    "y": 549.8,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 6,
+    "stem": "Three robots danced on the stage.",
+    "options": [],
+    "page": 27,
+    "y": 569.1,
+    "key_raw": "False (two robots danced)",
+    "key": "False (two robots danced)",
+    "key_text": "False (two robots danced)"
+   },
+   {
+    "n": 7,
+    "stem": "Every child got a free ticket for an exhibition in January. True ○ False ○",
+    "options": [],
+    "page": 27,
+    "y": 588.4,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   }
+  ],
+  "section": null,
+  "name": "Exam",
+  "letter": null,
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 3,
+  "total": 7
+ },
+ {
+  "page": 28,
+  "kind": "quiz_cont_cont_cont_cont",
+  "heading": "Unit 1 Exam — Entertainment",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Noura is _______ years old.",
+    "options": [
+     "nine",
+     "thirteen"
+    ],
+    "page": 28,
+    "y": 254.8,
+    "key_raw": null
+   },
+   {
+    "n": 2,
+    "stem": "Noura has made puppets since she was _______.",
+    "options": [
+     "seven",
+     "nine"
+    ],
+    "page": 28,
+    "y": 289.1,
+    "key_raw": null
+   },
+   {
+    "n": 3,
+    "stem": "Her first puppet was a _______.",
+    "options": [
+     "fox",
+     "farmer",
+     "cat"
+    ],
+    "page": 28,
+    "y": 323.5,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "Noura has _______ puppets now.",
+    "options": [
+     "twenty-two",
+     "twelve"
+    ],
+    "page": 28,
+    "y": 357.9,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "This Saturday, she is performing at _______.",
+    "options": [
+     "a school",
+     "the City Library"
+    ],
+    "page": 28,
+    "y": 392.2,
+    "key_raw": null
+   },
+   {
+    "n": 6,
+    "stem": "Her new show is about a fox and a _______.",
+    "options": [
+     "farmer",
+     "cat"
+    ],
+    "page": 28,
+    "y": 426.6,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "Kareem is the show's _______.",
+    "options": [
+     "writer",
+     "camera operator",
+     "sound editor"
+    ],
+    "page": 28,
+    "y": 460.9,
+    "key_raw": null
+   },
+   {
+    "n": 8,
+    "stem": "The shows are free for children under _______.",
+    "options": [
+     "five",
+     "seven"
+    ],
+    "page": 28,
+    "y": 510.9,
+    "key_raw": null
+   }
+  ],
+  "section": null,
+  "name": "Exam",
+  "letter": null,
+  "unit": 1,
+  "numbered_ok": true,
+  "keyed": 0,
+  "total": 8
+ },
+ {
+  "page": 30,
+  "kind": "extra",
+  "heading": "Extra A. Choose the correct answer.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ draws the pictures for a cartoon film.",
+    "options": [
+     "animator",
+     "clown",
+     "presenter",
+     "adult"
+    ],
+    "page": 30,
+    "y": 192.1,
+    "key_raw": "a (animator)",
+    "key": 0,
+    "key_text": "animator"
+   },
+   {
+    "n": 2,
+    "stem": "We have had these seats _______ the show started.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "until"
+    ],
+    "page": 30,
+    "y": 242.0,
+    "key_raw": "b (since)",
+    "key": 1,
+    "key_text": "since"
+   },
+   {
+    "n": 3,
+    "stem": "I _______ my cousins at the aquarium tomorrow morning.",
+    "options": [
+     "am meeting",
+     "meets",
+     "met tomorrow",
+     "meet yesterday"
+    ],
+    "page": 30,
+    "y": 292.0,
+    "key_raw": "a (am meeting)",
+    "key": 0,
+    "key_text": "am meeting"
+   },
+   {
+    "n": 4,
+    "stem": "At a _______ alley, you roll a heavy ball at ten pins.",
+    "options": [
+     "bowling",
+     "ice",
+     "safari",
+     "soft"
+    ],
+    "page": 30,
+    "y": 342.0,
+    "key_raw": "a (bowling)",
+    "key": 0,
+    "key_text": "bowling"
+   },
+   {
+    "n": 5,
+    "stem": "Spring comes _______ summer.",
+    "options": [
+     "before",
+     "after",
+     "between",
+     "under"
+    ],
+    "page": 30,
+    "y": 391.9,
+    "key_raw": "a (before)",
+    "key": 0,
+    "key_text": "before"
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 30,
+  "kind": "extra",
+  "heading": "Extra B. Complete each sentence with one word from the box.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The actors stood on the _______ and bowed.",
+    "options": [],
+    "page": 30,
+    "y": 493.8,
+    "key_raw": "stage",
+    "key": "stage",
+    "key_text": "stage"
+   },
+   {
+    "n": 2,
+    "stem": "She has worked at the theatre _______ 2022.",
+    "options": [],
+    "page": 30,
+    "y": 511.8,
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
+   },
+   {
+    "n": 3,
+    "stem": "The last month of the year is _______.",
+    "options": [],
+    "page": 30,
+    "y": 529.8,
+    "key_raw": "December",
+    "key": "December",
+    "key_text": "December"
+   },
+   {
+    "n": 4,
+    "stem": "The _______ clapped at the end of the show.",
+    "options": [],
+    "page": 30,
+    "y": 547.8,
+    "key_raw": "audience",
+    "key": "audience",
+    "key_text": "audience"
+   },
+   {
+    "n": 5,
+    "stem": "A 3D cinema needs _______ for its special glasses and screens.",
+    "options": [],
+    "page": 30,
+    "y": 565.9,
+    "key_raw": "electricity",
+    "key": "electricity",
+    "key_text": "electricity"
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 30,
+  "kind": "extra",
+  "heading": "Extra C. Complete each sentence with since or for, or the correct present continuous form.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "He has played in the band _______ three years.",
+    "options": [],
+    "page": 30,
+    "y": 596.5,
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
+   },
+   {
+    "n": 2,
+    "stem": "We _______ (fly) to Muscat on Thursday.",
+    "options": [],
+    "page": 30,
+    "y": 614.5,
+    "key_raw": "are flying",
+    "key": "are flying",
+    "key_text": "are flying"
+   },
+   {
+    "n": 3,
+    "stem": "I haven't visited the circus _______ I was a child.",
+    "options": [],
+    "page": 30,
+    "y": 632.5,
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
+   },
+   {
+    "n": 4,
+    "stem": "She _______ (perform) at the festival tonight.",
+    "options": [],
+    "page": 30,
+    "y": 650.5,
+    "key_raw": "is performing",
+    "key": "is performing",
+    "key_text": "is performing"
+   },
+   {
+    "n": 5,
+    "stem": "They have lived here _______ a long time.",
+    "options": [],
+    "page": 31,
+    "y": 29.4,
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 31,
+  "kind": "extra",
+  "heading": "Extra D. Write the months in the correct order.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "June comes after",
+    "options": [],
+    "page": 31,
+    "y": 60.1,
+    "key_raw": "May",
+    "key": "May",
+    "key_text": "May"
+   },
+   {
+    "n": 2,
+    "stem": "October comes before",
+    "options": [],
+    "page": 31,
+    "y": 78.1,
+    "key_raw": "November",
+    "key": "November",
+    "key_text": "November"
+   },
+   {
+    "n": 3,
+    "stem": "The month between February and April is",
+    "options": [],
+    "page": 31,
+    "y": 96.1,
+    "key_raw": "March",
+    "key": "March",
+    "key_text": "March"
+   },
+   {
+    "n": 4,
+    "stem": "August is in the season of",
+    "options": [],
+    "page": 31,
+    "y": 114.1,
+    "key_raw": "summer",
+    "key": "summer",
+    "key_text": "summer"
+   },
+   {
+    "n": 5,
+    "stem": "The month after November is",
+    "options": [],
+    "page": 31,
+    "y": 132.1,
+    "key_raw": "December",
+    "key": "December",
+    "key_text": "December"
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "D",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 31,
+  "kind": "extra",
+  "heading": "Extra E. Choose the correct answer.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The person who presents a TV programme is a _______.",
+    "options": [
+     "presenter",
+     "clown",
+     "ticket",
+     "audience"
+    ],
+    "page": 31,
+    "y": 162.8,
+    "key_raw": "a (presenter)",
+    "key": 0,
+    "key_text": "presenter"
+   },
+   {
+    "n": 2,
+    "stem": "We _______ to the safari park next Friday.",
+    "options": [
+     "are going",
+     "goes",
+     "went next week",
+     "go yesterday"
+    ],
+    "page": 31,
+    "y": 212.7,
+    "key_raw": "a (are going)",
+    "key": 0,
+    "key_text": "are going"
+   },
+   {
+    "n": 3,
+    "stem": "He has been an animator _______ 2018.",
+    "options": [
+     "for",
+     "since",
+     "ago",
+     "until"
+    ],
+    "page": 31,
+    "y": 262.7,
+    "key_raw": "b (since)",
+    "key": 1,
+    "key_text": "since"
+   },
+   {
+    "n": 4,
+    "stem": "You can watch a film in 3D at a _______.",
+    "options": [
+     "bowling alley",
+     "ice rink",
+     "3D cinema",
+     "safari park"
+    ],
+    "page": 31,
+    "y": 312.7,
+    "key_raw": "c (3D cinema)",
+    "key": 2,
+    "key_text": "3D cinema"
+   },
+   {
+    "n": 5,
+    "stem": "A _______ designs clothes for actors.",
+    "options": [
+     "costume designer",
+     "sound editor",
+     "camera operator",
+     "writer"
+    ],
+    "page": 31,
+    "y": 362.6,
+    "key_raw": "a (costume designer)",
+    "key": 0,
+    "key_text": "costume designer"
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "E",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 31,
+  "kind": "extra",
+  "heading": "Extra F. Complete the ticket-office dialogue with words from the box.",
+  "items": [],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "F",
+  "numbered_ok": false
+ },
+ {
+  "page": 31,
+  "kind": "extra",
+  "heading": "Extra G. Read the text and choose the correct answer.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The festival is on _______.",
+    "options": [
+     "Friday",
+     "Saturday"
+    ],
+    "page": 32,
+    "y": 89.8,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Mr Salem has performed there since _______.",
+    "options": [
+     "2005",
+     "2015"
+    ],
+    "page": 32,
+    "y": 124.2,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "This week's show is about _______.",
+    "options": [
+     "a clown",
+     "a sailor"
+    ],
+    "page": 32,
+    "y": 158.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "The show starts at _______.",
+    "options": [
+     "four o'clock",
+     "half past four"
+    ],
+    "page": 32,
+    "y": 192.9,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "A child's ticket costs _______.",
+    "options": [
+     "one rial",
+     "two rials"
+    ],
+    "page": 32,
+    "y": 227.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": null,
+  "name": "Extra",
+  "unit": 1,
+  "letter": "G",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 34,
+  "kind": "unit",
+  "heading": "Unit 2 — Awesome animals",
+  "items": [],
+  "section": null,
+  "name": "Awesome animals",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 34,
+  "kind": "section",
+  "heading": "1 Vocabulary",
+  "items": [],
+  "section": 1,
+  "name": "Vocabulary",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 35,
+  "kind": "section",
+  "heading": "2 Vocabulary Exercises",
+  "items": [],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 35,
+  "kind": "exercise",
+  "heading": "Exercise A For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A bird catches fish and holds them in its _______.",
+    "options": [
+     "hump",
+     "beak",
+     "fin",
+     "tongue"
+    ],
+    "page": 35,
+    "y": 221.7,
+    "key_raw": "b (beak)",
+    "key": 1,
+    "key_text": "beak"
+   },
+   {
+    "n": 2,
+    "stem": "A camel can travel for many days without water because of the fat in its",
+    "options": [
+     "scales",
+     "horns",
+     "hump",
+     "paws"
+    ],
+    "page": 35,
+    "y": 268.4,
+    "key_raw": "c (hump)",
+    "key": 2,
+    "key_text": "hump"
+   },
+   {
+    "n": 3,
+    "stem": "Be careful! A bee can _______ you if you touch it.",
+    "options": [
+     "sting",
+     "dig",
+     "dive",
+     "curl up"
+    ],
+    "page": 35,
+    "y": 329.2,
+    "key_raw": "a (sting)",
+    "key": 0,
+    "key_text": "sting"
+   },
+   {
+    "n": 4,
+    "stem": "A fish moves through the water with its tail and its _______.",
+    "options": [
+     "whiskers",
+     "antennae",
+     "claws",
+     "fin"
+    ],
+    "page": 35,
+    "y": 376.0,
+    "key_raw": "d (fin)",
+    "key": 3,
+    "key_text": "fin"
+   },
+   {
+    "n": 5,
+    "stem": "When the lion began to _______, all the other animals ran away.",
+    "options": [
+     "hide",
+     "roar",
+     "die",
+     "lay eggs"
+    ],
+    "page": 35,
+    "y": 422.8,
+    "key_raw": "b (roar)",
+    "key": 1,
+    "key_text": "roar"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 2,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 35,
+  "kind": "exercise",
+  "heading": "Exercise B Complete the sentences with words from the box.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Seals swim fast because they have strong _______ instead of feet.",
+    "options": [],
+    "page": 35,
+    "y": 519.2,
+    "key_raw": "flippers",
+    "key": "flippers",
+    "key_text": "flippers"
+   },
+   {
+    "n": 2,
+    "stem": "A cat catches small animals with its sharp _______.",
+    "options": [],
+    "page": 35,
+    "y": 535.8,
+    "key_raw": "claws",
+    "key": "claws",
+    "key_text": "claws"
+   },
+   {
+    "n": 3,
+    "stem": "The Arabian oryx has two long, straight _______.",
+    "options": [],
+    "page": 35,
+    "y": 552.4,
+    "key_raw": "horns",
+    "key": "horns",
+    "key_text": "horns"
+   },
+   {
+    "n": 4,
+    "stem": "A snake's body is covered in small, hard _______.",
+    "options": [],
+    "page": 35,
+    "y": 569.0,
+    "key_raw": "scales",
+    "key": "scales",
+    "key_text": "scales"
+   },
+   {
+    "n": 5,
+    "stem": "The long _______ on a cat's face help it feel things in the dark.",
+    "options": [],
+    "page": 35,
+    "y": 585.5,
+    "key_raw": "whiskers",
+    "key": "whiskers",
+    "key_text": "whiskers"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 2,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 35,
+  "kind": "exercise",
+  "heading": "Exercise C Read the text. For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "fins",
+     "spines",
+     "horns"
+    ],
+    "page": 36,
+    "y": 180.3,
+    "key_raw": "b (spines)",
+    "key": 1,
+    "key_text": "spines"
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "flies away",
+     "dives",
+     "curls up"
+    ],
+    "page": 36,
+    "y": 212.4,
+    "key_raw": "c (curls up)",
+    "key": 2,
+    "key_text": "curls up"
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [
+     "digs",
+     "roars",
+     "stings"
+    ],
+    "page": 36,
+    "y": 244.5,
+    "key_raw": "a (digs)",
+    "key": 0,
+    "key_text": "digs"
+   },
+   {
+    "n": 4,
+    "stem": "",
+    "options": [
+     "lay eggs",
+     "run away",
+     "sting"
+    ],
+    "page": 36,
+    "y": 276.5,
+    "key_raw": "b (run away)",
+    "key": 1,
+    "key_text": "run away"
+   },
+   {
+    "n": 5,
+    "stem": "",
+    "options": [
+     "roars",
+     "fights",
+     "hides"
+    ],
+    "page": 36,
+    "y": 308.6,
+    "key_raw": "c (hides)",
+    "key": 2,
+    "key_text": "hides"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 2,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 36,
+  "kind": "section",
+  "heading": "3 Listening",
+  "items": [],
+  "section": 3,
+  "name": "Listening",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 36,
+  "kind": "listen",
+  "heading": "Listening 1 — Guess the Animal!",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The animal in the game is a _______.",
+    "options": [
+     "ostrich",
+     "flamingo",
+     "penguin",
+     "duck"
+    ],
+    "page": 36,
+    "y": 441.3,
+    "key_raw": "b (flamingo)",
+    "key": 1,
+    "key_text": "flamingo"
+   },
+   {
+    "n": 2,
+    "stem": "The animal is _______ in colour.",
+    "options": [
+     "white",
+     "brown",
+     "pink",
+     "black"
+    ],
+    "page": 36,
+    "y": 505.6,
+    "key_raw": "c (pink)",
+    "key": 2,
+    "key_text": "pink"
+   },
+   {
+    "n": 3,
+    "stem": "The animal _______.",
+    "options": [
+     "cannot fly",
+     "can fly very fast",
+     "lives in the desert",
+     "eats meat"
+    ],
+    "page": 36,
+    "y": 552.4,
+    "key_raw": "a (cannot fly)",
+    "key": 0,
+    "key_text": "cannot fly"
+   },
+   {
+    "n": 4,
+    "stem": "It finds its food in the water with its _______.",
+    "options": [
+     "feet",
+     "wings",
+     "beak",
+     "tail"
+    ],
+    "page": 36,
+    "y": 599.2,
+    "key_raw": "c (beak)",
+    "key": 2,
+    "key_text": "beak"
+   },
+   {
+    "n": 5,
+    "stem": "The animal often stands _______.",
+    "options": [
+     "on its tail",
+     "in a tree"
+    ],
+    "page": 36,
+    "y": 646.0,
+    "key_raw": "b (on one leg)",
+    "key": 1,
+    "key_text": "on one leg"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 2,
+  "letter": "1",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 37,
+  "kind": "listen",
+  "heading": "Listening 2 — At the Wildlife Park",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The giraffes have their breakfast at _______.",
+    "options": [
+     "eight o'clock",
+     "nine o'clock",
+     "ten o'clock",
+     "half past eleven"
+    ],
+    "page": 37,
+    "y": 114.2,
+    "key_raw": "b (nine o'clock)",
+    "key": 1,
+    "key_text": "nine o'clock"
+   },
+   {
+    "n": 2,
+    "stem": "A giraffe's tongue can be _______ long.",
+    "options": [
+     "twenty centimetres",
+     "thirty centimetres",
+     "fifty centimetres",
+     "fifteen centimetres"
+    ],
+    "page": 37,
+    "y": 161.0,
+    "key_raw": "c (fifty centimetres)",
+    "key": 2,
+    "key_text": "fifty centimetres"
+   },
+   {
+    "n": 3,
+    "stem": "The male lion usually roars _______.",
+    "options": [
+     "in the morning",
+     "at midday",
+     "in the late afternoon",
+     "at night"
+    ],
+    "page": 37,
+    "y": 207.8,
+    "key_raw": "c (in the late afternoon)",
+    "key": 2,
+    "key_text": "in the late afternoon"
+   },
+   {
+    "n": 4,
+    "stem": "What time do the monkeys get their food?",
+    "options": [],
+    "page": 37,
+    "y": 254.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "Which animals can you watch at two o'clock?",
+    "options": [],
+    "page": 37,
+    "y": 271.2,
+    "key_raw": "The penguins (penguins)",
+    "key": "The penguins (penguins)",
+    "key_text": "The penguins (penguins)"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 2,
+  "letter": "2",
+  "numbered_ok": true,
+  "keyed": 4,
+  "total": 5
+ },
+ {
+  "page": 37,
+  "kind": "listen",
+  "heading": "Listening 3 — Radio Programme: National Animals",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The national animal of Canada is the _______.",
+    "options": [
+     "kangaroo",
+     "tiger",
+     "beaver",
+     "kiwi"
+    ],
+    "page": 37,
+    "y": 339.3,
+    "key_raw": "c (beaver)",
+    "key": 2,
+    "key_text": "beaver"
+   },
+   {
+    "n": 2,
+    "stem": "Beavers build their homes _______.",
+    "options": [
+     "in rivers",
+     "in the desert",
+     "in trees",
+     "under the ground"
+    ],
+    "page": 37,
+    "y": 402.0,
+    "key_raw": "a (in rivers)",
+    "key": 0,
+    "key_text": "in rivers"
+   },
+   {
+    "n": 3,
+    "stem": "A kangaroo can jump up to _______ in one jump.",
+    "options": [
+     "three metres",
+     "five metres",
+     "nine metres",
+     "twelve metres"
+    ],
+    "page": 37,
+    "y": 448.8,
+    "key_raw": "c (nine metres)",
+    "key": 2,
+    "key_text": "nine metres"
+   },
+   {
+    "n": 4,
+    "stem": "The Bengal tiger has _______.",
+    "options": [
+     "black fur with white stripes",
+     "orange fur with black stripes",
+     "grey fur",
+     "brown fur with spots"
+    ],
+    "page": 37,
+    "y": 495.6,
+    "key_raw": "b (orange fur with",
+    "key": "b (orange fur with",
+    "key_text": "b (orange fur with"
+   },
+   {
+    "n": 5,
+    "stem": "The Arabian oryx can _______.",
+    "options": [
+     "fly",
+     "jump nine metres",
+     "go a long time without water",
+     "build homes in rivers"
+    ],
+    "page": 37,
+    "y": 542.4,
+    "key_raw": "c (go a long time without water)",
+    "key": 2,
+    "key_text": "go a long time without water"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 2,
+  "letter": "3",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 37,
+  "kind": "section",
+  "heading": "4 Reading",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The giant prickly stick insect is a/an _______.",
+    "options": [
+     "mammal",
+     "fish",
+     "vertebrate reptile",
+     "invertebrate insect"
+    ],
+    "page": 38,
+    "y": 28.9,
+    "key_raw": "d (invertebrate insect)",
+    "key": 3,
+    "key_text": "invertebrate insect"
+   },
+   {
+    "n": 2,
+    "stem": "The stick insect lives in _______.",
+    "options": [
+     "lakes in South America",
+     "forests in Australia",
+     "deserts in Oman",
+     "rivers in Africa"
+    ],
+    "page": 38,
+    "y": 75.7,
+    "key_raw": "b (forests in Australia)",
+    "key": 1,
+    "key_text": "forests in Australia"
+   },
+   {
+    "n": 3,
+    "stem": "The stick insect can be up to _______ long.",
+    "options": [
+     "45 centimetres",
+     "20 centimetres",
+     "15 kilograms",
+     "6 metres"
+    ],
+    "page": 38,
+    "y": 122.5,
+    "key_raw": "b (20 centimetres)",
+    "key": 1,
+    "key_text": "20 centimetres"
+   },
+   {
+    "n": 4,
+    "stem": "The stick insect eats _______.",
+    "options": [
+     "fish",
+     "meat",
+     "leaves",
+     "small animals"
+    ],
+    "page": 38,
+    "y": 169.3,
+    "key_raw": "c (leaves)",
+    "key": 2,
+    "key_text": "leaves"
+   },
+   {
+    "n": 5,
+    "stem": "The mata mata turtle is a/an _______.",
+    "options": [
+     "invertebrate insect",
+     "vertebrate reptile",
+     "fish",
+     "mammal"
+    ],
+    "page": 38,
+    "y": 216.1,
+    "key_raw": "b (vertebrate reptile)",
+    "key": 1,
+    "key_text": "vertebrate reptile"
+   },
+   {
+    "n": 6,
+    "stem": "The mata mata turtle lives in _______.",
+    "options": [
+     "forests in Australia",
+     "oceans around the world",
+     "lakes, ponds and rivers in South",
+     "deserts in South America"
+    ],
+    "page": 38,
+    "y": 262.9,
+    "key_raw": "c (lakes, ponds and rivers in",
+    "key": "c (lakes, ponds and rivers in",
+    "key_text": "c (lakes, ponds and rivers in"
+   },
+   {
+    "n": 7,
+    "stem": "The mata mata turtle weighs up to _______.",
+    "options": [
+     "20 grams",
+     "45 centimetres",
+     "15 kilograms",
+     "450 kilograms"
+    ],
+    "page": 38,
+    "y": 323.6,
+    "key_raw": "c (15 kilograms)",
+    "key": 2,
+    "key_text": "15 kilograms"
+   },
+   {
+    "n": 8,
+    "stem": "The mata mata turtle uses its very long nose to _______.",
+    "options": [
+     "eat fish",
+     "breathe",
+     "smell flowers",
+     "dig in the sand"
+    ],
+    "page": 38,
+    "y": 370.4,
+    "key_raw": "b (breathe)",
+    "key": 1,
+    "key_text": "breathe"
+   }
+  ],
+  "section": 4,
+  "name": "Reading",
+  "unit": 2,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 38,
+  "kind": "section",
+  "heading": "5 Grammar — Modals of Deduction & the First Conditional",
+  "items": [],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 38,
+  "kind": "exercise",
+  "heading": "Exercise A For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Look at those black clouds! It _______ rain this afternoon.",
+    "options": [
+     "can't",
+     "might",
+     "mustn't",
+     "couldn't"
+    ],
+    "page": 38,
+    "y": 606.5,
+    "key_raw": "b (might)",
+    "key": 1,
+    "key_text": "might"
+   },
+   {
+    "n": 2,
+    "stem": "This animal has spines and it curls up into a ball. It _______ be a hedgehog.",
+    "options": [
+     "must",
+     "can't",
+     "may not",
+     "couldn't"
+    ],
+    "page": 38,
+    "y": 653.3,
+    "key_raw": "a (must)",
+    "key": 0,
+    "key_text": "must"
+   },
+   {
+    "n": 3,
+    "stem": "It has wings, but it has no beak and no feathers. It _______ be a bird.",
+    "options": [
+     "must",
+     "may",
+     "can't",
+     "could"
+    ],
+    "page": 39,
+    "y": 61.0,
+    "key_raw": "c (can't)",
+    "key": 2,
+    "key_text": "can't"
+   },
+   {
+    "n": 4,
+    "stem": "I'm not sure what that sound is. It _______ be a baby fox in the garden.",
+    "options": [
+     "can't",
+     "mustn't",
+     "must",
+     "could"
+    ],
+    "page": 39,
+    "y": 107.8,
+    "key_raw": "d (could)",
+    "key": 3,
+    "key_text": "could"
+   },
+   {
+    "n": 5,
+    "stem": "Listen! The dog is running very fast and barking. It _______ be scared.",
+    "options": [
+     "can't",
+     "must",
+     "couldn't",
+     "may not"
+    ],
+    "page": 39,
+    "y": 154.6,
+    "key_raw": "b (must)",
+    "key": 1,
+    "key_text": "must"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 39,
+  "kind": "exercise",
+  "heading": "Exercise B Complete each sentence with must, can't, might, may or could.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "This animal has one hump and lives in the desert. It _______ be a camel.",
+    "options": [],
+    "page": 39,
+    "y": 223.2,
+    "key_raw": "must",
+    "key": "must",
+    "key_text": "must"
+   },
+   {
+    "n": 2,
+    "stem": "It has no legs, so it _______ be a fish or a snake — I'm not sure.",
+    "options": [],
+    "page": 39,
+    "y": 239.8,
+    "key_raw": "could / might / may",
+    "key": "could / might / may",
+    "key_text": "could / might / may"
+   },
+   {
+    "n": 3,
+    "stem": "This animal gives milk to its babies, so it _______ be a bird.",
+    "options": [],
+    "page": 39,
+    "y": 256.4,
+    "key_raw": "can't",
+    "key": "can't",
+    "key_text": "can't"
+   },
+   {
+    "n": 4,
+    "stem": "Listen! Something is moving in the grass. It _______ be a lizard.",
+    "options": [],
+    "page": 39,
+    "y": 273.0,
+    "key_raw": "might / may / could",
+    "key": "might / may / could",
+    "key_text": "might / may / could"
+   },
+   {
+    "n": 5,
+    "stem": "It has six legs and two antennae. It _______ be an insect.",
+    "options": [],
+    "page": 39,
+    "y": 289.6,
+    "key_raw": "must",
+    "key": "must",
+    "key_text": "must"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 39,
+  "kind": "exercise",
+  "heading": "Exercise C Complete each first-conditional sentence with the correct form of",
+  "items": [
+   {
+    "n": 1,
+    "stem": "If you ………………… (come) with us, you ………………… (see) the ring-tailed",
+    "options": [],
+    "page": 39,
+    "y": 344.6,
+    "key_raw": "come / will see",
+    "key": "come / will see",
+    "key_text": "come / will see"
+   },
+   {
+    "n": 2,
+    "stem": "If it ………………… (rain) tonight, the ducks ………………… (be) very happy.",
+    "options": [],
+    "page": 39,
+    "y": 375.1,
+    "key_raw": "rains / will be",
+    "key": "rains / will be",
+    "key_text": "rains / will be"
+   },
+   {
+    "n": 3,
+    "stem": "If we ………………… (not protect) the Arabian oryx, it ………………… (die)",
+    "options": [],
+    "page": 39,
+    "y": 391.7,
+    "key_raw": "don't protect / will die",
+    "key": "don't protect / will die",
+    "key_text": "don't protect / will die"
+   },
+   {
+    "n": 4,
+    "stem": "She ………………… (be) scared if the lion ………………… (roar).",
+    "options": [],
+    "page": 39,
+    "y": 422.3,
+    "key_raw": "will be /",
+    "key": "will be /",
+    "key_text": "will be /"
+   },
+   {
+    "n": 5,
+    "stem": "If you ………………… (touch) the hedgehog, its spines ………………… (hurt)",
+    "options": [],
+    "page": 39,
+    "y": 438.9,
+    "key_raw": "touch / will hurt",
+    "key": "touch / will hurt",
+    "key_text": "touch / will hurt"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 39,
+  "kind": "exercise",
+  "heading": "Exercise D Complete each sentence in your own words, using the first",
+  "items": [
+   {
+    "n": 1,
+    "stem": "If we plant more flowers in the garden, bees",
+    "options": [],
+    "page": 39,
+    "y": 507.8,
+    "key_raw": "…bees will come to our garden",
+    "key": "…bees will come to our garden",
+    "key_text": "…bees will come to our garden"
+   },
+   {
+    "n": 2,
+    "stem": "If you visit the wildlife park early, you ………………………………………… .",
+    "options": [],
+    "page": 39,
+    "y": 538.4,
+    "key_raw": "…you will see the",
+    "key": "…you will see the",
+    "key_text": "…you will see the"
+   },
+   {
+    "n": 3,
+    "stem": "If the tiger is hungry, it ………………………………………… .",
+    "options": [],
+    "page": 39,
+    "y": 555.0,
+    "key_raw": "…it will hunt the smaller animals",
+    "key": "…it will hunt the smaller animals",
+    "key_text": "…it will hunt the smaller animals"
+   },
+   {
+    "n": 4,
+    "stem": "If I see a snake near my house, I ………………………………………… .",
+    "options": [],
+    "page": 39,
+    "y": 571.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "If we don't look after wild animals, they ………………………………………… .",
+    "options": [],
+    "page": 39,
+    "y": 588.2,
+    "key_raw": "…they will die out. (Accept any",
+    "key": "…they will die out. (Accept any",
+    "key_text": "…they will die out. (Accept any"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "D",
+  "numbered_ok": true,
+  "keyed": 4,
+  "total": 5
+ },
+ {
+  "page": 40,
+  "kind": "exercise",
+  "heading": "Exercise E Complete the dialogue with phrases from the panel.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A: “Do you like spiders?” B: “No, I don't. I …………………………… them!”",
+    "options": [],
+    "page": 40,
+    "y": 48.2,
+    "key_raw": "can't stand",
+    "key": "can't stand",
+    "key_text": "can't stand"
+   },
+   {
+    "n": 2,
+    "stem": "A: “What about ants?” B: “I …………………………… them really interesting.",
+    "options": [],
+    "page": 40,
+    "y": 64.8,
+    "key_raw": "find",
+    "key": "find",
+    "key_text": "find"
+   },
+   {
+    "n": 3,
+    "stem": "A: “Do you like sea animals?” B: “Yes! I'm …………………………… dolphins.”",
+    "options": [],
+    "page": 40,
+    "y": 95.4,
+    "key_raw": "crazy about",
+    "key": "crazy about",
+    "key_text": "crazy about"
+   },
+   {
+    "n": 4,
+    "stem": "A: “Are you keen on snakes?” B: “I'm …………………………… them, to be",
+    "options": [],
+    "page": 40,
+    "y": 112.0,
+    "key_raw": "not keen on",
+    "key": "not keen on",
+    "key_text": "not keen on"
+   },
+   {
+    "n": 5,
+    "stem": "A: “Do you like sharks?” B: “No — I don't like them …………………………… .",
+    "options": [],
+    "page": 40,
+    "y": 142.5,
+    "key_raw": "at all",
+    "key": "at all",
+    "key_text": "at all"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "E",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 40,
+  "kind": "exercise",
+  "heading": "Exercise F For each animal, write the question Do you like …? and answer",
+  "items": [
+   {
+    "n": 1,
+    "stem": "(butterflies) ………………………………………… →",
+    "options": [],
+    "page": 40,
+    "y": 211.4,
+    "key_raw": "Do you like butterflies? → I'm crazy about them!",
+    "key": "Do you like butterflies? → I'm crazy about them!",
+    "key_text": "Do you like butterflies? → I'm crazy about them!"
+   },
+   {
+    "n": 2,
+    "stem": "(crocodiles) ………………………………………… →",
+    "options": [],
+    "page": 40,
+    "y": 242.0,
+    "key_raw": null
+   },
+   {
+    "n": 3,
+    "stem": "(cats) ………………………………………… → …………………………………………",
+    "options": [],
+    "page": 40,
+    "y": 272.6,
+    "key_raw": "Do you like cats? →",
+    "key": "Do you like cats? →",
+    "key_text": "Do you like cats? →"
+   },
+   {
+    "n": 4,
+    "stem": "(bees) ………………………………………… → …………………………………………",
+    "options": [],
+    "page": 40,
+    "y": 289.2,
+    "key_raw": "Do you like bees? → I don't mind them — they help",
+    "key": "Do you like bees? → I don't mind them — they help",
+    "key_text": "Do you like bees? → I don't mind them — they help"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 2,
+  "letter": "F",
+  "numbered_ok": true,
+  "keyed": 3,
+  "total": 4
+ },
+ {
+  "page": 40,
+  "kind": "challenge",
+  "heading": "★ Challenge — Error-Spotting",
+  "items": [],
+  "section": null,
+  "name": "Challenge",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 40,
+  "kind": "challenge",
+  "heading": "★ CHALLENGE",
+  "items": [
+   {
+    "n": 1,
+    "stem": "It mustn't be a bird. Look — it has a beak and wings!",
+    "options": [],
+    "page": 40,
+    "y": 387.5,
+    "key_raw": "It must be a bird. Look — it has a beak and wings!",
+    "key": "It must be a bird. Look — it has a beak and wings!",
+    "key_text": "It must be a bird. Look — it has a beak and wings!"
+   },
+   {
+    "n": 2,
+    "stem": "It can be a fish. Fish don't live in trees.",
+    "options": [],
+    "page": 40,
+    "y": 404.1,
+    "key_raw": "It can't be a",
+    "key": "It can't be a",
+    "key_text": "It can't be a"
+   },
+   {
+    "n": 3,
+    "stem": "If you will come with us, you'll see the oryx.",
+    "options": [],
+    "page": 40,
+    "y": 420.7,
+    "key_raw": "If you come with us, you'll see the oryx",
+    "key": "If you come with us, you'll see the oryx",
+    "key_text": "If you come with us, you'll see the oryx"
+   },
+   {
+    "n": 4,
+    "stem": "If it rains tomorrow, we stay at home.",
+    "options": [],
+    "page": 40,
+    "y": 437.3,
+    "key_raw": "If it rains tomorrow, we'll stay at home",
+    "key": "If it rains tomorrow, we'll stay at home",
+    "key_text": "If it rains tomorrow, we'll stay at home"
+   },
+   {
+    "n": 5,
+    "stem": "It might is a baby panda.",
+    "options": [],
+    "page": 40,
+    "y": 453.9,
+    "key_raw": "It might be a baby panda",
+    "key": "It might be a baby panda",
+    "key_text": "It might be a baby panda"
+   },
+   {
+    "n": 6,
+    "stem": "If a bee sting you, it will hurt.",
+    "options": [],
+    "page": 40,
+    "y": 470.5,
+    "key_raw": "If a bee stings you, it will hurt",
+    "key": "If a bee stings you, it will hurt",
+    "key_text": "If a bee stings you, it will hurt"
+   }
+  ],
+  "section": null,
+  "name": "Challenge",
+  "unit": 2,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 6,
+  "total": 6
+ },
+ {
+  "page": 40,
+  "kind": "section",
+  "heading": "6 Speaking — Talking about Your Favourite Animal",
+  "items": [],
+  "section": 6,
+  "name": "Speaking",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 41,
+  "kind": "section",
+  "heading": "7 Writing — An Information Text about an Animal",
+  "items": [],
+  "section": 7,
+  "name": "Writing",
+  "unit": 2,
+  "numbered_ok": false
+ },
+ {
+  "page": 42,
+  "kind": "section",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A bird uses its _______ to pick up food.",
+    "options": [
+     "beak",
+     "hump",
+     "fin",
+     "whiskers"
+    ],
+    "page": 42,
+    "y": 178.1,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "It has no legs and its body is covered in scales. It _______ be a snake.",
+    "options": [
+     "can't",
+     "must",
+     "mustn't",
+     "couldn't"
+    ],
+    "page": 42,
+    "y": 224.9,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "If you come to the park tomorrow, you _______ the baby lemurs.",
+    "options": [
+     "see",
+     "will see",
+     "saw",
+     "sees"
+    ],
+    "page": 42,
+    "y": 271.7,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "“Do you like spiders?” — “No! I _______ stand them!”",
+    "options": [
+     "can",
+     "can't",
+     "quite",
+     "mind"
+    ],
+    "page": 42,
+    "y": 318.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "A bee can _______ you if you touch it.",
+    "options": [
+     "sting",
+     "roar",
+     "dive",
+     "dig"
+    ],
+    "page": 42,
+    "y": 365.2,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "Complete the sentence: When a hedgehog is scared, it ………………… up",
+    "options": [],
+    "page": 42,
+    "y": 412.0,
+    "key_raw": "curls",
+    "key": "curls",
+    "key_text": "curls"
+   },
+   {
+    "n": 7,
+    "stem": "Write the animal verb: Lions ………………… loudly to frighten other animals.",
+    "options": [],
+    "page": 42,
+    "y": 442.6,
+    "key_raw": "roar",
+    "key": "roar",
+    "key_text": "roar"
+   },
+   {
+    "n": 8,
+    "stem": "Complete with a modal: I'm not sure what that animal is — it …………………",
+    "options": [],
+    "page": 42,
+    "y": 459.2,
+    "key_raw": "might / may / could",
+    "key": "might / may / could",
+    "key_text": "might / may / could"
+   },
+   {
+    "n": 9,
+    "stem": "Complete the sentence: If it ………………… (rain) tonight, the snails will",
+    "options": [],
+    "page": 42,
+    "y": 489.8,
+    "key_raw": "rains",
+    "key": "rains",
+    "key_text": "rains"
+   },
+   {
+    "n": 10,
+    "stem": "Which phrase means “I really don't like them”? …………………",
+    "options": [],
+    "page": 42,
+    "y": 520.3,
+    "key_raw": "I can't stand them",
+    "key": "I can't stand them",
+    "key_text": "I can't stand them"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "unit": 2,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 10,
+  "total": 10
+ },
+ {
+  "page": 43,
+  "kind": "section_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Tariq went to the animal park with _______.",
+    "options": [
+     "his family",
+     "his school",
+     "his friends",
+     "his cousins"
+    ],
+    "page": 43,
+    "y": 116.0,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "They arrived at the park at _______.",
+    "options": [
+     "nine o'clock",
+     "seven o'clock",
+     "eight o'clock",
+     "ten o'clock"
+    ],
+    "page": 43,
+    "y": 162.7,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The biggest elephant was called _______.",
+    "options": [
+     "Jumbo",
+     "Dumbo",
+     "Sambo",
+     "Bimbo"
+    ],
+    "page": 43,
+    "y": 209.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Tariq counted _______ zebras.",
+    "options": [
+     "nine",
+     "ten",
+     "eleven",
+     "twelve"
+    ],
+    "page": 43,
+    "y": 256.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "The snake Tariq saw was _______ long.",
+    "options": [
+     "two metres",
+     "three metres",
+     "four metres",
+     "five metres"
+    ],
+    "page": 43,
+    "y": 303.1,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "How tall was the biggest elephant?",
+    "options": [],
+    "page": 43,
+    "y": 349.9,
+    "key_raw": "curls",
+    "key": "curls",
+    "key_text": "curls"
+   },
+   {
+    "n": 7,
+    "stem": "Every zebra's stripes were _______ . (one word)",
+    "options": [],
+    "page": 43,
+    "y": 366.5,
+    "key_raw": "roar",
+    "key": "roar",
+    "key_text": "roar"
+   },
+   {
+    "n": 8,
+    "stem": "Where did they have lunch?",
+    "options": [],
+    "page": 43,
+    "y": 383.1,
+    "key_raw": "might / may / could",
+    "key": "might / may / could",
+    "key_text": "might / may / could"
+   },
+   {
+    "n": 9,
+    "stem": "What was the snake doing?",
+    "options": [],
+    "page": 43,
+    "y": 399.7,
+    "key_raw": "rains",
+    "key": "rains",
+    "key_text": "rains"
+   },
+   {
+    "n": 10,
+    "stem": "What did Tariq buy at the gift shop?",
+    "options": [],
+    "page": 43,
+    "y": 416.3,
+    "key_raw": "I can't stand them",
+    "key": "I can't stand them",
+    "key_text": "I can't stand them"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 2,
+  "numbered_ok": true,
+  "keyed": 10,
+  "total": 10
+ },
+ {
+  "page": 43,
+  "kind": "section_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The Arabian oryx has two long, straight _______.",
+    "options": [
+     "horns",
+     "fins",
+     "beaks",
+     "paws"
+    ],
+    "page": 43,
+    "y": 449.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "A fish moves through the water with its _______.",
+    "options": [
+     "tongue",
+     "fin",
+     "hump",
+     "whiskers"
+    ],
+    "page": 43,
+    "y": 496.7,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "A hedgehog's back is covered in sharp _______.",
+    "options": [
+     "scales",
+     "feathers",
+     "spines",
+     "claws"
+    ],
+    "page": 43,
+    "y": 543.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "When the cat came near, the little bird quickly _______.",
+    "options": [
+     "laid eggs",
+     "flew away",
+     "curled up",
+     "dug"
+    ],
+    "page": 43,
+    "y": 590.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Seals swim with their strong _______.",
+    "options": [
+     "flippers",
+     "horns",
+     "antennae",
+     "tongues"
+    ],
+    "page": 43,
+    "y": 637.1,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 2,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 44,
+  "kind": "section_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "It ………………… be a bird — it has no wings and no beak. (modal: almost",
+    "options": [],
+    "page": 44,
+    "y": 63.4,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "If you ………………… (drop) some food on the ground, the monkeys will",
+    "options": [],
+    "page": 44,
+    "y": 93.9,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "She ………………… be right about the animal, but I'm not sure. (modal)",
+    "options": [],
+    "page": 44,
+    "y": 124.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "If it is very hot tomorrow, the animals ………………… (drink) more water.",
+    "options": [],
+    "page": 44,
+    "y": 141.1,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Look at that animal — it has one hump! It ………………… be a camel.",
+    "options": [],
+    "page": 44,
+    "y": 157.7,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 2,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 44,
+  "kind": "section_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The snow leopard lives in hot deserts.",
+    "options": [],
+    "page": 44,
+    "y": 449.7,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Its thick fur is grey and white.",
+    "options": [],
+    "page": 44,
+    "y": 468.1,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Its long tail helps it to balance when it climbs.",
+    "options": [],
+    "page": 44,
+    "y": 486.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Snow leopards hunt in the day.",
+    "options": [],
+    "page": 44,
+    "y": 504.9,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "They eat wild sheep and goats.",
+    "options": [],
+    "page": 44,
+    "y": 523.2,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "There are millions of snow leopards in the wild.",
+    "options": [],
+    "page": 44,
+    "y": 541.6,
+    "key_raw": "curls",
+    "key": "curls",
+    "key_text": "curls"
+   },
+   {
+    "n": 7,
+    "stem": "Baby snow leopards are called cubs.",
+    "options": [],
+    "page": 44,
+    "y": 560.0,
+    "key_raw": "roar",
+    "key": "roar",
+    "key_text": "roar"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 2,
+  "numbered_ok": true,
+  "keyed": 7,
+  "total": 7
+ },
+ {
+  "page": 45,
+  "kind": "section_cont_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Bees help plants to make _______.",
+    "options": [
+     "honey and wax",
+     "seeds, fruit and new plants",
+     "pollen",
+     "juice"
+    ],
+    "page": 45,
+    "y": 194.6,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "A bee carries _______ from flower to flower.",
+    "options": [
+     "seeds",
+     "honey",
+     "pollen",
+     "water"
+    ],
+    "page": 45,
+    "y": 241.4,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Farmers need bees because _______.",
+    "options": [
+     "bees make honey for them",
+     "many fruits and vegetables grow",
+     "bees frighten other insects",
+     "bees eat the bad insects"
+    ],
+    "page": 45,
+    "y": 288.2,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "A bee's home is called a _______.",
+    "options": [
+     "hive",
+     "nest",
+     "garden",
+     "pond"
+    ],
+    "page": 45,
+    "y": 349.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "One hive can have up to _______ bees.",
+    "options": [
+     "four hundred",
+     "four thousand",
+     "forty thousand",
+     "forty"
+    ],
+    "page": 45,
+    "y": 395.7,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "Every hive has _______ queen(s).",
+    "options": [
+     "one",
+     "two",
+     "three",
+     "forty thousand"
+    ],
+    "page": 45,
+    "y": 442.5,
+    "key_raw": "curls",
+    "key": "curls",
+    "key_text": "curls"
+   },
+   {
+    "n": 7,
+    "stem": "A bee stings only when it _______.",
+    "options": [
+     "is hungry",
+     "is frightened",
+     "visits a flower",
+     "makes honey"
+    ],
+    "page": 45,
+    "y": 489.3,
+    "key_raw": "roar",
+    "key": "roar",
+    "key_text": "roar"
+   },
+   {
+    "n": 8,
+    "stem": "If a bee comes near you, you should _______.",
+    "options": [
+     "run away and shout",
+     "catch it",
+     "stay calm and quiet",
+     "give it food"
+    ],
+    "page": 45,
+    "y": 536.1,
+    "key_raw": "might / may / could",
+    "key": "might / may / could",
+    "key_text": "might / may / could"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 2,
+  "numbered_ok": true,
+  "keyed": 8,
+  "total": 8
+ },
+ {
+  "page": 49,
+  "kind": "unit",
+  "heading": "Unit 3 — Travel",
+  "items": [],
+  "section": null,
+  "name": "Travel",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 49,
+  "kind": "section",
+  "heading": "1 Vocabulary",
+  "items": [],
+  "section": 1,
+  "name": "Vocabulary",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 50,
+  "kind": "section",
+  "heading": "2 Vocabulary Exercises",
+  "items": [],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 50,
+  "kind": "exercise",
+  "heading": "Exercise A For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The document with your photo that you need to travel to another country is",
+    "options": [
+     "passport",
+     "guidebook",
+     "washbag",
+     "charger"
+    ],
+    "page": 50,
+    "y": 147.0,
+    "key_raw": "a (passport)",
+    "key": 0,
+    "key_text": "passport"
+   },
+   {
+    "n": 2,
+    "stem": "You put your shampoo and soap in your _______.",
+    "options": [
+     "suitcase",
+     "washbag",
+     "pillow",
+     "umbrella"
+    ],
+    "page": 50,
+    "y": 207.8,
+    "key_raw": "b (washbag)",
+    "key": 1,
+    "key_text": "washbag"
+   },
+   {
+    "n": 3,
+    "stem": "The plane _______ at six o'clock and lands at eight.",
+    "options": [
+     "gets off",
+     "takes off",
+     "arrives",
+     "explores"
+    ],
+    "page": 50,
+    "y": 254.5,
+    "key_raw": "b (takes off)",
+    "key": 1,
+    "key_text": "takes off"
+   },
+   {
+    "n": 4,
+    "stem": "Please _______ the bus at the station and take a seat.",
+    "options": [
+     "get on",
+     "land",
+     "leave",
+     "pack"
+    ],
+    "page": 50,
+    "y": 301.3,
+    "key_raw": "a (get on)",
+    "key": 0,
+    "key_text": "get on"
+   },
+   {
+    "n": 5,
+    "stem": "You use a _______ to clean your teeth every morning and evening.",
+    "options": [
+     "soap",
+     "charger",
+     "toothbrush",
+     "medicine"
+    ],
+    "page": 50,
+    "y": 348.1,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 3,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 50,
+  "kind": "exercise",
+  "heading": "Exercise B Complete the sentences with words from the box.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Take some _______ with you in case you feel ill on the journey.",
+    "options": [],
+    "page": 50,
+    "y": 444.5,
+    "key_raw": "medicine",
+    "key": "medicine",
+    "key_text": "medicine"
+   },
+   {
+    "n": 2,
+    "stem": "Don't forget the _______ for your phone, or the battery will finish.",
+    "options": [],
+    "page": 50,
+    "y": 461.1,
+    "key_raw": "charger",
+    "key": "charger",
+    "key_text": "charger"
+   },
+   {
+    "n": 3,
+    "stem": "She always wears _______ at the swimming pool.",
+    "options": [],
+    "page": 50,
+    "y": 477.7,
+    "key_raw": "flip-flops",
+    "key": "flip-flops",
+    "key_text": "flip-flops"
+   },
+   {
+    "n": 4,
+    "stem": "It might rain this afternoon, so I'll take an _______.",
+    "options": [],
+    "page": 50,
+    "y": 494.3,
+    "key_raw": "umbrella",
+    "key": "umbrella",
+    "key_text": "umbrella"
+   },
+   {
+    "n": 5,
+    "stem": "He put all his clothes and books in one big _______.",
+    "options": [],
+    "page": 50,
+    "y": 510.9,
+    "key_raw": "suitcase",
+    "key": "suitcase",
+    "key_text": "suitcase"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 3,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 50,
+  "kind": "exercise",
+  "heading": "Exercise C Read the text. For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "",
+    "options": [
+     "pack",
+     "land",
+     "catch"
+    ],
+    "page": 51,
+    "y": 72.5,
+    "key_raw": "a (pack)",
+    "key": 0,
+    "key_text": "pack"
+   },
+   {
+    "n": 2,
+    "stem": "",
+    "options": [
+     "raincoat",
+     "toothbrush",
+     "charger"
+    ],
+    "page": 51,
+    "y": 103.6,
+    "key_raw": "a (raincoat)",
+    "key": 0,
+    "key_text": "raincoat"
+   },
+   {
+    "n": 3,
+    "stem": "",
+    "options": [
+     "take off",
+     "catch",
+     "arrive"
+    ],
+    "page": 51,
+    "y": 134.6,
+    "key_raw": "b (catch)",
+    "key": 1,
+    "key_text": "catch"
+   },
+   {
+    "n": 4,
+    "stem": "",
+    "options": [
+     "explore",
+     "leave",
+     "pack"
+    ],
+    "page": 51,
+    "y": 165.7,
+    "key_raw": "a (explore)",
+    "key": 0,
+    "key_text": "explore"
+   },
+   {
+    "n": 5,
+    "stem": "",
+    "options": [
+     "can't wait",
+     "get off",
+     "take a seat"
+    ],
+    "page": 51,
+    "y": 196.7,
+    "key_raw": "a (can't wait)",
+    "key": 0,
+    "key_text": "can't wait"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 3,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 51,
+  "kind": "exercise",
+  "heading": "Exercise D — Extra practice For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A _______ is a book that tells you about the places you are going to visit.",
+    "options": [
+     "guidebook",
+     "washbag",
+     "raincoat",
+     "ticket"
+    ],
+    "page": 51,
+    "y": 266.1,
+    "key_raw": "a (guidebook)",
+    "key": 0,
+    "key_text": "guidebook"
+   },
+   {
+    "n": 2,
+    "stem": "On a long bus journey, a _______ makes sleeping more comfortable.",
+    "options": [
+     "charger",
+     "pillow",
+     "soap",
+     "passport"
+    ],
+    "page": 51,
+    "y": 312.9,
+    "key_raw": "b (pillow)",
+    "key": 1,
+    "key_text": "pillow"
+   },
+   {
+    "n": 3,
+    "stem": "The train _______ at the station at ten o'clock. Don't be late!",
+    "options": [
+     "takes off",
+     "gets on",
+     "arrives",
+     "explores"
+    ],
+    "page": 51,
+    "y": 359.7,
+    "key_raw": "c (arrives)",
+    "key": 2,
+    "key_text": "arrives"
+   },
+   {
+    "n": 4,
+    "stem": "We must _______ the hotel at nine o'clock and catch our coach.",
+    "options": [
+     "leave",
+     "land",
+     "arrive",
+     "pack"
+    ],
+    "page": 51,
+    "y": 406.5,
+    "key_raw": "a (leave)",
+    "key": 0,
+    "key_text": "leave"
+   },
+   {
+    "n": 5,
+    "stem": "You wash your body with _______ in the shower.",
+    "options": [
+     "medicine",
+     "shampoo and soap",
+     "a toothbrush",
+     "flip-flops"
+    ],
+    "page": 51,
+    "y": 453.3,
+    "key_raw": "b (shampoo",
+    "key": "b (shampoo",
+    "key_text": "b (shampoo"
+   }
+  ],
+  "section": 2,
+  "name": "Vocabulary Exercises",
+  "unit": 3,
+  "letter": "D",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 51,
+  "kind": "section",
+  "heading": "3 Listening",
+  "items": [],
+  "section": 3,
+  "name": "Listening",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 51,
+  "kind": "listen",
+  "heading": "Listening 1 — Packing for a Camping Trip",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The boys' camp is _______.",
+    "options": [
+     "in the mountains",
+     "next to the sea",
+     "in a forest",
+     "in a big city"
+    ],
+    "page": 51,
+    "y": 617.2,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Salim will take a pillow so he can _______.",
+    "options": [
+     "sleep in the car",
+     "sit on the beach",
+     "read in the tent",
+     "swim in the sea"
+    ],
+    "page": 52,
+    "y": 28.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Tariq has put _______ in his washbag.",
+    "options": [
+     "his charger and medicine",
+     "his umbrella and flip-flops",
+     "his toothbrush and soap",
+     "his passport and ticket"
+    ],
+    "page": 52,
+    "y": 75.7,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "What will Salim download instead of a guidebook?",
+    "options": [],
+    "page": 52,
+    "y": 122.5,
+    "key_raw": "an app",
+    "key": "an app",
+    "key_text": "an app"
+   },
+   {
+    "n": 5,
+    "stem": "What time does the bus leave tomorrow?",
+    "options": [],
+    "page": 52,
+    "y": 139.1,
+    "key_raw": "half past seven (7.30)",
+    "key": "half past seven (7.30)",
+    "key_text": "half past seven (7.30)"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 3,
+  "letter": "1",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 52,
+  "kind": "listen",
+  "heading": "Listening 2 — Announcements at a Station",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The train to Sohar leaves from platform _______ today.",
+    "options": [
+     "five",
+     "three",
+     "seven",
+     "nine"
+    ],
+    "page": 52,
+    "y": 207.2,
+    "key_raw": "b (three)",
+    "key": 1,
+    "key_text": "three"
+   },
+   {
+    "n": 2,
+    "stem": "The coach to Salalah leaves at _______.",
+    "options": [
+     "ten o'clock",
+     "eleven o'clock",
+     "twelve o'clock",
+     "half past nine"
+    ],
+    "page": 52,
+    "y": 270.0,
+    "key_raw": "b (eleven o'clock)",
+    "key": 1,
+    "key_text": "eleven o'clock"
+   },
+   {
+    "n": 3,
+    "stem": "Passengers for the flight to Dubai must go to gate _______.",
+    "options": [
+     "three",
+     "five",
+     "seven",
+     "eleven"
+    ],
+    "page": 52,
+    "y": 316.7,
+    "key_raw": "c (seven)",
+    "key": 2,
+    "key_text": "seven"
+   },
+   {
+    "n": 4,
+    "stem": "The train from Muscat arrives in Nizwa at _______.",
+    "options": [
+     "twenty to one",
+     "half past two",
+     "a quarter past nine",
+     "eleven o'clock"
+    ],
+    "page": 52,
+    "y": 363.5,
+    "key_raw": "b (half past two)",
+    "key": 1,
+    "key_text": "half past two"
+   },
+   {
+    "n": 5,
+    "stem": "The express bus to Duqm leaves _______.",
+    "options": [
+     "in ten minutes",
+     "at eleven o'clock",
+     "tomorrow morning",
+     "in one hour"
+    ],
+    "page": 52,
+    "y": 410.3,
+    "key_raw": "a (in",
+    "key": "a (in",
+    "key_text": "a (in"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 3,
+  "letter": "2",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 52,
+  "kind": "listen",
+  "heading": "Listening 3 — Planning a Trip to Salalah",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The flight lands in Salalah at",
+    "options": [],
+    "page": 52,
+    "y": 557.9,
+    "key_raw": "twenty to ten (9.40)",
+    "key": "twenty to ten (9.40)",
+    "key_text": "twenty to ten (9.40)"
+   },
+   {
+    "n": 2,
+    "stem": "On Tuesday, they are going to visit",
+    "options": [],
+    "page": 52,
+    "y": 575.4,
+    "key_raw": "the (beautiful) waterfalls",
+    "key": "the (beautiful) waterfalls",
+    "key_text": "the (beautiful) waterfalls"
+   },
+   {
+    "n": 3,
+    "stem": "They are not going to swim in the",
+    "options": [],
+    "page": 52,
+    "y": 593.0,
+    "key_raw": "it is too rough (in",
+    "key": "it is too rough (in",
+    "key_text": "it is too rough (in"
+   },
+   {
+    "n": 4,
+    "stem": "They are going to stay for",
+    "options": [],
+    "page": 52,
+    "y": 623.0,
+    "key_raw": "five (days)",
+    "key": "five (days)",
+    "key_text": "five (days)"
+   },
+   {
+    "n": 5,
+    "stem": "The plane home takes off at",
+    "options": [],
+    "page": 52,
+    "y": 653.0,
+    "key_raw": "half past six (6.30)",
+    "key": "half past six (6.30)",
+    "key_text": "half past six (6.30)"
+   }
+  ],
+  "section": 3,
+  "name": "Listening",
+  "unit": 3,
+  "letter": "3",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 53,
+  "kind": "section",
+  "heading": "4 Reading",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The school trip to Bahla is next Sunday.",
+    "options": [],
+    "page": 53,
+    "y": 92.7,
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
+   },
+   {
+    "n": 2,
+    "stem": "Students must arrive at the school at 4.30 p.m.",
+    "options": [],
+    "page": 53,
+    "y": 111.3,
+    "key_raw": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
+    "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
+    "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
+   },
+   {
+    "n": 3,
+    "stem": "The express coach arrives in Bahla at 6.30 p.m.",
+    "options": [],
+    "page": 53,
+    "y": 130.0,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "The hotel's swimming pool is old and small.",
+    "options": [],
+    "page": 53,
+    "y": 148.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "Dinner is at 7 p.m. every evening.",
+    "options": [],
+    "page": 53,
+    "y": 167.2,
+    "key_raw": null
+   },
+   {
+    "n": 6,
+    "stem": "On Monday, students need money to buy a sandwich and a True / False",
+    "options": [],
+    "page": 53,
+    "y": 185.9,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
+    "options": [],
+    "page": 53,
+    "y": 219.0,
+    "key_raw": null
+   }
+  ],
+  "section": 4,
+  "name": "Reading",
+  "unit": 3,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 2,
+  "total": 7
+ },
+ {
+  "page": 53,
+  "kind": "section",
+  "heading": "5 Grammar — going to and will · Present Simple for the Future",
+  "items": [],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 53,
+  "kind": "exercise",
+  "heading": "Exercise A For each item, shade in the bubble",
+  "items": [
+   {
+    "n": 1,
+    "stem": "We've bought our tickets. We _______ to Salalah in July.",
+    "options": [
+     "are going to fly",
+     "will flies",
+     "flew",
+     "would fly yesterday"
+    ],
+    "page": 53,
+    "y": 408.7,
+    "key_raw": "a (are going to fly — plan + tickets)",
+    "key": 0,
+    "key_text": "are going to fly — plan + tickets"
+   },
+   {
+    "n": 2,
+    "stem": "Watch out! Your suitcase is open. You _______ your clothes!",
+    "options": [
+     "are going to lose",
+     "lost",
+     "loses",
+     "would lose last week"
+    ],
+    "page": 53,
+    "y": 455.5,
+    "key_raw": "a (are going to lose)",
+    "key": 0,
+    "key_text": "are going to lose"
+   },
+   {
+    "n": 3,
+    "stem": "“Your bag looks very heavy.” — “Don't worry, I _______ you.”",
+    "options": [
+     "helped",
+     "will help",
+     "helps",
+     "am helping yesterday"
+    ],
+    "page": 53,
+    "y": 502.3,
+    "key_raw": "b (will",
+    "key": "b (will",
+    "key_text": "b (will"
+   },
+   {
+    "n": 4,
+    "stem": "Look at those black clouds! It _______ rain this afternoon.",
+    "options": [
+     "rained",
+     "rains every day",
+     "is going to rain",
+     "would rain last night"
+    ],
+    "page": 53,
+    "y": 549.1,
+    "key_raw": "c (is going to rain — black clouds)",
+    "key": 2,
+    "key_text": "is going to rain — black clouds"
+   },
+   {
+    "n": 5,
+    "stem": "I promise I _______ late for the train tomorrow.",
+    "options": [
+     "won't be",
+     "am not being now",
+     "don't be",
+     "wasn't"
+    ],
+    "page": 53,
+    "y": 595.9,
+    "key_raw": "a (won't be",
+    "key": "a (won't be",
+    "key_text": "a (won't be"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "letter": "A",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 54,
+  "kind": "exercise",
+  "heading": "Exercise B Complete the sentences with the correct form of going to or will",
+  "items": [
+   {
+    "n": 1,
+    "stem": "We ………………… )fly( to Dubai next Friday. We already have our tickets.",
+    "options": [],
+    "page": 54,
+    "y": 64.7,
+    "key_raw": "are going to fly",
+    "key": "are going to fly",
+    "key_text": "are going to fly"
+   },
+   {
+    "n": 2,
+    "stem": "If you wait a minute, I ………………… )buy( you a drink.",
+    "options": [],
+    "page": 54,
+    "y": 81.2,
+    "key_raw": "will buy",
+    "key": "will buy",
+    "key_text": "will buy"
+   },
+   {
+    "n": 3,
+    "stem": "She ………………… )not take( a raincoat. The sun is shining and the sky is",
+    "options": [],
+    "page": 54,
+    "y": 97.8,
+    "key_raw": "isn't going to take",
+    "key": "isn't going to take",
+    "key_text": "isn't going to take"
+   },
+   {
+    "n": 4,
+    "stem": "………………… you ………………… )pack( your suitcase tonight, or tomorrow",
+    "options": [],
+    "page": 54,
+    "y": 128.4,
+    "key_raw": "Are … going to",
+    "key": "Are … going to",
+    "key_text": "Are … going to"
+   },
+   {
+    "n": 5,
+    "stem": "Don't worry about the map. I ………………… )download( an app for us now.",
+    "options": [],
+    "page": 54,
+    "y": 159.0,
+    "key_raw": "will download",
+    "key": "will download",
+    "key_text": "will download"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "letter": "B",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 54,
+  "kind": "exercise",
+  "heading": "Exercise C Look at the timetable. Complete the sentences with the Present",
+  "items": [
+   {
+    "n": 1,
+    "stem": "The coach to Bahla ………………… )leave( school at 4.30 p.m.",
+    "options": [],
+    "page": 54,
+    "y": 289.6,
+    "key_raw": "leaves",
+    "key": "leaves",
+    "key_text": "leaves"
+   },
+   {
+    "n": 2,
+    "stem": "It ………………… )arrive( in Bahla at 6.30 p.m.",
+    "options": [],
+    "page": 54,
+    "y": 306.2,
+    "key_raw": "arrives",
+    "key": "arrives",
+    "key_text": "arrives"
+   },
+   {
+    "n": 3,
+    "stem": "What time ………………… the train to Sohar ………………… )leave(?",
+    "options": [],
+    "page": 54,
+    "y": 322.8,
+    "key_raw": "does … leave",
+    "key": "does … leave",
+    "key_text": "does … leave"
+   },
+   {
+    "n": 4,
+    "stem": "The flight to Salalah ………………… )take off( at eight o'clock.",
+    "options": [],
+    "page": 54,
+    "y": 339.4,
+    "key_raw": "takes off",
+    "key": "takes off",
+    "key_text": "takes off"
+   },
+   {
+    "n": 5,
+    "stem": "When ………………… we ………………… )land( in Salalah?",
+    "options": [],
+    "page": 54,
+    "y": 356.0,
+    "key_raw": "do … land",
+    "key": "do … land",
+    "key_text": "do … land"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "letter": "C",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 54,
+  "kind": "exercise",
+  "heading": "Exercise D Complete the dialogue with phrases from the panel.",
+  "items": [
+   {
+    "n": 1,
+    "stem": "A: The holidays start on Friday! ………………………………………… the summer",
+    "options": [],
+    "page": 54,
+    "y": 499.1,
+    "key_raw": "I can't wait for",
+    "key": "I can't wait for",
+    "key_text": "I can't wait for"
+   },
+   {
+    "n": 2,
+    "stem": "B: Me too! ………………………………………… camping with my cousins.",
+    "options": [],
+    "page": 54,
+    "y": 529.7,
+    "key_raw": "I'm excited about",
+    "key": "I'm excited about",
+    "key_text": "I'm excited about"
+   },
+   {
+    "n": 3,
+    "stem": "A: And the long car journey — nine hours? B: Hmm.",
+    "options": [],
+    "page": 54,
+    "y": 546.3,
+    "key_raw": "I'm worried about",
+    "key": "I'm worried about",
+    "key_text": "I'm worried about"
+   },
+   {
+    "n": 4,
+    "stem": "A: But think of the beach at the end! B: You're right —",
+    "options": [],
+    "page": 54,
+    "y": 576.8,
+    "key_raw": "I'm really",
+    "key": "I'm really",
+    "key_text": "I'm really"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "letter": "D",
+  "numbered_ok": true,
+  "keyed": 4,
+  "total": 4
+ },
+ {
+  "page": 54,
+  "kind": "exercise",
+  "heading": "Exercise E — Extra practice Write the verbs in brackets in the correct",
+  "items": [
+   {
+    "n": 1,
+    "stem": "He ………………… )take( a guidebook on the trip. He bought it yesterday.",
+    "options": [],
+    "page": 54,
+    "y": 645.7,
+    "key_raw": "is going to take",
+    "key": "is going to take",
+    "key_text": "is going to take"
+   },
+   {
+    "n": 3,
+    "stem": "I ………………… )phone( the hotel now and ask about the rooms. (deciding",
+    "options": [],
+    "page": 55,
+    "y": 28.9,
+    "key_raw": "will phone",
+    "key": "will phone",
+    "key_text": "will phone"
+   },
+   {
+    "n": 4,
+    "stem": "We ………………… )travel( by coach. We decided that last week.",
+    "options": [],
+    "page": 55,
+    "y": 59.5,
+    "key_raw": "are going to travel",
+    "key": "are going to travel",
+    "key_text": "are going to travel"
+   },
+   {
+    "n": 5,
+    "stem": "What time ………………… the flight ………………… )arrive( tomorrow?",
+    "options": [],
+    "page": 55,
+    "y": 76.1,
+    "key_raw": "does",
+    "key": "does",
+    "key_text": "does"
+   }
+  ],
+  "section": 5,
+  "name": "Grammar",
+  "unit": 3,
+  "letter": "E",
+  "numbered_ok": false,
+  "keyed": 4,
+  "total": 4
+ },
+ {
+  "page": 55,
+  "kind": "challenge",
+  "heading": "★ Challenge — Matching Halves",
+  "items": [],
+  "section": null,
+  "name": "Challenge",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 55,
+  "kind": "challenge",
+  "heading": "★ CHALLENGE",
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm going to pack my suitcase tonight",
+    "options": [
+     "at half past nine tomorrow morning."
+    ],
+    "page": 55,
+    "y": 194.9,
+    "key_raw": null
+   },
+   {
+    "n": 2,
+    "stem": "Watch out! You are going to",
+    "options": [
+     "the summer holidays!"
+    ],
+    "page": 55,
+    "y": 212.5,
+    "key_raw": null
+   },
+   {
+    "n": 3,
+    "stem": "The train to Sohar leaves",
+    "options": [
+     "drop your passport!"
+    ],
+    "page": 55,
+    "y": 230.0,
+    "key_raw": null
+   },
+   {
+    "n": 4,
+    "stem": "I promise I will",
+    "options": [
+     "because our trip starts early tomorrow."
+    ],
+    "page": 55,
+    "y": 247.6,
+    "key_raw": null
+   },
+   {
+    "n": 5,
+    "stem": "On Monday, we're going to explore",
+    "options": [],
+    "page": 55,
+    "y": 265.1,
+    "key_raw": null
+   },
+   {
+    "n": 6,
+    "stem": "Our plane takes off",
+    "options": [],
+    "page": 55,
+    "y": 282.7,
+    "key_raw": null
+   },
+   {
+    "n": 7,
+    "stem": "I can't wait for",
+    "options": [],
+    "page": 55,
+    "y": 300.2,
+    "key_raw": null
+   },
+   {
+    "n": 8,
+    "stem": "If you wait a minute, I will",
+    "options": [],
+    "page": 55,
+    "y": 317.8,
+    "key_raw": null
+   }
+  ],
+  "section": null,
+  "name": "Challenge",
+  "unit": 3,
+  "numbered_ok": true,
+  "letter": null,
+  "keyed": 0,
+  "total": 8
+ },
+ {
+  "page": 55,
+  "kind": "section",
+  "heading": "6 Speaking — Journeys & Feelings about the Future",
+  "items": [],
+  "section": 6,
+  "name": "Speaking",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 56,
+  "kind": "section",
+  "heading": "7 Writing — An Email to a Friend about Travel Plans",
+  "items": [],
+  "section": 7,
+  "name": "Writing",
+  "unit": 3,
+  "numbered_ok": false
+ },
+ {
+  "page": 56,
+  "kind": "section",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "You carry all your clothes for a holiday in a _______.",
+    "options": [
+     "suitcase",
+     "washbag",
+     "charger",
+     "pillow"
+    ],
+    "page": 56,
+    "y": 634.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "When a plane comes down and arrives at an airport, it _______.",
+    "options": [
+     "takes off",
+     "lands",
+     "explores",
+     "packs"
+    ],
+    "page": 57,
+    "y": 46.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "“I'm going to take a raincoat” talks about _______.",
+    "options": [
+     "a plan decided before now",
+     "something that happened yesterday",
+     "a timetable",
+     "a promise made now"
+    ],
+    "page": 57,
+    "y": 93.1,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Hurry! The bus _______ at eight o'clock — in five minutes!",
+    "options": [
+     "leave",
+     "leaves",
+     "is leave",
+     "left yesterday"
+    ],
+    "page": 57,
+    "y": 153.8,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "“I'm _______ the long journey — nine hours in a car!”",
+    "options": [
+     "can't wait",
+     "excited about travel",
+     "a bit worried about",
+     "looking forward to it"
+    ],
+    "page": 57,
+    "y": 200.6,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 10,
+    "stem": "",
+    "options": [],
+    "page": 57,
+    "y": 268.7,
+    "key_raw": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "unit": 3,
+  "numbered_ok": false,
+  "letter": null,
+  "keyed": 5,
+  "total": 6
+ },
+ {
+  "page": 57,
+  "kind": "section_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Bilal and his family are going to visit _______.",
+    "options": [
+     "his grandfather in Ibri",
+     "his cousins at the beach",
+     "his uncle in Muscat",
+     "his friend in Salalah"
+    ],
+    "page": 57,
+    "y": 553.3,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "They are going to travel _______.",
+    "options": [
+     "by plane",
+     "by coach",
+     "by train",
+     "by car"
+    ],
+    "page": 57,
+    "y": 600.1,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The train arrives in Ibri at _______.",
+    "options": [
+     "four o'clock",
+     "half past ten"
+    ],
+    "page": 57,
+    "y": 646.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Lina is going to take _______.",
+    "options": [
+     "a pillow",
+     "a raincoat",
+     "a guidebook about Ibri",
+     "a camera"
+    ],
+    "page": 58,
+    "y": 46.3,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Bilal is a bit worried about _______.",
+    "options": [
+     "the long walk",
+     "waking up at five o'clock",
+     "the price of the tickets",
+     "forgetting his passport"
+    ],
+    "page": 58,
+    "y": 93.1,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "What time does the train leave in the morning?",
+    "options": [],
+    "page": 58,
+    "y": 139.8,
+    "key_raw": "passport",
+    "key": "passport",
+    "key_text": "passport"
+   },
+   {
+    "n": 7,
+    "stem": "What is Bilal going to take so he can sleep on the train?",
+    "options": [],
+    "page": 58,
+    "y": 156.4,
+    "key_raw": "seat",
+    "key": "seat",
+    "key_text": "seat"
+   },
+   {
+    "n": 8,
+    "stem": "How much did the four tickets cost altogether?",
+    "options": [],
+    "page": 58,
+    "y": 187.0,
+    "key_raw": "charger",
+    "key": "charger",
+    "key_text": "charger"
+   },
+   {
+    "n": 9,
+    "stem": "What are they going to explore on Saturday?",
+    "options": [],
+    "page": 58,
+    "y": 203.6,
+    "key_raw": "umbrella",
+    "key": "umbrella",
+    "key_text": "umbrella"
+   },
+   {
+    "n": 10,
+    "stem": "What time does the train home leave on Sunday?",
+    "options": [],
+    "page": 58,
+    "y": 220.2,
+    "key_raw": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 3,
+  "numbered_ok": true,
+  "keyed": 9,
+  "total": 10
+ },
+ {
+  "page": 58,
+  "kind": "section_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Show your _______ at the airport — it has your photo in it.",
+    "options": [
+     "passport",
+     "guidebook",
+     "washbag",
+     "charger"
+    ],
+    "page": 58,
+    "y": 253.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "The plane _______ at nine and lands at eleven.",
+    "options": [
+     "gets off",
+     "takes off",
+     "takes a seat",
+     "packs"
+    ],
+    "page": 58,
+    "y": 300.7,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "Put your clothes in a _______ before you go to the airport.",
+    "options": [
+     "pillow",
+     "umbrella",
+     "suitcase",
+     "soap"
+    ],
+    "page": 58,
+    "y": 347.4,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Run! We must _______ the bus — it leaves in two minutes!",
+    "options": [
+     "catch",
+     "land",
+     "explore",
+     "arrive"
+    ],
+    "page": 58,
+    "y": 394.2,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Clean your teeth with a _______ and toothpaste.",
+    "options": [
+     "charger",
+     "toothbrush",
+     "raincoat",
+     "medicine"
+    ],
+    "page": 58,
+    "y": 441.0,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 3,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 58,
+  "kind": "section_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "We ………………… )visit( Salalah next summer. We bought the tickets last",
+    "options": [],
+    "page": 58,
+    "y": 504.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "Watch out! You ………………… )drop( your passport!",
+    "options": [],
+    "page": 58,
+    "y": 535.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The flight ………………… )land( at six o'clock. (timetable)",
+    "options": [],
+    "page": 58,
+    "y": 552.0,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "That suitcase looks heavy. I ………………… )help( you with it. (offering now)",
+    "options": [],
+    "page": 58,
+    "y": 568.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "What time ………………… the coach ………………… )leave( tomorrow?",
+    "options": [],
+    "page": 58,
+    "y": 585.2,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 3,
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 59,
+  "kind": "section_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "Omar's family travelled to the town by train.",
+    "options": [],
+    "page": 59,
+    "y": 246.9,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "The coach left the city at nine o'clock in the evening.",
+    "options": [],
+    "page": 59,
+    "y": 265.6,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The coach arrived at five o'clock in the morning.",
+    "options": [],
+    "page": 59,
+    "y": 284.2,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "Omar read a guidebook about the town on the coach.",
+    "options": [],
+    "page": 59,
+    "y": 302.8,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "Omar's uncle met the family at the station.",
+    "options": [],
+    "page": 59,
+    "y": 321.4,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "The family stayed near the beach for four days.",
+    "options": [],
+    "page": 59,
+    "y": 340.1,
+    "key_raw": "passport",
+    "key": "passport",
+    "key_text": "passport"
+   },
+   {
+    "n": 7,
+    "stem": "On the last day, the family went to the beach.",
+    "options": [],
+    "page": 59,
+    "y": 358.7,
+    "key_raw": "seat",
+    "key": "seat",
+    "key_text": "seat"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 3,
+  "numbered_ok": true,
+  "keyed": 7,
+  "total": 7
+ },
+ {
+  "page": 59,
+  "kind": "section_cont_cont_cont_cont_cont",
+  "heading": "8 Unit Quiz",
+  "items": [
+   {
+    "n": 1,
+    "stem": "On a train, passengers can _______.",
+    "options": [
+     "sit by the window and watch places",
+     "drive the train",
+     "swim in a pool",
+     "sleep at an airport"
+    ],
+    "page": 59,
+    "y": 654.5,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 2,
+    "stem": "When a train arrives, you are usually _______.",
+    "options": [
+     "far from the city",
+     "in the centre of a city",
+     "at an airport",
+     "on a beach"
+    ],
+    "page": 60,
+    "y": 75.0,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 3,
+    "stem": "The famous train journey in Russia takes about _______.",
+    "options": [
+     "one day",
+     "one week",
+     "one month",
+     "one hour"
+    ],
+    "page": 60,
+    "y": 121.8,
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
+   },
+   {
+    "n": 4,
+    "stem": "For a very long train journey, you need _______.",
+    "options": [
+     "a swimsuit and sunglasses",
+     "warm clothes, a washbag and",
+     "a tent and a torch",
+     "a guidebook only"
+    ],
+    "page": 60,
+    "y": 168.5,
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
+   },
+   {
+    "n": 5,
+    "stem": "On the long journey, passengers get off at stations to _______.",
+    "options": [
+     "buy food",
+     "catch a plane",
+     "visit museums",
+     "go home"
+    ],
+    "page": 60,
+    "y": 229.3,
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
+   },
+   {
+    "n": 6,
+    "stem": "In Oman, most people travel by _______.",
+    "options": [
+     "train",
+     "plane",
+     "car or coach",
+     "boat"
+    ],
+    "page": 60,
+    "y": 276.1,
+    "key_raw": "passport",
+    "key": "passport",
+    "key_text": "passport"
+   },
+   {
+    "n": 7,
+    "stem": "Trains are better for the environment than planes for _______.",
+    "options": [
+     "short journeys",
+     "night journeys",
+     "long journeys only",
+     "journeys to Russia"
+    ],
+    "page": 60,
+    "y": 322.9,
+    "key_raw": "seat",
+    "key": "seat",
+    "key_text": "seat"
+   },
+   {
+    "n": 8,
+    "stem": "At the end, the writer tells readers to _______.",
+    "options": [
+     "always travel by car",
+     "try the train on their next journey",
+     "never take a coach",
+     "stay at home"
+    ],
+    "page": 60,
+    "y": 369.6,
+    "key_raw": "charger",
+    "key": "charger",
+    "key_text": "charger"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "letter": null,
+  "unit": 3,
+  "numbered_ok": true,
+  "keyed": 8,
+  "total": 8
+ }
+]

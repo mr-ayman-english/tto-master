@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Stage 6 for Grade 7A: put each printed answer against the item it answers.
+
+    python3 tools/join_g7a.py --book g07s1c
+
+Reads build/<book>/items.raw.json, keys.raw.json (back-matter sections) and models.raw.json
+(per-unit answer tables), and writes build/<book>/items.keyed.json plus a coverage line per
+exercise. A choice answer keeps its letter, which becomes the item's key index; a typed
+answer keeps its word. An exercise with no printed key is reported, never filled in.
+"""
+import argparse, json, re
+
+def unit_of(page):
+    if page < 18: return 'Welcome'
+    if page < 34: return 'Unit 1'
+    if page < 49: return 'Unit 2'
+    return 'Unit 3'
+
+def letter_index(v):
+    m = re.match(r'^([a-d])\b', v.strip())
+    return 'abcd'.index(m.group(1)) if m else None
+
+def clean(v):
+    """'b (Where)' -> ('b', 1, 'Where'); 'magazine' -> (None, None, 'magazine')"""
+    m = re.match(r'^([a-d])\s*\((.*)\)\s*$', v.strip())
+    if m:
+        return m.group(1), 'abcd'.index(m.group(1)), m.group(2)
+    m = re.match(r'^([a-d])\b\s*(.*)$', v.strip())
+    if m and not m.group(2):
+        return m.group(1), 'abcd'.index(m.group(1)), None
+    return None, None, v.strip()
+
+EXAM_ORDER = ['Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading Text 2']
+
+def exam_parts(unit, keys=None, models=None):
+    """The unit's exam answers, in the order the exam prints its parts."""
+    if unit == 'Welcome':
+        out = []
+        for want in ('Listening', 'Vocabulary', 'Grammar', 'Reading'):
+            got = None
+            for b in KEYS_G:
+                if b['unit'] == 'Welcome' and (b['section'] or '').strip() == 'Welcome Exam' \
+                        and b['part'].lower().startswith(want.lower()):
+                    got = b['answers']; break
+            out.append(got)
+        return out
+    out = []
+    for want in ('Exam Listening', 'Exam Vocabulary', 'Exam Grammar',
+                 'Exam Reading Text 1', 'Exam Reading Text 2'):
+        got = None
+        for r in MODELS_G.get(unit, []):
+            if r['label'].lower().startswith(want.lower()):
+                got = r['answers']; break
+        out.append(got)
+    return out
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--book', required=True)
+    a = ap.parse_args()
+    ex = json.load(open('build/%s/items.raw.json' % a.book))
+    keys = json.load(open('build/%s/keys.raw.json' % a.book))
+    models = json.load(open('build/%s/models.raw.json' % a.book))
+
+    # index the printed keys two ways: welcome sections, and per-unit tables
+    global KEYS_G, MODELS_G
+    KEYS_G, MODELS_G = keys, {}
+    for _r in models:
+        MODELS_G.setdefault(_r['unit'], []).append(_r)
+    ksec = {}
+    for b in keys:
+        ksec[(b['unit'], (b['section'] or '').strip(), b['part'])] = b['answers']
+    mrow = {}
+    for r in models:
+        mrow.setdefault(r['unit'], []).append(r)
+
+    def from_models(unit, want):
+        for r in mrow.get(unit, []):
+            if r['label'].lower().startswith(want.lower()):
+                return r['answers']
+        return None
+
+    covered = missed = 0
+    report = []
+    # an exercise whose heading line the reader could not read still sits in book order:
+    # within a section its letter is its position, A then B then C
+    seq = {}
+    for e in ex:
+        if not e['items']:
+            continue
+        u = unit_of(e['page'])
+        sec = (e.get('name') or '').strip()
+        letter = e.get('letter')
+        if sec in ('Grammar', 'Vocabulary Exercises', 'Extra'):
+            k = (u, sec)
+            if letter is None:
+                letter = chr(65 + seq.get(k, 0))
+            seq[k] = seq.get(k, 0) + 1
+        e['letter'] = letter
+        ans = None
+        # the Welcome exam prints after the quiz with only "[ End of Welcome Exam ]" to
+        # close it; its parts are keyed by skill in the back matter
+        if u == 'Welcome' and e['page'] >= 11 and sec == 'Unit Quiz':
+            sec = e['name'] = 'Exam'
+        if sec == 'Exam':
+            parts = exam_parts(u)
+            k = (u, 'Exam')
+            i = seq.get(k, 0)
+            seq[k] = i + 1
+            if i < len(parts):
+                ans = parts[i]
+            got = 0
+            for it in e['items']:
+                v = (ans or {}).get(str(it['n']))
+                if v is None:
+                    it['key_raw'] = None
+                    continue
+                ltr, idx, text = clean(v)
+                it['key_raw'] = v
+                it['key'] = idx if idx is not None else text
+                it['key_text'] = text
+                got += 1
+            e['keyed'] = got; e['total'] = len(e['items'])
+            if got: covered += got
+            else: missed += len(e['items'])
+            report.append((e['page'], u, sec[:18], (e.get('letter') or '-'), got, len(e['items'])))
+            continue
+        if u == 'Welcome':
+            if sec == 'Vocabulary Exercises' and letter:
+                ans = ksec.get(('Welcome', 'Vocabulary Exercises', 'Exercise %s' % letter))
+            elif sec == 'Listening' and letter:
+                ans = ksec.get(('Welcome', 'Listening', 'Listening %s' % letter))
+            elif sec == 'Reading':
+                ans = ksec.get(('Welcome', 'Reading', 'Reading'))
+            elif sec == 'Grammar' and letter:
+                ans = ksec.get(('Welcome', 'Grammar', 'Exercise %s' % letter))
+            elif sec == 'Challenge':
+                ans = ksec.get(('Welcome', '★ Challenge', '★ Challenge'))
+            elif sec == 'Unit Quiz':
+                ans = ksec.get(('Welcome', 'Unit Quiz', 'Part A'))
+            elif sec == 'Exam':
+                ans = None      # welcome exam is split into parts by skill; handled later
+        else:
+            if sec == 'Vocabulary Exercises' and letter:
+                ans = from_models(u, 'Vocabulary Ex. %s' % letter)
+            elif sec == 'Grammar' and letter:
+                ans = from_models(u, 'Grammar Ex. %s' % letter)
+            elif sec == 'Listening' and e.get('letter'):
+                ans = from_models(u, 'Listening %s' % e['letter'])
+            elif sec == 'Reading':
+                ans = from_models(u, 'Reading')
+            elif sec == 'Challenge':
+                ans = from_models(u, '★ Challenge')
+            elif sec == 'Unit Quiz':
+                ans = from_models(u, 'Unit Quiz')
+            elif sec == 'Extra' and letter:
+                ans = from_models(u, 'Keep Practising %s' % letter)
+
+        got = 0
+        for it in e['items']:
+            v = (ans or {}).get(str(it['n']))
+            if v is None:
+                it['key_raw'] = None
+                continue
+            letter, idx, text = clean(v)
+            it['key_raw'] = v
+            it['key'] = idx if idx is not None else text
+            it['key_text'] = text
+            got += 1
+        e['keyed'] = got
+        e['total'] = len(e['items'])
+        if got: covered += got
+        else: missed += len(e['items'])
+        report.append((e['page'], u, sec[:18], (e.get('letter') or '-'), got, len(e['items'])))
+
+    json.dump(ex, open('build/%s/items.keyed.json' % a.book, 'w'), ensure_ascii=False, indent=1)
+    tot = covered + missed
+    print('%s: %d of %d items carry a printed key (%.0f%%)' % (a.book, covered, tot, 100.0 * covered / tot))
+    for r in report:
+        flag = '' if r[4] == r[5] else '   <-- gap'
+        print(('  p%-3d %-7s %-18s %-2s %d/%d%s' % (r + (flag,))))
+
+if __name__ == '__main__':
+    main()

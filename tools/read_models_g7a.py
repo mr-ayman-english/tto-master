@@ -52,9 +52,10 @@ def main():
             if left and not re.match(r'^\d', t):
                 if unit is None:
                     continue
-                cur = {'unit': unit, 'label': re.sub(r'\s+', ' ', t), 'page': n, 'answers': {}}
+                cur = {'unit': unit, 'label': re.sub(r'\s+', ' ', t), 'page': n, 'answers': {}, 'raw': ''}
                 rows.append(cur)
             elif cur is not None:
+                cur['raw'] = (cur.get('raw', '') + ' ' + t).strip()
                 cur['answers'].update(parse_run(t))
     # a label that wraps ("(cloze)", "(odd one out)") belongs to the row above it
     merged = []
@@ -64,7 +65,21 @@ def main():
             merged[-1]['answers'].update(r['answers'])
         else:
             merged.append(r)
-    rows = [r for r in merged if r['answers']]
+    # "Keep Practising E–F" prints two exercises in one cell, each starting at 1:
+    # split them at their letter markers instead of letting the second overwrite the first
+    split = []
+    for r in merged:
+        if not r['answers']:
+            continue
+        marks = list(re.finditer(r'\b([A-G]):\s', r.get('raw', '')))
+        if len(marks) >= 2:
+            for i, m in enumerate(marks):
+                seg = r['raw'][m.end(): marks[i + 1].start() if i + 1 < len(marks) else len(r['raw'])]
+                split.append({'unit': r['unit'], 'label': 'Keep Practising %s' % m.group(1),
+                              'page': r['page'], 'answers': parse_run(seg)})
+        else:
+            split.append(r)
+    rows = split
     json.dump(rows, open('build/%s/models.raw.json' % a.book, 'w'), ensure_ascii=False, indent=1)
     tot = sum(len(r['answers']) for r in rows)
     print('%s: %d answer rows, %d answers -> build/%s/models.raw.json' % (a.book, len(rows), tot, a.book))

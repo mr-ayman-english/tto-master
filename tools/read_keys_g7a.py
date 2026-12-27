@@ -18,7 +18,8 @@ SEC = re.compile(r'^(?:Unit\s+(\d+)\s*[—:-]\s*(.+?)|(Welcome))\s*[—:]\s*(?:T
 SUB = re.compile(r'^(\d{1,2})\s+([A-Za-z][^—:]{2,40}?)\s*[—:]\s*Answers?\b')
 PART = re.compile(r'^(Exercise\s+[A-G]|Extra\s+[A-G]|Listening\s+\d|Part\s+[A-D]|Text\s+\d|'
                   r'Vocabulary|Grammar|Reading|Listening|Speaking|Writing|Keep Practising\s*[—:-]\s*\w+'
-                  r'|★\s*Challenge|Unit Quiz|Exam\s+\w+(?:\s+Text\s+\d+)?)\s*'
+                  r'|★\s*Challenge|Unit Quiz|Exam\s+\w+(?:\s+Text\s+\d+)?'
+                  r'|(?:Listening|Vocabulary|Grammar|Reading)\s*\(\d+\))\s*'
                   r'(?:\((?:cloze|notes)\))?\s*:\s*(.*)$')
 NUM = re.compile(r'(\d{1,2})\.\s*')
 

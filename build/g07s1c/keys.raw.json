@@ -153,6 +153,59 @@
   }
  },
  {
+  "page": 123,
+  "unit": "Welcome",
+  "section": "Welcome Exam",
+  "part": "Listening (10)",
+  "answers": {
+   "1": "b (Nizwa)",
+   "2": "b (twelve)",
+   "3": "c (Seven Three)",
+   "4": "c (art)",
+   "5": "a (reading)",
+   "6": "Al-Balushi"
+  }
+ },
+ {
+  "page": 124,
+  "unit": "Welcome",
+  "section": "Welcome Exam",
+  "part": "Vocabulary (5)",
+  "answers": {
+   "1": "a (compass)",
+   "2": "b (chop)",
+   "3": "a (sweatshirt)",
+   "4": "b (Sweep)",
+   "5": "c (colourful)"
+  }
+ },
+ {
+  "page": 124,
+  "unit": "Welcome",
+  "section": "Welcome Exam",
+  "part": "Grammar (5)",
+  "answers": {
+   "1": "a (hurt)",
+   "2": "b (have been)",
+   "3": "b (are going to)",
+   "4": "a (When / What time)",
+   "5": "a"
+  }
+ },
+ {
+  "page": 124,
+  "unit": "Welcome",
+  "section": "Welcome Exam",
+  "part": "Reading (15)",
+  "answers": {
+   "1": "True",
+   "2": "False (twenty students)",
+   "3": "True",
+   "4": "True",
+   "5": "False (gloves, seeds"
+  }
+ },
+ {
   "page": 124,
   "unit": "Welcome",
   "section": "Welcome Exam",
