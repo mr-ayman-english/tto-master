@@ -439,7 +439,9 @@
       },
       {
        "n": 4,
-       "stem": "How long does the journey take?"
+       "stem": "How long does the journey take?",
+       "key": "about two hours · 5 b (bus stop four)",
+       "key_text": "about two hours · 5 b (bus stop four)"
       },
       {
        "n": 5,
@@ -448,9 +450,7 @@
         "two",
         "four",
         "five"
-       ],
-       "key": 1,
-       "key_text": "bus stop four"
+       ]
       }
      ],
      "audio": true,
@@ -516,7 +516,9 @@
         "1999",
         "2019",
         "2009"
-       ]
+       ],
+       "key": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
+       "key_text": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery"
       },
       {
        "n": 6,
@@ -525,9 +527,7 @@
         "local teenagers",
         "tour guides",
         "police officers"
-       ],
-       "key": 0,
-       "key_text": "local teenagers"
+       ]
       },
       {
        "n": 7,
@@ -536,9 +536,7 @@
         "a noisy and busy",
         "a safe and quiet",
         "a dark and empty"
-       ],
-       "key": 1,
-       "key_text": "safe and quiet"
+       ]
       },
       {
        "n": 8,
@@ -547,9 +545,7 @@
         "the Whitney Museum",
         "a railway station",
         "an art gallery and a"
-       ],
-       "key": "c (an art gallery",
-       "key_text": "c (an art gallery"
+       ]
       }
      ]
     },
@@ -1052,13 +1048,13 @@
       },
       {
        "n": 9,
-       "stem": "What should visitors wear?"
+       "stem": "What should visitors wear?",
+       "key": "comfortable shoes · 10 twelve o'clock",
+       "key_text": "comfortable shoes · 10 twelve o'clock"
       },
       {
        "n": 10,
-       "stem": "At what time does the tour finish?",
-       "key": "twelve o'clock",
-       "key_text": "twelve o'clock"
+       "stem": "At what time does the tour finish?"
       }
      ]
     },
@@ -1363,8 +1359,8 @@
         "teenager",
         "tourist"
        ],
-       "key": 0,
-       "key_text": "museum"
+       "key": 1,
+       "key_text": "backpacker"
       },
       {
        "n": 2,
@@ -1375,7 +1371,8 @@
         "police station",
         "monument"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "police station"
       },
       {
        "n": 3,
@@ -1386,8 +1383,8 @@
         "luggage",
         "coach"
        ],
-       "key": 2,
-       "key_text": "return ticket"
+       "key": 1,
+       "key_text": "crossroads"
       },
       {
        "n": 4,
@@ -1398,8 +1395,8 @@
         "pavement",
         "accommodation"
        ],
-       "key": 0,
-       "key_text": "tow truck"
+       "key": 3,
+       "key_text": "accommodation"
       },
       {
        "n": 5,
@@ -1410,8 +1407,8 @@
         "fire engine",
         "roundabout"
        ],
-       "key": 1,
-       "key_text": "countryside"
+       "key": 0,
+       "key_text": "fountain"
       }
      ]
     },
@@ -1445,7 +1442,8 @@
         "countryside",
         "luggage"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "platform"
       },
       {
        "n": 3,
@@ -1492,7 +1490,8 @@
         "cross",
         "carry"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "relax"
       },
       {
        "n": 7,
@@ -2332,19 +2331,17 @@
       },
       {
        "n": 8,
-       "stem": "What might robots deliver to our doors?"
+       "stem": "What might robots deliver to our doors?",
+       "key": "letters and parcels · 9 at home · 10 2050",
+       "key_text": "letters and parcels · 9 at home · 10 2050"
       },
       {
        "n": 9,
-       "stem": "On rainy days, where may students study?",
-       "key": "at home",
-       "key_text": "at home"
+       "stem": "On rainy days, where may students study?"
       },
       {
        "n": 10,
-       "stem": "In which year is this future?",
-       "key": "2050",
-       "key_text": "2050"
+       "stem": "In which year is this future?"
       }
      ]
     },
@@ -2682,7 +2679,9 @@
         "people, not only",
         "computers only",
         "homework"
-       ]
+       ],
+       "key": "letters and parcels · 9 at home · 10 2050",
+       "key_text": "letters and parcels · 9 at home · 10 2050"
       }
      ]
     },
@@ -2699,30 +2698,31 @@
        "n": 1,
        "stem": "Your mum is carrying heavy shopping bags. → “Would you like _______?”",
        "key": 0,
-       "key_text": "factory"
+       "key_text": "journalist"
       },
       {
        "n": 2,
        "stem": "Your friend's desk is dirty before the lesson. → “I'll _______.”",
        "key": 1,
-       "key_text": "attic"
+       "key_text": "astronaut"
       },
       {
        "n": 3,
        "stem": "Your little brother cannot open his bottle. → “Shall I _______?”",
-       "key": 0
+       "key": 0,
+       "key_text": "celebration"
       },
       {
        "n": 4,
        "stem": "Your classmate has ten books to carry. → “Would you like _______?”",
        "key": 0,
-       "key_text": "Artificial Intelligence"
+       "key_text": "blog"
       },
       {
        "n": 5,
        "stem": "The classroom shelves are untidy. → “I'll _______.”",
-       "key": "might (accept: may/could)",
-       "key_text": "might (accept: may/could)"
+       "key": 0,
+       "key_text": "librarian"
       }
      ]
     },
@@ -2745,7 +2745,7 @@
         "chef"
        ],
        "key": 0,
-       "key_text": "factory"
+       "key_text": "journalist"
       },
       {
        "n": 2,
@@ -2757,7 +2757,7 @@
         "diver"
        ],
        "key": 1,
-       "key_text": "attic"
+       "key_text": "astronaut"
       },
       {
        "n": 3,
@@ -2768,7 +2768,8 @@
         "blog",
         "hand"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "celebration"
       },
       {
        "n": 4,
@@ -2780,7 +2781,7 @@
         "clinic"
        ],
        "key": 0,
-       "key_text": "Artificial Intelligence"
+       "key_text": "blog"
       },
       {
        "n": 5,
@@ -2791,8 +2792,8 @@
         "artist",
         "manager"
        ],
-       "key": "might (accept: may/could)",
-       "key_text": "might (accept: may/could)"
+       "key": 0,
+       "key_text": "librarian"
       }
      ]
     },
@@ -2808,25 +2809,26 @@
       {
        "n": 1,
        "stem": "I'm sure the bus _______ be here at seven. It always is.",
-       "key": 0,
-       "key_text": "factory"
+       "key": "will",
+       "key_text": "will"
       },
       {
        "n": 2,
        "stem": "She _______ not come to the party. She feels ill. )not sure(",
-       "key": 1,
-       "key_text": "attic"
+       "key": "might/may (not)",
+       "key_text": "might/may (not)"
       },
       {
        "n": 3,
        "stem": "One day, people _______ live on the Moon. )possible(",
-       "key": 0
+       "key": "could (accept: might/ may)",
+       "key_text": "could (accept: might/ may)"
       },
       {
        "n": 4,
        "stem": "He promises he _______ help you tomorrow. )sure(",
-       "key": 0,
-       "key_text": "Artificial Intelligence"
+       "key": "will",
+       "key_text": "will"
       },
       {
        "n": 5,
@@ -2855,7 +2857,7 @@
         "chef"
        ],
        "key": 0,
-       "key_text": "factory"
+       "key_text": "manager"
       },
       {
        "n": 2,
@@ -2866,8 +2868,8 @@
         "degrees",
         "businesses"
        ],
-       "key": 1,
-       "key_text": "attic"
+       "key": 0,
+       "key_text": "feelings"
       },
       {
        "n": 3,
@@ -2878,7 +2880,8 @@
         "librarian",
         "professional footballer"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "scientist"
       }
      ]
     },
@@ -2894,19 +2897,20 @@
       {
        "n": 1,
        "stem": "I'm sure we _______ finish the poster today. We have lots of time.",
-       "key": 0,
-       "key_text": "factory"
+       "key": "will",
+       "key_text": "will"
       },
       {
        "n": 2,
        "stem": "He _______ be late. The bus is slow this morning. )not sure(",
-       "key": 1,
-       "key_text": "attic"
+       "key": "might (accept: may/could)",
+       "key_text": "might (accept: may/could)"
       },
       {
        "n": 3,
        "stem": "One day, robots _______ do all the housework in our homes. )possible(",
-       "key": 0
+       "key": "could (accept: might/may)",
+       "key_text": "could (accept: might/may)"
       }
      ]
     },
@@ -2952,7 +2956,8 @@
         "robot",
         "manager"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "patient"
       },
       {
        "n": 4,

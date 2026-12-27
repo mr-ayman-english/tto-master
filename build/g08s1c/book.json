@@ -2479,7 +2479,9 @@
         "caused by",
         "instead of",
         "because"
-       ]
+       ],
+       "key": 0,
+       "key_text": "causing"
       },
       {
        "n": 2,
@@ -2489,7 +2491,9 @@
         "if",
         "that I",
         "what time"
-       ]
+       ],
+       "key": 1,
+       "key_text": "if"
       },
       {
        "n": 3,
@@ -2499,7 +2503,9 @@
         "to not lighting",
         "not to light",
         "don't light"
-       ]
+       ],
+       "key": 2,
+       "key_text": "not to light"
       },
       {
        "n": 4,
@@ -2509,7 +2515,9 @@
         "sandstorm",
         "snowstorm",
         "heatwave"
-       ]
+       ],
+       "key": 1,
+       "key_text": "sandstorm"
       },
       {
        "n": 5,
@@ -2519,11 +2527,11 @@
         "needn't",
         "should",
         "need to"
-       ]
+       ],
+       "key": 0,
+       "key_text": "mustn't"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "1.Extra2",
@@ -2578,14 +2586,14 @@
       {
        "n": 1,
        "stem": "\"Where does the river start?\" Huda asked. → Huda asked _______",
-       "key": "eight million tonnes",
-       "key_text": "eight million tonnes"
+       "key": "Huda asked where the river started",
+       "key_text": "Huda asked where the river started"
       },
       {
        "n": 2,
        "stem": "\"Did you see the sandstorm?\" Omar asked me. → Omar asked me _______",
-       "key": "two",
-       "key_text": "two"
+       "key": "Omar asked me if I had seen the sandstorm",
+       "key_text": "Omar asked me if I had seen the sandstorm"
       },
       {
        "n": 3,
@@ -2596,14 +2604,14 @@
       {
        "n": 4,
        "stem": "\"Bring your gloves for the clean-up.\" Mr. Ayman told us _______",
-       "key": "Mr",
-       "key_text": "Mr"
+       "key": "Mr. Ayman told us to bring our gloves for the clean-up",
+       "key_text": "Mr. Ayman told us to bring our gloves for the clean-up"
       },
       {
        "n": 5,
        "stem": "\"How many turtles are there?\" The boy asked. → The boy asked _______",
-       "key": "The boy asked",
-       "key_text": "The boy asked"
+       "key": "The boy asked how many turtles there were",
+       "key_text": "The boy asked how many turtles there were"
       }
      ]
     },
@@ -2619,32 +2627,26 @@
       {
        "n": 1,
        "stem": "8,000,000 tonnes → _______",
-       "key": "species",
-       "key_text": "species"
+       "key": "eight million tonnes",
+       "key_text": "eight million tonnes"
       },
       {
        "n": 2,
        "stem": "200 leopards → _______",
-       "key": "tonnes",
-       "key_text": "tonnes"
+       "key": "two",
+       "key_text": "two"
       },
       {
        "n": 3,
-       "stem": "1,500 students → _______",
-       "key": "soil",
-       "key_text": "soil"
+       "stem": "1,500 students → _______"
       },
       {
        "n": 4,
-       "stem": "63 bags → _______",
-       "key": "switch off",
-       "key_text": "switch off"
+       "stem": "63 bags → _______"
       },
       {
        "n": 5,
-       "stem": "2050 (the year) → _______",
-       "key": "because",
-       "key_text": "because"
+       "stem": "2050 (the year) → _______"
       }
      ]
     }
@@ -4683,13 +4685,13 @@
       },
       {
        "n": 4,
-       "stem": "If he _______ (can) travel back in time, he _______ (meet) his"
+       "stem": "If he _______ (can) travel back in time, he _______ (meet) his",
+       "key": "could · would meet · 5 were · would invent",
+       "key_text": "could · would meet · 5 were · would invent"
       },
       {
        "n": 5,
-       "stem": "If I _______ (be) an inventor, I _______ (invent) a homework",
-       "key": "were",
-       "key_text": "were"
+       "stem": "If I _______ (be) an inventor, I _______ (invent) a homework"
       }
      ]
     },

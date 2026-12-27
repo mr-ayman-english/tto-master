@@ -634,7 +634,9 @@
     "options": [],
     "page": 7,
     "y": 443.2,
-    "key_raw": null
+    "key_raw": "about two hours · 5 b (bus stop four)",
+    "key": "about two hours · 5 b (bus stop four)",
+    "key_text": "about two hours · 5 b (bus stop four)"
    },
    {
     "n": 5,
@@ -646,9 +648,7 @@
     ],
     "page": 7,
     "y": 488.6,
-    "key_raw": "b (bus stop four)",
-    "key": 1,
-    "key_text": "bus stop four"
+    "key_raw": null
    }
   ],
   "section": 3,
@@ -834,7 +834,9 @@
     ],
     "page": 9,
     "y": 200.8,
-    "key_raw": null
+    "key_raw": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
+    "key": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
+    "key_text": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery"
    },
    {
     "n": 6,
@@ -846,9 +848,7 @@
     ],
     "page": 9,
     "y": 232.9,
-    "key_raw": "a (local teenagers)",
-    "key": 0,
-    "key_text": "local teenagers"
+    "key_raw": null
    },
    {
     "n": 7,
@@ -860,9 +860,7 @@
     ],
     "page": 9,
     "y": 264.9,
-    "key_raw": "b (safe and quiet)",
-    "key": 1,
-    "key_text": "safe and quiet"
+    "key_raw": null
    },
    {
     "n": 8,
@@ -874,9 +872,7 @@
     ],
     "page": 9,
     "y": 297.0,
-    "key_raw": "c (an art gallery",
-    "key": "c (an art gallery",
-    "key_text": "c (an art gallery"
+    "key_raw": null
    }
   ],
   "section": 4,
@@ -916,7 +912,7 @@
   "body": [],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 7,
+  "keyed": 5,
   "total": 8
  },
  {
@@ -1612,7 +1608,9 @@
     "options": [],
     "page": 14,
     "y": 116.5,
-    "key_raw": null
+    "key_raw": "comfortable shoes · 10 twelve o'clock",
+    "key": "comfortable shoes · 10 twelve o'clock",
+    "key_text": "comfortable shoes · 10 twelve o'clock"
    },
    {
     "n": 10,
@@ -1620,9 +1618,7 @@
     "options": [],
     "page": 14,
     "y": 134.5,
-    "key_raw": "twelve o'clock",
-    "key": "twelve o'clock",
-    "key_text": "twelve o'clock"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -2061,9 +2057,9 @@
     ],
     "page": 17,
     "y": 661.0,
-    "key_raw": "a (museum)",
-    "key": 0,
-    "key_text": "museum"
+    "key_raw": "b (backpacker)",
+    "key": 1,
+    "key_text": "backpacker"
    },
    {
     "n": 2,
@@ -2076,9 +2072,9 @@
     ],
     "page": 18,
     "y": 61.0,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "c (police station)",
+    "key": 2,
+    "key_text": "police station"
    },
    {
     "n": 3,
@@ -2091,9 +2087,9 @@
     ],
     "page": 18,
     "y": 107.8,
-    "key_raw": "c (return ticket)",
-    "key": 2,
-    "key_text": "return ticket"
+    "key_raw": "b (crossroads)",
+    "key": 1,
+    "key_text": "crossroads"
    },
    {
     "n": 4,
@@ -2106,9 +2102,9 @@
     ],
     "page": 18,
     "y": 154.6,
-    "key_raw": "a (tow truck)",
-    "key": 0,
-    "key_text": "tow truck"
+    "key_raw": "d (accommodation)",
+    "key": 3,
+    "key_text": "accommodation"
    },
    {
     "n": 5,
@@ -2121,9 +2117,9 @@
     ],
     "page": 18,
     "y": 201.4,
-    "key_raw": "b (countryside)",
-    "key": 1,
-    "key_text": "countryside"
+    "key_raw": "a (fountain)",
+    "key": 0,
+    "key_text": "fountain"
    }
   ],
   "section": null,
@@ -2165,9 +2161,9 @@
     ],
     "page": 18,
     "y": 306.8,
-    "key_raw": "b",
+    "key_raw": "b (platform)",
     "key": 1,
-    "key_text": null
+    "key_text": "platform"
    },
    {
     "n": 3,
@@ -2225,9 +2221,9 @@
     ],
     "page": 18,
     "y": 494.0,
-    "key_raw": "a",
+    "key_raw": "a (relax)",
     "key": 0,
-    "key_text": null
+    "key_text": "relax"
    },
    {
     "n": 7,
@@ -3724,7 +3720,9 @@
     "options": [],
     "page": 29,
     "y": 233.1,
-    "key_raw": null
+    "key_raw": "letters and parcels · 9 at home · 10 2050",
+    "key": "letters and parcels · 9 at home · 10 2050",
+    "key_text": "letters and parcels · 9 at home · 10 2050"
    },
    {
     "n": 9,
@@ -3732,9 +3730,7 @@
     "options": [],
     "page": 29,
     "y": 251.2,
-    "key_raw": "at home",
-    "key": "at home",
-    "key_text": "at home"
+    "key_raw": null
    },
    {
     "n": 10,
@@ -3742,9 +3738,7 @@
     "options": [],
     "page": 29,
     "y": 269.2,
-    "key_raw": "2050",
-    "key": "2050",
-    "key_text": "2050"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -3763,7 +3757,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 9,
+  "keyed": 8,
   "total": 10
  },
  {
@@ -4158,7 +4152,9 @@
     ],
     "page": 32,
     "y": 29.4,
-    "key_raw": null
+    "key_raw": "letters and parcels · 9 at home · 10 2050",
+    "key": "letters and parcels · 9 at home · 10 2050",
+    "key_text": "letters and parcels · 9 at home · 10 2050"
    }
   ],
   "section": null,
@@ -4166,7 +4162,7 @@
   "letter": null,
   "unit": 5,
   "numbered_ok": true,
-  "keyed": 7,
+  "keyed": 8,
   "total": 8
  },
  {
@@ -4185,9 +4181,9 @@
     ],
     "page": 33,
     "y": 280.5,
-    "key_raw": "a (factory)",
+    "key_raw": "a (journalist)",
     "key": 0,
-    "key_text": "factory"
+    "key_text": "journalist"
    },
    {
     "n": 2,
@@ -4200,9 +4196,9 @@
     ],
     "page": 33,
     "y": 330.5,
-    "key_raw": "b (attic)",
+    "key_raw": "b (astronaut)",
     "key": 1,
-    "key_text": "attic"
+    "key_text": "astronaut"
    },
    {
     "n": 3,
@@ -4215,9 +4211,9 @@
     ],
     "page": 33,
     "y": 380.5,
-    "key_raw": "a",
+    "key_raw": "a (celebration)",
     "key": 0,
-    "key_text": null
+    "key_text": "celebration"
    },
    {
     "n": 4,
@@ -4230,9 +4226,9 @@
     ],
     "page": 33,
     "y": 430.4,
-    "key_raw": "a (Artificial Intelligence)",
+    "key_raw": "a (blog)",
     "key": 0,
-    "key_text": "Artificial Intelligence"
+    "key_text": "blog"
    },
    {
     "n": 5,
@@ -4245,9 +4241,9 @@
     ],
     "page": 33,
     "y": 480.4,
-    "key_raw": "might (accept: may/could)",
-    "key": "might (accept: may/could)",
-    "key_text": "might (accept: may/could)"
+    "key_raw": "a (librarian)",
+    "key": 0,
+    "key_text": "librarian"
    }
   ],
   "section": null,
@@ -4269,9 +4265,9 @@
     "options": [],
     "page": 33,
     "y": 543.0,
-    "key_raw": "a (factory)",
-    "key": 0,
-    "key_text": "factory"
+    "key_raw": "will",
+    "key": "will",
+    "key_text": "will"
    },
    {
     "n": 2,
@@ -4279,9 +4275,9 @@
     "options": [],
     "page": 33,
     "y": 561.0,
-    "key_raw": "b (attic)",
-    "key": 1,
-    "key_text": "attic"
+    "key_raw": "might/may (not)",
+    "key": "might/may (not)",
+    "key_text": "might/may (not)"
    },
    {
     "n": 3,
@@ -4289,9 +4285,9 @@
     "options": [],
     "page": 33,
     "y": 579.0,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "could (accept: might/ may)",
+    "key": "could (accept: might/ may)",
+    "key_text": "could (accept: might/ may)"
    },
    {
     "n": 4,
@@ -4299,9 +4295,9 @@
     "options": [],
     "page": 33,
     "y": 597.0,
-    "key_raw": "a (Artificial Intelligence)",
-    "key": 0,
-    "key_text": "Artificial Intelligence"
+    "key_raw": "will",
+    "key": "will",
+    "key_text": "will"
    },
    {
     "n": 5,
@@ -4333,9 +4329,9 @@
     "options": [],
     "page": 33,
     "y": 645.7,
-    "key_raw": "a (factory)",
+    "key_raw": "a (journalist)",
     "key": 0,
-    "key_text": "factory"
+    "key_text": "journalist"
    },
    {
     "n": 2,
@@ -4343,9 +4339,9 @@
     "options": [],
     "page": 34,
     "y": 29.4,
-    "key_raw": "b (attic)",
+    "key_raw": "b (astronaut)",
     "key": 1,
-    "key_text": "attic"
+    "key_text": "astronaut"
    },
    {
     "n": 3,
@@ -4353,9 +4349,9 @@
     "options": [],
     "page": 34,
     "y": 47.4,
-    "key_raw": "a",
+    "key_raw": "a (celebration)",
     "key": 0,
-    "key_text": null
+    "key_text": "celebration"
    },
    {
     "n": 4,
@@ -4363,9 +4359,9 @@
     "options": [],
     "page": 34,
     "y": 65.4,
-    "key_raw": "a (Artificial Intelligence)",
+    "key_raw": "a (blog)",
     "key": 0,
-    "key_text": "Artificial Intelligence"
+    "key_text": "blog"
    },
    {
     "n": 5,
@@ -4373,9 +4369,9 @@
     "options": [],
     "page": 34,
     "y": 83.5,
-    "key_raw": "might (accept: may/could)",
-    "key": "might (accept: may/could)",
-    "key_text": "might (accept: may/could)"
+    "key_raw": "a (librarian)",
+    "key": 0,
+    "key_text": "librarian"
    }
   ],
   "section": null,
@@ -4402,9 +4398,9 @@
     ],
     "page": 34,
     "y": 114.1,
-    "key_raw": "a (factory)",
+    "key_raw": "a (manager)",
     "key": 0,
-    "key_text": "factory"
+    "key_text": "manager"
    },
    {
     "n": 2,
@@ -4417,9 +4413,9 @@
     ],
     "page": 34,
     "y": 164.1,
-    "key_raw": "b (attic)",
-    "key": 1,
-    "key_text": "attic"
+    "key_raw": "a (feelings)",
+    "key": 0,
+    "key_text": "feelings"
    },
    {
     "n": 3,
@@ -4432,9 +4428,9 @@
     ],
     "page": 34,
     "y": 214.0,
-    "key_raw": "a",
+    "key_raw": "a (scientist)",
     "key": 0,
-    "key_text": null
+    "key_text": "scientist"
    }
   ],
   "section": null,
@@ -4456,9 +4452,9 @@
     "options": [],
     "page": 34,
     "y": 276.6,
-    "key_raw": "a (factory)",
-    "key": 0,
-    "key_text": "factory"
+    "key_raw": "will",
+    "key": "will",
+    "key_text": "will"
    },
    {
     "n": 2,
@@ -4466,9 +4462,9 @@
     "options": [],
     "page": 34,
     "y": 294.6,
-    "key_raw": "b (attic)",
-    "key": 1,
-    "key_text": "attic"
+    "key_raw": "might (accept: may/could)",
+    "key": "might (accept: may/could)",
+    "key_text": "might (accept: may/could)"
    },
    {
     "n": 3,
@@ -4476,9 +4472,9 @@
     "options": [],
     "page": 34,
     "y": 312.7,
-    "key_raw": "a",
-    "key": 0,
-    "key_text": null
+    "key_raw": "could (accept: might/may)",
+    "key": "could (accept: might/may)",
+    "key_text": "could (accept: might/may)"
    }
   ],
   "section": null,
@@ -4535,9 +4531,9 @@
     ],
     "page": 34,
     "y": 443.2,
-    "key_raw": "a",
+    "key_raw": "a (patient)",
     "key": 0,
-    "key_text": null
+    "key_text": "patient"
    },
    {
     "n": 4,

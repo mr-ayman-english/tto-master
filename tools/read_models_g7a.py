@@ -68,7 +68,32 @@ def main():
             if not labels:
                 continue
             row = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
-            row['answers'].update(parse_run(t))
+            # a line that ended on its answer number ("... · 5") prints the answer below it
+            m_dangle = re.search(r'(?:^|[\s·])(\d{1,2})$', row.get('_last', '').strip())
+            if m_dangle and not ANS.match(t):
+                kk = m_dangle.group(1)
+                row['answers'][kk] = (row['answers'].get(kk, '') + ' ' + t).strip(' ·')
+            else:
+                row['answers'].update(parse_run(t))
+            row['_last'] = t
+            row['_raw'] = (row.get('_raw', '') + ' ' + t).strip()
+
+    # one cell can hold two exercises: "Extra A: 1 a (animator) ... · Extra B: 1 stage ..."
+    # parses as five answers that the second exercise then overwrites. Split such a cell into
+    # one row per printed letter.
+    expanded = []
+    for r in rows:
+        raw = r.get('_raw', '')
+        parts = re.split(r'(?:^|\s·\s|\s)(?:Extra\s+)?([A-H])\s*:\s*', raw)
+        if len(parts) >= 3:
+            for i in range(1, len(parts) - 1, 2):
+                letter, chunk = parts[i], parts[i + 1]
+                base = re.sub(r'\s+[A-H](?:\s*[–-]\s*[A-H])?$', '', r['label']).strip()
+                expanded.append({'unit': r['unit'], 'label': '%s %s' % (base, letter),
+                                 'page': r['page'], 'answers': parse_run(chunk)})
+            continue
+        expanded.append(r)
+    rows = expanded
 
     # a label that wraps ("(cloze)", "(odd one out)") belongs to the row above it
     merged = []

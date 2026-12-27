@@ -2695,7 +2695,9 @@
     "options": [],
     "page": 22,
     "y": 175.0,
-    "key_raw": null
+    "key_raw": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
+    "key": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
+    "key_text": "False (they aren't going out on Monday evening) · 5 False (Dad has had"
    },
    {
     "n": 5,
@@ -2703,9 +2705,7 @@
     "options": [],
     "page": 22,
     "y": 193.4,
-    "key_raw": "False (Dad has had",
-    "key": "False (Dad has had",
-    "key_text": "False (Dad has had"
+    "key_raw": null
    },
    {
     "n": 6,
@@ -3801,9 +3801,9 @@
     ],
     "page": 30,
     "y": 192.1,
-    "key_raw": "stage",
-    "key": "stage",
-    "key_text": "stage"
+    "key_raw": "a (animator)",
+    "key": 0,
+    "key_text": "animator"
    },
    {
     "n": 2,
@@ -3816,8 +3816,8 @@
     ],
     "page": 30,
     "y": 242.0,
-    "key_raw": "since",
-    "key": "since",
+    "key_raw": "b (since)",
+    "key": 1,
     "key_text": "since"
    },
    {
@@ -3831,9 +3831,9 @@
     ],
     "page": 30,
     "y": 292.0,
-    "key_raw": "December",
-    "key": "December",
-    "key_text": "December"
+    "key_raw": "a (am meeting)",
+    "key": 0,
+    "key_text": "am meeting"
    },
    {
     "n": 4,
@@ -3846,9 +3846,9 @@
     ],
     "page": 30,
     "y": 342.0,
-    "key_raw": "audience",
-    "key": "audience",
-    "key_text": "audience"
+    "key_raw": "a (bowling)",
+    "key": 0,
+    "key_text": "bowling"
    },
    {
     "n": 5,
@@ -3861,7 +3861,9 @@
     ],
     "page": 30,
     "y": 391.9,
-    "key_raw": null
+    "key_raw": "a (before)",
+    "key": 0,
+    "key_text": "before"
    }
   ],
   "section": null,
@@ -3869,7 +3871,7 @@
   "unit": 1,
   "letter": "A",
   "numbered_ok": true,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -3949,9 +3951,9 @@
     "options": [],
     "page": 30,
     "y": 596.5,
-    "key_raw": "May",
-    "key": "May",
-    "key_text": "May"
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
    },
    {
     "n": 2,
@@ -3969,9 +3971,9 @@
     "options": [],
     "page": 30,
     "y": 632.5,
-    "key_raw": "March",
-    "key": "March",
-    "key_text": "March"
+    "key_raw": "since",
+    "key": "since",
+    "key_text": "since"
    },
    {
     "n": 4,
@@ -3979,9 +3981,9 @@
     "options": [],
     "page": 30,
     "y": 650.5,
-    "key_raw": "summer",
-    "key": "summer",
-    "key_text": "summer"
+    "key_raw": "is performing",
+    "key": "is performing",
+    "key_text": "is performing"
    },
    {
     "n": 5,
@@ -3989,9 +3991,9 @@
     "options": [],
     "page": 31,
     "y": 29.4,
-    "key_raw": "December",
-    "key": "December",
-    "key_text": "December"
+    "key_raw": "for",
+    "key": "for",
+    "key_text": "for"
    }
   ],
   "section": null,
@@ -4013,9 +4015,9 @@
     "options": [],
     "page": 31,
     "y": 60.1,
-    "key_raw": "stage",
-    "key": "stage",
-    "key_text": "stage"
+    "key_raw": "May",
+    "key": "May",
+    "key_text": "May"
    },
    {
     "n": 2,
@@ -4023,9 +4025,9 @@
     "options": [],
     "page": 31,
     "y": 78.1,
-    "key_raw": "since",
-    "key": "since",
-    "key_text": "since"
+    "key_raw": "November",
+    "key": "November",
+    "key_text": "November"
    },
    {
     "n": 3,
@@ -4033,9 +4035,9 @@
     "options": [],
     "page": 31,
     "y": 96.1,
-    "key_raw": "December",
-    "key": "December",
-    "key_text": "December"
+    "key_raw": "March",
+    "key": "March",
+    "key_text": "March"
    },
    {
     "n": 4,
@@ -4043,9 +4045,9 @@
     "options": [],
     "page": 31,
     "y": 114.1,
-    "key_raw": "audience",
-    "key": "audience",
-    "key_text": "audience"
+    "key_raw": "summer",
+    "key": "summer",
+    "key_text": "summer"
    },
    {
     "n": 5,
@@ -4053,7 +4055,9 @@
     "options": [],
     "page": 31,
     "y": 132.1,
-    "key_raw": null
+    "key_raw": "December",
+    "key": "December",
+    "key_text": "December"
    }
   ],
   "section": null,
@@ -4061,7 +4065,7 @@
   "unit": 1,
   "letter": "D",
   "numbered_ok": true,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -4080,9 +4084,9 @@
     ],
     "page": 31,
     "y": 162.8,
-    "key_raw": "tickets",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (presenter)",
+    "key": 0,
+    "key_text": "presenter"
    },
    {
     "n": 2,
@@ -4095,9 +4099,9 @@
     ],
     "page": 31,
     "y": 212.7,
-    "key_raw": "adults",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (are going)",
+    "key": 0,
+    "key_text": "are going"
    },
    {
     "n": 3,
@@ -4110,9 +4114,9 @@
     ],
     "page": 31,
     "y": 262.7,
-    "key_raw": "much",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (since)",
+    "key": 1,
+    "key_text": "since"
    },
    {
     "n": 4,
@@ -4125,9 +4129,9 @@
     ],
     "page": 31,
     "y": 312.7,
-    "key_raw": "rials",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (3D cinema)",
+    "key": 2,
+    "key_text": "3D cinema"
    },
    {
     "n": 5,
@@ -4140,9 +4144,9 @@
     ],
     "page": 31,
     "y": 362.6,
-    "key_raw": "start",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (costume designer)",
+    "key": 0,
+    "key_text": "costume designer"
    }
   ],
   "section": null,
@@ -4151,8 +4155,7 @@
   "letter": "E",
   "numbered_ok": true,
   "keyed": 5,
-  "total": 5,
-  "noKeyBook": true
+  "total": 5
  },
  {
   "page": 31,
@@ -4826,7 +4829,9 @@
     "options": [],
     "page": 37,
     "y": 254.6,
-    "key_raw": null
+    "key_raw": "At half past eleven · 5 The penguins (penguins)",
+    "key": "At half past eleven · 5 The penguins (penguins)",
+    "key_text": "At half past eleven · 5 The penguins (penguins)"
    },
    {
     "n": 5,
@@ -4834,9 +4839,7 @@
     "options": [],
     "page": 37,
     "y": 271.2,
-    "key_raw": "The penguins (penguins)",
-    "key": "The penguins (penguins)",
-    "key_text": "The penguins (penguins)"
+    "key_raw": null
    }
   ],
   "section": 3,
@@ -5373,7 +5376,9 @@
     "options": [],
     "page": 39,
     "y": 571.6,
-    "key_raw": null
+    "key_raw": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
+    "key": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
+    "key_text": "…I will run away / I will call for help. · 5 …they will die out. (Accept any"
    },
    {
     "n": 5,
@@ -5381,9 +5386,7 @@
     "options": [],
     "page": 39,
     "y": 588.2,
-    "key_raw": "…they will die out. (Accept any",
-    "key": "…they will die out. (Accept any",
-    "key_text": "…they will die out. (Accept any"
+    "key_raw": null
    }
   ],
   "section": 5,
@@ -5482,7 +5485,9 @@
     "options": [],
     "page": 40,
     "y": 242.0,
-    "key_raw": null
+    "key_raw": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+    "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+    "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
    },
    {
     "n": 3,
@@ -5490,9 +5495,7 @@
     "options": [],
     "page": 40,
     "y": 272.6,
-    "key_raw": "Do you like cats? →",
-    "key": "Do you like cats? →",
-    "key_text": "Do you like cats? →"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -5547,9 +5550,9 @@
     "options": [],
     "page": 40,
     "y": 404.1,
-    "key_raw": "It can't be a",
-    "key": "It can't be a",
-    "key_text": "It can't be a"
+    "key_raw": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+    "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+    "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
    },
    {
     "n": 3,
@@ -5557,9 +5560,9 @@
     "options": [],
     "page": 40,
     "y": 420.7,
-    "key_raw": "Do you like cats? →",
-    "key": "Do you like cats? →",
-    "key_text": "Do you like cats? →"
+    "key_raw": "If you come with us, you'll see the oryx",
+    "key": "If you come with us, you'll see the oryx",
+    "key_text": "If you come with us, you'll see the oryx"
    },
    {
     "n": 4,

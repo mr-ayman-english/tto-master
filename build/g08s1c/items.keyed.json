@@ -3762,9 +3762,9 @@
     ],
     "page": 28,
     "y": 532.9,
-    "key_raw": "species",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (causing)",
+    "key": 0,
+    "key_text": "causing"
    },
    {
     "n": 2,
@@ -3777,9 +3777,9 @@
     ],
     "page": 28,
     "y": 582.8,
-    "key_raw": "tonnes",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (if)",
+    "key": 1,
+    "key_text": "if"
    },
    {
     "n": 3,
@@ -3792,9 +3792,9 @@
     ],
     "page": 28,
     "y": 632.8,
-    "key_raw": "soil",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (not to light)",
+    "key": 2,
+    "key_text": "not to light"
    },
    {
     "n": 4,
@@ -3807,9 +3807,9 @@
     ],
     "page": 29,
     "y": 47.6,
-    "key_raw": "switch off",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (sandstorm)",
+    "key": 1,
+    "key_text": "sandstorm"
    },
    {
     "n": 5,
@@ -3822,9 +3822,9 @@
     ],
     "page": 29,
     "y": 97.6,
-    "key_raw": "because",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (mustn't)",
+    "key": 0,
+    "key_text": "mustn't"
    }
   ],
   "section": null,
@@ -3833,8 +3833,7 @@
   "letter": "A",
   "numbered_ok": true,
   "keyed": 5,
-  "total": 5,
-  "noKeyBook": true
+  "total": 5
  },
  {
   "page": 29,
@@ -3915,9 +3914,9 @@
     "options": [],
     "page": 29,
     "y": 301.0,
-    "key_raw": "eight million tonnes",
-    "key": "eight million tonnes",
-    "key_text": "eight million tonnes"
+    "key_raw": "Huda asked where the river started",
+    "key": "Huda asked where the river started",
+    "key_text": "Huda asked where the river started"
    },
    {
     "n": 2,
@@ -3925,9 +3924,9 @@
     "options": [],
     "page": 29,
     "y": 331.5,
-    "key_raw": "two",
-    "key": "two",
-    "key_text": "two"
+    "key_raw": "Omar asked me if I had seen the sandstorm",
+    "key": "Omar asked me if I had seen the sandstorm",
+    "key_text": "Omar asked me if I had seen the sandstorm"
    },
    {
     "n": 3,
@@ -3945,9 +3944,9 @@
     "options": [],
     "page": 29,
     "y": 378.7,
-    "key_raw": "Mr",
-    "key": "Mr",
-    "key_text": "Mr"
+    "key_raw": "Mr. Ayman told us to bring our gloves for the clean-up",
+    "key": "Mr. Ayman told us to bring our gloves for the clean-up",
+    "key_text": "Mr. Ayman told us to bring our gloves for the clean-up"
    },
    {
     "n": 5,
@@ -3955,9 +3954,9 @@
     "options": [],
     "page": 29,
     "y": 409.3,
-    "key_raw": "The boy asked",
-    "key": "The boy asked",
-    "key_text": "The boy asked"
+    "key_raw": "The boy asked how many turtles there were",
+    "key": "The boy asked how many turtles there were",
+    "key_text": "The boy asked how many turtles there were"
    }
   ],
   "section": null,
@@ -3979,9 +3978,9 @@
     "options": [],
     "page": 29,
     "y": 451.8,
-    "key_raw": "species",
-    "key": "species",
-    "key_text": "species"
+    "key_raw": "eight million tonnes",
+    "key": "eight million tonnes",
+    "key_text": "eight million tonnes"
    },
    {
     "n": 2,
@@ -3989,9 +3988,9 @@
     "options": [],
     "page": 29,
     "y": 468.3,
-    "key_raw": "tonnes",
-    "key": "tonnes",
-    "key_text": "tonnes"
+    "key_raw": "two",
+    "key": "two",
+    "key_text": "two"
    },
    {
     "n": 3,
@@ -3999,9 +3998,7 @@
     "options": [],
     "page": 29,
     "y": 484.9,
-    "key_raw": "soil",
-    "key": "soil",
-    "key_text": "soil"
+    "key_raw": null
    },
    {
     "n": 4,
@@ -4009,9 +4006,7 @@
     "options": [],
     "page": 29,
     "y": 501.5,
-    "key_raw": "switch off",
-    "key": "switch off",
-    "key_text": "switch off"
+    "key_raw": null
    },
    {
     "n": 5,
@@ -4019,9 +4014,7 @@
     "options": [],
     "page": 29,
     "y": 518.1,
-    "key_raw": "because",
-    "key": "because",
-    "key_text": "because"
+    "key_raw": null
    }
   ],
   "section": null,
@@ -4029,7 +4022,7 @@
   "unit": 1,
   "letter": "D",
   "numbered_ok": true,
-  "keyed": 5,
+  "keyed": 2,
   "total": 5
  },
  {
@@ -7149,7 +7142,9 @@
     "options": [],
     "page": 51,
     "y": 567.4,
-    "key_raw": null
+    "key_raw": "could · would meet · 5 were · would invent",
+    "key": "could · would meet · 5 were · would invent",
+    "key_text": "could · would meet · 5 were · would invent"
    },
    {
     "n": 5,
@@ -7157,9 +7152,7 @@
     "options": [],
     "page": 51,
     "y": 598.0,
-    "key_raw": "were",
-    "key": "were",
-    "key_text": "were"
+    "key_raw": null
    }
   ],
   "section": 5,

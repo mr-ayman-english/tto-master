@@ -12,7 +12,9 @@
    "6": "c",
    "7": "a (nervous)",
    "8": "b (timetable)"
-  }
+  },
+  "_last": "(hiking) · 7 a (nervous) · 8 b (timetable)",
+  "_raw": "1 b (When) · 2 a (subject) · 3 b (glasses) · 4 b (taking) · 5 a (inventor) · 6 c (hiking) · 7 a (nervous) · 8 b (timetable)"
  },
  {
   "unit": "Welcome",
@@ -25,7 +27,9 @@
    "4": "design",
    "5": "stormy",
    "6": "team"
-  }
+  },
+  "_last": "1 magazine · 2 planet · 3 adventure · 4 design · 5 stormy · 6 team",
+  "_raw": "1 magazine · 2 planet · 3 adventure · 4 design · 5 stormy · 6 team"
  },
  {
   "unit": "Welcome",
@@ -46,7 +50,9 @@
   "answers": {
    "1": "b (last",
    "2": "b (write articles)"
-  }
+  },
+  "_last": "month) · 2 b (write articles)",
+  "_raw": "Salalah · English · swimming and playing the piano. MCQ: 1 b (last month) · 2 b (write articles)"
  },
  {
   "unit": "Welcome",
@@ -60,7 +66,9 @@
    "5": "a (diving)",
    "6": "a (small) notebook",
    "7": "her cousins (in Dubai)"
-  }
+  },
+  "_last": "(the wind) · 5 a (diving) · 6 a (small) notebook · 7 her cousins (in Dubai)",
+  "_raw": "1 b (Turkey) · 2 a (Turkish bread) · 3 c (the mountains near Nizwa) · 4 b (the wind) · 5 a (diving) · 6 a (small) notebook · 7 her cousins (in Dubai)"
  },
  {
   "unit": "Welcome",
@@ -75,7 +83,9 @@
    "6": "c (design)",
    "7": "b (Argentina)",
    "8": "a (take photographs)"
-  }
+  },
+  "_last": "(adventure) · 4 b (changing weather) · 5 b (two weeks ago) · 6 c (design)",
+  "_raw": "1 a (World of Wonder) · 2 b (Majid, Frank, Bayan and Emily) · 3 b (adventure) · 4 b (changing weather) · 5 b (two weeks ago) · 6 c (design)"
  },
  {
   "unit": "Welcome",
@@ -90,7 +100,9 @@
    "6": "a (will win)",
    "7": "a (play)",
    "8": "b (was doing)"
-  }
+  },
+  "_last": "going to) · 6 a (will win) · 7 a (play) · 8 b (was doing)",
+  "_raw": "1 a (goes — present simple) · 2 b (watched — past simple) · 3 b (was walking — past continuous) · 4 a (eaten — present perfect) · 5 a (are going to) · 6 a (will win) · 7 a (play) · 8 b (was doing)"
  },
  {
   "unit": "Welcome",
@@ -103,7 +115,9 @@
    "4": "How many",
    "5": "Who",
    "6": "Why"
-  }
+  },
+  "_last": "1 What · 2 Where · 3 When · 4 How many · 5 Who · 6 Why",
+  "_raw": "1 What · 2 Where · 3 When · 4 How many · 5 Who · 6 Why"
  },
  {
   "unit": "Welcome",
@@ -114,7 +128,9 @@
    "2": "When is your birthday?",
    "3": "Where do you come",
    "4": "What's your favourite sport?"
-  }
+  },
+  "_last": "from? · 4 What's your favourite sport?",
+  "_raw": "1 How old are you? · 2 When is your birthday? · 3 Where do you come from? · 4 What's your favourite sport?"
  },
  {
   "unit": "Welcome",
@@ -126,7 +142,9 @@
    "3": "NATURE",
    "4": "HOBBY",
    "5": "ADVENTURE"
-  }
+  },
+  "_last": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6",
+  "_raw": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6"
  },
  {
   "unit": "Welcome",
@@ -135,7 +153,9 @@
   "answers": {
    "7": "BIRTHDAY",
    "8": "PLANET"
-  }
+  },
+  "_last": "GLASSES · 7 BIRTHDAY · 8 PLANET",
+  "_raw": "GLASSES · 7 BIRTHDAY · 8 PLANET"
  },
  {
   "unit": "Welcome",
@@ -147,7 +167,9 @@
    "3": "a (timetable)",
    "4": "b (have lived)",
    "5": "b"
-  }
+  },
+  "_last": "1 a (How) · 2 b (started) · 3 a (timetable) · 4 b (have lived) · 5 b",
+  "_raw": "1 a (How) · 2 b (started) · 3 a (timetable) · 4 b (have lived) · 5 b"
  },
  {
   "unit": "Welcome",
@@ -159,7 +181,9 @@
    "3": "b (was watching)",
    "4": "b (collecting)",
    "5": "a"
-  }
+  },
+  "_last": "1 b (bought) · 2 a (Where) · 3 b (was watching) · 4 b (collecting) · 5 a",
+  "_raw": "1 b (bought) · 2 a (Where) · 3 b (was watching) · 4 b (collecting) · 5 a"
  },
  {
   "unit": "Welcome",
@@ -171,7 +195,9 @@
    "3": "design",
    "4": "nervous",
    "5": "planet"
-  }
+  },
+  "_last": "1 hobby · 2 team · 3 design · 4 nervous · 5 planet",
+  "_raw": "1 hobby · 2 team · 3 design · 4 nervous · 5 planet"
  },
  {
   "unit": "Welcome",
@@ -188,7 +214,9 @@
    "8": "nature",
    "9": "maths",
    "10": "the photography club"
-  }
+  },
+  "_last": "1 b (Ibri) · 2 a (three weeks ago) · 3 c (sixteen) · 4 b (a doctor) · 5 c",
+  "_raw": "1 b (Ibri) · 2 a (three weeks ago) · 3 c (sixteen) · 4 b (a doctor) · 5 c"
  },
  {
   "unit": "Welcome",
@@ -209,7 +237,9 @@
   "answers": {
    "6": "False (in the library)",
    "7": "True"
-  }
+  },
+  "_last": "· 6 False (in the library) · 7 True",
+  "_raw": "· 6 False (in the library) · 7 True"
  },
  {
   "unit": "Welcome",
@@ -219,7 +249,9 @@
    "6": "a (a heron)",
    "7": "b (the school magazine)",
    "8": "b (a wildlife photographer)"
-  }
+  },
+  "_last": "6 a (a heron) · 7 b (the school magazine) · 8 b (a wildlife photographer)",
+  "_raw": "6 a (a heron) · 7 b (the school magazine) · 8 b (a wildlife photographer)"
  },
  {
   "unit": "Unit 1",
@@ -231,7 +263,9 @@
    "3": "c (tsunami)",
    "4": "a (fossil fuels)",
    "5": "b"
-  }
+  },
+  "_last": "1 b (drought) · 2 c (recycle) · 3 c (tsunami) · 4 a (fossil fuels) · 5 b",
+  "_raw": "1 b (drought) · 2 c (recycle) · 3 c (tsunami) · 4 a (fossil fuels) · 5 b"
  },
  {
   "unit": "Unit 1",
@@ -242,7 +276,9 @@
    "2": "switch off lights",
    "3": "pick up rubbish",
    "4": "Global warming"
-  }
+  },
+  "_last": "1 habitat · 2 switch off lights · 3 pick up rubbish · 4 Global warming · 5",
+  "_raw": "1 habitat · 2 switch off lights · 3 pick up rubbish · 4 Global warming · 5"
  },
  {
   "unit": "Unit 1",
@@ -254,7 +290,9 @@
    "3": "a (emergency)",
    "4": "b (forests)",
    "5": "a"
-  }
+  },
+  "_last": "1 b (flood) · 2 a (climate change) · 3 a (emergency) · 4 b (forests) · 5 a",
+  "_raw": "1 b (flood) · 2 a (climate change) · 3 a (emergency) · 4 b (forests) · 5 a"
  },
  {
   "unit": "Unit 1",
@@ -266,7 +304,9 @@
    "3": "a (because of)",
    "4": "b (tornado)",
    "5": "c"
-  }
+  },
+  "_last": "1 a (gases) · 2 b (hailstorm) · 3 a (because of) · 4 b (tornado) · 5 c",
+  "_raw": "1 a (gases) · 2 b (hailstorm) · 3 a (because of) · 4 b (tornado) · 5 c"
  },
  {
   "unit": "Unit 1",
@@ -278,7 +318,9 @@
    "3": "b",
    "4": "b",
    "5": "b"
-  }
+  },
+  "_last": "1 b · 2 c · 3 b · 4 b · 5 b",
+  "_raw": "1 b · 2 c · 3 b · 4 b · 5 b"
  },
  {
   "unit": "Unit 1",
@@ -290,7 +332,9 @@
    "3": "b",
    "4": "free plastic bags",
    "5": "Birds"
-  }
+  },
+  "_last": "1 b · 2 c · 3 b · 4 free plastic bags · 5 Birds",
+  "_raw": "1 b · 2 c · 3 b · 4 free plastic bags · 5 Birds"
  },
  {
   "unit": "Unit 1",
@@ -302,7 +346,9 @@
    "3": "b",
    "4": "b",
    "5": "b"
-  }
+  },
+  "_last": "1 b · 2 a · 3 b · 4 b · 5 b",
+  "_raw": "1 b · 2 a · 3 b · 4 b · 5 b"
  },
  {
   "unit": "Unit 1",
@@ -316,7 +362,9 @@
    "5": "False (small pieces can kill fish and are dangerous to",
    "6": "True",
    "7": "False (plastic should NEVER end up in the"
-  }
+  },
+  "_last": "turtles and seals) · 6 True · 7 False (plastic should NEVER end up in the",
+  "_raw": "1 True · 2 True · 3 False (we make twenty times MORE than 50 years ago) · 4 True · 5 False (small pieces can kill fish and are dangerous to turtles and seals) · 6 True · 7 False (plastic should NEVER end up in the"
  },
  {
   "unit": "Unit 1",
@@ -328,7 +376,9 @@
    "3": "c (needn't)",
    "4": "b (need to)",
    "5": "d (shouldn't)"
-  }
+  },
+  "_last": "1 a (mustn't) · 2 b (must) · 3 c (needn't) · 4 b (need to) · 5 d (shouldn't)",
+  "_raw": "1 a (mustn't) · 2 b (must) · 3 c (needn't) · 4 b (need to) · 5 d (shouldn't)"
  },
  {
   "unit": "Unit 1",
@@ -340,7 +390,9 @@
    "3": "Sara asked how much plastic went into the",
    "4": "The boys asked if they could help the turtles",
    "5": "Ali asked when"
-  }
+  },
+  "_last": "sea. · 4 The boys asked if they could help the turtles. · 5 Ali asked when",
+  "_raw": "1 The teacher asked us where the leopards lived. · 2 Mum asked me if I had recycled the bottles. · 3 Sara asked how much plastic went into the sea. · 4 The boys asked if they could help the turtles. · 5 Ali asked when"
  },
  {
   "unit": "Unit 1",
@@ -352,7 +404,9 @@
    "3": "The teacher told us to put",
    "4": "Grandma told me not to waste water",
    "5": "Mr"
-  }
+  },
+  "_last": "our litter in the bin. · 4 Grandma told me not to waste water. · 5 Mr.",
+  "_raw": "1 Dad told us to close the windows before the storm. · 2 The officer told the children not to touch the baby turtles. · 3 The teacher told us to put our litter in the bin. · 4 Grandma told me not to waste water. · 5 Mr."
  },
  {
   "unit": "Unit 1",
@@ -362,7 +416,9 @@
    "1": "a",
    "2": "b",
    "3": "a"
-  }
+  },
+  "_last": "1 a · 2 b · 3 a",
+  "_raw": "1 a · 2 b · 3 a"
  },
  {
   "unit": "Unit 1",
@@ -370,7 +426,9 @@
   "page": 111,
   "answers": {
    "1": "drought (the others are wind/water events that happen suddenly; a"
-  }
+  },
+  "_last": "1 drought (the others are wind/water events that happen suddenly; a",
+  "_raw": "1 drought (the others are wind/water events that happen suddenly; a"
  },
  {
   "unit": "Unit 1",
@@ -380,7 +438,9 @@
    "2": "waste energy (the others help the",
    "3": "jellyfish (the others are natural disasters)",
    "4": "yesterday (the"
-  }
+  },
+  "_last": "planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the",
+  "_raw": "drought is a long dry period) · 2 waste energy (the others help the planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the"
  },
  {
   "unit": "Unit 1",
@@ -397,7 +457,9 @@
    "8": "must",
    "9": "waste",
    "10": "plant"
-  }
+  },
+  "_last": "8 must · 9 waste · 10 plant",
+  "_raw": "others are modal verbs) · 5 habitat (the others are large numbers) 1 b · 2 c · 3 b · 4 c · 5 b · 6 sandstorm (accept: cyclone/storm) · 7 because · 8 must · 9 waste · 10 plant"
  },
  {
   "unit": "Unit 1",
@@ -414,7 +476,9 @@
    "8": "(in) tanks",
    "9": "short",
    "10": "climate change"
-  }
+  },
+  "_last": "(showers) · 10 climate change",
+  "_raw": "1 b · 2 b · 3 b · 4 c · 5 b · 6 leaking taps · 7 the tap · 8 (in) tanks · 9 short (showers) · 10 climate change"
  },
  {
   "unit": "Unit 1",
@@ -426,7 +490,9 @@
    "3": "b",
    "4": "b",
    "5": "b"
-  }
+  },
+  "_last": "1 a · 2 a · 3 b · 4 b · 5 b",
+  "_raw": "1 a · 2 a · 3 b · 4 b · 5 b"
  },
  {
   "unit": "Unit 1",
@@ -438,7 +504,9 @@
    "3": "c",
    "4": "a",
    "5": "b"
-  }
+  },
+  "_last": "1 b · 2 b · 3 c · 4 a · 5 b",
+  "_raw": "1 b · 2 b · 3 c · 4 a · 5 b"
  },
  {
   "unit": "Unit 1",
@@ -447,11 +515,25 @@
   "answers": {
    "6": "True",
    "7": "True"
+  },
+  "_last": "showers) · 6 True · 7 True",
+  "_raw": "showers) · 6 True · 7 True"
+ },
+ {
+  "unit": "Unit 1",
+  "label": "Keep Practising A",
+  "page": 111,
+  "answers": {
+   "1": "a (causing)",
+   "2": "b (if)",
+   "3": "c (not to light)",
+   "4": "b (sandstorm)",
+   "5": "a (mustn't)"
   }
  },
  {
   "unit": "Unit 1",
-  "label": "Keep Practising",
+  "label": "Keep Practising B",
   "page": 111,
   "answers": {
    "1": "species",
@@ -463,14 +545,23 @@
  },
  {
   "unit": "Unit 1",
-  "label": "Keep Practising C–D",
+  "label": "Keep Practising C",
+  "page": 112,
+  "answers": {
+   "1": "Huda asked where the river started",
+   "2": "Omar asked me if I had seen the sandstorm",
+   "3": "The guide told us not to pick the flowers",
+   "4": "Mr. Ayman told us to bring our gloves for the clean-up",
+   "5": "The boy asked how many turtles there were"
+  }
+ },
+ {
+  "unit": "Unit 1",
+  "label": "Keep Practising D",
   "page": 112,
   "answers": {
    "1": "eight million tonnes",
-   "2": "two",
-   "3": "The guide told us not to pick the flowers",
-   "4": "Mr",
-   "5": "The boy asked"
+   "2": "two"
   }
  },
  {
@@ -481,7 +572,9 @@
    "3": "one thousand five hundred students",
    "4": "sixty-three",
    "5": "twenty fifty"
-  }
+  },
+  "_last": "bags · 5 twenty fifty",
+  "_raw": "hundred leopards · 3 one thousand five hundred students · 4 sixty-three bags · 5 twenty fifty"
  },
  {
   "unit": "Unit 2",
@@ -493,7 +586,9 @@
    "3": "b (brochure)",
    "4": "c (bay)",
    "5": "a (equipment)"
-  }
+  },
+  "_last": "1 a (abseiling) · 2 b (sunset) · 3 b (brochure) · 4 c (bay) · 5 a (equipment)",
+  "_raw": "1 a (abseiling) · 2 b (sunset) · 3 b (brochure) · 4 c (bay) · 5 a (equipment)"
  },
  {
   "unit": "Unit 2",
@@ -505,7 +600,9 @@
    "3": "compass",
    "4": "tide",
    "5": "cliff"
-  }
+  },
+  "_last": "1 tent · 2 helmet · 3 compass · 4 tide · 5 cliff",
+  "_raw": "1 tent · 2 helmet · 3 compass · 4 tide · 5 cliff"
  },
  {
   "unit": "Unit 2",
@@ -517,7 +614,9 @@
    "3": "a (scenery)",
    "4": "b (campsite)",
    "5": "a"
-  }
+  },
+  "_last": "1 a (sandboarding) · 2 b (sunrise) · 3 a (scenery) · 4 b (campsite) · 5 a",
+  "_raw": "1 a (sandboarding) · 2 b (sunrise) · 3 a (scenery) · 4 b (campsite) · 5 a"
  },
  {
   "unit": "Unit 2",
@@ -529,7 +628,9 @@
    "3": "c",
    "4": "b (six)",
    "5": "b"
-  }
+  },
+  "_last": "1 a · 2 b · 3 c · 4 b (six) · 5 b",
+  "_raw": "1 a · 2 b · 3 c · 4 b (six) · 5 b"
  },
  {
   "unit": "Unit 2",
@@ -541,7 +642,9 @@
    "3": "b (Thursday afternoon)",
    "4": "From",
    "5": "(Do) an extreme sport — accept “an extreme sport”"
-  }
+  },
+  "_last": "the hill · 5 (Do) an extreme sport — accept “an extreme sport”",
+  "_raw": "1 b (rock climbing) · 2 c (a torch) · 3 b (Thursday afternoon) · 4 From the hill · 5 (Do) an extreme sport — accept “an extreme sport”"
  },
  {
   "unit": "Unit 2",
@@ -553,7 +656,9 @@
    "3": "c",
    "4": "b (nine)",
    "5": "c (the water and fruit)"
-  }
+  },
+  "_last": "1 b (mountain biking) · 2 b · 3 c · 4 b (nine) · 5 c (the water and fruit)",
+  "_raw": "1 b (mountain biking) · 2 b · 3 c · 4 b (nine) · 5 c (the water and fruit)"
  },
  {
   "unit": "Unit 2",
@@ -568,7 +673,9 @@
    "6": "b (expert",
    "7": "c (the Salalah Mountains)",
    "8": "b (the Antarctic)"
-  }
+  },
+  "_last": "climbers) · 7 c (the Salalah Mountains) · 8 b (the Antarctic)",
+  "_raw": "1 b · 2 c (Oman) · 3 a (small) · 4 d (Australia) · 5 a (Oman) · 6 b (expert climbers) · 7 c (the Salalah Mountains) · 8 b (the Antarctic)"
  },
  {
   "unit": "Unit 2",
@@ -580,7 +687,9 @@
    "3": "b (herself)",
    "4": "b (myself)",
    "5": "a (itself)"
-  }
+  },
+  "_last": "1 b (myself) · 2 a (themselves) · 3 b (herself) · 4 b (myself) · 5 a (itself)",
+  "_raw": "1 b (myself) · 2 a (themselves) · 3 b (herself) · 4 b (myself) · 5 a (itself)"
  },
  {
   "unit": "Unit 2",
@@ -592,7 +701,9 @@
    "3": "yourselves",
    "4": "herself",
    "5": "myself"
-  }
+  },
+  "_last": "1 ourselves · 2 himself · 3 yourselves · 4 herself · 5 myself",
+  "_raw": "1 ourselves · 2 himself · 3 yourselves · 4 herself · 5 myself"
  },
  {
   "unit": "Unit 2",
@@ -604,7 +715,9 @@
    "3": "had started",
    "4": "had packed",
    "5": "had climbed"
-  }
+  },
+  "_last": "1 had eaten · 2 had fallen · 3 had started · 4 had packed · 5 had climbed",
+  "_raw": "1 had eaten · 2 had fallen · 3 had started · 4 had packed · 5 had climbed"
  },
  {
   "unit": "Unit 2",
@@ -616,7 +729,9 @@
    "3": "After they had paraglided, they ate",
    "4": "After I had walked up the hill, I saw the bay",
    "5": "After she had"
-  }
+  },
+  "_last": "lunch. · 4 After I had walked up the hill, I saw the bay. · 5 After she had",
+  "_raw": "1 After we had watched the sunset, we went to bed. · 2 After he had finished his game, he went home. · 3 After they had paraglided, they ate lunch. · 4 After I had walked up the hill, I saw the bay. · 5 After she had"
  },
  {
   "unit": "Unit 2",
@@ -628,7 +743,9 @@
    "3": "I think we should",
    "4": "I'd rather",
    "5": "Would you prefer"
-  }
+  },
+  "_last": "1 Would you rather · 2 I'd prefer to · 3 I think we should · 4 I'd rather",
+  "_raw": "1 Would you rather · 2 I'd prefer to · 3 I think we should · 4 I'd rather"
  },
  {
   "unit": "Unit 2",
@@ -640,7 +757,9 @@
    "3": "After we had eaten lunch, we went caving",
    "4": "They",
    "5": "Before the trip, I had"
-  }
+  },
+  "_last": "taught themselves to dive last summer. · 5 Before the trip, I had",
+  "_raw": "1 I hurt myself when I fell off my bike. · 2 She enjoyed herself at the adventure park. · 3 After we had eaten lunch, we went caving. · 4 They taught themselves to dive last summer. · 5 Before the trip, I had"
  },
  {
   "unit": "Unit 2",
@@ -652,7 +771,9 @@
    "2": "Would you rather watch the sunrise or the sunset?",
    "3": "Would you rather camp in a wood or",
    "4": "Would you rather try"
-  }
+  },
+  "_last": "beside a bay? → I'd rather camp beside a bay. · 4 Would you rather try",
+  "_raw": "packed my bag yesterday. · 6 We looked at ourselves in the photo of Sample answers: 1 Would you rather go diving or go caving? → I'd rather go diving. · 2 Would you rather watch the sunrise or the sunset? → I'd rather watch the sunset. · 3 Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay. · 4 Would you rather try"
  },
  {
   "unit": "Unit 2",
@@ -669,7 +790,9 @@
    "8": "had finished",
    "9": "bay",
    "10": "Would you prefer to go diving?"
-  }
+  },
+  "_last": "10 Would you prefer to go diving?",
+  "_raw": "1 b · 2 c · 3 a · 4 b · 5 a · 6 themselves · 7 sea ice · 8 had finished · 9 bay · 10 Would you prefer to go diving?"
  },
  {
   "unit": "Unit 2",
@@ -685,7 +808,9 @@
    "7": "A bit nervous",
    "8": "Gentle and slow",
    "9": "A"
-  }
+  },
+  "_last": "· 5 c (it rained) · 6 In the south · 7 A bit nervous · 8 Gentle and slow · 9 A",
+  "_raw": "1 b (his uncle) · 2 c (horse riding) · 3 b (second) · 4 b (helmets and ropes) · 5 c (it rained) · 6 In the south · 7 A bit nervous · 8 Gentle and slow · 9 A"
  },
  {
   "unit": "Unit 2",
@@ -698,7 +823,9 @@
    "3": "b (paragliding)",
    "4": "a (expert)",
    "5": "b"
-  }
+  },
+  "_last": "1 a (helmet) · 2 b (valley) · 3 b (paragliding) · 4 a (expert) · 5 b",
+  "_raw": "small museum · 10 Diving 1 a (helmet) · 2 b (valley) · 3 b (paragliding) · 4 a (expert) · 5 b"
  },
  {
   "unit": "Unit 2",
@@ -709,7 +836,9 @@
    "2": "ourselves",
    "3": "had finished",
    "4": "had not seen (hadn't seen)"
-  }
+  },
+  "_last": "1 herself · 2 ourselves · 3 had finished · 4 had not seen (hadn't seen) · 5",
+  "_raw": "1 herself · 2 ourselves · 3 had finished · 4 had not seen (hadn't seen) · 5"
  },
  {
   "unit": "Unit 2",
@@ -722,7 +851,9 @@
    "4": "True",
    "5": "False",
    "6": "False (he waited at the"
-  }
+  },
+  "_last": "(she climbed slowly; her hands were shaking) · 6 False (he waited at the",
+  "_raw": "1 True · 2 False (she had only climbed indoors) · 3 True · 4 True · 5 False (she climbed slowly; her hands were shaking) · 6 False (he waited at the"
  },
  {
   "unit": "Unit 2",
@@ -737,7 +868,9 @@
    "5": "b (China)",
    "6": "c",
    "8": "a (1893)"
-  }
+  },
+  "_last": "(nine metres) · 7 d (their bike) · 8 a (1893)",
+  "_raw": "top) · 7 True 1 b · 2 c (the UK) · 3 a (puck) · 4 b (fifteen minutes) · 5 b (China) · 6 c (nine metres) · 7 d (their bike) · 8 a (1893)"
  },
  {
   "unit": "Unit 2",
@@ -745,7 +878,9 @@
   "page": 117,
   "answers": {
    "00": "words"
-  }
+  },
+  "_last": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
+  "_raw": "used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
  },
  {
   "unit": "Unit 3",
@@ -757,7 +892,9 @@
    "3": "c (on sale)",
    "4": "a (shop assistant)",
    "5": "d (second-"
-  }
+  },
+  "_last": "1 a (till) · 2 b (receipt) · 3 c (on sale) · 4 a (shop assistant) · 5 d (second-",
+  "_raw": "1 a (till) · 2 b (receipt) · 3 c (on sale) · 4 a (shop assistant) · 5 d (second-"
  },
  {
   "unit": "Unit 3",
@@ -769,7 +906,9 @@
    "3": "contactless",
    "4": "exchange",
    "5": "customer"
-  }
+  },
+  "_last": "1 queue · 2 refund · 3 contactless · 4 exchange · 5 customer",
+  "_raw": "1 queue · 2 refund · 3 contactless · 4 exchange · 5 customer"
  },
  {
   "unit": "Unit 3",
@@ -781,7 +920,9 @@
    "3": "c (discount)",
    "4": "a (price)",
    "5": "b (afford)"
-  }
+  },
+  "_last": "1 a (save) · 2 b (on sale) · 3 c (discount) · 4 a (price) · 5 b (afford)",
+  "_raw": "1 a (save) · 2 b (on sale) · 3 c (discount) · 4 a (price) · 5 b (afford)"
  },
  {
   "unit": "Unit 3",
@@ -793,7 +934,9 @@
    "3": "b (borrow)",
    "4": "a (earns)",
    "5": "d (principal)"
-  }
+  },
+  "_last": "1 a (donate) · 2 c (rich) · 3 b (borrow) · 4 a (earns) · 5 d (principal)",
+  "_raw": "1 a (donate) · 2 c (rich) · 3 b (borrow) · 4 a (earns) · 5 d (principal)"
  },
  {
   "unit": "Unit 3",
@@ -805,7 +948,9 @@
    "3": "b",
    "4": "b",
    "5": "c"
-  }
+  },
+  "_last": "1 a · 2 b · 3 b · 4 b · 5 c",
+  "_raw": "1 a · 2 b · 3 b · 4 b · 5 c"
  },
  {
   "unit": "Unit 3",
@@ -817,7 +962,9 @@
    "3": "b",
    "4": "dark blue, (size) medium",
    "5": "a (one) button"
-  }
+  },
+  "_last": "1 a · 2 c · 3 b · 4 dark blue, (size) medium · 5 a (one) button",
+  "_raw": "1 a · 2 c · 3 b · 4 dark blue, (size) medium · 5 a (one) button"
  },
  {
   "unit": "Unit 3",
@@ -829,7 +976,9 @@
    "3": "b",
    "4": "c",
    "5": "d"
-  }
+  },
+  "_last": "1 a · 2 c · 3 b · 4 c · 5 d",
+  "_raw": "1 a · 2 c · 3 b · 4 c · 5 d"
  },
  {
   "unit": "Unit 3",
@@ -843,7 +992,9 @@
    "5": "False (she loves",
    "6": "True",
    "7": "True"
-  }
+  },
+  "_last": "1 True · 2 False (the present is for her mother) · 3 False (she won't have",
+  "_raw": "1 True · 2 False (the present is for her mother) · 3 False (she won't have"
  },
  {
   "unit": "Unit 3",
@@ -855,7 +1006,9 @@
    "3": "b (ask — zero)",
    "4": "a (can send —",
    "5": "c (don't)"
-  }
+  },
+  "_last": "zero) · 5 c (don't)",
+  "_raw": "1 a (heat — zero) · 2 a (rains — first) · 3 b (ask — zero) · 4 a (can send — zero) · 5 c (don't)"
  },
  {
   "unit": "Unit 3",
@@ -865,8 +1018,10 @@
    "1": "had",
    "2": "were",
    "3": "would donate",
-   "5": "were"
-  }
+   "4": "could · would meet · 5 were · would invent"
+  },
+  "_last": "could · would meet · 5 were · would invent",
+  "_raw": "1 had · would travel · 2 were · would listen · 3 would donate · won · 4 could · would meet · 5 were · would invent"
  },
  {
   "unit": "Unit 3",
@@ -878,7 +1033,9 @@
    "3": "by himself",
    "4": "by herself",
    "5": "by themselves"
-  }
+  },
+  "_last": "1 by myself · 2 by yourself · 3 by himself · 4 by herself · 5 by themselves",
+  "_raw": "1 by myself · 2 by yourself · 3 by himself · 4 by herself · 5 by themselves"
  },
  {
   "unit": "Unit 3",
@@ -888,7 +1045,9 @@
    "1": "have a complaint about",
    "2": "sorry",
    "3": "have a refund"
-  }
+  },
+  "_last": "1 have a complaint about · 2 sorry · 3 have a refund",
+  "_raw": "1 have a complaint about · 2 sorry · 3 have a refund"
  },
  {
   "unit": "Unit 3",
@@ -899,7 +1058,9 @@
    "2": "has",
    "3": "were",
    "4": "boils"
-  }
+  },
+  "_last": "1 order · will arrive · 2 has · buy · 3 were · would start · 4 boils · heat · 5",
+  "_raw": "1 order · will arrive · 2 has · buy · 3 were · would start · 4 boils · heat · 5"
  },
  {
   "unit": "Unit 3",
@@ -915,7 +1076,9 @@
    "7": "cash",
    "8": "bank card",
    "9": "assistant"
-  }
+  },
+  "_last": "1 a · 2 b · 3 c · 4 b · 5 a · 6 sale · 7 cash · 8 bank card · 9 assistant · 10",
+  "_raw": "1 a · 2 b · 3 c · 4 b · 5 a · 6 sale · 7 cash · 8 bank card · 9 assistant · 10"
  },
  {
   "unit": "Unit 3",
@@ -932,7 +1095,9 @@
    "8": "three rials",
    "9": "a bell",
    "10": "a helmet and lights"
-  }
+  },
+  "_last": "eight rials · 8 three rials · 9 a bell · 10 a helmet and lights",
+  "_raw": "1 b (green) · 2 c (95) · 3 b (half) · 4 a · 5 c (85) · 6 three rials · 7 eighty- eight rials · 8 three rials · 9 a bell · 10 a helmet and lights"
  },
  {
   "unit": "Unit 3",
@@ -944,7 +1109,9 @@
    "3": "c (queue)",
    "4": "a (receipt)",
    "5": "b (exchange)"
-  }
+  },
+  "_last": "1 a (bargain) · 2 a (afford) · 3 c (queue) · 4 a (receipt) · 5 b (exchange)",
+  "_raw": "1 a (bargain) · 2 a (afford) · 3 c (queue) · 4 a (receipt) · 5 b (exchange)"
  },
  {
   "unit": "Unit 3",
@@ -956,7 +1123,9 @@
    "3": "herself",
    "4": "boils",
    "5": "would wish"
-  }
+  },
+  "_last": "1 will stay · 2 were · 3 herself · 4 boils · 5 would wish",
+  "_raw": "1 will stay · 2 were · 3 herself · 4 boils · 5 would wish"
  },
  {
   "unit": "Unit 3",
@@ -970,7 +1139,9 @@
    "5": "False (second-hand books)",
    "6": "True",
    "7": "True"
-  }
+  },
+  "_last": "(everybody pays in cash) · 5 False (second-hand books) · 6 True · 7 True",
+  "_raw": "1 True · 2 False (nothing comes from far away) · 3 True · 4 False (everybody pays in cash) · 5 False (second-hand books) · 6 True · 7 True"
  },
  {
   "unit": "Unit 3",
@@ -985,7 +1156,9 @@
    "6": "b",
    "7": "b",
    "8": "c"
-  }
+  },
+  "_last": "1 b · 2 b · 3 b · 4 c · 5 a · 6 b · 7 b · 8 c",
+  "_raw": "1 b · 2 b · 3 b · 4 c · 5 a · 6 b · 7 b · 8 c"
  },
  {
   "unit": "Unit 3",
@@ -993,7 +1166,9 @@
   "page": 122,
   "answers": {
    "00": "words"
-  }
+  },
+  "_last": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words",
+  "_raw": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words"
  },
  {
   "unit": "Unit 3",
@@ -1001,7 +1176,9 @@
   "page": 124,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1009,7 +1186,9 @@
   "page": 124,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1017,7 +1196,9 @@
   "page": 124,
   "answers": {
    "10": "marks)"
-  }
+  },
+  "_last": "(10 marks)",
+  "_raw": "(10 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1025,7 +1206,9 @@
   "page": 124,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1033,7 +1216,9 @@
   "page": 125,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1041,7 +1226,9 @@
   "page": 126,
   "answers": {
    "21": "words)"
-  }
+  },
+  "_last": "(121 words)",
+  "_raw": "(121 words)"
  },
  {
   "unit": "Unit 3",
@@ -1049,7 +1236,9 @@
   "page": 126,
   "answers": {
    "23": "words)"
-  }
+  },
+  "_last": "(123 words)",
+  "_raw": "(123 words)"
  },
  {
   "unit": "Unit 3",
@@ -1057,7 +1246,9 @@
   "page": 128,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1065,7 +1256,9 @@
   "page": 128,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1073,7 +1266,9 @@
   "page": 128,
   "answers": {
    "10": "marks)"
-  }
+  },
+  "_last": "(10 marks)",
+  "_raw": "(10 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1081,7 +1276,9 @@
   "page": 128,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1089,7 +1286,9 @@
   "page": 129,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1097,7 +1296,9 @@
   "page": 130,
   "answers": {
    "18": "words)"
-  }
+  },
+  "_last": "(118 words)",
+  "_raw": "(118 words)"
  },
  {
   "unit": "Unit 3",
@@ -1105,7 +1306,9 @@
   "page": 131,
   "answers": {
    "09": "words)"
-  }
+  },
+  "_last": "(109 words)",
+  "_raw": "(109 words)"
  },
  {
   "unit": "Unit 3",
@@ -1113,7 +1316,9 @@
   "page": 132,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1121,7 +1326,9 @@
   "page": 132,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1129,7 +1336,9 @@
   "page": 132,
   "answers": {
    "10": "marks)"
-  }
+  },
+  "_last": "(10 marks)",
+  "_raw": "(10 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1137,7 +1346,9 @@
   "page": 132,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1145,7 +1356,9 @@
   "page": 133,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1153,7 +1366,9 @@
   "page": 134,
   "answers": {
    "28": "words)"
-  }
+  },
+  "_last": "(128 words)",
+  "_raw": "(128 words)"
  },
  {
   "unit": "Unit 3",
@@ -1161,7 +1376,9 @@
   "page": 134,
   "answers": {
    "17": "words)"
-  }
+  },
+  "_last": "(117 words)",
+  "_raw": "(117 words)"
  },
  {
   "unit": "Unit 3",
@@ -1169,7 +1386,9 @@
   "page": 136,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1177,7 +1396,9 @@
   "page": 136,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1185,7 +1406,9 @@
   "page": 136,
   "answers": {
    "10": "marks)"
-  }
+  },
+  "_last": "(10 marks)",
+  "_raw": "(10 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1193,7 +1416,9 @@
   "page": 136,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1201,7 +1426,9 @@
   "page": 137,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1209,7 +1436,9 @@
   "page": 138,
   "answers": {
    "24": "words)"
-  }
+  },
+  "_last": "(124 words)",
+  "_raw": "(124 words)"
  },
  {
   "unit": "Unit 3",
@@ -1217,7 +1446,9 @@
   "page": 139,
   "answers": {
    "14": "words)"
-  }
+  },
+  "_last": "(114 words)",
+  "_raw": "(114 words)"
  },
  {
   "unit": "Unit 3",
@@ -1225,7 +1456,9 @@
   "page": 140,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1233,7 +1466,9 @@
   "page": 140,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1241,7 +1476,9 @@
   "page": 140,
   "answers": {
    "10": "marks)"
-  }
+  },
+  "_last": "(10 marks)",
+  "_raw": "(10 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1249,7 +1486,9 @@
   "page": 140,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  },
  {
   "unit": "Unit 3",
@@ -1257,6 +1496,8 @@
   "page": 141,
   "answers": {
    "5": "marks)"
-  }
+  },
+  "_last": "(5 marks)",
+  "_raw": "(5 marks)"
  }
 ]

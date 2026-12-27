@@ -1824,13 +1824,13 @@
       },
       {
        "n": 4,
-       "stem": "The family went out on Monday evening."
+       "stem": "The family went out on Monday evening.",
+       "key": "False (they aren't going out on Monday evening) · 5 False (Dad has had",
+       "key_text": "False (they aren't going out on Monday evening) · 5 False (Dad has had"
       },
       {
        "n": 5,
-       "stem": "Dad bought the Opera House tickets in December.",
-       "key": "False (Dad has had",
-       "key_text": "False (Dad has had"
+       "stem": "Dad bought the Opera House tickets in December."
       },
       {
        "n": 6,
@@ -2527,8 +2527,8 @@
       {
        "n": 1,
        "stem": "He has played in the band _______ three years.",
-       "key": "May",
-       "key_text": "May"
+       "key": "for",
+       "key_text": "for"
       },
       {
        "n": 2,
@@ -2539,20 +2539,20 @@
       {
        "n": 3,
        "stem": "I haven't visited the circus _______ I was a child.",
-       "key": "March",
-       "key_text": "March"
+       "key": "since",
+       "key_text": "since"
       },
       {
        "n": 4,
        "stem": "She _______ (perform) at the festival tonight.",
-       "key": "summer",
-       "key_text": "summer"
+       "key": "is performing",
+       "key_text": "is performing"
       },
       {
        "n": 5,
        "stem": "They have lived here _______ a long time.",
-       "key": "December",
-       "key_text": "December"
+       "key": "for",
+       "key_text": "for"
       }
      ]
     },
@@ -2574,8 +2574,8 @@
         "presenter",
         "adult"
        ],
-       "key": "stage",
-       "key_text": "stage"
+       "key": 0,
+       "key_text": "animator"
       },
       {
        "n": 2,
@@ -2586,7 +2586,7 @@
         "ago",
         "until"
        ],
-       "key": "since",
+       "key": 1,
        "key_text": "since"
       },
       {
@@ -2598,8 +2598,8 @@
         "met tomorrow",
         "meet yesterday"
        ],
-       "key": "December",
-       "key_text": "December"
+       "key": 0,
+       "key_text": "am meeting"
       },
       {
        "n": 4,
@@ -2610,8 +2610,8 @@
         "safari",
         "soft"
        ],
-       "key": "audience",
-       "key_text": "audience"
+       "key": 0,
+       "key_text": "bowling"
       },
       {
        "n": 5,
@@ -2621,7 +2621,9 @@
         "after",
         "between",
         "under"
-       ]
+       ],
+       "key": 0,
+       "key_text": "before"
       }
      ]
     },
@@ -2676,30 +2678,32 @@
       {
        "n": 1,
        "stem": "June comes after _______",
-       "key": "stage",
-       "key_text": "stage"
+       "key": "May",
+       "key_text": "May"
       },
       {
        "n": 2,
        "stem": "October comes before _______",
-       "key": "since",
-       "key_text": "since"
+       "key": "November",
+       "key_text": "November"
       },
       {
        "n": 3,
        "stem": "The month between February and April is _______",
-       "key": "December",
-       "key_text": "December"
+       "key": "March",
+       "key_text": "March"
       },
       {
        "n": 4,
        "stem": "August is in the season of _______",
-       "key": "audience",
-       "key_text": "audience"
+       "key": "summer",
+       "key_text": "summer"
       },
       {
        "n": 5,
-       "stem": "The month after November is _______"
+       "stem": "The month after November is _______",
+       "key": "December",
+       "key_text": "December"
       }
      ]
     },
@@ -2776,7 +2780,9 @@
         "clown",
         "ticket",
         "audience"
-       ]
+       ],
+       "key": 0,
+       "key_text": "presenter"
       },
       {
        "n": 2,
@@ -2786,7 +2792,9 @@
         "goes",
         "went next week",
         "go yesterday"
-       ]
+       ],
+       "key": 0,
+       "key_text": "are going"
       },
       {
        "n": 3,
@@ -2796,7 +2804,9 @@
         "since",
         "ago",
         "until"
-       ]
+       ],
+       "key": 1,
+       "key_text": "since"
       },
       {
        "n": 4,
@@ -2806,7 +2816,9 @@
         "ice rink",
         "3D cinema",
         "safari park"
-       ]
+       ],
+       "key": 2,
+       "key_text": "3D cinema"
       },
       {
        "n": 5,
@@ -2816,11 +2828,11 @@
         "sound editor",
         "camera operator",
         "writer"
-       ]
+       ],
+       "key": 0,
+       "key_text": "costume designer"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "1.box31_9",
@@ -3279,13 +3291,13 @@
       },
       {
        "n": 4,
-       "stem": "What time do the monkeys get their food?"
+       "stem": "What time do the monkeys get their food?",
+       "key": "At half past eleven · 5 The penguins (penguins)",
+       "key_text": "At half past eleven · 5 The penguins (penguins)"
       },
       {
        "n": 5,
-       "stem": "Which animals can you watch at two o'clock?",
-       "key": "The penguins (penguins)",
-       "key_text": "The penguins (penguins)"
+       "stem": "Which animals can you watch at two o'clock?"
       }
      ],
      "audio": true,
@@ -3562,13 +3574,13 @@
       },
       {
        "n": 4,
-       "stem": "If I see a snake near my house, I _______ ."
+       "stem": "If I see a snake near my house, I _______ .",
+       "key": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
+       "key_text": "…I will run away / I will call for help. · 5 …they will die out. (Accept any"
       },
       {
        "n": 5,
-       "stem": "If we don't look after wild animals, they _______ .",
-       "key": "…they will die out. (Accept any",
-       "key_text": "…they will die out. (Accept any"
+       "stem": "If we don't look after wild animals, they _______ ."
       }
      ]
     },
@@ -3630,13 +3642,13 @@
       },
       {
        "n": 2,
-       "stem": "(crocodiles) _______ →"
+       "stem": "(crocodiles) _______ →",
+       "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+       "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
       },
       {
        "n": 3,
-       "stem": "(cats) _______ → _______",
-       "key": "Do you like cats? →",
-       "key_text": "Do you like cats? →"
+       "stem": "(cats) _______ → _______"
       },
       {
        "n": 4,
@@ -3664,14 +3676,14 @@
       {
        "n": 2,
        "stem": "It can be a fish. Fish don't live in trees.",
-       "key": "It can't be a",
-       "key_text": "It can't be a"
+       "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+       "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
       },
       {
        "n": 3,
        "stem": "If you will come with us, you'll see the oryx.",
-       "key": "Do you like cats? →",
-       "key_text": "Do you like cats? →"
+       "key": "If you come with us, you'll see the oryx",
+       "key_text": "If you come with us, you'll see the oryx"
       },
       {
        "n": 4,
