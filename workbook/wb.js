@@ -120,7 +120,8 @@
     if (picGrid) html += '<div class="picgrid">';
     ex.items.forEach(function (it, idx) {
       var numInImg = !!it.img && !!(it.numInImage || ex.numInImage);
-      html += '<div class="q" data-i="' + idx + '"><div class="stem">' + (numInImg ? '' : '<span class="n" dir="ltr">' + it.n + '.</span>') + (it.img ? '' : '<span dir="auto">' + esc(it.stem) + '</span>') + '</div>';
+      var qpage = it.page || ex.page;
+      html += '<div class="q" data-i="' + idx + '"><div class="stem">' + (numInImg ? '' : '<span class="n" dir="ltr">' + it.n + '.</span>') + (it.img ? '' : '<span dir="auto">' + esc(it.stem) + '</span>') + (qpage ? '<button class="qpage" data-page="' + qpage + '">صفحة ' + qpage + '</button>' : '') + '</div>';
       if (it.img) html += '<div class="qimg' + (it.wide ? ' nat' : (ex.type === 'typed' ? (it.stem ? ' line' : ' pic word') : '')) + ((ex.optionsType === 'image' || (it.options && it.options.length)) ? '' : ' stemimg') + '"><img src="' + esc(it.img) + '" alt=""></div>';
       if (ex.type === 'typed') {
         html += '<div class="opts typed"><input class="tin" data-i="' + idx + '" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب الإجابة…" value="' + esc(state.answers[idx] || '') + '"></div>';
@@ -159,6 +160,14 @@
     $('exCheck').onclick = function () { if (isExam(state.ex)) return submitExam(); check(); };
     if (isExam(ex)) { $('exCheck').textContent = 'سلّم الورقة'; $('exCheck').disabled = false; }
     $('exReset').onclick = function () { openExercise(ex); };
+    var qps = exEl.querySelectorAll('.qpage');
+    for (var qi2 = 0; qi2 < qps.length; qi2++) {
+      qps[qi2].onclick = function (ev) {
+        ev.preventDefault();
+        var pg = +this.getAttribute('data-page');
+        if (pg && window.openReader) window.openReader(state.book, pg, true);
+      };
+    }
     var opts = exEl.querySelectorAll('.opt');
     for (var i = 0; i < opts.length; i++) {
       opts[i].onclick = function () {

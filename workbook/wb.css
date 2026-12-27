@@ -164,3 +164,7 @@ html[dir="rtl"] .qimg.stemimg { text-align: left; }
 .picgrid .opts.typed{margin-top:6px}
 
 .balloon .bimg{max-height:56px;max-width:130px;display:inline-block;vertical-align:middle;border-radius:6px;margin:0 6px}
+
+.qpage{float:left;margin-inline-start:8px;background:#F3ECE1;border:1px solid #E0D5C2;color:#6B1220;
+ border-radius:9px;padding:1px 7px;font-size:11px;font-family:inherit;line-height:1.5}
+html[dir="rtl"] .qpage{float:left}
