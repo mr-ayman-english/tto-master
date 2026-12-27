@@ -560,7 +560,9 @@
         "Poland",
         "Argentina",
         "Jamaica"
-       ]
+       ],
+       "key": 1,
+       "key_text": "Argentina"
       },
       {
        "n": 8,
@@ -569,7 +571,9 @@
         "take photographs",
         "design the pages",
         "write poems"
-       ]
+       ],
+       "key": 0,
+       "key_text": "take photographs"
       }
      ]
     },
@@ -4477,19 +4481,27 @@
       },
       {
        "n": 4,
-       "stem": "Kamla asks what the shops are like where Zainab lives."
+       "stem": "Kamla asks what the shops are like where Zainab lives.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 5,
-       "stem": "Kamla says that she hates shopping."
+       "stem": "Kamla says that she hates shopping.",
+       "key": "False (she loves",
+       "key_text": "False (she loves"
       },
       {
        "n": 6,
-       "stem": "Kamla wants to know Zainab's favourite shop and the _______"
+       "stem": "Kamla wants to know Zainab's favourite shop and the _______",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
-       "stem": "Kamla suggests doing something fun in town after _______"
+       "stem": "Kamla suggests doing something fun in town after _______",
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },

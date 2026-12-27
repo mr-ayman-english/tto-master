@@ -6,7 +6,7 @@
 Each gate is a defect class that reached a student's screen at least once. A gate fails the book;
 it is not a note. The exit code is the number of failing gates (0 = ready).
 """
-import argparse, json, os, re, sys
+import argparse, json, os, re, sys, unicodedata
 
 BAR = re.compile(r'(?:(?<=\s)|^)\|+_*(?=\s|$)')
 BLANK = '_______'
@@ -81,6 +81,42 @@ def gate_unkeyed(data):
             for it in e.get('items', []):
                 if it.get('key') is None and not (it.get('key_text') or '').strip():
                     bad.append((e['id'], it['n'], (it.get('stem') or '')[:40]))
+    return bad
+
+def gate_key_not_an_option(data):
+    """A choice item whose printed answer is not one of its own options.
+
+    The student picks an option; the key is a word. If the word is not in the list, the app
+    marks the right answer wrong, and no other gate sees it: the item has a key, the key is in
+    range, the picture resolves. The comparison is tolerant of the ways the book annotates an
+    answer ("a (are visiting — plan", "the mountains near Nizwa" against a truncated option).
+    """
+    def toks(s):
+        s = unicodedata.normalize('NFKC', s or '').lower()
+        s = re.sub(r'^[a-d]\s*\(', '', s.strip())      # the printed letter in front of an answer
+        s = re.sub(r'\([^)]*$', '', s)                   # an unclosed annotation
+        s = re.sub(r'[—–-].*$', '', s)                    # an annotation after a dash
+        s = re.sub(r'[^a-z0-9 ]', ' ', s)
+        return [w for w in s.split() if w not in ('a', 'an', 'the')]
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            for it in e.get('items', []):
+                opts = it.get('options') or []
+                kt = (it.get('key_text') or '').strip()
+                if len(opts) < 2 or not kt:
+                    continue
+                k = set(toks(kt))
+                if not k:
+                    continue
+                best = 0.0
+                for o in opts:
+                    ot = set(toks(o))
+                    if not ot:
+                        continue
+                    best = max(best, len(k & ot) / float(min(len(k), len(ot))))
+                if best < 0.6:
+                    bad.append((e['id'], it['n'], kt[:30], ' | '.join(o[:20] for o in opts[:3])))
     return bad
 
 def gate_bare_blank(data):
@@ -235,6 +271,7 @@ def main():
         ('items repeating options with no stem and no picture', gate_repeated_options(data)),
         ('picture that resolves to no file', gate_pictures(data, a.root)),
         ('answer key outside its options', gate_keys_in_range(data)),
+        ('answer that is not one of its own options', gate_key_not_an_option(data)),
         ('question the book answers but the app cannot mark', gate_unkeyed(data)),
         ('study screen with no blocks', gate_study_blocks(data)),
         ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),

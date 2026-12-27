@@ -7050,7 +7050,9 @@
     "options": [],
     "page": 53,
     "y": 148.6,
-    "key_raw": null
+    "key_raw": "False (the pool is brand-new)",
+    "key": "False (the pool is brand-new)",
+    "key_text": "False (the pool is brand-new)"
    },
    {
     "n": 5,
@@ -7058,7 +7060,9 @@
     "options": [],
     "page": 53,
     "y": 167.2,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 6,
@@ -7066,7 +7070,9 @@
     "options": [],
     "page": 53,
     "y": 185.9,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 7,
@@ -7074,7 +7080,9 @@
     "options": [],
     "page": 53,
     "y": 219.0,
-    "key_raw": null
+    "key_raw": "False (the",
+    "key": "False (the",
+    "key_text": "False (the"
    }
   ],
   "section": 4,
@@ -7087,7 +7095,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 2,
+  "keyed": 6,
   "total": 7
  },
  {

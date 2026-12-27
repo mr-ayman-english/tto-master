@@ -622,18 +622,11 @@
  },
  {
   "unit": "Unit 3",
-  "label": "Reading (True/False",
+  "label": "Reading (True/False ×7)",
   "page": 135,
   "answers": {
    "1": "True",
-   "2": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "×7)",
-  "page": 135,
-  "answers": {
+   "2": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
    "4": "False (the pool is brand-new)",
    "5": "True",
    "6": "True",

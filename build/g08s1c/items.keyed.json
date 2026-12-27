@@ -694,7 +694,9 @@
     ],
     "page": 7,
     "y": 358.9,
-    "key_raw": null
+    "key_raw": "b (Argentina)",
+    "key": 1,
+    "key_text": "Argentina"
    },
    {
     "n": 8,
@@ -706,7 +708,9 @@
     ],
     "page": 7,
     "y": 391.0,
-    "key_raw": null
+    "key_raw": "a (take photographs)",
+    "key": 0,
+    "key_text": "take photographs"
    }
   ],
   "section": 4,
@@ -721,7 +725,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 8,
   "total": 8
  },
  {
@@ -6828,7 +6832,9 @@
     "options": [],
     "page": 50,
     "y": 497.7,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 5,
@@ -6836,7 +6842,9 @@
     "options": [],
     "page": 50,
     "y": 516.3,
-    "key_raw": null
+    "key_raw": "False (she loves",
+    "key": "False (she loves",
+    "key_text": "False (she loves"
    },
    {
     "n": 6,
@@ -6844,7 +6852,9 @@
     "options": [],
     "page": 50,
     "y": 534.9,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 7,
@@ -6852,7 +6862,9 @@
     "options": [],
     "page": 50,
     "y": 568.0,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": 4,
@@ -6865,7 +6877,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 3,
+  "keyed": 7,
   "total": 7
  },
  {

@@ -4675,19 +4675,27 @@
       },
       {
        "n": 4,
-       "stem": "The hotel's swimming pool is old and small."
+       "stem": "The hotel's swimming pool is old and small.",
+       "key": "False (the pool is brand-new)",
+       "key_text": "False (the pool is brand-new)"
       },
       {
        "n": 5,
-       "stem": "Dinner is at 7 p.m. every evening."
+       "stem": "Dinner is at 7 p.m. every evening.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 6,
-       "stem": "On Monday, students need money to buy a sandwich and a True / False _______"
+       "stem": "On Monday, students need money to buy a sandwich and a True / False _______",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
-       "stem": "The coach back to Muscat leaves Bahla at 11 a.m."
+       "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
+       "key": "False (the",
+       "key_text": "False (the"
       }
      ]
     },

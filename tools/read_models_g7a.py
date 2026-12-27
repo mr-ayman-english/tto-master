@@ -73,7 +73,7 @@ def main():
     # a label that wraps ("(cloze)", "(odd one out)") belongs to the row above it
     merged = []
     for r in rows:
-        if r['label'].startswith('(') and merged and merged[-1]['unit'] == r['unit']:
+        if re.match(r'^[(×)]|^pp\.', r['label']) and merged and merged[-1]['unit'] == r['unit']:
             merged[-1]['label'] = (merged[-1]['label'] + ' ' + r['label']).strip()
             merged[-1]['answers'].update(r['answers'])
         else:

@@ -64,7 +64,7 @@
  },
  {
   "unit": "Welcome",
-  "label": "Reading (MCQ ×8, CB",
+  "label": "Reading (MCQ ×8, CB pp. 10–12)",
   "page": 107,
   "answers": {
    "1": "a (World of Wonder)",
@@ -72,14 +72,7 @@
    "3": "b",
    "4": "b (changing weather)",
    "5": "b (two weeks ago)",
-   "6": "c (design)"
-  }
- },
- {
-  "unit": "Welcome",
-  "label": "pp. 10–12)",
-  "page": 107,
-  "answers": {
+   "6": "c (design)",
    "7": "b (Argentina)",
    "8": "a (take photographs)"
   }
@@ -840,19 +833,12 @@
  },
  {
   "unit": "Unit 3",
-  "label": "Reading (True/False",
+  "label": "Reading (True/False ×7)",
   "page": 119,
   "answers": {
    "1": "True",
    "2": "False (the present is for her mother)",
-   "3": "False (she won't have"
-  }
- },
- {
-  "unit": "Unit 3",
-  "label": "×7)",
-  "page": 119,
-  "answers": {
+   "3": "False (she won't have",
    "4": "True",
    "5": "False (she loves",
    "6": "True",
