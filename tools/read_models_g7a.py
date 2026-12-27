@@ -121,7 +121,11 @@ def main():
     # a label that wraps ("(cloze)", "(odd one out)") belongs to the row above it
     merged = []
     for r in rows:
-        if re.match(r'^[(×)]|^pp\.', r['label']) and merged and merged[-1]['unit'] == r['unit']:
+        # a wrapped label's tail can also be the item range ("Grammar/Vocab (Items" / "1–10)"),
+        # and the answers that continue on that line belong to the row it wraps onto
+        tail_range = re.match(r'^\d{1,2}\s*[–-]\s*\d{1,2}\)$', r['label'].strip())
+        if (re.match(r'^[(×)]|^pp\.', r['label']) or tail_range) and merged \
+                and merged[-1]['unit'] == r['unit']:
             merged[-1]['label'] = (merged[-1]['label'] + ' ' + r['label']).strip()
             merged[-1]['answers'].update(r['answers'])
         else:
