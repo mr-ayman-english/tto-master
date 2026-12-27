@@ -128,6 +128,32 @@ def gate_audio(data, root):
                 bad.append((e['id'], e.get('page'), path))
     return bad
 
+def gate_exams(data, qr_path):
+    """The mock exams the book prints must be in the app. The book's answer models name them
+    ("MOCK EXAM 1 — ANSWERS"), so the count is known even before the papers are extracted."""
+    import re as _re
+    book = os.path.join('build', os.path.basename(os.path.dirname(qr_path or '')), 'lines.json')
+    if not qr_path or not os.path.exists(qr_path):
+        return []
+    src = os.path.join(os.path.dirname(qr_path), 'lines.json')
+    if not os.path.exists(src):
+        return []
+    pages = json.load(open(src))
+    printed = set()
+    for p in pages:
+        for ln in p['lines']:
+            m = _re.match(r'^MOCK EXAM\s+(\d+)\s*[—-]\s*ANSWERS', ln['text'].strip())
+            if m:
+                printed.add(int(m.group(1)))
+    shown = 0
+    for u in data['units']:
+        for e in u['exercises']:
+            if 'mock' in (e.get('title') or '').lower() or 'mock' in (e.get('id') or '').lower():
+                shown += 1
+    if printed and shown == 0:
+        return [('all', '%d mock exams printed, none in the app' % len(printed))]
+    return []
+
 def gate_coverage(data, raw_path):
     """Every section the book prints must have a screen. A section the reader found and the
     app does not show is content the student is missing, which no other gate can see."""
@@ -169,6 +195,7 @@ def main():
         ('study screen with no blocks', gate_study_blocks(data)),
         ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),
         ('listening exercise with no recording in the app', gate_audio(data, a.root)),
+        ('mock exam the book prints with no exam in the app', gate_exams(data, a.raw)),
     ]
     failing = 0
     for name, bad in gates:
