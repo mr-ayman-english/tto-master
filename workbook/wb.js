@@ -134,7 +134,9 @@
       var qpage = it.page || ex.page;
       html += '<div class="q" data-i="' + idx + '"><div class="stem">' + (numInImg ? '' : '<span class="n" dir="ltr">' + it.n + '.</span>') + (it.img ? '' : '<span dir="auto">' + esc(it.stem) + '</span>') + (qpage ? '<button class="qpage" data-page="' + qpage + '">صفحة ' + qpage + '</button>' : '') + '</div>';
       if (it.img) html += '<div class="qimg' + (it.wide ? ' nat' : (ex.type === 'typed' ? (it.stem ? ' line' : ' pic word') : '')) + ((ex.optionsType === 'image' || (it.options && it.options.length)) ? '' : ' stemimg') + '"><img src="' + esc(it.img) + '" alt=""></div>';
-      if (ex.type === 'typed') {
+      if (ex.type === 'typed' || !(it.options && it.options.length)) {
+        // an item with no options of its own is answered by typing, even inside a choice
+        // exercise (a listening section can mix both), and must not crash the screen
         html += '<div class="opts typed"><input class="tin" data-i="' + idx + '" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="اكتب الإجابة…" value="' + esc(state.answers[idx] || '') + '"></div>';
       } else {
       html += '<div class="opts' + (ex.type === 'letter' ? ' letters' : (ex.optionsType === 'image' ? ' grid' : '')) + '">';
