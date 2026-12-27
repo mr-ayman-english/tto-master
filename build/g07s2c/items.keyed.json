@@ -6601,8 +6601,8 @@
     ],
     "page": 50,
     "y": 123.4,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6629,8 +6629,8 @@
     ],
     "page": 50,
     "y": 192.1,
-    "key_raw": "b",
-    "key": 1,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -6657,8 +6657,8 @@
     ],
     "page": 50,
     "y": 275.7,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6671,9 +6671,9 @@
     ],
     "page": 50,
     "y": 310.1,
-    "key_raw": "Sunday morning",
-    "key": "Sunday morning",
-    "key_text": "Sunday morning"
+    "key_raw": "c",
+    "key": 2,
+    "key_text": null
    },
    {
     "n": 7,
@@ -6685,9 +6685,9 @@
     ],
     "page": 50,
     "y": 359.3,
-    "key_raw": "a famous writer",
-    "key": "a famous writer",
-    "key_text": "a famous writer"
+    "key_raw": "a",
+    "key": 0,
+    "key_text": null
    },
    {
     "n": 8,
@@ -6699,9 +6699,9 @@
     ],
     "page": 50,
     "y": 408.5,
-    "key_raw": "the",
-    "key": "the",
-    "key_text": "the"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    }
   ],
   "section": null,

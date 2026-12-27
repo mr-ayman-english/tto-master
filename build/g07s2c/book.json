@@ -4235,7 +4235,7 @@
         "every Saturday",
         "every Friday"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 2,
@@ -4255,7 +4255,7 @@
         "dark blue",
         "secret"
        ],
-       "key": 1
+       "key": 0
       },
       {
        "n": 4,
@@ -4275,7 +4275,7 @@
         "a piece of paper",
         "a photograph"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 6,
@@ -4285,8 +4285,7 @@
         "the old lady",
         "the best young reader"
        ],
-       "key": "Sunday morning",
-       "key_text": "Sunday morning"
+       "key": 2
       },
       {
        "n": 7,
@@ -4296,8 +4295,7 @@
         "Yusuf, last night",
         "Mr Karim, last week"
        ],
-       "key": "a famous writer",
-       "key_text": "a famous writer"
+       "key": 0
       },
       {
        "n": 8,
@@ -4307,8 +4305,7 @@
         "bought the book",
         "closed the shop"
        ],
-       "key": "the",
-       "key_text": "the"
+       "key": 1
       }
      ]
     }

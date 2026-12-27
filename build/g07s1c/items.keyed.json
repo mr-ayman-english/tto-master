@@ -3404,8 +3404,8 @@
     ],
     "page": 26,
     "y": 244.0,
-    "key_raw": "a",
-    "key": 0,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -3434,8 +3434,8 @@
     ],
     "page": 26,
     "y": 343.9,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    },
    {
@@ -3464,8 +3464,8 @@
     ],
     "page": 26,
     "y": 443.9,
-    "key_raw": "c",
-    "key": 2,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    }
   ],

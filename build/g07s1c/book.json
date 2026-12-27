@@ -2332,7 +2332,7 @@
         "sound editor",
         "camera operator"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 2,
@@ -2354,7 +2354,7 @@
         "make-up artist",
         "stunt performer"
        ],
-       "key": 2
+       "key": 0
       },
       {
        "n": 4,
@@ -2376,7 +2376,7 @@
         "January",
         "June"
        ],
-       "key": 2
+       "key": 1
       }
      ]
     },

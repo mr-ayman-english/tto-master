@@ -146,8 +146,20 @@ def main():
             return merged or None
         return None
 
-    global EXAM_SEQ
-    EXAM_SEQ = {}
+    global EXAM_SEQ, EXAM_RANK
+    EXAM_SEQ, EXAM_RANK = {}, {}
+    # the app's entries are not always in print order (a page can list Exam 3 before Exam 2),
+    # and the tie-break below hands out parts in print order, so rank each exam entry by the
+    # page it sits on rather than by the order it happens to appear in the list
+    _byunit = {}
+    for _e in ex:
+        _u = unit_of(_e['page'], _e.get('unit'))
+        if (_e.get('name') or '').strip() == 'Exam':
+            _byunit.setdefault(_u, []).append(_e)
+    for _u, _lst in _byunit.items():
+        _lst.sort(key=lambda z: (z['page'], z['items'][0]['n'] if z.get('items') else 0))
+        for _i, _e in enumerate(_lst):
+            EXAM_RANK[id(_e)] = _i
     covered = missed = 0
     report = []
     # an exercise whose heading line the reader could not read still sits in book order:
@@ -197,6 +209,10 @@ def main():
                         if txt and option_fits(txt, it.get('options') or []):
                             fits += 1
                     sc += 4 * fits
+                # a part that answers exactly as many items as the entry has is the part for
+                # it: the printed parts have distinct lengths (10, 5, 5, 7, 8)
+                if len(pt) == len(e['items']):
+                    sc += 2
                 if pi == seq_u:
                     sc += 0.5
                 if sc > score:
