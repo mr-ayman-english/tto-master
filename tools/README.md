@@ -53,3 +53,9 @@ from (channel Drive file id). `extract_text.py --pdf <path>` takes a local copy.
   Not done yet: the cloze passages (`Exercise C. Read the passage ... for each gap`, pages 5 and 21)
   where the gaps are numbered inside a paragraph rather than listed; they are reported as
   `items: []` rather than guessed.
+
+- Stage 5 (`read_keys.py`) is v1: it reads the printed answer-model tables at the back
+  (g07s2: 7 answer pages, 20 sections for Unit 4 alone, each answer with its printed letter and
+  the word or phrase in brackets). Checked against printed page 111 - the parse and the page agree.
+  The same tables carry the Unit Quiz and the exam keys, so exams get keys from the same reader.
+  Not done yet: joining a section label ("Vocabulary Ex. C (cloze)") to the exercise it belongs to.

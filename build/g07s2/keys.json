@@ -1,0 +1,1937 @@
+[
+ {
+  "page": 111,
+  "title": "Unit 4 — City life: Answer Models",
+  "rows": [
+   {
+    "section": "Vocabulary Ex. A",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "backpacker"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "tourist information centre"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "luggage"
+     },
+     {
+      "n": 4,
+      "letter": "d",
+      "text": "traffic lights"
+     },
+     {
+      "n": 5,
+      "letter": "d",
+      "text": "coach"
+     }
+    ],
+    "raw_text": "1 a (backpacker) · 2 b (tourist information centre) · 3 c (luggage) · 4 d (traffic lights) · 5 d (coach)"
+   },
+   {
+    "section": "Vocabulary Ex. B",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "railway station"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "clock tower"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "statue"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "neighbourhood"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "traffic jam"
+     }
+    ],
+    "raw_text": "1 railway station · 2 clock tower · 3 statue · 4 neighbourhood · 5 traffic jam"
+   },
+   {
+    "section": "Vocabulary Ex. C (cloze)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "capital"
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": "railway station"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "tour guide"
+     },
+     {
+      "n": 4,
+      "letter": "d",
+      "text": "taxi"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "accommodation"
+     }
+    ],
+    "raw_text": "1 a (capital) · 2 c (railway station) · 3 b (tour guide) · 4 d (taxi) · 5 b (accommodation)"
+   },
+   {
+    "section": "Vocabulary Ex. D (extra)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "fire engine"
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": "pavement"
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": "crossroads"
+     },
+     {
+      "n": 4,
+      "letter": "d",
+      "text": "lorry"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "fountain"
+     }
+    ],
+    "raw_text": "1 b (fire engine) · 2 c (pavement) · 3 a (crossroads) · 4 d (lorry) · 5 b (fountain)"
+   },
+   {
+    "section": "Listening 1",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 a · 4 a · 5 b"
+   },
+   {
+    "section": "Listening 2",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "six rials"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "10.30"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "three rials and fifty baisa"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "about two hours"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "bus stop four"
+     }
+    ],
+    "raw_text": "1 b (six rials) · 2 ten thirty (10.30) · 3 c (three rials and fifty baisa) · 4 about two hours · 5 b (bus stop four)"
+   },
+   {
+    "section": "Listening 3",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 b · 4 c · 5 a"
+   },
+   {
+    "section": "Reading (MCQ ×8)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "New York"
+     },
+     {
+      "n": 2,
+      "letter": "a",
+      "text": "a railway line"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "businesses"
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": "the 1980s"
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": "2009"
+     },
+     {
+      "n": 6,
+      "letter": "a",
+      "text": "local teenagers"
+     },
+     {
+      "n": 7,
+      "letter": "b",
+      "text": "safe and quiet"
+     },
+     {
+      "n": 8,
+      "letter": "c",
+      "text": "an art gallery and a shopping mall"
+     }
+    ],
+    "raw_text": "1 b (New York) · 2 a (a railway line) · 3 c (businesses) · 4 b (the 1980s) · 5 c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery and a shopping mall)"
+   },
+   {
+    "section": "Grammar Ex. A (used to)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": "didn't use to — no -d after didn't"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "Did"
+     },
+     {
+      "n": 4,
+      "letter": "d",
+      "text": "be — base form after used to"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "be"
+     }
+    ],
+    "raw_text": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base form after used to) · 5 b (be)"
+   },
+   {
+    "section": "Grammar Ex. B (plans)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "d",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 d · 4 a · 5 c"
+   },
+   {
+    "section": "Grammar Ex. C (timetables)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "leaves"
+     },
+     {
+      "n": 2,
+      "letter": "d",
+      "text": "opens"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "doesn't"
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": "does"
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": "starts"
+     }
+    ],
+    "raw_text": "1 b (leaves) · 2 d (opens) · 3 b (doesn't) · 4 c (does) · 5 a (starts)"
+   },
+   {
+    "section": "Grammar Ex. D (travel info)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 a"
+   },
+   {
+    "section": "★ Challenge (matching halves)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "People used to travel by horse and carriage"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "The bus for the city leaves at 9.30 a.m. — timetable, present simple"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "We are meeting at the station at half past nine tomorrow — arrangement, present continuous"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "–b"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "–f"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "–a"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "–h"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "–c"
+     }
+    ],
+    "raw_text": "1–e (People used to travel by horse and carriage) · 2–g (The bus for the city leaves at 9.30 a.m. — timetable, present simple) · 3–d (We are meeting at the station at half past nine tomorrow — arrangement, present continuous) · 4–b · 5–f · 6–a · 7–h · 8–c"
+   },
+   {
+    "section": "Unit Quiz",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": "didn't use to"
+     },
+     {
+      "n": 3,
+      "letter": "d",
+      "text": "leaves — timetable"
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": "are visiting — plan"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "roundabout"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "coach"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "luggage"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "statue"
+     },
+     {
+      "n": 9,
+      "letter": null,
+      "text": "monument"
+     },
+     {
+      "n": 10,
+      "letter": null,
+      "text": "fountain"
+     }
+    ],
+    "raw_text": "1 b · 2 c (didn't use to) · 3 d (leaves — timetable) · 4 a (are visiting — plan) · 5 b (roundabout) · 6 coach · 7 luggage · 8 statue · 9 monument · 10 fountain"
+   },
+   {
+    "section": "Exam Listening",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "four rials"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "two rials"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "the city's sailors"
+     },
+     {
+      "n": 9,
+      "letter": null,
+      "text": "comfortable shoes"
+     },
+     {
+      "n": 10,
+      "letter": null,
+      "text": "twelve o'clock"
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 b · 4 a · 5 c · 6 four rials · 7 two rials · 8 the city's sailors · 9 comfortable shoes · 10 twelve o'clock"
+   },
+   {
+    "section": "Exam Vocabulary",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "tour guide"
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": "accommodation"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "traffic lights"
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": "neighbourhood"
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": "monument"
+     }
+    ],
+    "raw_text": "1 b (tour guide) · 2 c (accommodation) · 3 b (traffic lights) · 4 a (neighbourhood) · 5 c (monument)"
+   },
+   {
+    "section": "Exam Grammar",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "d",
+      "text": "used to"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "Did"
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": "opens — timetable"
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": "are having — plan"
+     },
+     {
+      "n": 5,
+      "letter": "d",
+      "text": "be"
+     }
+    ],
+    "raw_text": "1 d (used to) · 2 b (Did) · 3 a (opens — timetable) · 4 c (are having — plan) · 5 d (be)"
+   },
+   {
+    "section": "Exam Reading Text 1 1 True · 2 False (the people of the town made it, not a big company) · 3",
+    "answers": [
+     {
+      "raw": "True"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "teenagers help to look after the plants"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "True"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "it is a safe, quiet place"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "True"
+     }
+    ],
+    "raw_text": "True · 4 False (teenagers help to look after the plants) · 5 True · 6 False (it is a safe, quiet place) · 7 True"
+   },
+   {
+    "section": "Exam Reading Text 2 1 a · 2 c · 3 b · 4 a · 5 c · 6 b · 7 a · 8 c",
+    "answers": [],
+    "raw_text": ""
+   },
+   {
+    "section": "Unit 4 · City life — Answer Answer Models Models — — Curriculum Curriculum Study Study Book Book — — External External Edition Edition · Grade · Grade 7B 7B · Mr. · Mr. Ayman Ayman",
+    "answers": [
+     {
+      "n": 11,
+      "letter": null,
+      "text": "1 111"
+     }
+    ],
+    "raw_text": "111 111"
+   }
+  ]
+ },
+ {
+  "page": 115,
+  "title": "Unit 5 — Our future: Answer Models",
+  "rows": [
+   {
+    "section": "Vocabulary Ex. A",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": "hairdresser"
+     },
+     {
+      "n": 2,
+      "letter": "a",
+      "text": "architect"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "inventor"
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": "get a degree"
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": "retire"
+     }
+    ],
+    "raw_text": "1 b (hairdresser) · 2 a (architect) · 3 b (inventor) · 4 c (get a degree) · 5 a (retire)"
+   },
+   {
+    "section": "Vocabulary Ex. B",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "journalist"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "graphic designer"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "professional footballer"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "save money"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "travel abroad"
+     }
+    ],
+    "raw_text": "1 journalist · 2 graphic designer · 3 professional footballer · 4 save money · 5 travel abroad"
+   },
+   {
+    "section": "Vocabulary Ex. C (cloze)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "go to university"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "find a job"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "graphic designer"
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": "dentist"
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": "travel abroad"
+     }
+    ],
+    "raw_text": "1 a (go to university) · 2 b (find a job) · 3 b (graphic designer) · 4 a (dentist) · 5 c (travel abroad)"
+   },
+   {
+    "section": "Vocabulary Ex. D (extra)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "novelist"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "diver"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "opinion"
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": "housework"
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": "nurse"
+     }
+    ],
+    "raw_text": "1 a (novelist) · 2 b (diver) · 3 c (opinion) · 4 b (housework) · 5 a (nurse)"
+   },
+   {
+    "section": "Listening 1",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 c · 4 c · 5 a"
+   },
+   {
+    "section": "Listening 2",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "eight (8) students"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "electricity"
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 c · 4 eight (8) students · 5 electricity"
+   },
+   {
+    "section": "Listening 3",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 c · 4 a · 5 b"
+   },
+   {
+    "section": "Reading (T/F ×7)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "True"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "True"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "True"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "Budoor thinks robots will take SOME of our jobs, not all"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "robots will NEVER have feelings"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "True"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "True"
+     }
+    ],
+    "raw_text": "1 True · 2 True · 3 True · 4 False (Budoor thinks robots will take SOME of our jobs, not all) · 5 False (robots will NEVER have feelings) · 6 True · 7 True"
+   },
+   {
+    "section": "Grammar Ex. A",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "will be"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "will drop"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "won't be"
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": "Will … go"
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": "she will"
+     }
+    ],
+    "raw_text": "1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she will)"
+   },
+   {
+    "section": "Grammar Ex. B",
+    "answers": [
+     {
+      "raw": "Accept might, may or could in every gap (all three make the same “not sure” prediction): 1 might/may/could"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "could/might/may"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "could/ might/may"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "may/might/could"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "might/may/could"
+     }
+    ],
+    "raw_text": "Accept might, may or could in every gap (all three make the same “not sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/ might/may · 4 may/might/could · 5 might/may/could"
+   },
+   {
+    "section": "Grammar Ex. C (offers of help)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 a"
+   },
+   {
+    "section": "★ Challenge (error-",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+     }
+    ],
+    "raw_text": "1 I will be a game designer when I grow up. (will to be ✗ — no to after"
+   },
+   {
+    "section": "spotting)",
+    "answers": [
+     {
+      "raw": "will)"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "mights — modals never ✗ take -s"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "comes — base form ✗ after will"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "may is — base form be after ✗ may"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "won't to save — no to after ✗ won't"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "finds — base form after ✗ could"
+     }
+    ],
+    "raw_text": "will) · 2 She might travel abroad next year. (mights — modals never ✗ take -s) · 3 Will you come to my party on Friday? (comes — base form ✗ after will) · 4 He may be a diver one day. (may is — base form be after ✗ may) · 5 They won't save money this year. (won't to save — no to after ✗ won't) · 6 I could find a job in a big city. (finds — base form after ✗ could)"
+   },
+   {
+    "section": "Writing — plan (sample)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "blog about robots doing our jobs"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "my opinion: we will always need teachers"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "accept any sensible plan that matches the student's blog"
+     }
+    ],
+    "raw_text": "1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea: robots will help teachers, not replace them (accept any sensible plan that matches the student's blog)"
+   },
+   {
+    "section": "Unit Quiz",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "will"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "accept: may"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "accept: might/may"
+     },
+     {
+      "n": 9,
+      "letter": null,
+      "text": "get"
+     },
+     {
+      "n": 10,
+      "letter": null,
+      "text": "accept: might/could"
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept: might/may) · 9 get · 10 may (accept: might/could)"
+   },
+   {
+    "section": "Exam Listening",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "doctors"
+     },
+     {
+      "n": 7,
+      "letter": null,
+      "text": "to) one hundred / 100 (years old"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "letters and parcels"
+     },
+     {
+      "n": 9,
+      "letter": null,
+      "text": "at home"
+     },
+     {
+      "n": 10,
+      "letter": null,
+      "text": "2050"
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 a · 4 c · 5 b · 6 doctors · 7 (to) one hundred / 100 (years old) · 8 letters and parcels · 9 at home · 10 2050"
+   },
+   {
+    "section": "Exam Vocabulary",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 a · 4 c · 5 a"
+   },
+   {
+    "section": "Exam Grammar",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 b · 3 b · 4 a · 5 a"
+   },
+   {
+    "section": "Exam Reading Text 1 1 False (the robots work in a HOSPITAL in Muscat) · 2 True · 3 False (the",
+    "answers": [
+     {
+      "raw": "robots give nurses MORE time with sick people)"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "False (they NEVER"
+     }
+    ],
+    "raw_text": "robots give nurses MORE time with sick people) · 4 False (they NEVER"
+   },
+   {
+    "section": "Unit 5 · Our Our future future — — Answer Answer Models Models — — Curriculum Curriculum Study Study Book Book — — External External Edition Edition · Grade · Grade 7B 7B · Mr. · Mr. Ayman Ayman",
+    "answers": [
+     {
+      "n": 11,
+      "letter": null,
+      "text": "5 115"
+     }
+    ],
+    "raw_text": "115 115"
+   }
+  ]
+ },
+ {
+  "page": 119,
+  "title": "Unit 6 — Let's read: Answer Models",
+  "rows": [
+   {
+    "section": "Vocabulary Ex. A",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "biography"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "recipe book"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "tiny"
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": "tunnel"
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": "assistant"
+     },
+     {
+      "n": 6,
+      "letter": "b",
+      "text": "gorgeous"
+     },
+     {
+      "n": 7,
+      "letter": "d",
+      "text": "science fiction"
+     },
+     {
+      "n": 8,
+      "letter": "a",
+      "text": "sign"
+     }
+    ],
+    "raw_text": "1 a (biography) · 2 b (recipe book) · 3 c (tiny) · 4 b (tunnel) · 5 c (assistant) · 6 b (gorgeous) · 7 d (science fiction) · 8 a (sign)"
+   },
+   {
+    "section": "Vocabulary Ex. B",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "graphic novel"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "clue"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "suspect"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "solve"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "steep"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "charming"
+     }
+    ],
+    "raw_text": "1 graphic novel · 2 clue · 3 suspect · 4 solve · 5 steep · 6 charming"
+   },
+   {
+    "section": "Vocabulary Ex. C (cloze)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "detective"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "poetry"
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": "science fiction"
+     },
+     {
+      "n": 4,
+      "letter": "d",
+      "text": "huge"
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": "signs"
+     }
+    ],
+    "raw_text": "1 a (detective) · 2 b (poetry) · 3 c (science fiction) · 4 d (huge) · 5 a (signs)"
+   },
+   {
+    "section": "Vocabulary Ex. D (extra)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": "league"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": "secret"
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": "horror"
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": "gorgeous"
+     }
+    ],
+    "raw_text": "1 a (league) · 2 b (secret) · 3 b (horror) · 4 c (gorgeous)"
+   },
+   {
+    "section": "Listening 1",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 a · 3 b · 4 c · 5 a"
+   },
+   {
+    "section": "Listening 2",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "15"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "The Secret of the Old Lighthouse"
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": "tiny key"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "in a small room at home"
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": "secret door"
+     }
+    ],
+    "raw_text": "1 fifteen (15) · 2 The Secret of the Old Lighthouse · 3 a tiny key · 4 in a small room at home · 5 a secret door"
+   },
+   {
+    "section": "Listening 3 (notes)",
+    "answers": [
+     {
+      "raw": "Built about: 600 years ago"
+     },
+     {
+      "raw": "Damaged by: a terrible storm (in 1950)"
+     },
+     {
+      "raw": "Closed for: ten years"
+     },
+     {
+      "raw": "Secret room opened: only on Fridays"
+     },
+     {
+      "raw": "Food inside: not allowed"
+     }
+    ],
+    "raw_text": "Built about: 600 years ago · Damaged by: a terrible storm (in 1950) · Closed for: ten years · Secret room opened: only on Fridays · Food inside: not allowed"
+   },
+   {
+    "section": "Reading (MCQ ×8, on 1 b · 2 c · 3 a · 4 b · 5 a · 6 b · 7 b · 8 c",
+    "answers": [],
+    "raw_text": ""
+   },
+   {
+    "section": "the Class Book",
+    "answers": [],
+    "raw_text": ""
+   },
+   {
+    "section": "detective story)",
+    "answers": [],
+    "raw_text": ""
+   },
+   {
+    "section": "Grammar Ex. A (reported speech)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "Tasneem said that she loved detective stories."
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "The boys said that they were reading a graphic novel."
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "Aida told me that her favourite book was this/that classic novel."
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "Malik said that he didn’t like horror stories."
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "The girls told us that they enjoyed poetry."
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "Bayan told Marwa that her story was really funny."
+     }
+    ],
+    "raw_text": "1 Tasneem said that she loved detective stories. · 2 The boys said that they were reading a graphic novel. · 3 Aida told me that her favourite book was this/that classic novel. · 4 Malik said that he didn’t like horror stories. · 5 The girls told us that they enjoyed poetry. · 6 Bayan told Marwa that her story was really funny."
+   },
+   {
+    "section": "Grammar Ex. B",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 b · 2 c · 3 b · 4 c"
+   },
+   {
+    "section": "Grammar Ex. C (passive)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "was used"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "are taken"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "was damaged"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "are bought"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "was built"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "are enjoyed"
+     }
+    ],
+    "raw_text": "1 was used · 2 are taken · 3 was damaged · 4 are bought · 5 was built · 6 are enjoyed"
+   },
+   {
+    "section": "Grammar Ex. D",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 c · 2 b · 3 b · 4 c"
+   },
+   {
+    "section": "Grammar Ex. E (panel)",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 c · 3 a · 4 b"
+   },
+   {
+    "section": "★ Challenge (odd",
+    "answers": [
+     {
+      "n": 1,
+      "letter": null,
+      "text": "recipe book — the others are story/fiction types"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "solve — a verb;"
+     }
+    ],
+    "raw_text": "1 recipe book — the others are story/fiction types · 2 solve — a verb;"
+   },
+   {
+    "section": "one out)",
+    "answers": [
+     {
+      "raw": "the others are adjectives"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "tunnel — the others are parts of a mountain"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "poetry — the others are Geography topics for comparing places"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "he reads — active; the others are passive"
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "was stolen — a passive verb; the others compare things"
+     }
+    ],
+    "raw_text": "the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a passive verb; the others compare things"
+   },
+   {
+    "section": "Unit Quiz",
+    "answers": [
+     {
+      "raw": "Vocabulary: 1 a"
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "raw": "Grammar & Reading: 6 b"
+     },
+     {
+      "n": 7,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 8,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 9,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 10,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "raw": "Mini cloze: 1 steep"
+     },
+     {
+      "n": 2,
+      "letter": null,
+      "text": "was built"
+     },
+     {
+      "n": 3,
+      "letter": null,
+      "text": "are read"
+     },
+     {
+      "n": 4,
+      "letter": null,
+      "text": "said"
+     },
+     {
+      "n": 5,
+      "letter": null,
+      "text": "clue"
+     }
+    ],
+    "raw_text": "Vocabulary: 1 a · 2 b · 3 b · 4 c · 5 a · Grammar & Reading: 6 b · 7 b · 8 b · 9 b · 10 c · Mini cloze: 1 steep · 2 was built · 3 are read · 4 said · 5 clue"
+   },
+   {
+    "section": "Exam Listening",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 6,
+      "letter": null,
+      "text": "Sunday morning"
+     },
+     {
+      "n": 7,
+      "letter": "a",
+      "text": "famous writer"
+     },
+     {
+      "n": 8,
+      "letter": null,
+      "text": "the ending of a short detective story"
+     },
+     {
+      "n": 9,
+      "letter": null,
+      "text": "teachers"
+     },
+     {
+      "n": 10,
+      "letter": null,
+      "text": "the desk near the door"
+     }
+    ],
+    "raw_text": "1 c · 2 b · 3 b · 4 b · 5 a · 6 Sunday morning · 7 a famous writer · 8 the ending of a short detective story · 9 three (teachers) · 10 the desk near the door"
+   },
+   {
+    "section": "Exam Vocabulary",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "b",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "b",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 c · 3 b · 4 a · 5 b"
+   },
+   {
+    "section": "Exam Grammar",
+    "answers": [
+     {
+      "n": 1,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 2,
+      "letter": "d",
+      "text": ""
+     },
+     {
+      "n": 3,
+      "letter": "c",
+      "text": ""
+     },
+     {
+      "n": 4,
+      "letter": "a",
+      "text": ""
+     },
+     {
+      "n": 5,
+      "letter": "c",
+      "text": ""
+     }
+    ],
+    "raw_text": "1 a · 2 d · 3 c · 4 a · 5 c"
+   },
+   {
+    "section": "Exam Reading Text 1",
+    "answers": [
+     {
+      "raw": "Unit 6"
+     },
+     {
+      "raw": "Let's read read — — Answer Answer Models Models"
+     },
+     {
+      "raw": "Grade Grade 7B 7B"
+     },
+     {
+      "raw": "Mr."
+     },
+     {
+      "raw": "Mr. Ayman Ayman 119 119"
+     }
+    ],
+    "raw_text": "Unit 6 · Let's read read — — Answer Answer Models Models · · Grade Grade 7B 7B · Mr. · Mr. Ayman Ayman 119 119"
+   }
+  ]
+ },
+ {
+  "page": 130,
+  "title": "MOCK EXAM 2 — ANSWERS (Total: 40 marks)",
+  "rows": []
+ },
+ {
+  "page": 133,
+  "title": "MOCK EXAM 3 — ANSWERS (Total: 40 marks)",
+  "rows": []
+ },
+ {
+  "page": 136,
+  "title": "MOCK EXAM 4 — ANSWERS (Total: 40 marks)",
+  "rows": []
+ },
+ {
+  "page": 139,
+  "title": "MOCK EXAM 5 — ANSWERS (Total: 40 marks)",
+  "rows": []
+ }
+]
