@@ -7,18 +7,16 @@
 #   $OUT/TTO-Master-<version>.apk
 #   $OUT/TTO-Master-<version>.aab
 #
-# The signing key lives in the vault, not here:
-#   keystore  : login "TTO Master Android signing keystore (base64 of tto-release.jks)"
-#   passphrase: login "TTO Master Android signing key password"
-# A working copy for this machine is kept at $CREDS/tto-release.jks with the passphrase in
-# $CREDS/keystore.pass, both mode 600. Neither the key nor the passphrase may enter the repo.
+# The signing key and its passphrase live in the account's vault, not in this repository, and
+# this file does not say where the machine keeps its working copies: point $CREDS at a directory
+# holding tto-release.jks and keystore.pass (mode 600). Neither may enter the repository.
 set -euo pipefail
 
 SDK=${ANDROID_HOME:-/workspace/android-sdk}
 BT=$SDK/build-tools/34.0.0
 PLATFORM=$SDK/platforms/android-34/android.jar
 BUNDLETOOL=$SDK/bundletool.jar
-CREDS=${CREDS:-/workspace/creds}
+CREDS=${CREDS:?set CREDS to the directory holding tto-release.jks and keystore.pass}
 OUT=${OUT:-/workspace/out}
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 APP=$ROOT/android/app
