@@ -833,9 +833,9 @@
     ],
     "page": 9,
     "y": 168.7,
-    "key_raw": "b (the 1980s)",
+    "key_raw": "b (the 1980s) and a shopping mall)",
     "key": 1,
-    "key_text": "the 1980s"
+    "key_text": "the 1980s) and a shopping mall"
    },
    {
     "n": 5,
@@ -996,9 +996,9 @@
     ],
     "page": 9,
     "y": 631.7,
-    "key_raw": "d (be — base",
-    "key": "d (be — base",
-    "key_text": "d (be — base"
+    "key_raw": "d (be — base form after used to)",
+    "key": 3,
+    "key_text": "be — base form after used to"
    },
    {
     "n": 5,
@@ -3490,9 +3490,9 @@
     "options": [],
     "page": 26,
     "y": 260.1,
-    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
    },
    {
     "n": 2,

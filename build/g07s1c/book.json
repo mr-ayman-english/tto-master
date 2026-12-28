@@ -1379,8 +1379,8 @@
         "safari park",
         "stage"
        ],
-       "key": "a (art",
-       "key_text": "a (art"
+       "key": 0,
+       "key_text": "art gallery"
       },
       {
        "n": 5,
@@ -3241,7 +3241,9 @@
         "45 centimetres",
         "15 kilograms",
         "450 kilograms"
-       ]
+       ],
+       "key": 2,
+       "key_text": "15 kilograms"
       },
       {
        "n": 8,
@@ -3251,7 +3253,9 @@
         "breathe",
         "smell flowers",
         "dig in the sand"
-       ]
+       ],
+       "key": 1,
+       "key_text": "breathe"
       }
      ]
     },
@@ -3582,8 +3586,8 @@
       {
        "n": 3,
        "stem": "If the tiger is hungry, it _______ .",
-       "key": "…it will hunt the smaller animals",
-       "key_text": "…it will hunt the smaller animals"
+       "key": "…it will hunt the smaller animals logical ending with will + verb.)",
+       "key_text": "…it will hunt the smaller animals logical ending with will + verb.)"
       },
       {
        "n": 4,
@@ -3716,7 +3720,9 @@
       },
       {
        "n": 6,
-       "stem": "If a bee sting you, it will hurt."
+       "stem": "If a bee sting you, it will hurt.",
+       "key": "If a bee stings you, it will hurt",
+       "key_text": "If a bee stings you, it will hurt"
       }
      ]
     },
@@ -4691,8 +4697,8 @@
       {
        "n": 2,
        "stem": "Students must arrive at the school at 4.30 p.m.",
-       "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
-       "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
+       "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at",
+       "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at"
       },
       {
        "n": 3,

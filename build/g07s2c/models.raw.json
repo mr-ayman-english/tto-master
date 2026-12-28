@@ -112,15 +112,15 @@
    "1": "b (New York)",
    "2": "a (a railway line)",
    "3": "c (businesses)",
-   "4": "b (the 1980s)",
+   "4": "b (the 1980s) and a shopping mall)",
    "5": "c (2009)",
    "6": "a (local teenagers)",
    "7": "b (safe and quiet)",
    "8": "c (an art gallery"
   },
   "_lastkey": "4",
-  "_last": "c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery",
-  "_raw": "1 b (New York) · 2 a (a railway line) · 3 c (businesses) · 4 b (the 1980s) · 5 c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery"
+  "_last": "and a shopping mall)",
+  "_raw": "1 b (New York) · 2 a (a railway line) · 3 c (businesses) · 4 b (the 1980s) · 5 c (2009) · 6 a (local teenagers) · 7 b (safe and quiet) · 8 c (an art gallery and a shopping mall)"
  },
  {
   "unit": "Unit 4",
@@ -130,12 +130,12 @@
    "1": "a",
    "2": "c (didn't use to — no -d after didn't)",
    "3": "b (Did)",
-   "4": "d (be — base",
+   "4": "d (be — base form after used to)",
    "5": "b (be)"
   },
-  "_last": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base",
-  "_raw": "and a shopping mall) 1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base",
-  "_lastkey": "4"
+  "_lastkey": "5",
+  "_last": "form after used to) · 5 b (be)",
+  "_raw": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base form after used to) · 5 b (be)"
  },
  {
   "unit": "Unit 4",
@@ -480,16 +480,16 @@
   "label": "★ Challenge (error- spotting)",
   "page": 115,
   "answers": {
-   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after",
+   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
    "2": "She might travel abroad next year. (mights — modals never take -s)",
    "3": "Will you come to my party on Friday? (comes — base form after will)",
    "4": "He may be a diver one day. (may is — base form be after may)",
    "5": "They won't save money this year. (won't to save — no to after won't)",
    "6": "I could find a job in a big city. (finds — base form after"
   },
-  "_lastkey": "1",
-  "_last": "1 I will be a game designer when I grow up. (will to be ✗ — no to after",
-  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after"
+  "_lastkey": "6",
+  "_last": "won't) · 6 I could find a job in a big city. (finds — base form after",
+  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after will) · 2 She might travel abroad next year. (mights — modals never take -s) · 3 Will you come to my party on Friday? (comes — base form after will) · 4 He may be a diver one day. (may is — base form be after may) · 5 They won't save money this year. (won't to save — no to after won't) · 6 I could find a job in a big city. (finds — base form after"
  },
  {
   "unit": "Unit 5",
@@ -499,7 +499,7 @@
    "1": "a blog about robots doing our jobs",
    "2": "my opinion: we will always",
    "3": "reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork",
-   "4": "final idea: robots will help teachers, not replace them (accept any sensible plan"
+   "4": "final idea: robots will help teachers, not replace them (accept any sensible plan that matches the student's blog)"
   },
   "_lastkey": "2",
   "_last": "1 a blog about robots doing our jobs · 2 my opinion: we will always",
@@ -521,9 +521,9 @@
    "9": "get",
    "10": "may (accept: might/could)"
   },
+  "_lastkey": "10",
   "_last": "might/may) · 9 get · 10 may (accept: might/could)",
-  "_raw": "that matches the student's blog) 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept: might/may) · 9 get · 10 may (accept: might/could)",
-  "_lastkey": "10"
+  "_raw": "1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept: might/may) · 9 get · 10 may (accept: might/could)"
  },
  {
   "unit": "Unit 5",

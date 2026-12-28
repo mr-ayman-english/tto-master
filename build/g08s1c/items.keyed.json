@@ -3125,9 +3125,9 @@
     "options": [],
     "page": 22,
     "y": 85.3,
-    "key_raw": "drought (the others are wind/water events that happen suddenly; a",
-    "key": "drought (the others are wind/water events that happen suddenly; a",
-    "key_text": "drought (the others are wind/water events that happen suddenly; a"
+    "key_raw": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
+    "key": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
+    "key_text": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)"
    },
    {
     "n": 2,
@@ -7104,9 +7104,9 @@
     "options": [],
     "page": 50,
     "y": 464.6,
-    "key_raw": "False (she won't have",
-    "key": "False (she won't have",
-    "key_text": "False (she won't have"
+    "key_raw": "False (she won't have time unless she goes next weekend)",
+    "key": "False (she won't have time unless she goes next weekend)",
+    "key_text": "False (she won't have time unless she goes next weekend)"
    },
    {
     "n": 4,

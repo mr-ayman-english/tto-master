@@ -28,6 +28,9 @@ def _carries_on(collected):
     last = collected[-1][1].strip()
     if re.search(r'(?:^|[\s·])\d{1,2}$', last):
         return True
+    # a run that ends on its separator ("... · 5 It might be a baby panda. ·") has not ended
+    if last.endswith('·'):
+        return True
     return last.count('(') > last.count(')')
 
 
@@ -111,7 +114,18 @@ def main():
             # (a section whose answers start with prose - "Accept might, may or could ..." -
             # was being read as the continuation of the row above it)
             same = [l for l in labels if abs(l[0] - y) <= 2.5]
-            if prev_dangle and last_row is not None and not ANS.match(t):
+            # the line above is unfinished (an open bracket, a bare answer number): this line
+            # finishes it, even when it sits level with another row's label
+            carry = _carries_on(answers[:ai])
+            # the run above ended on its separator, so this line is its next answer even
+            # though it starts with a number
+            tail_dot = bool(ai) and answers[ai - 1][1].strip().endswith('·')
+            # a line that opens with the run's separator ("· 6 If a bee stings you ...") is
+            # the tail of the run above, even when it sits level with the next row's label
+            starts_mid = t.lstrip().startswith('·')
+            if tail_dot and last_row is not None:
+                row = last_row
+            elif (prev_dangle or carry or starts_mid) and last_row is not None and not ANS.match(t):
                 row = last_row
             elif same:
                 row = max(same, key=lambda l: l[0])[1]

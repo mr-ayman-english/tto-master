@@ -88,9 +88,9 @@
    "7": "b (Argentina)",
    "8": "a (take photographs)"
   },
-  "_lastkey": "6",
-  "_last": "(adventure) · 4 b (changing weather) · 5 b (two weeks ago) · 6 c (design)",
-  "_raw": "1 a (World of Wonder) · 2 b (Majid, Frank, Bayan and Emily) · 3 b (adventure) · 4 b (changing weather) · 5 b (two weeks ago) · 6 c (design)"
+  "_lastkey": "8",
+  "_last": "· 7 b (Argentina) · 8 a (take photographs)",
+  "_raw": "1 a (World of Wonder) · 2 b (Majid, Frank, Bayan and Emily) · 3 b (adventure) · 4 b (changing weather) · 5 b (two weeks ago) · 6 c (design) · 7 b (Argentina) · 8 a (take photographs)"
  },
  {
   "unit": "Welcome",
@@ -485,17 +485,7 @@
   "label": "★ Challenge (odd",
   "page": 111,
   "answers": {
-   "1": "drought (the others are wind/water events that happen suddenly; a"
-  },
-  "_lastkey": "1",
-  "_last": "1 drought (the others are wind/water events that happen suddenly; a",
-  "_raw": "1 drought (the others are wind/water events that happen suddenly; a"
- },
- {
-  "unit": "Unit 1",
-  "label": "one out)",
-  "page": 111,
-  "answers": {
+   "1": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
    "2": "waste energy (the others help the planet)",
    "3": "jellyfish (the others are natural disasters)",
    "4": "yesterday (the others are modal verbs)",
@@ -503,7 +493,7 @@
   },
   "_lastkey": "5",
   "_last": "others are modal verbs) · 5 habitat (the others are large numbers)",
-  "_raw": "drought is a long dry period) · 2 waste energy (the others help the planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the others are modal verbs) · 5 habitat (the others are large numbers)"
+  "_raw": "1 drought (the others are wind/water events that happen suddenly; a drought is a long dry period) · 2 waste energy (the others help the planet) · 3 jellyfish (the others are natural disasters) · 4 yesterday (the others are modal verbs) · 5 habitat (the others are large numbers)"
  },
  {
   "unit": "Unit 1",
@@ -1172,15 +1162,15 @@
   "answers": {
    "1": "True",
    "2": "False (the present is for her mother)",
-   "3": "False (she won't have",
+   "3": "False (she won't have time unless she goes next weekend)",
    "4": "True",
    "5": "False (she loves shopping)",
    "6": "True",
    "7": "True"
   },
-  "_lastkey": "3",
-  "_last": "1 True · 2 False (the present is for her mother) · 3 False (she won't have",
-  "_raw": "1 True · 2 False (the present is for her mother) · 3 False (she won't have"
+  "_lastkey": "7",
+  "_last": "shopping) · 6 True · 7 True",
+  "_raw": "1 True · 2 False (the present is for her mother) · 3 False (she won't have time unless she goes next weekend) · 4 True · 5 False (she loves shopping) · 6 True · 7 True"
  },
  {
   "unit": "Unit 3",

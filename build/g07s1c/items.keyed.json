@@ -2286,9 +2286,9 @@
     ],
     "page": 20,
     "y": 212.9,
-    "key_raw": "a (art",
-    "key": "a (art",
-    "key_text": "a (art"
+    "key_raw": "a (art gallery)",
+    "key": 0,
+    "key_text": "art gallery"
    },
    {
     "n": 5,
@@ -5138,7 +5138,9 @@
     ],
     "page": 38,
     "y": 323.6,
-    "key_raw": null
+    "key_raw": "c (15 kilograms)",
+    "key": 2,
+    "key_text": "15 kilograms"
    },
    {
     "n": 8,
@@ -5151,7 +5153,9 @@
     ],
     "page": 38,
     "y": 370.4,
-    "key_raw": null
+    "key_raw": "b (breathe)",
+    "key": 1,
+    "key_text": "breathe"
    }
   ],
   "section": 4,
@@ -5167,7 +5171,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 8,
   "total": 8
  },
  {
@@ -5448,9 +5452,9 @@
     "options": [],
     "page": 39,
     "y": 555.0,
-    "key_raw": "…it will hunt the smaller animals",
-    "key": "…it will hunt the smaller animals",
-    "key_text": "…it will hunt the smaller animals"
+    "key_raw": "…it will hunt the smaller animals logical ending with will + verb.)",
+    "key": "…it will hunt the smaller animals logical ending with will + verb.)",
+    "key_text": "…it will hunt the smaller animals logical ending with will + verb.)"
    },
    {
     "n": 4,
@@ -5680,7 +5684,9 @@
     "options": [],
     "page": 40,
     "y": 470.5,
-    "key_raw": null
+    "key_raw": "If a bee stings you, it will hurt",
+    "key": "If a bee stings you, it will hurt",
+    "key_text": "If a bee stings you, it will hurt"
    }
   ],
   "section": null,
@@ -5693,7 +5699,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {
@@ -7227,9 +7233,9 @@
     "options": [],
     "page": 53,
     "y": 111.3,
-    "key_raw": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
-    "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
-    "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
+    "key_raw": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at",
+    "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at",
+    "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at"
    },
    {
     "n": 3,

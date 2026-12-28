@@ -510,7 +510,7 @@
         "the 1990s"
        ],
        "key": 1,
-       "key_text": "the 1980s"
+       "key_text": "the 1980s) and a shopping mall"
       },
       {
        "n": 5,
@@ -611,8 +611,8 @@
         "being",
         "be"
        ],
-       "key": "d (be — base",
-       "key_text": "d (be — base"
+       "key": 3,
+       "key_text": "be — base form after used to"
       },
       {
        "n": 5,
@@ -2294,8 +2294,8 @@
       {
        "n": 1,
        "stem": "I will to be a game designer when I grow up.",
-       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
-       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
+       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
       },
       {
        "n": 2,

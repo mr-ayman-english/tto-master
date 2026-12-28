@@ -316,11 +316,15 @@
       },
       {
        "n": 6,
-       "stem": "What is Hamed's team's match next weekend? Write a short answer."
+       "stem": "What is Hamed's team's match next weekend? Write a short answer.",
+       "key": "The final (a final match)",
+       "key_text": "The final (a final match)"
       },
       {
        "n": 7,
-       "stem": "Who is Laila going to paint a picture for?"
+       "stem": "Who is Laila going to paint a picture for?",
+       "key": "Her grandmother",
+       "key_text": "Her grandmother"
       }
      ],
      "audio": true,
@@ -775,7 +779,7 @@
     {
      "id": "W.UnitQu2",
      "page": 10,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz B",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -836,12 +840,12 @@
        "key_text": "learn"
       }
      ],
-     "passage": "Part A — For each item, shade in the bubble 1. “______ are you learning English?” — “Because I love languages.” 2. Put a ______ on the cut on your finger. Part B — Read the passage and choose the correct word for each gap. Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next"
+     "passage": "Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next year, he is going to (5) ______ to ride."
     },
     {
      "id": "W.UnitQu1",
      "page": 10,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz A",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -856,7 +860,8 @@
         "Who",
         "Where"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "Why"
       },
       {
        "n": 2,
@@ -868,7 +873,7 @@
         "gloves"
        ],
        "key": 1,
-       "key_text": "loves"
+       "key_text": "bandage"
       },
       {
        "n": 3,
@@ -880,7 +885,7 @@
         "playing"
        ],
        "key": 1,
-       "key_text": "saw"
+       "key_text": "plays"
       },
       {
        "n": 4,
@@ -891,8 +896,8 @@
         "slept",
         "sleeping now"
        ],
-       "key": 1,
-       "key_text": "is reading"
+       "key": 2,
+       "key_text": "slept"
       },
       {
        "n": 5,
@@ -903,8 +908,8 @@
         "finishes",
         "finishing"
        ],
-       "key": 0,
-       "key_text": "learn"
+       "key": 1,
+       "key_text": "have finished"
       }
      ]
     },
@@ -1051,19 +1056,80 @@
       },
       {
        "n": 7,
-       "stem": "What is her first lesson today?"
+       "stem": "What is her first lesson today?",
+       "key": "English",
+       "key_text": "English"
       },
       {
        "n": 8,
-       "stem": "What sport does Yasmin play with her friends?"
+       "stem": "What sport does Yasmin play with her friends?",
+       "key": "Volleyball",
+       "key_text": "Volleyball"
       },
       {
        "n": 9,
-       "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______"
+       "stem": "How old is her brother Tariq's grade? )Which grade is he in?( _______",
+       "key": "Grade Five",
+       "key_text": "Grade Five"
       },
       {
        "n": 10,
-       "stem": "Where does her older sister study?"
+       "stem": "Where does her older sister study?",
+       "key": "In Muscat (at university in Muscat)",
+       "key_text": "In Muscat (at university in Muscat)"
+      }
+     ]
+    },
+    {
+     "id": "W.Exam4",
+     "page": 12,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The Garden Club meets every Wednesday.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 2,
+       "stem": "Twelve students are in the club this year.",
+       "key": "False (twenty students)",
+       "key_text": "False (twenty students)"
+      },
+      {
+       "n": 3,
+       "stem": "The students grow tomatoes and peppers.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 4,
+       "stem": "The club earned forty rials at the school market.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 5,
+       "stem": "They spent the money on new books.",
+       "key": "False (gloves, seeds",
+       "key_text": "False (gloves, seeds"
+      },
+      {
+       "n": 6,
+       "stem": "Mr Said teaches the Garden Club.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 7,
+       "stem": "Next month, the club is going to cut down ten trees.",
+       "key": "False (plant ten trees)",
+       "key_text": "False (plant ten trees)"
       }
      ]
     },
@@ -1138,60 +1204,11 @@
      ]
     },
     {
-     "id": "W.Exam4",
-     "page": 13,
-     "title": "Exam",
-     "titleAr": "امتحان الوحدة",
-     "marks": 7,
-     "type": "typed",
-     "shape": "exam",
-     "items": [
-      {
-       "n": 1,
-       "stem": "The Garden Club meets every Wednesday.",
-       "key": "True",
-       "key_text": "True"
-      },
-      {
-       "n": 2,
-       "stem": "Twelve students are in the club this year.",
-       "key": "False (twenty students)",
-       "key_text": "False (twenty students)"
-      },
-      {
-       "n": 3,
-       "stem": "The students grow tomatoes and peppers.",
-       "key": "True",
-       "key_text": "True"
-      },
-      {
-       "n": 4,
-       "stem": "The club earned forty rials at the school market.",
-       "key": "True",
-       "key_text": "True"
-      },
-      {
-       "n": 5,
-       "stem": "They spent the money on new books.",
-       "key": "False (gloves, seeds",
-       "key_text": "False (gloves, seeds"
-      },
-      {
-       "n": 6,
-       "stem": "Mr Said teaches the Garden Club."
-      },
-      {
-       "n": 7,
-       "stem": "Next month, the club is going to cut down ten trees."
-      }
-     ]
-    },
-    {
      "id": "W.Exam5",
      "page": 13,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -1203,7 +1220,8 @@
         "the mountains",
         "the desert",
         "the city"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -1213,7 +1231,8 @@
         "eight o'clock",
         "nine o'clock",
         "ten o'clock"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 3,
@@ -1223,7 +1242,8 @@
         "his mother",
         "his sister",
         "his father"
-       ]
+       ],
+       "key": 3
       },
       {
        "n": 4,
@@ -1233,7 +1253,8 @@
         "in a restaurant",
         "at home",
         "on a fire"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 5,
@@ -1243,7 +1264,8 @@
         "climbed a hill",
         "played football",
         "read books"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 6,
@@ -1253,7 +1275,8 @@
         "swimming clothes",
         "warm sweatshirts",
         "school uniforms"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 7,
@@ -1263,7 +1286,8 @@
         "one hour",
         "three hours",
         "all day"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 8,
@@ -1273,10 +1297,10 @@
         "stormy",
         "clear and full of stars",
         "dark and foggy"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true
+     ]
     }
    ]
   },
@@ -1355,8 +1379,8 @@
         "safari park",
         "stage"
        ],
-       "key": "a (art",
-       "key_text": "a (art"
+       "key": 0,
+       "key_text": "art gallery"
       },
       {
        "n": 5,
@@ -1796,12 +1820,14 @@
       {
        "n": 3,
        "stem": "The writer was a bit tired at the art gallery.",
-       "key": "True",
-       "key_text": "True"
+       "key": "True the tickets since September)",
+       "key_text": "True the tickets since September)"
       },
       {
        "n": 4,
-       "stem": "The family went out on Monday evening."
+       "stem": "The family went out on Monday evening.",
+       "key": "False (they aren't going out on Monday evening)",
+       "key_text": "False (they aren't going out on Monday evening)"
       },
       {
        "n": 5,
@@ -1948,8 +1974,8 @@
         "perform last week",
         "performs yesterday"
        ],
-       "key": "b (is",
-       "key_text": "b (is"
+       "key": 1,
+       "key_text": "is performing"
       },
       {
        "n": 5,
@@ -2026,15 +2052,21 @@
       },
       {
        "n": 3,
-       "stem": "January · March · winter · June _______"
+       "stem": "January · March · winter · June _______",
+       "key": "winter (the others are months; winter is a season)",
+       "key_text": "winter (the others are months; winter is a season)"
       },
       {
        "n": 4,
-       "stem": "sound · light · heat · ticket _______"
+       "stem": "sound · light · heat · ticket _______",
+       "key": "ticket (the others are kinds of energy)",
+       "key_text": "ticket (the others are kinds of energy)"
       },
       {
        "n": 5,
-       "stem": "since · for · tonight · because _______"
+       "stem": "since · for · tonight · because _______",
+       "key": "because (the others are time words)",
+       "key_text": "because (the others are time words)"
       }
      ]
     },
@@ -2145,8 +2177,8 @@
       {
        "n": 9,
        "stem": "What three things should visitors bring?",
-       "key": "comfortable shoes,",
-       "key_text": "comfortable shoes,"
+       "key": "comfortable shoes, a hat and a camera",
+       "key_text": "comfortable shoes, a hat and a camera"
       },
       {
        "n": 10,
@@ -2365,19 +2397,27 @@
      "items": [
       {
        "n": 1,
-       "stem": "The museum opened at night on Friday."
+       "stem": "The museum opened at night on Friday.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 2,
-       "stem": "Three hundred children came to the event."
+       "stem": "Three hundred children came to the event.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 3,
-       "stem": "The event finished at seven o'clock."
+       "stem": "The event finished at seven o'clock.",
+       "key": "False (it finished at ten o'clock)",
+       "key_text": "False (it finished at ten o'clock)"
       },
       {
        "n": 4,
-       "stem": "The children watched a film about animals."
+       "stem": "The children watched a film about animals.",
+       "key": "False (a film about the planets)",
+       "key_text": "False (a film about the planets)"
       },
       {
        "n": 5,
@@ -2404,7 +2444,7 @@
      "page": 28,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -2414,7 +2454,8 @@
        "options": [
         "nine",
         "thirteen"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -2422,7 +2463,8 @@
        "options": [
         "seven",
         "nine"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 3,
@@ -2431,7 +2473,8 @@
         "fox",
         "farmer",
         "cat"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 4,
@@ -2439,7 +2482,8 @@
        "options": [
         "twenty-two",
         "twelve"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 5,
@@ -2447,7 +2491,8 @@
        "options": [
         "a school",
         "the City Library"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 6,
@@ -2455,7 +2500,8 @@
        "options": [
         "farmer",
         "cat"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 7,
@@ -2464,7 +2510,8 @@
         "writer",
         "camera operator",
         "sound editor"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 8,
@@ -2472,10 +2519,10 @@
        "options": [
         "five",
         "seven"
-       ]
+       ],
+       "key": 1
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "1.Extra3",
@@ -3259,7 +3306,9 @@
       },
       {
        "n": 4,
-       "stem": "What time do the monkeys get their food?"
+       "stem": "What time do the monkeys get their food?",
+       "key": "At half past eleven",
+       "key_text": "At half past eleven"
       },
       {
        "n": 5,
@@ -3325,8 +3374,8 @@
         "grey fur",
         "brown fur with spots"
        ],
-       "key": "b (orange fur with",
-       "key_text": "b (orange fur with"
+       "key": 1,
+       "key_text": "orange fur with black stripes"
       },
       {
        "n": 5,
@@ -3502,8 +3551,8 @@
       {
        "n": 4,
        "stem": "She _______ (be) scared if the lion _______ (roar).",
-       "key": "will be /",
-       "key_text": "will be /"
+       "key": "will be / roars",
+       "key_text": "will be / roars"
       },
       {
        "n": 5,
@@ -3531,18 +3580,20 @@
       {
        "n": 2,
        "stem": "If you visit the wildlife park early, you _______ .",
-       "key": "…you will see the",
-       "key_text": "…you will see the"
+       "key": "…you will see the animals eating their breakfast.",
+       "key_text": "…you will see the animals eating their breakfast."
       },
       {
        "n": 3,
        "stem": "If the tiger is hungry, it _______ .",
-       "key": "…it will hunt the smaller animals",
-       "key_text": "…it will hunt the smaller animals"
+       "key": "…it will hunt the smaller animals logical ending with will + verb.)",
+       "key_text": "…it will hunt the smaller animals logical ending with will + verb.)"
       },
       {
        "n": 4,
-       "stem": "If I see a snake near my house, I _______ ."
+       "stem": "If I see a snake near my house, I _______ .",
+       "key": "…I will run away / I will call for help.",
+       "key_text": "…I will run away / I will call for help."
       },
       {
        "n": 5,
@@ -3610,7 +3661,9 @@
       },
       {
        "n": 2,
-       "stem": "(crocodiles) _______ →"
+       "stem": "(crocodiles) _______ →",
+       "key": "Do you like crocodiles? → I don't like them at all.",
+       "key_text": "Do you like crocodiles? → I don't like them at all."
       },
       {
        "n": 3,
@@ -3644,8 +3697,8 @@
       {
        "n": 2,
        "stem": "It can be a fish. Fish don't live in trees.",
-       "key": "It can't be a",
-       "key_text": "It can't be a"
+       "key": "It can't be a fish. Fish don't live in trees.",
+       "key_text": "It can't be a fish. Fish don't live in trees."
       },
       {
        "n": 3,
@@ -3802,13 +3855,13 @@
      ]
     },
     {
-     "id": "2.UnitQu2",
+     "id": "2.Exam1",
      "page": 43,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 10,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -3819,7 +3872,8 @@
         "his friends",
         "his cousins"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "his school"
       },
       {
        "n": 2,
@@ -3830,7 +3884,8 @@
         "eight o'clock",
         "ten o'clock"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "eight o'clock"
       },
       {
        "n": 3,
@@ -3841,7 +3896,8 @@
         "Sambo",
         "Bimbo"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "Jumbo"
       },
       {
        "n": 4,
@@ -3852,7 +3908,8 @@
         "eleven",
         "twelve"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "eleven"
       },
       {
        "n": 5,
@@ -3863,48 +3920,49 @@
         "four metres",
         "five metres"
        ],
-       "key": 0
+       "key": 1,
+       "key_text": "three metres"
       },
       {
        "n": 6,
        "stem": "How tall was the biggest elephant?",
-       "key": "curls",
-       "key_text": "curls"
+       "key": "Four metres",
+       "key_text": "Four metres"
       },
       {
        "n": 7,
        "stem": "Every zebra's stripes were _______ . (one word)",
-       "key": "roar",
-       "key_text": "roar"
+       "key": "Different",
+       "key_text": "Different"
       },
       {
        "n": 8,
        "stem": "Where did they have lunch?",
-       "key": "might / may / could",
-       "key_text": "might / may / could"
+       "key": "Near the lake",
+       "key_text": "Near the lake"
       },
       {
        "n": 9,
        "stem": "What was the snake doing?",
-       "key": "rains",
-       "key_text": "rains"
+       "key": "(It was) sleeping",
+       "key_text": "(It was) sleeping"
       },
       {
        "n": 10,
        "stem": "What did Tariq buy at the gift shop?",
-       "key": "I can't stand them",
-       "key_text": "I can't stand them"
+       "key": "A (small) toy panda",
+       "key_text": "A (small) toy panda"
       }
      ]
     },
     {
-     "id": "2.UnitQu3",
+     "id": "2.Exam2",
      "page": 43,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -3915,7 +3973,8 @@
         "beaks",
         "paws"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "horns"
       },
       {
        "n": 2,
@@ -3926,7 +3985,8 @@
         "hump",
         "whiskers"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "fin"
       },
       {
        "n": 3,
@@ -3937,7 +3997,8 @@
         "spines",
         "claws"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "spines"
       },
       {
        "n": 4,
@@ -3948,7 +4009,8 @@
         "curled up",
         "dug"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "flew away"
       },
       {
        "n": 5,
@@ -3959,102 +4021,60 @@
         "antennae",
         "tongues"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "flippers"
       }
      ]
     },
     {
-     "id": "2.UnitQu4",
+     "id": "2.Exam3",
      "page": 44,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "It _______ be a bird — it has no wings and no beak. (modal: almost",
-       "key": 0
+       "key": "can't",
+       "key_text": "can't"
       },
       {
        "n": 2,
        "stem": "If you _______ (drop) some food on the ground, the monkeys will",
-       "key": 1
+       "key": "drop",
+       "key_text": "drop"
       },
       {
        "n": 3,
        "stem": "She _______ be right about the animal, but I'm not sure. (modal)",
-       "key": 1
+       "key": "might / may / could",
+       "key_text": "might / may / could"
       },
       {
        "n": 4,
        "stem": "If it is very hot tomorrow, the animals _______ (drink) more water.",
-       "key": 1
+       "key": "will drink",
+       "key_text": "will drink"
       },
       {
        "n": 5,
        "stem": "Look at that animal — it has one hump! It _______ be a camel.",
-       "key": 0
+       "key": "must",
+       "key_text": "must"
       }
      ]
     },
     {
-     "id": "2.UnitQu5",
+     "id": "2.Exam5",
      "page": 44,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
-     "marks": 7,
-     "type": "typed",
-     "shape": "unit-quiz",
-     "items": [
-      {
-       "n": 1,
-       "stem": "The snow leopard lives in hot deserts.",
-       "key": 0
-      },
-      {
-       "n": 2,
-       "stem": "Its thick fur is grey and white.",
-       "key": 1
-      },
-      {
-       "n": 3,
-       "stem": "Its long tail helps it to balance when it climbs.",
-       "key": 1
-      },
-      {
-       "n": 4,
-       "stem": "Snow leopards hunt in the day.",
-       "key": 1
-      },
-      {
-       "n": 5,
-       "stem": "They eat wild sheep and goats.",
-       "key": 0
-      },
-      {
-       "n": 6,
-       "stem": "There are millions of snow leopards in the wild.",
-       "key": "curls",
-       "key_text": "curls"
-      },
-      {
-       "n": 7,
-       "stem": "Baby snow leopards are called cubs.",
-       "key": "roar",
-       "key_text": "roar"
-      }
-     ]
-    },
-    {
-     "id": "2.UnitQu6",
-     "page": 45,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 8,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -4065,7 +4085,7 @@
         "pollen",
         "juice"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 2,
@@ -4076,7 +4096,8 @@
         "pollen",
         "water"
        ],
-       "key": 1
+       "key": 2,
+       "key_text": "pollen"
       },
       {
        "n": 3,
@@ -4098,7 +4119,8 @@
         "garden",
         "pond"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "hive"
       },
       {
        "n": 5,
@@ -4109,7 +4131,8 @@
         "forty thousand",
         "forty"
        ],
-       "key": 0
+       "key": 2,
+       "key_text": "forty thousand"
       },
       {
        "n": 6,
@@ -4120,8 +4143,8 @@
         "three",
         "forty thousand"
        ],
-       "key": "curls",
-       "key_text": "curls"
+       "key": 0,
+       "key_text": "one"
       },
       {
        "n": 7,
@@ -4132,8 +4155,8 @@
         "visits a flower",
         "makes honey"
        ],
-       "key": "roar",
-       "key_text": "roar"
+       "key": 1,
+       "key_text": "frightened"
       },
       {
        "n": 8,
@@ -4144,8 +4167,61 @@
         "stay calm and quiet",
         "give it food"
        ],
-       "key": "might / may / could",
-       "key_text": "might / may / could"
+       "key": 2,
+       "key_text": "stay calm and quiet"
+      }
+     ]
+    },
+    {
+     "id": "2.Exam4",
+     "page": 44,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "The snow leopard lives in hot deserts.",
+       "key": "False (cold mountains)",
+       "key_text": "False (cold mountains)"
+      },
+      {
+       "n": 2,
+       "stem": "Its thick fur is grey and white.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 3,
+       "stem": "Its long tail helps it to balance when it climbs.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 4,
+       "stem": "Snow leopards hunt in the day.",
+       "key": "False (at night)",
+       "key_text": "False (at night)"
+      },
+      {
+       "n": 5,
+       "stem": "They eat wild sheep and goats.",
+       "key": "True",
+       "key_text": "True"
+      },
+      {
+       "n": 6,
+       "stem": "There are millions of snow leopards in the wild.",
+       "key": "False (only a few thousand)",
+       "key_text": "False (only a few thousand)"
+      },
+      {
+       "n": 7,
+       "stem": "Baby snow leopards are called cubs.",
+       "key": "True",
+       "key_text": "True"
       }
      ]
     }
@@ -4474,8 +4550,8 @@
         "a toothbrush",
         "flip-flops"
        ],
-       "key": "b (shampoo",
-       "key_text": "b (shampoo"
+       "key": 1,
+       "key_text": "shampoo and soap"
       }
      ]
     },
@@ -4561,8 +4637,8 @@
         "tomorrow morning",
         "in one hour"
        ],
-       "key": "a (in",
-       "key_text": "a (in"
+       "key": 0,
+       "key_text": "in ten minutes"
       }
      ],
      "audio": true,
@@ -4573,43 +4649,35 @@
      "page": 52,
      "title": "Listening 3",
      "titleAr": "الاستماع",
-     "marks": 5,
+     "marks": null,
      "type": "typed",
      "shape": "listening",
      "items": [
       {
        "n": 1,
-       "stem": "The flight lands in Salalah at _______",
-       "key": "twenty to ten (9.40)",
-       "key_text": "twenty to ten (9.40)"
+       "stem": "The flight lands in Salalah at _______"
       },
       {
        "n": 2,
-       "stem": "On Tuesday, they are going to visit _______",
-       "key": "the (beautiful) waterfalls",
-       "key_text": "the (beautiful) waterfalls"
+       "stem": "On Tuesday, they are going to visit _______"
       },
       {
        "n": 3,
-       "stem": "They are not going to swim in the _______",
-       "key": "it is too rough (in",
-       "key_text": "it is too rough (in"
+       "stem": "They are not going to swim in the _______"
       },
       {
        "n": 4,
-       "stem": "They are going to stay for _______",
-       "key": "five (days)",
-       "key_text": "five (days)"
+       "stem": "They are going to stay for _______"
       },
       {
        "n": 5,
-       "stem": "The plane home takes off at _______",
-       "key": "half past six (6.30)",
-       "key_text": "half past six (6.30)"
+       "stem": "The plane home takes off at _______"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/3.Listen3.mp3"
+     "audioUrl": "audio/g07s1/3.Listen3.mp3",
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "3.Readin1",
@@ -4629,28 +4697,38 @@
       {
        "n": 2,
        "stem": "Students must arrive at the school at 4.30 p.m.",
-       "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
-       "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30)"
+       "key": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at",
+       "key_text": "False (students arrive at 4 p.m.; the coach leaves at 4.30) coach leaves Bahla at"
       },
       {
        "n": 3,
-       "stem": "The express coach arrives in Bahla at 6.30 p.m."
+       "stem": "The express coach arrives in Bahla at 6.30 p.m.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
-       "stem": "The hotel's swimming pool is old and small."
+       "stem": "The hotel's swimming pool is old and small.",
+       "key": "False (the pool is brand-new)",
+       "key_text": "False (the pool is brand-new)"
       },
       {
        "n": 5,
-       "stem": "Dinner is at 7 p.m. every evening."
+       "stem": "Dinner is at 7 p.m. every evening.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 6,
-       "stem": "On Monday, students need money to buy a sandwich and a True / False _______"
+       "stem": "On Monday, students need money to buy a sandwich and a True / False _______",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 7,
-       "stem": "The coach back to Muscat leaves Bahla at 11 a.m."
+       "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
+       "key": "False (the",
+       "key_text": "False (the"
       }
      ]
     },
@@ -4712,8 +4790,8 @@
         "helps",
         "am helping yesterday"
        ],
-       "key": "b (will",
-       "key_text": "b (will"
+       "key": 1,
+       "key_text": "will help — offer now"
       },
       {
        "n": 4,
@@ -4812,8 +4890,8 @@
       {
        "n": 4,
        "stem": "_______ you _______ )pack( your suitcase tonight, or tomorrow",
-       "key": "Are … going to",
-       "key_text": "Are … going to"
+       "key": "Are … going to pack",
+       "key_text": "Are … going to pack"
       },
       {
        "n": 5,
@@ -4904,7 +4982,7 @@
      "page": 55,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -4912,48 +4990,132 @@
        "n": 1,
        "stem": "I'm going to pack my suitcase tonight _______",
        "options": [
-        "at half past nine tomorrow morning."
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 3,
+       "key_text": "because our trip starts early tomorrow."
       },
       {
        "n": 2,
        "stem": "Watch out! You are going to _______",
        "options": [
-        "the summer holidays!"
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 2,
+       "key_text": "drop your passport!"
       },
       {
        "n": 3,
        "stem": "The train to Sohar leaves _______",
        "options": [
-        "drop your passport!"
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 0,
+       "key_text": "at half past nine tomorrow morning."
       },
       {
        "n": 4,
        "stem": "I promise I will _______",
        "options": [
-        "because our trip starts early tomorrow."
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 7,
+       "key_text": "help you carry your heavy bag."
       },
       {
        "n": 5,
-       "stem": "On Monday, we're going to explore _______"
+       "stem": "On Monday, we're going to explore _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 6,
+       "key_text": "the old fort and the souq."
       },
       {
        "n": 6,
-       "stem": "Our plane takes off _______"
+       "stem": "Our plane takes off _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 5,
+       "key_text": "at six o'clock in the morning."
       },
       {
        "n": 7,
-       "stem": "I can't wait for _______"
+       "stem": "I can't wait for _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 1,
+       "key_text": "the summer holidays!"
       },
       {
        "n": 8,
-       "stem": "If you wait a minute, I will _______"
+       "stem": "If you wait a minute, I will _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 4,
+       "key_text": "find your ticket for you."
       }
      ],
-     "noKey": true
+     "noKeyBook": true
     },
     {
      "id": "3.box55_18",
@@ -5053,19 +5215,21 @@
       },
       {
        "n": 10,
-       "stem": ""
+       "stem": "",
+       "key": "explore",
+       "key_text": "explore"
       }
      ],
      "passage": "Answer all questions. For each item, shade in the bubble correct option. (10 marks)"
     },
     {
-     "id": "3.UnitQu2",
+     "id": "3.Exam1",
      "page": 57,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 10,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -5087,7 +5251,7 @@
         "by train",
         "by car"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 3,
@@ -5098,7 +5262,7 @@
         "four o'clock",
         "half past ten"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 4,
@@ -5109,7 +5273,7 @@
         "a guidebook about Ibri",
         "a camera"
        ],
-       "key": 1
+       "key": 2
       },
       {
        "n": 5,
@@ -5120,46 +5284,94 @@
         "the price of the tickets",
         "forgetting his passport"
        ],
-       "key": 2
+       "key": 1
       },
       {
        "n": 6,
        "stem": "What time does the train leave in the morning?",
-       "key": "passport",
-       "key_text": "passport"
+       "key": "half past six (6.30)",
+       "key_text": "half past six (6.30)"
       },
       {
        "n": 7,
        "stem": "What is Bilal going to take so he can sleep on the train?",
-       "key": "seat",
-       "key_text": "seat"
+       "key": "a pillow",
+       "key_text": "a pillow"
       },
       {
        "n": 8,
        "stem": "How much did the four tickets cost altogether?",
-       "key": "charger",
-       "key_text": "charger"
+       "key": "eighteen rials",
+       "key_text": "eighteen rials"
       },
       {
        "n": 9,
        "stem": "What are they going to explore on Saturday?",
-       "key": "umbrella",
-       "key_text": "umbrella"
+       "key": "the old souq",
+       "key_text": "the old souq"
       },
       {
        "n": 10,
-       "stem": "What time does the train home leave on Sunday?"
+       "stem": "What time does the train home leave on Sunday?",
+       "key": "four o'clock (4 p.m.)",
+       "key_text": "four o'clock (4 p.m.)"
       }
      ]
     },
     {
-     "id": "3.UnitQu3",
+     "id": "3.Exam4",
      "page": 58,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
+     "marks": 7,
+     "type": "typed",
+     "shape": "exam",
+     "items": [
+      {
+       "n": 1,
+       "stem": "Omar's family travelled to the town by train.",
+       "key": 0
+      },
+      {
+       "n": 2,
+       "stem": "The coach left the city at nine o'clock in the evening.",
+       "key": 1
+      },
+      {
+       "n": 3,
+       "stem": "The coach arrived at five o'clock in the morning.",
+       "key": 1
+      },
+      {
+       "n": 4,
+       "stem": "Omar read a guidebook about the town on the coach.",
+       "key": 1
+      },
+      {
+       "n": 5,
+       "stem": "Omar's uncle met the family at the station.",
+       "key": 0
+      },
+      {
+       "n": 6,
+       "stem": "The family stayed near the beach for four days.",
+       "key": 2
+      },
+      {
+       "n": 7,
+       "stem": "On the last day, the family went to the beach.",
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "3.Exam2",
+     "page": 58,
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -5170,7 +5382,8 @@
         "washbag",
         "charger"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "passport"
       },
       {
        "n": 2,
@@ -5181,7 +5394,8 @@
         "takes a seat",
         "packs"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "takes off"
       },
       {
        "n": 3,
@@ -5192,7 +5406,8 @@
         "suitcase",
         "soap"
        ],
-       "key": 0
+       "key": 2,
+       "key_text": "suitcase"
       },
       {
        "n": 4,
@@ -5203,7 +5418,8 @@
         "explore",
         "arrive"
        ],
-       "key": 1
+       "key": 0,
+       "key_text": "catch"
       },
       {
        "n": 5,
@@ -5214,54 +5430,59 @@
         "raincoat",
         "medicine"
        ],
-       "key": 2
+       "key": 1
       }
      ]
     },
     {
-     "id": "3.UnitQu4",
+     "id": "3.Exam3",
      "page": 58,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 5,
      "type": "typed",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
        "stem": "We _______ )visit( Salalah next summer. We bought the tickets last",
-       "key": 0
+       "key": "are going to visit",
+       "key_text": "are going to visit"
       },
       {
        "n": 2,
        "stem": "Watch out! You _______ )drop( your passport!",
-       "key": 1
+       "key": "are going to drop",
+       "key_text": "are going to drop"
       },
       {
        "n": 3,
        "stem": "The flight _______ )land( at six o'clock. (timetable)",
-       "key": 0
+       "key": "lands",
+       "key_text": "lands"
       },
       {
        "n": 4,
        "stem": "That suitcase looks heavy. I _______ )help( you with it. (offering now)",
-       "key": 1
+       "key": "will help",
+       "key_text": "will help"
       },
       {
        "n": 5,
        "stem": "What time _______ the coach _______ )leave( tomorrow?",
-       "key": 2
+       "key": "does …",
+       "key_text": "does …"
       }
      ]
     },
     {
-     "id": "3.UnitQu6",
+     "id": "3.Exam5",
      "page": 59,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
+     "title": "Exam",
+     "titleAr": "امتحان الوحدة",
      "marks": 8,
      "type": "choice",
-     "shape": "unit-quiz",
+     "shape": "exam",
      "items": [
       {
        "n": 1,
@@ -5294,7 +5515,7 @@
         "one month",
         "one hour"
        ],
-       "key": 0
+       "key": 1
       },
       {
        "n": 4,
@@ -5316,7 +5537,7 @@
         "visit museums",
         "go home"
        ],
-       "key": 2
+       "key": 0
       },
       {
        "n": 6,
@@ -5327,8 +5548,7 @@
         "car or coach",
         "boat"
        ],
-       "key": "passport",
-       "key_text": "passport"
+       "key": 2
       },
       {
        "n": 7,
@@ -5339,8 +5559,7 @@
         "long journeys only",
         "journeys to Russia"
        ],
-       "key": "seat",
-       "key_text": "seat"
+       "key": 0
       },
       {
        "n": 8,
@@ -5351,56 +5570,7 @@
         "never take a coach",
         "stay at home"
        ],
-       "key": "charger",
-       "key_text": "charger"
-      }
-     ]
-    },
-    {
-     "id": "3.UnitQu5",
-     "page": 59,
-     "title": "Unit Quiz",
-     "titleAr": "اختبار الوحدة",
-     "marks": 7,
-     "type": "typed",
-     "shape": "unit-quiz",
-     "items": [
-      {
-       "n": 1,
-       "stem": "Omar's family travelled to the town by train.",
-       "key": 0
-      },
-      {
-       "n": 2,
-       "stem": "The coach left the city at nine o'clock in the evening.",
        "key": 1
-      },
-      {
-       "n": 3,
-       "stem": "The coach arrived at five o'clock in the morning.",
-       "key": 0
-      },
-      {
-       "n": 4,
-       "stem": "Omar read a guidebook about the town on the coach.",
-       "key": 1
-      },
-      {
-       "n": 5,
-       "stem": "Omar's uncle met the family at the station.",
-       "key": 2
-      },
-      {
-       "n": 6,
-       "stem": "The family stayed near the beach for four days.",
-       "key": "passport",
-       "key_text": "passport"
-      },
-      {
-       "n": 7,
-       "stem": "On the last day, the family went to the beach.",
-       "key": "seat",
-       "key_text": "seat"
       }
      ]
     }
@@ -6040,7 +6210,9 @@
         "get",
         "gets",
         "getting"
-       ]
+       ],
+       "key": 0,
+       "key_text": "get"
       },
       {
        "n": 10,
@@ -6563,7 +6735,9 @@
       },
       {
        "n": 5,
-       "stem": "What did Salim give the bird every morning?"
+       "stem": "What did Salim give the bird every morning?",
+       "key": "Clean water",
+       "key_text": "Clean water"
       }
      ]
     },
@@ -6826,7 +7000,9 @@
         "forward",
         "after",
         "for"
-       ]
+       ],
+       "key": 0,
+       "key_text": "forward"
       },
       {
        "n": 10,
@@ -7219,7 +7395,9 @@
         "can",
         "cans",
         "is can"
-       ]
+       ],
+       "key": 0,
+       "key_text": "can"
       },
       {
        "n": 10,
