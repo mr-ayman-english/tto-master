@@ -38,6 +38,10 @@ echo "building $VN (versionCode $VC)"
 # 1. stage the site into the app's assets
 WWW=$APP/src/main/assets/www
 rm -rf "$WWW"; mkdir -p "$WWW"
+# The books are bundled: the app serves its pages from local assets, so "books/g07s1.pdf" is
+# a path inside the package, and the reader has nowhere else to look for it yet. Moving the
+# books out of the package means pointing the reader at the site's own address and testing it
+# on a device, which is not something that can be checked from here.
 for p in index.html app.js app.css books.js sw.js manifest.webmanifest icon-192.png icon-512.png \
          workbook books audio pdfjs .nojekyll; do
   if [ -e "$ROOT/$p" ]; then cp -a "$ROOT/$p" "$WWW/"; fi
