@@ -259,6 +259,48 @@ def gate_coverage(data, raw_path):
         missing.append((pg, head[:60]))
     return missing
 
+def gate_keys_dropped(data):
+    """A section whose keys were read from another section's row.
+
+    The join drops a key that names none of its own options rather than tell a student their
+    right answer is wrong; but a section that lost its keys this way is a section the reader
+    got wrong, and it must not look clean. (It is also counted as unmarkable; this gate names
+    the cause.)
+    """
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('keysDropped'):
+                bad.append((e['id'], e.get('page'), (e.get('title') or '')[:40], e['keysDropped']))
+    return bad
+
+
+def gate_parts(data, raw_path):
+    """A quiz's printed parts ("Part A —", "Part A2 —", "Part B —") are screens.
+
+    The Welcome quiz prints three parts and the app showed two: part B, a five-gap text with
+    a word bank, had no screen at all. The coverage gate compares section headings, which the
+    quiz has, so nothing noticed.
+    """
+    if not raw_path or not os.path.exists(raw_path):
+        return []
+    raw = json.load(open(raw_path))
+    screens = []
+    for u in data['units']:
+        for e in u['exercises']:
+            if e.get('items'):
+                screens.append((e.get('page'), (e.get('title') or '').strip()))
+    missing = []
+    for e in raw:
+        part = e.get('part') or (e.get('letter') if e.get('kind') == 'part' else None)
+        if not part or not e.get('items'):
+            continue
+        # the screen for a part is titled after it ("Unit Quiz B")
+        rx = re.compile(r'(?<![A-Za-z0-9])' + re.escape(str(part)) + r'$')
+        if not any(pg == e['page'] and rx.search(t) for pg, t in screens):
+            missing.append((e['page'], 'Part %s (%d items)' % (part, len(e['items']))))
+    return missing
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--book', required=True)
@@ -279,6 +321,8 @@ def main():
         ('answer key outside its options', gate_keys_in_range(data)),
         ('answer that is not one of its own options', gate_key_not_an_option(data)),
         ('question the book answers but the app cannot mark', gate_unkeyed(data)),
+        ('section whose keys came from another section\'s row', gate_keys_dropped(data)),
+        ('quiz part the book prints with no screen in the app', gate_parts(data, a.raw)),
         ('study screen with no blocks', gate_study_blocks(data)),
         ('section the book prints with no screen in the app', gate_coverage(data, a.raw)),
         ('listening exercise with no recording in the app', gate_audio(data, a.root)),

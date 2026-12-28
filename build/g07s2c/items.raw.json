@@ -7,6 +7,7 @@
   "section": null,
   "name": "City life",
   "unit": 4,
+  "y0": 115.1,
   "pre": [
    "Team Together Oman 7B · Unit 4 · Grade 7B English",
    "In this block you will… learn words for city tourism and travel and transport; talk about",
@@ -27,6 +28,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 4,
+  "y0": 259.5,
   "body": [
    "capital city",
    "tourist",
@@ -129,6 +131,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 4,
+  "y0": 138.6,
   "pre": [
    "(tourist, backpacker, tour",
    "guide) · places (railway station,"
@@ -204,6 +207,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 4,
+  "y0": 157.4,
   "letter": "A",
   "pre": [
    "police station, tourist"
@@ -254,6 +258,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 4,
+  "y0": 444.2,
   "letter": "B",
   "wordbox": [],
   "pre": [
@@ -330,6 +335,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 4,
+  "y0": 576.9,
   "letter": "C",
   "pre": [
    "Last summer, Sara visited the (1) _______ city with her family. They",
@@ -411,6 +417,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 4,
+  "y0": 303.6,
   "letter": "D",
   "numbered_ok": true
  },
@@ -422,6 +429,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 4,
+  "y0": 556.9,
   "numbered_ok": false
  },
  {
@@ -488,6 +496,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 4,
+  "y0": 576.2,
   "letter": "1",
   "pre": [
    "You are going to hear Salim talking to his grandfather about",
@@ -556,6 +565,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 4,
+  "y0": 202.5,
   "letter": "2",
   "pre": [
    "You are going to hear a visitor asking for travel information.",
@@ -634,6 +644,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 4,
+  "y0": 520.7,
   "letter": "3",
   "pre": [
    "You are going to hear Noura and Khalid making plans for a",
@@ -743,6 +754,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 4,
+  "y0": 129.7,
   "pre": [
    "Read the article “An unusual garden in New York” (Unit 4, Lesson 8 —",
    "Literacy). Then complete the task. For each item, shade in the bubble (",
@@ -846,6 +858,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 4,
+  "y0": 347.6,
   "pre": [
    "اهلعفن دعن ملو يضاملا يف اهلعفن انك ءايشأ نع ثيدحلل يساسألا لعفلا + used to مدختسن :used to",
    "Did you use :لاؤسلا يفو ،)d نودب( didn't use to :يفنلا يف .)I used to walk to school(",
@@ -1118,6 +1131,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 4,
+  "y0": 192.1,
   "pre": [
    "Matching halves. Match each beginning (1–8) with the correct ending (a–"
   ],
@@ -1136,6 +1150,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 4,
+  "y0": 377.6,
   "pre": [
    "Work in pairs. Talk about life in the past: things you used to do when you were little, and",
    "things you didn't use to do. Then tell your partner about your plans for next weekend. Use this",
@@ -1155,6 +1170,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 4,
+  "y0": 535.8,
   "pre": [
    "How to write an article: an article has an introduction (say where you live), clear",
    "paragraphs (your favourite place · the best time of year), and a conclusion (why people",
@@ -1235,6 +1251,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 4,
+  "y0": 566.8,
   "wordbox": [],
   "numbered_ok": true
  },
@@ -1246,6 +1263,7 @@
   "section": null,
   "name": "Exam",
   "unit": 4,
+  "y0": 335.8,
   "pre": [
    "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
   ],
@@ -1350,6 +1368,7 @@
   "section": null,
   "name": "Exam",
   "unit": 4,
+  "y0": 386.5,
   "pre": [
    "You are going to hear Sami, a tour guide, talking at the start",
    "of a city walking tour. Task One (Questions 1–5): Listen,",
@@ -1430,6 +1449,7 @@
   "section": null,
   "name": "Exam",
   "unit": 4,
+  "y0": 163.0,
   "numbered_ok": true
  },
  {
@@ -1501,6 +1521,7 @@
   "section": null,
   "name": "Exam",
   "unit": 4,
+  "y0": 450.4,
   "numbered_ok": true
  },
  {
@@ -1561,6 +1582,7 @@
   "section": null,
   "name": "Exam",
   "unit": 4,
+  "y0": 89.8,
   "pre": [
    "Text 1. Read the text. Are the statements True or False? Circle True or",
    "False. (7 marks)",
@@ -1747,6 +1769,7 @@
   "section": null,
   "name": "Extra",
   "unit": 4,
+  "y0": 646.2,
   "letter": "A",
   "numbered_ok": true
  },
@@ -1843,6 +1866,7 @@
   "section": null,
   "name": "Extra",
   "unit": 4,
+  "y0": 245.3,
   "letter": "B",
   "numbered_ok": true
  },
@@ -1854,6 +1878,7 @@
   "section": null,
   "name": "Our future",
   "unit": 5,
+  "y0": 115.1,
   "pre": [
    "Team Together Oman · Grade 7B English",
    "In this block you will… learn words for jobs and important life events; make predictions",
@@ -1873,6 +1898,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 5,
+  "y0": 247.4,
   "body": [
    "hairdresser",
    "رعش ف فصم ّ",
@@ -1996,6 +2022,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 5,
+  "y0": 206.8,
   "pre": [
    "scientist, musician, librarian.",
    "Learn the ending with the"
@@ -2071,6 +2098,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 5,
+  "y0": 225.5,
   "letter": "A",
   "body": [
    "word!"
@@ -2121,6 +2149,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 5,
+  "y0": 471.4,
   "letter": "B",
   "wordbox": [],
   "pre": [
@@ -2197,6 +2226,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 5,
+  "y0": 604.0,
   "letter": "C",
   "pre": [
    "When Ahmed grows up, he wants an interesting life. First, he will )1(",
@@ -2278,6 +2308,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 5,
+  "y0": 320.4,
   "letter": "D",
   "numbered_ok": true
  },
@@ -2289,6 +2320,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 5,
+  "y0": 573.7,
   "numbered_ok": false
  },
  {
@@ -2355,6 +2387,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 5,
+  "y0": 593.0,
   "letter": "1",
   "pre": [
    "You are going to hear Omar and Layla talking about the jobs",
@@ -2423,6 +2456,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 5,
+  "y0": 221.1,
   "letter": "2",
   "pre": [
    "You are going to hear a teacher and two students doing a",
@@ -2499,6 +2533,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 5,
+  "y0": 538.2,
   "letter": "3",
   "pre": [
    "You are going to hear Mariam and Yusuf talking about life",
@@ -2567,6 +2602,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 5,
+  "y0": 175.0,
   "pre": [
    "Read the blog “Just Saying” by Budoor (Unit 5, Lesson 8 — Literacy):",
    "Robots are coming for our jobs … Then read the statements. Are the",
@@ -2664,6 +2700,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 5,
+  "y0": 189.4,
   "body": [
    "اهدعب يتأيو"
   ],
@@ -2818,6 +2855,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 5,
+  "y0": 214.5,
   "pre": [
    "Error-spotting. Each sentence has ONE mistake with will, might, may or",
    "could. Find the mistake and write the correct sentence."
@@ -2832,6 +2870,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 5,
+  "y0": 370.0,
   "pre": [
    "Work in pairs. Discuss jobs and life events. Ask your partner about their future and answer",
    "about your own. Use this model language:",
@@ -2888,6 +2927,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 5,
+  "y0": 546.2,
   "pre": [
    "How to write a blog: blogs are usually informal — use short forms (I've, won't, I'll); start by",
    "saying what you have read or heard; give your opinion with reasons (In my opinion, … ·",
@@ -2972,6 +3012,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 5,
+  "y0": 96.3,
   "numbered_ok": true
  },
  {
@@ -2982,6 +3023,7 @@
   "section": null,
   "name": "Exam",
   "unit": 5,
+  "y0": 462.2,
   "pre": [
    "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
   ],
@@ -3086,6 +3128,7 @@
   "section": null,
   "name": "Exam",
   "unit": 5,
+  "y0": 512.9,
   "pre": [
    "You are going to hear a talk about life in the year 2050.",
    "Task One (Questions 1–5): Listen, and shade in the",
@@ -3168,6 +3211,7 @@
   "section": null,
   "name": "Exam",
   "unit": 5,
+  "y0": 297.6,
   "numbered_ok": true
  },
  {
@@ -3239,6 +3283,7 @@
   "section": null,
   "name": "Exam",
   "unit": 5,
+  "y0": 585.0,
   "numbered_ok": true
  },
  {
@@ -3299,6 +3344,7 @@
   "section": null,
   "name": "Exam",
   "unit": 5,
+  "y0": 223.5,
   "pre": [
    "Text 1. Read the text. Are the statements True or False? Circle True or",
    "False. (7 marks)",
@@ -3487,6 +3533,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 265.8,
   "letter": "A",
   "numbered_ok": true
  },
@@ -3534,6 +3581,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 528.2,
   "letter": "B",
   "numbered_ok": true
  },
@@ -3581,6 +3629,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 630.9,
   "letter": "C",
   "numbered_ok": true
  },
@@ -3629,6 +3678,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 99.4,
   "letter": "D",
   "numbered_ok": true
  },
@@ -3662,6 +3712,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 261.9,
   "letter": "E",
   "numbered_ok": true
  },
@@ -3722,6 +3773,7 @@
   "section": null,
   "name": "Extra",
   "unit": 5,
+  "y0": 328.6,
   "letter": "F",
   "numbered_ok": true
  },
@@ -3733,6 +3785,7 @@
   "section": null,
   "name": "Let's read",
   "unit": 6,
+  "y0": 115.1,
   "pre": [
    "Unit 6 + WOW! Learning Club 2 (extension) · Grade 7B English",
    "In this block you will… learn words for types of books and adjectives for describing",
@@ -3754,6 +3807,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 6,
+  "y0": 271.7,
   "pre": [
    "fantasy story",
    "ةيلايخ ةصق graphic novel",
@@ -3919,6 +3973,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 6,
+  "y0": 458.4,
   "pre": [
    "dark → darkness · happy →",
    "happiness (happy changes y →"
@@ -4030,6 +4085,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 6,
+  "y0": 476.9,
   "letter": "A",
   "pre": [
    "i). Other adjective forms:"
@@ -4087,6 +4143,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 6,
+  "y0": 245.3,
   "letter": "B",
   "wordbox": [],
   "pre": [
@@ -4163,6 +4220,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 6,
+  "y0": 394.5,
   "letter": "C",
   "pre": [
    "Salma loves reading. Her favourite book is a )1( ______ story about a",
@@ -4232,6 +4290,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 6,
+  "y0": 119.6,
   "letter": "D",
   "numbered_ok": true
  },
@@ -4243,6 +4302,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 6,
+  "y0": 326.1,
   "numbered_ok": false
  },
  {
@@ -4309,6 +4369,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 6,
+  "y0": 345.5,
   "letter": "1",
   "pre": [
    "You are going to hear Omar and Khalid in the school library.",
@@ -4365,6 +4426,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 6,
+  "y0": 591.2,
   "letter": "2",
   "pre": [
    "You are going to hear an interview with Lina Haddad, a",
@@ -4382,6 +4444,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 6,
+  "y0": 170.5,
   "letter": "3",
   "pre": [
    "Listen to a guide at Al Noor Castle. Complete the notes.",
@@ -4497,6 +4560,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 6,
+  "y0": 337.5,
   "pre": [
    "Read the detective story “The Red-Headed League” (Unit 6, Lesson 8 —",
    "Literacy: Book Club), about Mr Wilson, his assistant Vincent Spaulding, and",
@@ -4595,6 +4659,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 6,
+  "y0": 96.9,
   "pre": [
    "عجرنو ،told me that وأ said that ـب رخآ صخش مالك لقنن :)reported speech( لوقنملا مالكلا",
    "،I ← he/she، my ← his/her( رئامضلا ر ّيغنو ،)am ← was، like ← liked( فلخلل ةوطخ نمزلاب",
@@ -4847,6 +4912,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 6,
+  "y0": 80.3,
   "pre": [
    "Talking about books. Work in pairs. Ask and answer: What type of book do you enjoy reading? Why?",
    "· What type of book do you not like? · What did your partner say? Report it: “He said that he liked … / She told",
@@ -4910,6 +4976,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 6,
+  "y0": 247.0,
   "pre": [
    "In each group, three words belong together and one does not. Circle the odd one out and be ready to"
   ],
@@ -4926,6 +4993,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 6,
+  "y0": 396.1,
   "pre": [
    "Write a good detective story (at least 100 words). Plan first: a crime or mystery · a",
    "detective · two or three clues · a suspect · a surprising ending that solves the mystery. Use",
@@ -5066,6 +5134,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 6,
+  "y0": 479.5,
   "pre": [
    "Vocabulary. Choose the correct answer."
   ],
@@ -5171,6 +5240,7 @@
   "section": null,
   "name": "Exam",
   "unit": 6,
+  "y0": 34.1,
   "pre": [
    "Practice exam · Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing",
    "You are going to hear Mrs Salem talking about the school",

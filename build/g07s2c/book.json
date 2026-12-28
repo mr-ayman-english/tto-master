@@ -147,7 +147,8 @@
         "roundabouts",
         "traffic lights"
        ],
-       "key": 3
+       "key": 3,
+       "key_text": "traffic lights"
       },
       {
        "n": 5,
@@ -610,8 +611,8 @@
         "being",
         "be"
        ],
-       "key": "d (be — base",
-       "key_text": "d (be — base"
+       "key": 3,
+       "key_text": "be — base form after used to"
       },
       {
        "n": 5,
@@ -810,7 +811,7 @@
      "page": 11,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": 8,
+     "marks": null,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -819,41 +820,32 @@
        "stem": "People used to travel _______",
        "options": [
         "at nine o'clock every day."
-       ],
-       "key": 0,
-       "key_text": "backpacker"
+       ]
       },
       {
        "n": 2,
        "stem": "The bus for the city _______",
        "options": [
         "is a return ticket to Fez?"
-       ],
-       "key": 1,
-       "key_text": "tourist information centre"
+       ]
       },
       {
        "n": 3,
        "stem": "We are meeting at the station _______",
        "options": [
         "to and from businesses in the city."
-       ],
-       "key": 2,
-       "key_text": "luggage"
+       ]
       },
       {
        "n": 4,
        "stem": "Excuse me, how much _______",
        "options": [
         "at half past nine tomorrow."
-       ],
-       "key": 3
+       ]
       },
       {
        "n": 5,
-       "stem": "There didn't use to be _______",
-       "key": 3,
-       "key_text": "coach"
+       "stem": "There didn't use to be _______"
       },
       {
        "n": 6,
@@ -867,7 +859,9 @@
        "n": 8,
        "stem": "Trains used to take things _______"
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "4.box11_2",
@@ -954,8 +948,8 @@
         "visit yesterday",
         "is visiting"
        ],
-       "key": "a (are visiting —",
-       "key_text": "a (are visiting —"
+       "key": 0,
+       "key_text": "are visiting — plan"
       },
       {
        "n": 5,
@@ -1116,8 +1110,8 @@
         "are having",
         "have yesterday"
        ],
-       "key": "c (are having —",
-       "key_text": "c (are having —"
+       "key": 2,
+       "key_text": "are having — plan"
       },
       {
        "n": 5,
@@ -1187,7 +1181,8 @@
         "city square",
         "clock tower"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "neighbourhood"
       },
       {
        "n": 5,
@@ -1702,8 +1697,8 @@
       {
        "n": 4,
        "stem": "If you don't spend all your money, you can _______ for the future.",
-       "key": "save",
-       "key_text": "save"
+       "key": "save money",
+       "key_text": "save money"
       },
       {
        "n": 5,
@@ -1995,8 +1990,8 @@
       {
        "n": 4,
        "stem": "Budoor thinks robots will take all of our jobs.",
-       "key": "False (Budoor thinks robots will take SOME of",
-       "key_text": "False (Budoor thinks robots will take SOME of"
+       "key": "False (Budoor thinks robots will take SOME of our jobs, not all)",
+       "key_text": "False (Budoor thinks robots will take SOME of our jobs, not all)"
       },
       {
        "n": 5,
@@ -2076,8 +2071,7 @@
        ]
       }
      ],
-     "noKey": true,
-     "noKeyBook": true
+     "noKey": true
     },
     {
      "id": "5.Gramma2",
@@ -2198,32 +2192,32 @@
       {
        "n": 1,
        "stem": "I will to be a game designer when I grow up.",
-       "key": "a blog about robots doing our jobs",
-       "key_text": "a blog about robots doing our jobs"
+       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
       },
       {
        "n": 2,
        "stem": "She mights travel abroad next year.",
-       "key": "my opinion: we will always",
-       "key_text": "my opinion: we will always"
+       "key": "She might travel abroad next year. (mights — modals never take -s)",
+       "key_text": "She might travel abroad next year. (mights — modals never take -s)"
       },
       {
        "n": 3,
        "stem": "Will you comes to my party on Friday?",
-       "key": "reasons: robots have no feelings; teachers understand",
-       "key_text": "reasons: robots have no feelings; teachers understand"
+       "key": "Will you come to my party on Friday? (comes — base form after will)",
+       "key_text": "Will you come to my party on Friday? (comes — base form after will)"
       },
       {
        "n": 4,
        "stem": "He may is a diver one day.",
-       "key": "final idea:",
-       "key_text": "final idea:"
+       "key": "He may be a diver one day. (may is — base form be after may)",
+       "key_text": "He may be a diver one day. (may is — base form be after may)"
       },
       {
        "n": 5,
        "stem": "They won't to save money this year.",
-       "key": "They won't save money this year. (won't to save — no to after",
-       "key_text": "They won't save money this year. (won't to save — no to after"
+       "key": "They won't save money this year. (won't to save — no to after won't)",
+       "key_text": "They won't save money this year. (won't to save — no to after won't)"
       },
       {
        "n": 6,
@@ -2956,8 +2950,7 @@
        ]
       }
      ],
-     "noKey": true,
-     "noKeyBook": true
+     "noKey": true
     }
    ]
   },
@@ -3048,7 +3041,8 @@
         "assistant",
         "bookworm"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "assistant"
       },
       {
        "n": 6,
@@ -3237,8 +3231,8 @@
       {
        "n": 4,
        "stem": "Where does Lina write her stories?",
-       "key": "in a",
-       "key_text": "in a"
+       "key": "in a small room at home",
+       "key_text": "in a small room at home"
       },
       {
        "n": 5,
@@ -3497,20 +3491,20 @@
       {
        "n": 2,
        "stem": "“We are reading a graphic novel,” the boys said.",
-       "key": "The boys said that",
-       "key_text": "The boys said that"
+       "key": "The boys said that they were reading a graphic novel.",
+       "key_text": "The boys said that they were reading a graphic novel."
       },
       {
        "n": 3,
        "stem": "“My favourite book is this classic novel,” Aida told me.",
-       "key": "Aida told me that her favourite",
-       "key_text": "Aida told me that her favourite"
+       "key": "Aida told me that her favourite book was this/that classic novel.",
+       "key_text": "Aida told me that her favourite book was this/that classic novel."
       },
       {
        "n": 4,
        "stem": "“I don’t like horror stories,” Malik said.",
-       "key": "Malik said that he didn’t like horror",
-       "key_text": "Malik said that he didn’t like horror"
+       "key": "Malik said that he didn’t like horror stories.",
+       "key_text": "Malik said that he didn’t like horror stories."
       },
       {
        "n": 5,
@@ -3764,37 +3758,38 @@
       {
        "n": 1,
        "stem": "fantasy story · science fiction · horror story · recipe book _______",
-       "key": "steep",
-       "key_text": "steep"
+       "key": "recipe book — the others are story/fiction types",
+       "key_text": "recipe book — the others are story/fiction types"
       },
       {
        "n": 2,
        "stem": "tiny · huge · steep · solve _______",
-       "key": "was built",
-       "key_text": "was built"
+       "key": "solve — a verb; the others are adjectives",
+       "key_text": "solve — a verb; the others are adjectives"
       },
       {
        "n": 3,
        "stem": "peak · slope · foot )of a mountain( · tunnel _______",
-       "key": "are read",
-       "key_text": "are read"
+       "key": "tunnel — the others are parts of a mountain",
+       "key_text": "tunnel — the others are parts of a mountain"
       },
       {
        "n": 4,
        "stem": "climate · population · location · poetry _______",
-       "key": "said",
-       "key_text": "said"
+       "key": "poetry — the others are Geography topics for comparing places",
+       "key_text": "poetry — the others are Geography topics for comparing places"
       },
       {
        "n": 5,
        "stem": "was built · is visited · are taken · he reads _______",
-       "key": "clue",
-       "key_text": "clue"
+       "key": "he reads — active; the others are passive",
+       "key_text": "he reads — active; the others are passive"
       },
       {
        "n": 6,
        "stem": "bigger than · smaller than · the same as · was stolen _______",
-       "key": 1
+       "key": "was stolen — a",
+       "key_text": "was stolen — a"
       }
      ]
     },
@@ -3831,7 +3826,8 @@
         "fantasy story",
         "recipe book",
         "drama"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 2,
@@ -3841,7 +3837,8 @@
         "steep",
         "secret",
         "popular"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 3,
@@ -3851,7 +3848,8 @@
         "assistant",
         "author",
         "bookworm"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 4,
@@ -3861,7 +3859,8 @@
         "slope",
         "peak",
         "glacier"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 5,
@@ -3871,7 +3870,8 @@
         "the same as",
         "bigger than",
         "smaller than"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 6,
@@ -3881,7 +3881,8 @@
         "was",
         "be",
         "were"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 7,
@@ -3891,7 +3892,8 @@
         "is visited",
         "visited it",
         "visiting"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 8,
@@ -3901,7 +3903,8 @@
         "was stolen",
         "is steal",
         "stole it"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 9,
@@ -3911,7 +3914,8 @@
         "enjoyed",
         "enjoys",
         "enjoying"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 10,
@@ -3921,11 +3925,10 @@
         "Holmes",
         "Vincent Spaulding",
         "Dr Watson"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "6.Exam2",
@@ -4067,8 +4070,8 @@
       {
        "n": 8,
        "stem": "What must students write for the competition?",
-       "key": "the",
-       "key_text": "the"
+       "key": "the ending of a short detective story",
+       "key_text": "the ending of a short detective story"
       },
       {
        "n": 9,

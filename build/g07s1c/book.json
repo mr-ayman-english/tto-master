@@ -779,7 +779,7 @@
     {
      "id": "W.UnitQu2",
      "page": 10,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz B",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -840,12 +840,12 @@
        "key_text": "learn"
       }
      ],
-     "passage": "Part A — For each item, shade in the bubble 1. “______ are you learning English?” — “Because I love languages.” 2. Put a ______ on the cut on your finger. Part B — Read the passage and choose the correct word for each gap. Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next"
+     "passage": "Omar is thirteen and he comes (1) ______ Rustaq. He (2) ______ animals very much. Last month he (3) ______ a baby goat on his uncle's farm. At the moment he (4) ______ a book about horses. Next year, he is going to (5) ______ to ride."
     },
     {
      "id": "W.UnitQu1",
      "page": 10,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz A",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -1379,8 +1379,8 @@
         "safari park",
         "stage"
        ],
-       "key": "a (art",
-       "key_text": "a (art"
+       "key": 0,
+       "key_text": "art gallery"
       },
       {
        "n": 5,
@@ -1820,8 +1820,8 @@
       {
        "n": 3,
        "stem": "The writer was a bit tired at the art gallery.",
-       "key": "True",
-       "key_text": "True"
+       "key": "True the tickets since September)",
+       "key_text": "True the tickets since September)"
       },
       {
        "n": 4,
@@ -1974,8 +1974,8 @@
         "perform last week",
         "performs yesterday"
        ],
-       "key": "b (is",
-       "key_text": "b (is"
+       "key": 1,
+       "key_text": "is performing"
       },
       {
        "n": 5,
@@ -2053,8 +2053,8 @@
       {
        "n": 3,
        "stem": "January · March · winter · June _______",
-       "key": "winter (the others are",
-       "key_text": "winter (the others are"
+       "key": "winter (the others are months; winter is a season)",
+       "key_text": "winter (the others are months; winter is a season)"
       },
       {
        "n": 4,
@@ -2064,8 +2064,7 @@
       },
       {
        "n": 5,
-       "stem": "since · for · tonight · because _______",
-       "key": 2
+       "stem": "since · for · tonight · because _______"
       }
      ]
     },
@@ -2176,8 +2175,8 @@
       {
        "n": 9,
        "stem": "What three things should visitors bring?",
-       "key": "comfortable shoes,",
-       "key_text": "comfortable shoes,"
+       "key": "comfortable shoes, a hat and a camera",
+       "key_text": "comfortable shoes, a hat and a camera"
       },
       {
        "n": 10,
@@ -2415,8 +2414,8 @@
       {
        "n": 4,
        "stem": "The children watched a film about animals.",
-       "key": "False (a film about",
-       "key_text": "False (a film about"
+       "key": "False (a film about the planets)",
+       "key_text": "False (a film about the planets)"
       },
       {
        "n": 5,
@@ -3367,8 +3366,8 @@
         "grey fur",
         "brown fur with spots"
        ],
-       "key": "b (orange fur with",
-       "key_text": "b (orange fur with"
+       "key": 1,
+       "key_text": "orange fur with black stripes"
       },
       {
        "n": 5,
@@ -3544,8 +3543,8 @@
       {
        "n": 4,
        "stem": "She _______ (be) scared if the lion _______ (roar).",
-       "key": "will be /",
-       "key_text": "will be /"
+       "key": "will be / roars",
+       "key_text": "will be / roars"
       },
       {
        "n": 5,
@@ -3573,8 +3572,8 @@
       {
        "n": 2,
        "stem": "If you visit the wildlife park early, you _______ .",
-       "key": "…you will see the",
-       "key_text": "…you will see the"
+       "key": "…you will see the animals eating their breakfast.",
+       "key_text": "…you will see the animals eating their breakfast."
       },
       {
        "n": 3,
@@ -3684,26 +3683,26 @@
       {
        "n": 1,
        "stem": "It mustn't be a bird. Look — it has a beak and wings!",
-       "key": "Do you like butterflies? → I'm crazy about them!",
-       "key_text": "Do you like butterflies? → I'm crazy about them!"
+       "key": "It must be a bird. Look — it has a beak and wings!",
+       "key_text": "It must be a bird. Look — it has a beak and wings!"
       },
       {
        "n": 2,
        "stem": "It can be a fish. Fish don't live in trees.",
-       "key": "Do you like crocodiles? → I don't like them at all.",
-       "key_text": "Do you like crocodiles? → I don't like them at all."
+       "key": "It can't be a fish. Fish don't live in trees.",
+       "key_text": "It can't be a fish. Fish don't live in trees."
       },
       {
        "n": 3,
        "stem": "If you will come with us, you'll see the oryx.",
-       "key": "Do you like cats? →",
-       "key_text": "Do you like cats? →"
+       "key": "If you come with us, you'll see the oryx",
+       "key_text": "If you come with us, you'll see the oryx"
       },
       {
        "n": 4,
        "stem": "If it rains tomorrow, we stay at home.",
-       "key": "Do you like bees? → I don't mind them — they help",
-       "key_text": "Do you like bees? → I don't mind them — they help"
+       "key": "If it rains tomorrow, we'll stay at home",
+       "key_text": "If it rains tomorrow, we'll stay at home"
       },
       {
        "n": 5,
@@ -3713,9 +3712,7 @@
       },
       {
        "n": 6,
-       "stem": "If a bee sting you, it will hurt.",
-       "key": "If a bee stings you, it will hurt",
-       "key_text": "If a bee stings you, it will hurt"
+       "stem": "If a bee sting you, it will hurt."
       }
      ]
     },
@@ -3913,8 +3910,8 @@
         "four metres",
         "five metres"
        ],
-       "key": "b (three",
-       "key_text": "b (three"
+       "key": 1,
+       "key_text": "three metres"
       },
       {
        "n": 6,
@@ -3937,8 +3934,8 @@
       {
        "n": 9,
        "stem": "What was the snake doing?",
-       "key": "(It was)",
-       "key_text": "(It was)"
+       "key": "(It was) sleeping",
+       "key_text": "(It was) sleeping"
       },
       {
        "n": 10,
@@ -4148,7 +4145,8 @@
         "visits a flower",
         "makes honey"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "frightened"
       },
       {
        "n": 8,
@@ -4542,8 +4540,8 @@
         "a toothbrush",
         "flip-flops"
        ],
-       "key": "b (shampoo",
-       "key_text": "b (shampoo"
+       "key": 1,
+       "key_text": "shampoo and soap"
       }
      ]
     },
@@ -4629,8 +4627,8 @@
         "tomorrow morning",
         "in one hour"
        ],
-       "key": "a (in",
-       "key_text": "a (in"
+       "key": 0,
+       "key_text": "in ten minutes"
       }
      ],
      "audio": true,
@@ -4717,8 +4715,8 @@
       {
        "n": 7,
        "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
-       "key": "False (the",
-       "key_text": "False (the"
+       "key": "False (the coach leaves Bahla at",
+       "key_text": "False (the coach leaves Bahla at"
       }
      ]
     },
@@ -4780,8 +4778,8 @@
         "helps",
         "am helping yesterday"
        ],
-       "key": "b (will",
-       "key_text": "b (will"
+       "key": 1,
+       "key_text": "will help — offer now"
       },
       {
        "n": 4,
@@ -4880,8 +4878,8 @@
       {
        "n": 4,
        "stem": "_______ you _______ )pack( your suitcase tonight, or tomorrow",
-       "key": "Are … going to",
-       "key_text": "Are … going to"
+       "key": "Are … going to pack",
+       "key_text": "Are … going to pack"
       },
       {
        "n": 5,
@@ -5242,7 +5240,7 @@
       {
        "n": 2,
        "stem": "The coach left the city at nine o'clock in the evening.",
-       "key": 2
+       "key": 1
       },
       {
        "n": 3,
@@ -5252,24 +5250,22 @@
       {
        "n": 4,
        "stem": "Omar read a guidebook about the town on the coach.",
-       "key": 2
+       "key": 1
       },
       {
        "n": 5,
        "stem": "Omar's uncle met the family at the station.",
-       "key": 1
+       "key": 0
       },
       {
        "n": 6,
        "stem": "The family stayed near the beach for four days.",
-       "key": "half past six (6.30)",
-       "key_text": "half past six (6.30)"
+       "key": 2
       },
       {
        "n": 7,
        "stem": "On the last day, the family went to the beach.",
-       "key": "a pillow",
-       "key_text": "a pillow"
+       "key": 0
       }
      ]
     },
@@ -5401,7 +5397,8 @@
         "drive the train",
         "swim in a pool",
         "sleep at an airport"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 2,
@@ -5411,7 +5408,8 @@
         "in the centre of a city",
         "at an airport",
         "on a beach"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 3,
@@ -5421,7 +5419,8 @@
         "one week",
         "one month",
         "one hour"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 4,
@@ -5431,7 +5430,8 @@
         "warm clothes, a washbag and",
         "a tent and a torch",
         "a guidebook only"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 5,
@@ -5441,7 +5441,8 @@
         "catch a plane",
         "visit museums",
         "go home"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 6,
@@ -5451,7 +5452,8 @@
         "plane",
         "car or coach",
         "boat"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 7,
@@ -5461,7 +5463,8 @@
         "night journeys",
         "long journeys only",
         "journeys to Russia"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 8,
@@ -5471,11 +5474,10 @@
         "try the train on their next journey",
         "never take a coach",
         "stay at home"
-       ]
+       ],
+       "key": 1
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     }
    ]
   },

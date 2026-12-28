@@ -1,16 +1,6 @@
 [
  {
   "unit": "Unit 1",
-  "label": "Keys for every exercise, the ★ Challenge, the Unit Quiz and the Unit",
-  "page": 127,
-  "answers": {
-   "1": "Exam"
-  },
-  "_last": " 1 Exam · Full transcripts of",
-  "_raw": "1 Exam · Full transcripts of"
- },
- {
-  "unit": "Unit 1",
   "label": "Vocabulary Ex. A",
   "page": 127,
   "answers": {
@@ -20,6 +10,7 @@
    "4": "a (planetarium)",
    "5": "c"
   },
+  "_lastkey": "5",
   "_last": "1 a (clown) · 2 b (aquarium) · 3 b (puppeteer) · 4 a (planetarium) · 5 c",
   "_raw": "1 a (clown) · 2 b (aquarium) · 3 b (puppeteer) · 4 a (planetarium) · 5 c"
  },
@@ -34,6 +25,7 @@
    "4": "science museum",
    "5": "season"
   },
+  "_lastkey": "5",
   "_last": "1 tickets · 2 audience · 3 theme park · 4 science museum · 5 season",
   "_raw": "1 tickets · 2 audience · 3 theme park · 4 science museum · 5 season"
  },
@@ -45,9 +37,10 @@
    "1": "a (theme park)",
    "2": "b (comedian)",
    "3": "c (soft play centre)",
-   "4": "a (art",
+   "4": "a (art gallery)",
    "5": "b (stunt performers)"
   },
+  "_lastkey": "5",
   "_last": "gallery) · 5 b (stunt performers)",
   "_raw": "1 a (theme park) · 2 b (comedian) · 3 c (soft play centre) · 4 a (art gallery) · 5 b (stunt performers)"
  },
@@ -62,6 +55,7 @@
    "4": "c (October)",
    "5": "a"
   },
+  "_lastkey": "5",
   "_last": "1 b (camera operator) · 2 a (ice rink) · 3 b (light) · 4 c (October) · 5 a",
   "_raw": "1 b (camera operator) · 2 a (ice rink) · 3 b (light) · 4 c (October) · 5 a"
  },
@@ -76,6 +70,7 @@
    "4": "c",
    "5": "a"
   },
+  "_lastkey": "5",
   "_last": "1 b · 2 b · 3 a · 4 c · 5 a",
   "_raw": "1 b · 2 b · 3 a · 4 c · 5 a"
  },
@@ -90,6 +85,7 @@
    "4": "b",
    "5": "c"
   },
+  "_lastkey": "5",
   "_last": "1 b · 2 c · 3 b · 4 b · 5 c",
   "_raw": "1 b · 2 c · 3 b · 4 b · 5 c"
  },
@@ -104,6 +100,7 @@
    "4": "b",
    "5": "a"
   },
+  "_lastkey": "5",
   "_last": "1 a · 2 b · 3 b · 4 b · 5 a",
   "_raw": "1 a · 2 b · 3 b · 4 b · 5 a"
  },
@@ -114,12 +111,13 @@
   "answers": {
    "1": "True",
    "2": "False (they went to the cinema on Sunday evening)",
-   "3": "True",
+   "3": "True the tickets since September)",
    "4": "False (they aren't going out on Monday evening)",
    "5": "False (Dad has had",
    "6": "True",
    "7": "False (they are flying home to"
   },
+  "_lastkey": "7",
   "_last": "the tickets since September) · 6 True · 7 False (they are flying home to",
   "_raw": "1 True · 2 False (they went to the cinema on Sunday evening) · 3 True · 4 False (they aren't going out on Monday evening) · 5 False (Dad has had the tickets since September) · 6 True · 7 False (they are flying home to"
  },
@@ -134,6 +132,7 @@
    "4": "c (for)",
    "5": "a (for)"
   },
+  "_lastkey": "5",
   "_last": "1 b (since) · 2 b (for) · 3 b (since) · 4 c (for) · 5 a (for)",
   "_raw": "1 b (since) · 2 b (for) · 3 b (since) · 4 c (for) · 5 a (for)"
  },
@@ -148,6 +147,7 @@
    "4": "for",
    "5": "since"
   },
+  "_lastkey": "5",
   "_last": "1 since · 2 since · 3 for · 4 for · 5 since",
   "_raw": "1 since · 2 since · 3 for · 4 for · 5 since"
  },
@@ -159,9 +159,10 @@
    "1": "a (are visiting)",
    "2": "a (am meeting)",
    "3": "a (aren't going)",
-   "4": "b (is",
+   "4": "b (is performing)",
    "5": "a (Are … going)"
   },
+  "_lastkey": "5",
   "_last": "performing) · 5 a (Are … going)",
   "_raw": "1 a (are visiting) · 2 a (am meeting) · 3 a (aren't going) · 4 b (is performing) · 5 a (Are … going)"
  },
@@ -174,6 +175,7 @@
    "2": "b",
    "3": "b"
   },
+  "_lastkey": "3",
   "_last": "1 a · 2 b · 3 b",
   "_raw": "1 a · 2 b · 3 b"
  },
@@ -185,6 +187,7 @@
    "1": "planetarium (the others are people with entertainment jobs)",
    "2": "writer"
   },
+  "_lastkey": "2",
   "_last": "1 planetarium (the others are people with entertainment jobs) · 2 writer",
   "_raw": "1 planetarium (the others are people with entertainment jobs) · 2 writer"
  },
@@ -193,9 +196,10 @@
   "label": "one out)",
   "page": 127,
   "answers": {
-   "3": "winter (the others are",
+   "3": "winter (the others are months; winter is a season)",
    "4": "ticket (the others are kinds of energy)"
   },
+  "_lastkey": "4",
   "_last": "months; winter is a season) · 4 ticket (the others are kinds of energy) · 5",
   "_raw": "(the others are places of entertainment) · 3 winter (the others are months; winter is a season) · 4 ticket (the others are kinds of energy) · 5"
  },
@@ -216,7 +220,8 @@
    "10": "doesn't"
   },
   "_last": "doesn't",
-  "_raw": "because (the others are time words) 1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't"
+  "_raw": "because (the others are time words) 1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't",
+  "_lastkey": "9"
  },
  {
   "unit": "Unit 1",
@@ -231,9 +236,10 @@
    "6": "(evening shows with) clowns and puppeteers",
    "7": "(at) ten (o'clock at night)",
    "8": "children under five",
-   "9": "comfortable shoes,",
+   "9": "comfortable shoes, a hat and a camera",
    "10": "a soft play centre"
   },
+  "_lastkey": "10",
   "_last": "a hat and a camera · 10 a soft play centre",
   "_raw": "1 b · 2 a · 3 b · 4 a · 5 b · 6 (evening shows with) clowns and puppeteers · 7 (at) ten (o'clock at night) · 8 children under five · 9 comfortable shoes, a hat and a camera · 10 a soft play centre"
  },
@@ -248,6 +254,7 @@
    "4": "a",
    "5": "c"
   },
+  "_lastkey": "5",
   "_last": "1 a · 2 b · 3 c · 4 a · 5 c",
   "_raw": "1 a · 2 b · 3 c · 4 a · 5 c"
  },
@@ -262,6 +269,7 @@
    "4": "a",
    "5": "b"
   },
+  "_lastkey": "5",
   "_last": "1 b · 2 b · 3 a · 4 a · 5 b",
   "_raw": "1 b · 2 b · 3 a · 4 a · 5 b"
  },
@@ -273,11 +281,12 @@
    "1": "True",
    "2": "True",
    "3": "False (it finished at ten o'clock)",
-   "4": "False (a film about",
+   "4": "False (a film about the planets)",
    "5": "True",
    "6": "False (two robots danced)",
    "7": "True"
   },
+  "_lastkey": "7",
   "_last": "the planets) · 5 True · 6 False (two robots danced) · 7 True",
   "_raw": "1 True · 2 True · 3 False (it finished at ten o'clock) · 4 False (a film about the planets) · 5 True · 6 False (two robots danced) · 7 True"
  },
@@ -295,6 +304,7 @@
    "7": "c",
    "8": "b"
   },
+  "_lastkey": "8",
   "_last": " 1 b · 2 b · 3 c · 4 a · 5 b · 6 a · 7 c · 8 b",
   "_raw": "1 b · 2 b · 3 c · 4 a · 5 b · 6 a · 7 c · 8 b"
  },
@@ -383,16 +393,6 @@
  },
  {
   "unit": "Unit 2",
-  "label": "Keys for every exercise, the Unit Quiz and the Unit",
-  "page": 131,
-  "answers": {
-   "2": "Exam"
-  },
-  "_last": " 2 Exam · Full transcripts of the new",
-  "_raw": "2 Exam · Full transcripts of the new"
- },
- {
-  "unit": "Unit 2",
   "label": "Vocabulary Ex. A",
   "page": 131,
   "answers": {
@@ -402,6 +402,7 @@
    "4": "d (fin)",
    "5": "b (roar)"
   },
+  "_lastkey": "5",
   "_last": "1 b (beak) · 2 c (hump) · 3 a (sting) · 4 d (fin) · 5 b (roar)",
   "_raw": "1 b (beak) · 2 c (hump) · 3 a (sting) · 4 d (fin) · 5 b (roar)"
  },
@@ -416,6 +417,7 @@
    "4": "scales",
    "5": "whiskers"
   },
+  "_lastkey": "5",
   "_last": "1 flippers · 2 claws · 3 horns · 4 scales · 5 whiskers",
   "_raw": "1 flippers · 2 claws · 3 horns · 4 scales · 5 whiskers"
  },
@@ -430,6 +432,7 @@
    "4": "b (run away)",
    "5": "c (hides)"
   },
+  "_lastkey": "5",
   "_last": "1 b (spines) · 2 c (curls up) · 3 a (digs) · 4 b (run away) · 5 c (hides)",
   "_raw": "1 b (spines) · 2 c (curls up) · 3 a (digs) · 4 b (run away) · 5 c (hides)"
  },
@@ -444,6 +447,7 @@
    "4": "c (beak)",
    "5": "b (on one leg)"
   },
+  "_lastkey": "5",
   "_last": "1 b (flamingo) · 2 c (pink) · 3 a (cannot fly) · 4 c (beak) · 5 b (on one leg)",
   "_raw": "1 b (flamingo) · 2 c (pink) · 3 a (cannot fly) · 4 c (beak) · 5 b (on one leg)"
  },
@@ -458,6 +462,7 @@
    "4": "At half past eleven",
    "5": "The penguins (penguins)"
   },
+  "_lastkey": "3",
   "_last": "At half past eleven · 5 The penguins (penguins)",
   "_raw": "1 b (nine o'clock) · 2 c (fifty centimetres) · 3 c (in the late afternoon) · 4 At half past eleven · 5 The penguins (penguins)"
  },
@@ -469,9 +474,10 @@
    "1": "c (beaver)",
    "2": "a (in rivers)",
    "3": "c (nine metres)",
-   "4": "b (orange fur with",
+   "4": "b (orange fur with black stripes)",
    "5": "c (go a long time without water)"
   },
+  "_lastkey": "5",
   "_last": "black stripes) · 5 c (go a long time without water)",
   "_raw": "1 c (beaver) · 2 a (in rivers) · 3 c (nine metres) · 4 b (orange fur with black stripes) · 5 c (go a long time without water)"
  },
@@ -487,6 +493,7 @@
    "5": "b (vertebrate reptile)",
    "6": "c (lakes, ponds and rivers in"
   },
+  "_lastkey": "6",
   "_last": "· 4 c (leaves) · 5 b (vertebrate reptile) · 6 c (lakes, ponds and rivers in",
   "_raw": "1 d (invertebrate insect) · 2 b (forests in Australia) · 3 b (20 centimetres) · 4 c (leaves) · 5 b (vertebrate reptile) · 6 c (lakes, ponds and rivers in"
  },
@@ -503,6 +510,7 @@
    "4": "d (could)",
    "5": "b (must)"
   },
+  "_lastkey": "5",
   "_last": "1 b (might) · 2 a (must) · 3 c (can't) · 4 d (could) · 5 b (must)",
   "_raw": "South America) · 7 c (15 kilograms) · 8 b (breathe) 1 b (might) · 2 a (must) · 3 c (can't) · 4 d (could) · 5 b (must)"
  },
@@ -517,6 +525,7 @@
    "4": "might / may / could",
    "5": "must"
   },
+  "_lastkey": "5",
   "_last": "1 must · 2 could / might / may · 3 can't · 4 might / may / could · 5 must",
   "_raw": "1 must · 2 could / might / may · 3 can't · 4 might / may / could · 5 must"
  },
@@ -528,9 +537,10 @@
    "1": "come / will see",
    "2": "rains / will be",
    "3": "don't protect / will die",
-   "4": "will be /",
+   "4": "will be / roars",
    "5": "touch / will hurt"
   },
+  "_lastkey": "5",
   "_last": "roars · 5 touch / will hurt",
   "_raw": "1 come / will see · 2 rains / will be · 3 don't protect / will die · 4 will be / roars · 5 touch / will hurt"
  },
@@ -540,11 +550,12 @@
   "page": 131,
   "answers": {
    "1": "…bees will come to our garden",
-   "2": "…you will see the",
+   "2": "…you will see the animals eating their breakfast.",
    "3": "…it will hunt the smaller animals",
    "4": "…I will run away / I will call for help.",
    "5": "…they will die out. (Accept any"
   },
+  "_lastkey": "3",
   "_last": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
   "_raw": "Sample answers: 1 …bees will come to our garden. · 2 …you will see the animals eating their breakfast. · 3 …it will hunt the smaller animals. · 4 …I will run away / I will call for help. · 5 …they will die out. (Accept any"
  },
@@ -560,7 +571,8 @@
    "5": "at all"
   },
   "_last": "1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all",
-  "_raw": "logical ending with will + verb.) 1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all"
+  "_raw": "logical ending with will + verb.) 1 can't stand · 2 find · 3 crazy about · 4 not keen on · 5 at all",
+  "_lastkey": "5"
  },
  {
   "unit": "Unit 2",
@@ -568,11 +580,12 @@
   "page": 131,
   "answers": {
    "1": "It must be a bird. Look — it has a beak and wings!",
-   "2": "It can't be a",
+   "2": "It can't be a fish. Fish don't live in trees.",
    "3": "If you come with us, you'll see the oryx",
    "4": "If it rains tomorrow, we'll stay at home",
    "5": "It might be a baby panda"
   },
+  "_lastkey": "5",
   "_last": "4 If it rains tomorrow, we'll stay at home. · 5 It might be a baby panda. ·",
   "_raw": "1 It must be a bird. Look — it has a beak and wings! · 2 It can't be a fish. Fish don't live in trees. · 3 If you come with us, you'll see the oryx. · 4 If it rains tomorrow, we'll stay at home. · 5 It might be a baby panda. ·"
  },
@@ -587,6 +600,7 @@
    "3": "Do you like cats? →",
    "4": "Do you like bees? → I don't mind them — they help"
   },
+  "_lastkey": "4",
   "_last": "I quite like them. · 4 Do you like bees? → I don't mind them — they help",
   "_raw": "6 If a bee stings you, it will hurt. Sample answers: 1 Do you like butterflies? → I'm crazy about them! · 2 Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? → I quite like them. · 4 Do you like bees? → I don't mind them — they help"
  },
@@ -606,6 +620,7 @@
    "9": "rains",
    "10": "I can't stand them"
   },
+  "_lastkey": "10",
   "_last": "10 I can't stand them.",
   "_raw": "1 a · 2 b · 3 b · 4 b · 5 a · 6 curls · 7 roar · 8 might / may / could · 9 rains · 10 I can't stand them."
  },
@@ -616,6 +631,7 @@
   "answers": {
    "2": "Exam — Answer Models (50 marks)"
   },
+  "_lastkey": "2",
   "_last": " 2 Exam — Answer Models (50 marks)",
   "_raw": "2 Exam — Answer Models (50 marks)"
  },
@@ -628,13 +644,14 @@
    "2": "c (eight o'clock)",
    "3": "a (Jumbo)",
    "4": "c (eleven)",
-   "5": "b (three",
+   "5": "b (three metres)",
    "6": "Four metres",
    "7": "Different",
    "8": "Near the lake",
-   "9": "(It was)",
+   "9": "(It was) sleeping",
    "10": "A (small) toy panda"
   },
+  "_lastkey": "10",
   "_last": "sleeping · 10 A (small) toy panda",
   "_raw": "1 b (his school) · 2 c (eight o'clock) · 3 a (Jumbo) · 4 c (eleven) · 5 b (three metres) · 6 Four metres · 7 Different · 8 Near the lake · 9 (It was) sleeping · 10 A (small) toy panda"
  },
@@ -649,6 +666,7 @@
    "4": "b (flew away)",
    "5": "a (flippers)"
   },
+  "_lastkey": "5",
   "_last": "1 a (horns) · 2 b (fin) · 3 c (spines) · 4 b (flew away) · 5 a (flippers)",
   "_raw": "1 a (horns) · 2 b (fin) · 3 c (spines) · 4 b (flew away) · 5 a (flippers)"
  },
@@ -663,6 +681,7 @@
    "4": "will drink",
    "5": "must"
   },
+  "_lastkey": "5",
   "_last": "1 can't · 2 drop · 3 might / may / could · 4 will drink · 5 must",
   "_raw": "1 can't · 2 drop · 3 might / may / could · 4 will drink · 5 must"
  },
@@ -679,6 +698,7 @@
    "6": "False (only a few thousand)",
    "7": "True"
   },
+  "_lastkey": "5",
   "_last": "False (only a few thousand) · 7 True",
   "_raw": "1 (7) 1 False (cold mountains) · 2 True · 3 True · 4 False (at night) · 5 True · 6 False (only a few thousand) · 7 True"
  },
@@ -693,21 +713,12 @@
    "4": "a (hive)",
    "5": "c (forty thousand)",
    "6": "a (one)",
-   "7": "b",
+   "7": "b (frightened)",
    "8": "c (stay calm and quiet)"
   },
+  "_lastkey": "8",
   "_last": "(frightened) · 8 c (stay calm and quiet)",
   "_raw": "2 (8) 1 b · 2 c (pollen) · 3 b · 4 a (hive) · 5 c (forty thousand) · 6 a (one) · 7 b (frightened) · 8 c (stay calm and quiet)"
- },
- {
-  "unit": "Unit 2",
-  "label": "Writing (15)",
-  "page": 133,
-  "answers": {
-   "00": "words"
-  },
-  "_last": "least 100 words.",
-  "_raw": "least 100 words."
  },
  {
   "unit": "Unit 2",
@@ -717,6 +728,7 @@
    "1": "fin",
    "2": "antennae"
   },
+  "_lastkey": "2",
   "_last": " 1 fin · 2 antennae · 3",
   "_raw": "1 fin · 2 antennae · 3"
  },
@@ -728,6 +740,7 @@
    "4": "must",
    "5": "are"
   },
+  "_lastkey": "5",
   "_last": " 4 must · 5 are.",
   "_raw": "4 must · 5 are."
  },
@@ -738,6 +751,7 @@
   "answers": {
    "1": "might"
   },
+  "_lastkey": "1",
   "_last": " 1 might · 2",
   "_raw": "1 might · 2"
  },
@@ -750,6 +764,7 @@
    "4": "see",
    "5": "will miss"
   },
+  "_lastkey": "5",
   "_last": " 3 can't · 4 see · 5 will miss.",
   "_raw": "3 can't · 4 see · 5 will miss."
  },
@@ -764,6 +779,7 @@
    "5": "must",
    "6": "put"
   },
+  "_lastkey": "6",
   "_last": " 2 fight · 3 bites · 4 lays eggs · 5 must · 6 put.",
   "_raw": "2 fight · 3 bites · 4 lays eggs · 5 must · 6 put."
  },
@@ -774,6 +790,7 @@
   "answers": {
    "2": "outcomes: by the end of the unit, students can (1) name the 12"
   },
+  "_lastkey": "2",
   "_last": " 2 outcomes: by the end of the unit, students can (1) name the 12",
   "_raw": "2 outcomes: by the end of the unit, students can (1) name the 12"
  },
@@ -784,18 +801,9 @@
   "answers": {
    "12": "animal verbs; (2) make deductions with may / might /"
   },
+  "_lastkey": "12",
   "_last": " 12 animal verbs; (2) make deductions with may / might /",
   "_raw": "12 animal verbs; (2) make deductions with may / might /"
- },
- {
-  "unit": "Unit 3",
-  "label": "Keys for every exercise, the Unit Quiz and the Unit",
-  "page": 135,
-  "answers": {
-   "3": "Exam"
-  },
-  "_last": " 3 Exam · Full transcripts of the new",
-  "_raw": "3 Exam · Full transcripts of the new"
  },
  {
   "unit": "Unit 3",
@@ -808,6 +816,7 @@
    "4": "a (get on)",
    "5": "c"
   },
+  "_lastkey": "5",
   "_last": "1 a (passport) · 2 b (washbag) · 3 b (takes off) · 4 a (get on) · 5 c",
   "_raw": "1 a (passport) · 2 b (washbag) · 3 b (takes off) · 4 a (get on) · 5 c"
  },
@@ -822,6 +831,7 @@
    "4": "umbrella",
    "5": "suitcase"
   },
+  "_lastkey": "5",
   "_last": "1 medicine · 2 charger · 3 flip-flops · 4 umbrella · 5 suitcase",
   "_raw": "1 medicine · 2 charger · 3 flip-flops · 4 umbrella · 5 suitcase"
  },
@@ -836,6 +846,7 @@
    "4": "a (explore)",
    "5": "a (can't wait)"
   },
+  "_lastkey": "5",
   "_last": "1 a (pack) · 2 a (raincoat) · 3 b (catch) · 4 a (explore) · 5 a (can't wait)",
   "_raw": "1 a (pack) · 2 a (raincoat) · 3 b (catch) · 4 a (explore) · 5 a (can't wait)"
  },
@@ -848,8 +859,9 @@
    "2": "b (pillow)",
    "3": "c (arrives)",
    "4": "a (leave)",
-   "5": "b (shampoo"
+   "5": "b (shampoo and soap)"
   },
+  "_lastkey": "5",
   "_last": "and soap)",
   "_raw": "1 a (guidebook) · 2 b (pillow) · 3 c (arrives) · 4 a (leave) · 5 b (shampoo and soap)"
  },
@@ -864,6 +876,7 @@
    "4": "an app",
    "5": "half past seven (7.30)"
   },
+  "_lastkey": "5",
   "_last": "1 b · 2 a · 3 c · 4 an app · 5 half past seven (7.30)",
   "_raw": "1 b · 2 a · 3 c · 4 an app · 5 half past seven (7.30)"
  },
@@ -876,8 +889,9 @@
    "2": "b (eleven o'clock)",
    "3": "c (seven)",
    "4": "b (half past two)",
-   "5": "a (in"
+   "5": "a (in ten minutes)"
   },
+  "_lastkey": "5",
   "_last": "ten minutes)",
   "_raw": "1 b (three) · 2 b (eleven o'clock) · 3 c (seven) · 4 b (half past two) · 5 a (in ten minutes)"
  },
@@ -892,6 +906,7 @@
    "4": "five (days)",
    "5": "half past six (6.30)"
   },
+  "_lastkey": "5",
   "_last": "July) · 4 five (days) · 5 half past six (6.30)",
   "_raw": "3 (notes) 1 twenty to ten (9.40) · 2 the (beautiful) waterfalls · 3 it is too rough (in July) · 4 five (days) · 5 half past six (6.30)"
  },
@@ -905,9 +920,10 @@
    "4": "False (the pool is brand-new)",
    "5": "True",
    "6": "True",
-   "7": "False (the",
+   "7": "False (the coach leaves Bahla at",
    "9": "a.m. and arrives at school at about 11 a.m.)"
   },
+  "_lastkey": "2",
   "_last": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3",
   "_raw": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3"
  },
@@ -918,10 +934,11 @@
   "answers": {
    "1": "a (are going to fly — plan + tickets)",
    "2": "a (are going to lose)",
-   "3": "b (will",
+   "3": "b (will help — offer now)",
    "4": "c (is going to rain — black clouds)",
    "5": "a (won't be"
   },
+  "_lastkey": "5",
   "_last": "help — offer now) · 4 c (is going to rain — black clouds) · 5 a (won't be",
   "_raw": "1 a (are going to fly — plan + tickets) · 2 a (are going to lose) · 3 b (will help — offer now) · 4 c (is going to rain — black clouds) · 5 a (won't be"
  },
@@ -933,9 +950,10 @@
    "1": "are going to fly",
    "2": "will buy",
    "3": "isn't going to take",
-   "4": "Are … going to",
+   "4": "Are … going to pack",
    "5": "will download"
   },
+  "_lastkey": "5",
   "_last": "pack · 5 will download",
   "_raw": "1 are going to fly · 2 will buy · 3 isn't going to take · 4 Are … going to pack · 5 will download"
  },
@@ -950,6 +968,7 @@
    "4": "takes off",
    "5": "do … land"
   },
+  "_lastkey": "5",
   "_last": "1 leaves · 2 arrives · 3 does … leave · 4 takes off · 5 do … land",
   "_raw": "1 leaves · 2 arrives · 3 does … leave · 4 takes off · 5 do … land"
  },
@@ -963,6 +982,7 @@
    "3": "I'm worried about",
    "4": "I'm really"
   },
+  "_lastkey": "4",
   "_last": "1 I can't wait for · 2 I'm excited about · 3 I'm worried about · 4 I'm really",
   "_raw": "1 I can't wait for · 2 I'm excited about · 3 I'm worried about · 4 I'm really"
  },
@@ -977,6 +997,7 @@
    "4": "are going to travel",
    "5": "does"
   },
+  "_lastkey": "5",
   "_last": "1 is going to take · 2 leaves · 3 will phone · 4 are going to travel · 5 does",
   "_raw": "1 is going to take · 2 leaves · 3 will phone · 4 are going to travel · 5 does"
  },
@@ -996,6 +1017,7 @@
    "9": "umbrella",
    "10": "explore"
   },
+  "_lastkey": "9",
   "_last": "explore",
   "_raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 passport · 7 seat · 8 charger · 9 umbrella · 10 explore"
  },
@@ -1006,6 +1028,7 @@
   "answers": {
    "3": "Exam — Answer Models (50 marks)"
   },
+  "_lastkey": "3",
   "_last": " 3 Exam — Answer Models (50 marks)",
   "_raw": "3 Exam — Answer Models (50 marks)"
  },
@@ -1025,6 +1048,7 @@
    "9": "the old souq",
    "10": "four o'clock (4 p.m.)"
   },
+  "_lastkey": "10",
   "_last": "· 9 the old souq · 10 four o'clock (4 p.m.)",
   "_raw": "1 a · 2 c · 3 b · 4 c · 5 b · 6 half past six (6.30) · 7 a pillow · 8 eighteen rials · 9 the old souq · 10 four o'clock (4 p.m.)"
  },
@@ -1039,6 +1063,7 @@
    "4": "a (catch)",
    "5": "b"
   },
+  "_lastkey": "5",
   "_last": "1 a (passport) · 2 b (takes off) · 3 c (suitcase) · 4 a (catch) · 5 b",
   "_raw": "1 a (passport) · 2 b (takes off) · 3 c (suitcase) · 4 a (catch) · 5 b"
  },
@@ -1053,6 +1078,7 @@
    "4": "will help",
    "5": "does …"
   },
+  "_lastkey": "5",
   "_last": "1 are going to visit · 2 are going to drop · 3 lands · 4 will help · 5 does …",
   "_raw": "1 are going to visit · 2 are going to drop · 3 lands · 4 will help · 5 does …"
  },
@@ -1063,6 +1089,7 @@
   "answers": {
    "1": "(7)"
   },
+  "_lastkey": "1",
   "_last": " 1 (7)",
   "_raw": "1 (7)"
  },
@@ -1078,11 +1105,11 @@
    "5": "a",
    "6": "c",
    "7": "a",
-   "8": "b",
-   "00": "words"
+   "8": "b"
   },
-  "_last": "words) 2 · spelling & punctuation 1. Full marks need at least 100 words",
-  "_raw": "1 False (they travelled by coach) · 2 True · 3 True · 4 False (Lina read the guidebook; Omar slept) · 5 True · 6 True · 7 False (they visited a  2 (8) 1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b words) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+  "_lastkey": "8",
+  "_last": "1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b",
+  "_raw": "1 False (they travelled by coach) · 2 True · 3 True · 4 False (Lina read the guidebook; Omar slept) · 5 True · 6 True · 7 False (they visited a  2 (8) 1 a · 2 b · 3 b · 4 b · 5 a · 6 c · 7 a · 8 b"
  },
  {
   "unit": "Unit 3",
@@ -1094,6 +1121,7 @@
    "3": "will carry",
    "4": "isn't going to take"
   },
+  "_lastkey": "4",
   "_last": " 1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5",
   "_raw": "1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5"
  },
@@ -1104,6 +1132,7 @@
   "answers": {
    "40": "MARKS PER EXAM"
   },
+  "_lastkey": "40",
   "_last": " 40 MARKS PER EXAM",
   "_raw": "40 MARKS PER EXAM"
  },
@@ -1114,6 +1143,7 @@
   "answers": {
    "10": "(5+5), Grammar/Vocabulary 10,"
   },
+  "_lastkey": "10",
   "_last": " 10 (5+5), Grammar/Vocabulary 10,",
   "_raw": "10 (5+5), Grammar/Vocabulary 10,"
  },
@@ -1124,6 +1154,7 @@
   "answers": {
    "10": "(5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this"
   },
+  "_lastkey": "10",
   "_last": " 10 (5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this",
   "_raw": "10 (5+5), Writing 10 (5+5, five-level rating scale for each task). The two pages after this"
  },
@@ -1134,6 +1165,7 @@
   "answers": {
    "5": "marks)"
   },
+  "_lastkey": "5",
   "_last": " 5 marks)",
   "_raw": "5 marks)"
  },
@@ -1144,6 +1176,7 @@
   "answers": {
    "2": "(the email) must be at least 80 words for the top levels. Writing 1 has no"
   },
+  "_lastkey": "2",
   "_last": " 2 (the email) must be at least 80 words for the top levels. Writing 1 has no",
   "_raw": "2 (the email) must be at least 80 words for the top levels. Writing 1 has no"
  }

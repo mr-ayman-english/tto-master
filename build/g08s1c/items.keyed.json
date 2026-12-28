@@ -7,6 +7,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": null,
+  "y0": 172.4,
   "body": [
    "who",
    "ن م َ what",
@@ -96,6 +97,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": null,
+  "y0": 593.1,
   "numbered_ok": false
  },
  {
@@ -189,9 +191,9 @@
     ],
     "page": 5,
     "y": 233.4,
-    "key_raw": "c",
+    "key_raw": "c (hiking)",
     "key": 2,
-    "key_text": null
+    "key_text": "hiking"
    },
    {
     "n": 7,
@@ -227,6 +229,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": null,
+  "y0": 614.8,
   "letter": "A",
   "pre": [
    ") next to the correct"
@@ -307,6 +310,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": null,
+  "y0": 373.8,
   "letter": "B",
   "wordbox": [
    "magazine",
@@ -399,6 +403,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": null,
+  "y0": 516.3,
   "letter": "C",
   "pre": [
    "Sara is a new student in Grade 8. She comes )1( ______ Oman. Every",
@@ -420,6 +425,7 @@
   "section": 3,
   "name": "Listening",
   "unit": null,
+  "y0": 161.7,
   "pre": [
    "Two new recordings. Listen carefully — you will hear each recording twice. (Practice listening — exam-",
    "style questions.)"
@@ -459,6 +465,7 @@
   "section": 3,
   "name": "Listening",
   "unit": null,
+  "y0": 206.4,
   "letter": "1",
   "pre": [
    "Listen to two new students introducing themselves.",
@@ -538,9 +545,9 @@
     ],
     "page": 6,
     "y": 593.3,
-    "key_raw": "b",
+    "key_raw": "b (the wind)",
     "key": 1,
-    "key_text": null
+    "key_text": "the wind"
    },
    {
     "n": 5,
@@ -580,6 +587,7 @@
   "section": 3,
   "name": "Listening",
   "unit": null,
+  "y0": 415.3,
   "letter": "2",
   "pre": [
    "You are going to hear a conversation between two friends",
@@ -635,9 +643,9 @@
     ],
     "page": 7,
     "y": 216.7,
-    "key_raw": "b",
+    "key_raw": "b (adventure)",
     "key": 1,
-    "key_text": null
+    "key_text": "adventure"
    },
    {
     "n": 4,
@@ -713,6 +721,7 @@
   "section": 4,
   "name": "Reading",
   "unit": null,
+  "y0": 64.1,
   "pre": [
    "Read the WOW! Magazine welcome text in your Student's Book (printed pp. 10–12): the welcome page,",
    "the readers' comments, and the WOW! Team “About Us” page. Then answer the questions. (Practice",
@@ -733,6 +742,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": null,
+  "y0": 427.6,
   "pre": [
    "رمتسملا يضاملاو ،تهتنا ثادحأل طيسبلا يضاملاو ،قئاقحلاو تاداعلل طيسبلا عراضملا :ةعيرس ةعجارم",
    "will ـب لبقتسملاو ،نآلا رثأ هل ثدح وأ ةبرجتل ماتلا عراضملاو ،رخآ ثدح هعطق امدنع ا يراج ً",
@@ -787,9 +797,9 @@
     ],
     "page": 7,
     "y": 618.8,
-    "key_raw": "b (was",
-    "key": "b (was",
-    "key_text": "b (was"
+    "key_raw": "b (was walking — past continuous)",
+    "key": 1,
+    "key_text": "was walking — past continuous"
    },
    {
     "n": 4,
@@ -815,9 +825,9 @@
     ],
     "page": 8,
     "y": 46.3,
-    "key_raw": "a (are",
-    "key": "a (are",
-    "key_text": "a (are"
+    "key_raw": "a (are going to)",
+    "key": 0,
+    "key_text": "are going to"
    },
    {
     "n": 6,
@@ -865,6 +875,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": null,
+  "y0": 537.7,
   "letter": "A",
   "numbered_ok": true,
   "keyed": 8,
@@ -939,6 +950,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": null,
+  "y0": 174.6,
   "letter": "B",
   "wordbox": [
    "Who",
@@ -983,9 +995,9 @@
     "options": [],
     "page": 8,
     "y": 367.3,
-    "key_raw": "Where do you come",
-    "key": "Where do you come",
-    "key_text": "Where do you come"
+    "key_raw": "Where do you come from?",
+    "key": "Where do you come from?",
+    "key_text": "Where do you come from?"
    },
    {
     "n": 4,
@@ -1001,6 +1013,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": null,
+  "y0": 317.1,
   "letter": "C",
   "numbered_ok": true,
   "keyed": 4,
@@ -1014,6 +1027,7 @@
   "section": null,
   "name": "Challenge",
   "unit": null,
+  "y0": 405.8,
   "numbered_ok": false
  },
  {
@@ -1027,9 +1041,9 @@
     "options": [],
     "page": 8,
     "y": 493.7,
-    "key_raw": "a (How)",
-    "key": 0,
-    "key_text": "How"
+    "key_raw": "FOOTBALL",
+    "key": "FOOTBALL",
+    "key_text": "FOOTBALL"
    },
    {
     "n": 2,
@@ -1037,9 +1051,9 @@
     "options": [],
     "page": 8,
     "y": 524.3,
-    "key_raw": "b (started)",
-    "key": 1,
-    "key_text": "started"
+    "key_raw": "MAGAZINE",
+    "key": "MAGAZINE",
+    "key_text": "MAGAZINE"
    },
    {
     "n": 3,
@@ -1047,9 +1061,9 @@
     "options": [],
     "page": 8,
     "y": 540.9,
-    "key_raw": "a (timetable)",
-    "key": 0,
-    "key_text": "timetable"
+    "key_raw": "NATURE",
+    "key": "NATURE",
+    "key_text": "NATURE"
    },
    {
     "n": 4,
@@ -1057,9 +1071,9 @@
     "options": [],
     "page": 8,
     "y": 557.5,
-    "key_raw": "b (have lived)",
-    "key": 1,
-    "key_text": "have lived"
+    "key_raw": "HOBBY",
+    "key": "HOBBY",
+    "key_text": "HOBBY"
    },
    {
     "n": 5,
@@ -1067,9 +1081,9 @@
     "options": [],
     "page": 8,
     "y": 574.1,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "ADVENTURE",
+    "key": "ADVENTURE",
+    "key_text": "ADVENTURE"
    },
    {
     "n": 6,
@@ -1105,6 +1119,7 @@
   "section": null,
   "name": "Challenge",
   "unit": null,
+  "y0": 436.6,
   "pre": [
    "An English word from this block is hiding in each row of letters. Find and circle the hidden",
    "word in each row."
@@ -1122,6 +1137,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": null,
+  "y0": 30.1,
   "pre": [
    "Introduce yourself. Work in pairs. Take turns to introduce",
    "yourselves: name, age, where you come from, your family,",
@@ -1149,6 +1165,7 @@
   "section": 7,
   "name": "Writing",
   "unit": null,
+  "y0": 183.9,
   "body": [
    "WRITING TASK"
   ],
@@ -1238,19 +1255,20 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": null,
+  "y0": 603.0,
+  "part": "A",
+  "letter": "A",
   "pre": [
-   "Part A — For each item, shade in the bubble (",
    ") next to the correct option."
   ],
   "numbered_ok": true,
-  "letter": null,
   "keyed": 5,
   "total": 5
  },
  {
   "page": 10,
-  "kind": "section_cont",
-  "heading": "8 Unit Quiz",
+  "kind": "part",
+  "heading": "Part A2 — More mixed questions (extra practice).",
   "items": [
    {
     "n": 1,
@@ -1262,9 +1280,9 @@
     ],
     "page": 10,
     "y": 174.3,
-    "key_raw": "hobby",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (bought)",
+    "key": 1,
+    "key_text": "bought"
    },
    {
     "n": 2,
@@ -1276,9 +1294,9 @@
     ],
     "page": 10,
     "y": 206.3,
-    "key_raw": "team",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (Where)",
+    "key": 0,
+    "key_text": "Where"
    },
    {
     "n": 3,
@@ -1290,9 +1308,9 @@
     ],
     "page": 10,
     "y": 238.4,
-    "key_raw": "design",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (was watching)",
+    "key": 1,
+    "key_text": "was watching"
    },
    {
     "n": 4,
@@ -1304,9 +1322,9 @@
     ],
     "page": 10,
     "y": 270.5,
-    "key_raw": "nervous",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (collecting)",
+    "key": 1,
+    "key_text": "collecting"
    },
    {
     "n": 5,
@@ -1318,15 +1336,81 @@
     ],
     "page": 10,
     "y": 302.5,
-    "key_raw": "planet",
-    "key": null,
+    "key_raw": "a",
+    "key": 0,
     "key_text": null
    }
   ],
   "section": 8,
   "name": "Unit Quiz",
-  "letter": null,
   "unit": null,
+  "y0": 157.2,
+  "letter": "A2",
+  "numbered_ok": true,
+  "keyed": 5,
+  "total": 5
+ },
+ {
+  "page": 10,
+  "kind": "part",
+  "heading": "Part B — Complete the text with words from the box. (5 gaps)",
+  "items": [
+   {
+    "n": 1,
+    "stem": "I'm Fahad, and my favourite _______ is taking photographs of nature.",
+    "options": [],
+    "page": 10,
+    "y": 334.7,
+    "key_raw": "hobby",
+    "key": "hobby",
+    "key_text": "hobby"
+   },
+   {
+    "n": 2,
+    "stem": "Our school magazine _______ meets every Monday.",
+    "options": [],
+    "page": 10,
+    "y": 334.7,
+    "key_raw": "team",
+    "key": "team",
+    "key_text": "team"
+   },
+   {
+    "n": 3,
+    "stem": "I help to _______ the pages.",
+    "options": [],
+    "page": 10,
+    "y": 334.7,
+    "key_raw": "design",
+    "key": "design",
+    "key_text": "design"
+   },
+   {
+    "n": 4,
+    "stem": "Last week I felt _______ before my first photo was printed, but everyone liked it.",
+    "options": [],
+    "page": 10,
+    "y": 334.7,
+    "key_raw": "nervous",
+    "key": "nervous",
+    "key_text": "nervous"
+   },
+   {
+    "n": 5,
+    "stem": "I take pictures of our _______ because we must look after it.",
+    "options": [],
+    "page": 10,
+    "y": 334.7,
+    "key_raw": "planet",
+    "key": "planet",
+    "key_text": "planet"
+   }
+  ],
+  "section": 8,
+  "name": "Unit Quiz",
+  "unit": null,
+  "y0": 334.7,
+  "letter": "B",
   "wordbox": [
    "team",
    "nervous",
@@ -1334,10 +1418,22 @@
    "planet",
    "hobby"
   ],
+  "pre": [
+   "Hi! I'm Fahad, and my favourite )1( ______ is taking photographs of",
+   "nature. Our school magazine )2( ______ meets every Monday. I help to",
+   ")3( ______ the pages. Last week I felt )4( ______ before my first photo",
+   "was printed, but everyone liked it. I take pictures of our )5( ______",
+   "because we must look after it.",
+   "Total: 50 marks · Practice exam — exam-style questions · Listen, read and write carefully."
+  ],
+  "body": [
+   "Welcome Exam"
+  ],
+  "passage": "Hi! I'm Fahad, and my favourite (1) ______ is taking photographs of nature. Our school magazine (2) ______ meets every Monday. I help to (3) ______ the pages. Last week I felt (4) ______ before my first photo was printed, but everyone liked it. I take pictures of our (5) ______ because we must look after it. Total: 50 marks · Practice exam — exam-style questions · Listen, read and write carefully.",
+  "cloze": true,
   "numbered_ok": true,
   "keyed": 5,
-  "total": 5,
-  "noKeyBook": true
+  "total": 5
  },
  {
   "page": 10,
@@ -1430,9 +1526,9 @@
     "options": [],
     "page": 11,
     "y": 174.6,
-    "key_raw": "a badminton",
-    "key": "a badminton",
-    "key_text": "a badminton"
+    "key_raw": "a badminton competition",
+    "key": "a badminton competition",
+    "key_text": "a badminton competition"
    },
    {
     "n": 8,
@@ -1468,6 +1564,7 @@
   "section": null,
   "name": "Exam",
   "unit": null,
+  "y0": 528.0,
   "pre": [
    "Listen to a teacher welcoming a new student, Layla. You will hear the recording",
    "Questions 1–5: For each item, shade in the bubble (",
@@ -1561,6 +1658,7 @@
   "section": null,
   "name": "Exam",
   "unit": null,
+  "y0": 255.0,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -1645,6 +1743,7 @@
   "section": null,
   "name": "Exam",
   "unit": null,
+  "y0": 432.4,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -1729,6 +1828,7 @@
   "section": null,
   "name": "Exam",
   "unit": null,
+  "y0": 609.9,
   "pre": [
    "Text 1 — Read the text. Write True or False.",
    "The School Book Club",
@@ -1883,6 +1983,7 @@
   "section": null,
   "name": "Our planet",
   "unit": 1,
+  "y0": 115.1,
   "pre": [
    "Student's Book pp. 14–39 · Learning Club 1 (pp. 92–95) · Grade 8A English",
    "In this unit you will… learn words for the environment, extreme weather and",
@@ -1902,6 +2003,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 1,
+  "y0": 247.4,
   "body": [
    "protect the",
    "environment",
@@ -2010,6 +2112,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "y0": 148.4,
   "pre": [
    "million. Say: eight million",
    "tonnes, two hundred leopards."
@@ -2100,6 +2203,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "y0": 167.2,
   "letter": "A",
   "pre": [
    "Numbers help you sound exact"
@@ -2167,6 +2271,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "y0": 419.8,
   "letter": "B",
   "wordbox": [],
   "pre": [
@@ -2260,6 +2365,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "y0": 552.4,
   "letter": "C",
   "pre": [
    "Our town is close to the sea, and every winter we have strong winds",
@@ -2365,6 +2471,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 1,
+  "y0": 354.0,
   "letter": "D",
   "numbered_ok": true,
   "keyed": 5,
@@ -2378,6 +2485,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 1,
+  "y0": 30.1,
   "numbered_ok": false
  },
  {
@@ -2455,6 +2563,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 1,
+  "y0": 49.4,
   "letter": "1",
   "pre": [
    "You are going to hear an interview with a scientist who",
@@ -2536,6 +2645,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 1,
+  "y0": 295.2,
   "letter": "2",
   "pre": [
    "Listen to a radio talk about plastic pollution in the sea.",
@@ -2621,6 +2731,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 1,
+  "y0": 580.3,
   "letter": "3",
   "pre": [
    "You are going to hear three students presenting an action",
@@ -2664,9 +2775,9 @@
     "options": [],
     "page": 20,
     "y": 334.5,
-    "key_raw": "False (we make twenty times MORE than 50 years",
-    "key": "False (we make twenty times MORE than 50 years",
-    "key_text": "False (we make twenty times MORE than 50 years"
+    "key_raw": "False (we make twenty times MORE than 50 years ago)",
+    "key": "False (we make twenty times MORE than 50 years ago)",
+    "key_text": "False (we make twenty times MORE than 50 years ago)"
    },
    {
     "n": 4,
@@ -2684,9 +2795,9 @@
     "options": [],
     "page": 20,
     "y": 399.7,
-    "key_raw": "False (small pieces can kill fish and are dangerous to",
-    "key": "False (small pieces can kill fish and are dangerous to",
-    "key_text": "False (small pieces can kill fish and are dangerous to"
+    "key_raw": "False (small pieces can kill fish and are dangerous to turtles and seals)",
+    "key": "False (small pieces can kill fish and are dangerous to turtles and seals)",
+    "key_text": "False (small pieces can kill fish and are dangerous to turtles and seals)"
    },
    {
     "n": 6,
@@ -2712,6 +2823,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 1,
+  "y0": 193.8,
   "pre": [
    "Read the report “Plastic pollution in the sea” in your Student's Book,",
    "printed pages 30–31 (Lesson 8, Literacy: reports). Then read the statements",
@@ -2806,6 +2918,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 1,
+  "y0": 488.6,
   "pre": [
    "،يغبني ال = shouldn't ،عونمم = mustn't ،(ةرورض) بجي = must / need to :مازتلالا لاعفأ",
    "+ asked + if/wh-word) ةيربخ ةلمج ىلإ ةلئسألا لوحتت :لوقنملا مالكلا يفو .يعاد ال = needn't",
@@ -2841,9 +2954,9 @@
     "options": [],
     "page": 21,
     "y": 234.3,
-    "key_raw": "Mum asked me if I",
-    "key": "Mum asked me if I",
-    "key_text": "Mum asked me if I"
+    "key_raw": "Mum asked me if I had recycled the bottles.",
+    "key": "Mum asked me if I had recycled the bottles.",
+    "key_text": "Mum asked me if I had recycled the bottles."
    },
    {
     "n": 3,
@@ -2851,9 +2964,9 @@
     "options": [],
     "page": 21,
     "y": 264.8,
-    "key_raw": "Sara asked how much plastic went into the",
-    "key": "Sara asked how much plastic went into the",
-    "key_text": "Sara asked how much plastic went into the"
+    "key_raw": "Sara asked how much plastic went into the sea.",
+    "key": "Sara asked how much plastic went into the sea.",
+    "key_text": "Sara asked how much plastic went into the sea."
    },
    {
     "n": 4,
@@ -2905,9 +3018,9 @@
     "options": [],
     "page": 21,
     "y": 376.3,
-    "key_raw": "The officer told",
-    "key": "The officer told",
-    "key_text": "The officer told"
+    "key_raw": "The officer told the children not to touch the baby turtles.",
+    "key": "The officer told the children not to touch the baby turtles.",
+    "key_text": "The officer told the children not to touch the baby turtles."
    },
    {
     "n": 3,
@@ -2915,9 +3028,9 @@
     "options": [],
     "page": 21,
     "y": 406.8,
-    "key_raw": "The teacher told us to put",
-    "key": "The teacher told us to put",
-    "key_text": "The teacher told us to put"
+    "key_raw": "The teacher told us to put our litter in the bin.",
+    "key": "The teacher told us to put our litter in the bin.",
+    "key_text": "The teacher told us to put our litter in the bin."
    },
    {
     "n": 4,
@@ -3012,9 +3125,9 @@
     "options": [],
     "page": 22,
     "y": 85.3,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
+    "key": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
+    "key_text": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)"
    },
    {
     "n": 2,
@@ -3022,9 +3135,9 @@
     "options": [],
     "page": 22,
     "y": 101.9,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "waste energy (the others help the planet)",
+    "key": "waste energy (the others help the planet)",
+    "key_text": "waste energy (the others help the planet)"
    },
    {
     "n": 3,
@@ -3032,9 +3145,9 @@
     "options": [],
     "page": 22,
     "y": 118.5,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "jellyfish (the others are natural disasters)",
+    "key": "jellyfish (the others are natural disasters)",
+    "key_text": "jellyfish (the others are natural disasters)"
    },
    {
     "n": 4,
@@ -3042,9 +3155,9 @@
     "options": [],
     "page": 22,
     "y": 135.1,
-    "key_raw": "c",
-    "key": 2,
-    "key_text": null
+    "key_raw": "yesterday (the others are modal verbs)",
+    "key": "yesterday (the others are modal verbs)",
+    "key_text": "yesterday (the others are modal verbs)"
    },
    {
     "n": 5,
@@ -3052,14 +3165,15 @@
     "options": [],
     "page": 22,
     "y": 151.7,
-    "key_raw": "b",
-    "key": 1,
-    "key_text": null
+    "key_raw": "habitat (the others are large numbers)",
+    "key": "habitat (the others are large numbers)",
+    "key_text": "habitat (the others are large numbers)"
    }
   ],
   "section": null,
   "name": "Challenge",
   "unit": 1,
+  "y0": 39.7,
   "pre": [
    "Odd one out. In each group, three words belong together. Circle the word",
    "that does NOT belong, and be ready to say why."
@@ -3077,6 +3191,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 1,
+  "y0": 178.5,
   "pre": [
    "Work in a group of three. Choose an endangered animal and prepare an action plan to help it,",
    "like the students in Listening 3. Use this model language:",
@@ -3095,6 +3210,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 1,
+  "y0": 324.5,
   "pre": [
    "How to write a report: use a clear title; write what the survey asked and what you found;",
    "use numbers (most students, half of the class, 20 out of 30); end with a conclusion. Useful",
@@ -3193,6 +3309,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 1,
+  "y0": 380.9,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -3206,6 +3323,7 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "y0": 124.3,
   "pre": [
    "Total: 50 marks · Listening 10 · Vocabulary 5 · Grammar 5 · Reading 15 · Writing 15"
   ],
@@ -3318,9 +3436,9 @@
     "options": [],
     "page": 24,
     "y": 518.9,
-    "key_raw": "short",
-    "key": "short",
-    "key_text": "short"
+    "key_raw": "short (showers)",
+    "key": "short (showers)",
+    "key_text": "short (showers)"
    },
    {
     "n": 10,
@@ -3336,6 +3454,7 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "y0": 175.0,
   "pre": [
    "You are going to hear a talk about drought and saving water.",
    "Task One: Listen and for each item, shade in the bubble",
@@ -3434,6 +3553,7 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "y0": 565.3,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -3523,6 +3643,7 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "y0": 207.9,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -3579,9 +3700,9 @@
     "options": [],
     "page": 26,
     "y": 302.0,
-    "key_raw": "False (short",
-    "key": "False (short",
-    "key_text": "False (short"
+    "key_raw": "False (short showers)",
+    "key": "False (short showers)",
+    "key_text": "False (short showers)"
    },
    {
     "n": 6,
@@ -3607,6 +3728,7 @@
   "section": null,
   "name": "Exam",
   "unit": 1,
+  "y0": 495.3,
   "pre": [
    "Text 1. Read the text. Read the statements and circle True or False. (7",
    "The Summer the River Ran Dry",
@@ -3834,6 +3956,7 @@
   "section": null,
   "name": "Extra",
   "unit": 1,
+  "y0": 518.1,
   "letter": "A",
   "numbered_ok": true,
   "keyed": 5,
@@ -3898,6 +4021,7 @@
   "section": null,
   "name": "Extra",
   "unit": 1,
+  "y0": 145.4,
   "letter": "B",
   "wordbox": [],
   "pre": [
@@ -3966,6 +4090,7 @@
   "section": null,
   "name": "Extra",
   "unit": 1,
+  "y0": 286.2,
   "letter": "C",
   "numbered_ok": true,
   "keyed": 5,
@@ -4030,6 +4155,7 @@
   "section": null,
   "name": "Extra",
   "unit": 1,
+  "y0": 437.0,
   "letter": "D",
   "numbered_ok": true,
   "keyed": 5,
@@ -4043,6 +4169,7 @@
   "section": null,
   "name": "Adventure sports",
   "unit": 2,
+  "y0": 115.1,
   "pre": [
    "Student's Book pp. 40–65 · Grade 8A English",
    "In this unit you will… learn words for extreme sports and places in nature; use",
@@ -4061,6 +4188,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 2,
+  "y0": 235.2,
   "pre": [
    "rock climbing",
    "روخصلا قلست horse riding",
@@ -4172,6 +4300,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 2,
+  "y0": 170.5,
   "numbered_ok": false
  },
  {
@@ -4258,6 +4387,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 2,
+  "y0": 192.3,
   "letter": "A",
   "pre": [
    ") next to the correct"
@@ -4328,6 +4458,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 2,
+  "y0": 478.5,
   "letter": "B",
   "pre": [
    "helmet · compass · tent · tide · cliff"
@@ -4415,6 +4546,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 2,
+  "y0": 611.1,
   "letter": "C",
   "body": [
    ") next to"
@@ -4441,6 +4573,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 2,
+  "y0": 311.6,
   "pre": [
    "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —",
    "exam-style questions.)"
@@ -4531,6 +4664,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 2,
+  "y0": 356.3,
   "letter": "1",
   "pre": [
    "For each item, shade in the bubble (",
@@ -4599,9 +4733,9 @@
     "options": [],
     "page": 34,
     "y": 239.9,
-    "key_raw": "From",
-    "key": "From",
-    "key_text": "From"
+    "key_raw": "From the hill",
+    "key": "From the hill",
+    "key_text": "From the hill"
    },
    {
     "n": 5,
@@ -4617,6 +4751,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 2,
+  "y0": 31.6,
   "letter": "2",
   "pre": [
    "Task One: For each item, shade in the bubble (",
@@ -4715,6 +4850,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 2,
+  "y0": 273.1,
   "letter": "3",
   "pre": [
    "For each item, shade in the bubble (",
@@ -4818,9 +4954,9 @@
     ],
     "page": 35,
     "y": 290.8,
-    "key_raw": "b (expert",
-    "key": "b (expert",
-    "key_text": "b (expert"
+    "key_raw": "b (expert climbers)",
+    "key": 1,
+    "key_text": "expert climbers"
    },
    {
     "n": 7,
@@ -4856,6 +4992,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 2,
+  "y0": 606.9,
   "pre": [
    "Read the brochure “Make Your Next Holiday an Adams' Adventure!” on pages 56–57 of your Student's",
    "Book again, then answer. (The text is in your course book — it is not reprinted here.)",
@@ -4875,6 +5012,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 435.7,
   "pre": [
    "ا مأ ّ .I hurt myself :هسفن صخشلا هب لوعفملاو لعافلا نوكي امدنع مدختس ت ُ ةيساكعنالا رئامضلا",
    "After they :يضاملا يف رخآ ثدح لبق عقو ثدحل مدختس ُيف (ثلاثلا فيرصتلا + had) ماتلا يضاملا",
@@ -4971,6 +5109,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 603.3,
   "letter": "A",
   "pre": [
    ") next to the correct"
@@ -5041,6 +5180,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 238.1,
   "letter": "B",
   "numbered_ok": true,
   "keyed": 5,
@@ -5105,6 +5245,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 343.0,
   "letter": "C",
   "numbered_ok": true,
   "keyed": 5,
@@ -5131,9 +5272,9 @@
     "options": [],
     "page": 36,
     "y": 512.1,
-    "key_raw": "After he had",
-    "key": "After he had",
-    "key_text": "After he had"
+    "key_raw": "After he had finished his game, he went home.",
+    "key": "After he had finished his game, he went home.",
+    "key_text": "After he had finished his game, he went home."
    },
    {
     "n": 3,
@@ -5141,9 +5282,9 @@
     "options": [],
     "page": 36,
     "y": 542.6,
-    "key_raw": "After they had paraglided, they ate",
-    "key": "After they had paraglided, they ate",
-    "key_text": "After they had paraglided, they ate"
+    "key_raw": "After they had paraglided, they ate lunch.",
+    "key": "After they had paraglided, they ate lunch.",
+    "key_text": "After they had paraglided, they ate lunch."
    },
    {
     "n": 4,
@@ -5169,6 +5310,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 447.8,
   "letter": "D",
   "body": [
    "event."
@@ -5218,9 +5360,9 @@
     "options": [],
     "page": 37,
     "y": 220.5,
-    "key_raw": "I'd rather",
-    "key": "I'd rather",
-    "key_text": "I'd rather"
+    "key_raw": "I'd rather watch",
+    "key": "I'd rather watch",
+    "key_text": "I'd rather watch"
    },
    {
     "n": 5,
@@ -5236,6 +5378,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 111.6,
   "letter": "E",
   "numbered_ok": true,
   "keyed": 5,
@@ -5252,9 +5395,9 @@
     "options": [],
     "page": 37,
     "y": 320.0,
-    "key_raw": "Would you rather go diving or go caving? → I'd",
-    "key": "Would you rather go diving or go caving? → I'd",
-    "key_text": "Would you rather go diving or go caving? → I'd"
+    "key_raw": "Would you rather go diving or go caving? → I'd rather go diving.",
+    "key": "Would you rather go diving or go caving? → I'd rather go diving.",
+    "key_text": "Would you rather go diving or go caving? → I'd rather go diving."
    },
    {
     "n": 2,
@@ -5272,9 +5415,9 @@
     "options": [],
     "page": 37,
     "y": 381.1,
-    "key_raw": "Would you rather camp in a wood or",
-    "key": "Would you rather camp in a wood or",
-    "key_text": "Would you rather camp in a wood or"
+    "key_raw": "Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay.",
+    "key": "Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay.",
+    "key_text": "Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay."
    },
    {
     "n": 4,
@@ -5290,6 +5433,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 2,
+  "y0": 286.3,
   "letter": "F",
   "pre": [
    "answer it for yourself."
@@ -5306,6 +5450,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 2,
+  "y0": 447.5,
   "numbered_ok": false
  },
  {
@@ -5319,9 +5464,9 @@
     "options": [],
     "page": 37,
     "y": 524.0,
-    "key_raw": "Would you rather go diving or go caving? → I'd",
-    "key": "Would you rather go diving or go caving? → I'd",
-    "key_text": "Would you rather go diving or go caving? → I'd"
+    "key_raw": "I hurt myself when I fell off my bike",
+    "key": "I hurt myself when I fell off my bike",
+    "key_text": "I hurt myself when I fell off my bike"
    },
    {
     "n": 2,
@@ -5329,9 +5474,9 @@
     "options": [],
     "page": 37,
     "y": 540.6,
-    "key_raw": "Would you rather watch the sunrise or the sunset?",
-    "key": "Would you rather watch the sunrise or the sunset?",
-    "key_text": "Would you rather watch the sunrise or the sunset?"
+    "key_raw": "She enjoyed herself at the adventure park.",
+    "key": "She enjoyed herself at the adventure park.",
+    "key_text": "She enjoyed herself at the adventure park."
    },
    {
     "n": 3,
@@ -5339,9 +5484,9 @@
     "options": [],
     "page": 37,
     "y": 557.2,
-    "key_raw": "Would you rather camp in a wood or",
-    "key": "Would you rather camp in a wood or",
-    "key_text": "Would you rather camp in a wood or"
+    "key_raw": "After we had eaten lunch, we went caving",
+    "key": "After we had eaten lunch, we went caving",
+    "key_text": "After we had eaten lunch, we went caving"
    },
    {
     "n": 4,
@@ -5349,9 +5494,9 @@
     "options": [],
     "page": 37,
     "y": 573.8,
-    "key_raw": "Would you rather try",
-    "key": "Would you rather try",
-    "key_text": "Would you rather try"
+    "key_raw": "They taught themselves to dive last summer.",
+    "key": "They taught themselves to dive last summer.",
+    "key_text": "They taught themselves to dive last summer."
    },
    {
     "n": 5,
@@ -5359,9 +5504,9 @@
     "options": [],
     "page": 37,
     "y": 590.4,
-    "key_raw": "Before the trip, I had",
-    "key": "Before the trip, I had",
-    "key_text": "Before the trip, I had"
+    "key_raw": "Before the trip, I had packed my bag yesterday.",
+    "key": "Before the trip, I had packed my bag yesterday.",
+    "key_text": "Before the trip, I had packed my bag yesterday."
    },
    {
     "n": 6,
@@ -5377,6 +5522,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 2,
+  "y0": 478.4,
   "pre": [
    "Each sentence contains ONE mistake — in a reflexive pronoun or in the",
    "past perfect. Find it and write the corrected sentence."
@@ -5394,6 +5540,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 2,
+  "y0": 30.1,
   "pre": [
    "Work in pairs. Plan a camping trip together, like the WOW! Team. Decide: (a) Where will",
    "you camp — in a field, in a wood, beside a bay or in a valley? (b) What do you need to take",
@@ -5429,6 +5576,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 2,
+  "y0": 354.7,
   "pre": [
    "reason — “I'd rather go diving",
    "because I love being",
@@ -5580,6 +5728,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 2,
+  "y0": 380.9,
   "pre": [
    "Answer all questions. (10 marks)"
   ],
@@ -5704,9 +5853,9 @@
     "options": [],
     "page": 40,
     "y": 589.2,
-    "key_raw": "A",
-    "key": "A",
-    "key_text": "A"
+    "key_raw": "A small museum",
+    "key": "A small museum",
+    "key_text": "A small museum"
    },
    {
     "n": 10,
@@ -5722,6 +5871,7 @@
   "section": null,
   "name": "Exam",
   "unit": 2,
+  "y0": 236.6,
   "pre": [
    "Task One: For each item, shade in the bubble (",
    "the correct option. Task Two: For each question, write a",
@@ -5820,6 +5970,7 @@
   "section": null,
   "name": "Exam",
   "unit": 2,
+  "y0": 622.4,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -5864,6 +6015,7 @@
   "section": null,
   "name": "Exam",
   "unit": 2,
+  "y0": 247.4,
   "numbered_ok": false,
   "letter": null,
   "keyed": 3,
@@ -5920,9 +6072,9 @@
     "options": [],
     "page": 42,
     "y": 98.3,
-    "key_raw": "False",
-    "key": "False",
-    "key_text": "False"
+    "key_raw": "False (she climbed slowly; her hands were shaking)",
+    "key": "False (she climbed slowly; her hands were shaking)",
+    "key_text": "False (she climbed slowly; her hands were shaking)"
    },
    {
     "n": 6,
@@ -5930,9 +6082,9 @@
     "options": [],
     "page": 42,
     "y": 116.7,
-    "key_raw": "False (he waited at the",
-    "key": "False (he waited at the",
-    "key_text": "False (he waited at the"
+    "key_raw": "False (he waited at the top)",
+    "key": "False (he waited at the top)",
+    "key_text": "False (he waited at the top)"
    },
    {
     "n": 7,
@@ -5948,6 +6100,7 @@
   "section": null,
   "name": "Exam",
   "unit": 2,
+  "y0": 342.3,
   "pre": [
    "A Day on the Cliffs",
    "Last Saturday, Dana and her older brother Omar went rock climbing",
@@ -5989,8 +6142,8 @@
     ],
     "page": 42,
     "y": 500.0,
-    "key_raw": "b (his uncle)",
-    "key": null,
+    "key_raw": "b",
+    "key": 1,
     "key_text": null
    },
    {
@@ -6004,9 +6157,9 @@
     ],
     "page": 42,
     "y": 560.8,
-    "key_raw": "c (horse riding)",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (the UK)",
+    "key": 2,
+    "key_text": "the UK"
    },
    {
     "n": 3,
@@ -6019,9 +6172,9 @@
     ],
     "page": 42,
     "y": 607.5,
-    "key_raw": "b (second)",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (puck)",
+    "key": 0,
+    "key_text": "puck"
    },
    {
     "n": 4,
@@ -6034,9 +6187,9 @@
     ],
     "page": 42,
     "y": 654.3,
-    "key_raw": "b (helmets and ropes)",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (fifteen minutes)",
+    "key": 1,
+    "key_text": "fifteen minutes"
    },
    {
     "n": 5,
@@ -6049,9 +6202,9 @@
     ],
     "page": 43,
     "y": 61.0,
-    "key_raw": "c (it rained)",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (China)",
+    "key": 1,
+    "key_text": "China"
    },
    {
     "n": 6,
@@ -6064,9 +6217,9 @@
     ],
     "page": 43,
     "y": 107.8,
-    "key_raw": "In the south",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (nine metres)",
+    "key": 2,
+    "key_text": "nine metres"
    },
    {
     "n": 7,
@@ -6079,9 +6232,9 @@
     ],
     "page": 43,
     "y": 154.6,
-    "key_raw": "A bit nervous",
-    "key": null,
-    "key_text": null
+    "key_raw": "d (their bike)",
+    "key": 3,
+    "key_text": "their bike"
    },
    {
     "n": 8,
@@ -6094,14 +6247,15 @@
     ],
     "page": 43,
     "y": 201.4,
-    "key_raw": "Gentle and slow",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (1893)",
+    "key": 0,
+    "key_text": "1893"
    }
   ],
   "section": null,
   "name": "Exam",
   "unit": 2,
+  "y0": 154.2,
   "pre": [
    "Try Something Different!",
    "Are you bored of football and basketball? Then why not try an",
@@ -6125,8 +6279,7 @@
   "numbered_ok": true,
   "letter": null,
   "keyed": 8,
-  "total": 8,
-  "noKeyBook": true
+  "total": 8
  },
  {
   "page": 46,
@@ -6136,6 +6289,7 @@
   "section": null,
   "name": "Spend or save?",
   "unit": 3,
+  "y0": 115.1,
   "pre": [
    "Student's Book pp. 66–91 · Grade 8A English",
    "In this block you will… learn the words of shopping and money and phrases for",
@@ -6155,6 +6309,7 @@
   "section": 1,
   "name": "Vocabulary",
   "unit": 3,
+  "y0": 247.4,
   "body": [
    "on sale",
    "ض فخم ّ",
@@ -6260,6 +6415,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 3,
+  "y0": 162.3,
   "numbered_ok": false
  },
  {
@@ -6338,14 +6494,15 @@
     ],
     "page": 47,
     "y": 460.7,
-    "key_raw": "d (second-",
-    "key": "d (second-",
-    "key_text": "d (second-"
+    "key_raw": "d (second- hand)",
+    "key": 3,
+    "key_text": "second- hand"
    }
   ],
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 3,
+  "y0": 184.0,
   "letter": "A",
   "pre": [
    ") next to the correct"
@@ -6416,6 +6573,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 3,
+  "y0": 512.2,
   "letter": "B",
   "pre": [
    "queue · exchange · refund · contactless · customer"
@@ -6503,6 +6661,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 3,
+  "y0": 644.8,
   "letter": "C",
   "body": [
    ") next to"
@@ -6606,6 +6765,7 @@
   "section": 2,
   "name": "Vocabulary Exercises",
   "unit": 3,
+  "y0": 323.5,
   "letter": "D",
   "body": [],
   "pre": [
@@ -6623,6 +6783,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 3,
+  "y0": 595.6,
   "pre": [
    "Three new recordings. Listen carefully — you will hear each recording twice. (Practice listening —",
    "exam-style questions.)"
@@ -6713,6 +6874,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 3,
+  "y0": 31.6,
   "letter": "1",
   "pre": [
    "For each item, shade in the bubble (",
@@ -6799,6 +6961,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 3,
+  "y0": 374.2,
   "letter": "2",
   "pre": [
    "Task One: For each item, shade in the bubble (",
@@ -6897,6 +7060,7 @@
   "section": 3,
   "name": "Listening",
   "unit": 3,
+  "y0": 31.6,
   "letter": "3",
   "pre": [
    "For each item, shade in the bubble (",
@@ -6940,9 +7104,9 @@
     "options": [],
     "page": 50,
     "y": 464.6,
-    "key_raw": "False (she won't have",
-    "key": "False (she won't have",
-    "key_text": "False (she won't have"
+    "key_raw": "False (she won't have time unless she goes next weekend)",
+    "key": "False (she won't have time unless she goes next weekend)",
+    "key_text": "False (she won't have time unless she goes next weekend)"
    },
    {
     "n": 4,
@@ -6960,9 +7124,9 @@
     "options": [],
     "page": 50,
     "y": 516.3,
-    "key_raw": "False (she loves",
-    "key": "False (she loves",
-    "key_text": "False (she loves"
+    "key_raw": "False (she loves shopping)",
+    "key": "False (she loves shopping)",
+    "key_text": "False (she loves shopping)"
    },
    {
     "n": 6,
@@ -6988,6 +7152,7 @@
   "section": 4,
   "name": "Reading",
   "unit": 3,
+  "y0": 364.7,
   "pre": [
    "Read the informal email about shopping in Lesson 9 of your Student's Book (printed page 83) again,",
    "then answer. (The text is in your course book — it is not reprinted here.)",
@@ -7006,6 +7171,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 30.1,
   "body": [
    "ضام ٍ"
   ],
@@ -7082,9 +7248,9 @@
     ],
     "page": 51,
     "y": 371.7,
-    "key_raw": "a (can send —",
-    "key": "a (can send —",
-    "key_text": "a (can send —"
+    "key_raw": "a (can send — zero)",
+    "key": 0,
+    "key_text": "can send — zero"
    },
    {
     "n": 5,
@@ -7105,6 +7271,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 197.7,
   "letter": "A",
   "pre": [
    "item, shade in the bubble (",
@@ -7173,6 +7340,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 470.0,
   "letter": "B",
   "pre": [
    "of the verbs in brackets."
@@ -7240,6 +7408,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 633.2,
   "letter": "C",
   "pre": [
    "herself / by themselves."
@@ -7287,6 +7456,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 209.7,
   "letter": "D",
   "numbered_ok": true,
   "keyed": 3,
@@ -7351,6 +7521,7 @@
   "section": 5,
   "name": "Grammar",
   "unit": 3,
+  "y0": 295.3,
   "letter": "E",
   "pre": [
    "conditional form."
@@ -7367,6 +7538,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 3,
+  "y0": 30.9,
   "numbered_ok": false
  },
  {
@@ -7448,6 +7620,7 @@
   "section": null,
   "name": "Challenge",
   "unit": 3,
+  "y0": 61.7,
   "pre": [
    "Match each sentence beginning (1–8) with its correct ending (a–h). Each",
    "ending is used once. How many perfect second conditional sentences can"
@@ -7472,6 +7645,7 @@
   "section": 6,
   "name": "Speaking",
   "unit": 3,
+  "y0": 370.3,
   "pre": [
    "Work in pairs. (a) Talk about shopping: Do you prefer online shopping or going to the",
    "shops? Are you better at spending or saving? What would you do if you had a lot of money?",
@@ -7498,6 +7672,7 @@
   "section": 7,
   "name": "Writing",
   "unit": 3,
+  "y0": 520.1,
   "pre": [
    "“Excuse me”, explain the",
    "problem calmly, and show your",
@@ -7611,6 +7786,7 @@
   "section": 8,
   "name": "Unit Quiz",
   "unit": 3,
+  "y0": 423.7,
   "pre": [
    "Answer all questions. (10 marks)"
   ],
@@ -7716,9 +7892,9 @@
     "options": [],
     "page": 55,
     "y": 585.2,
-    "key_raw": "eighty-",
-    "key": "eighty-",
-    "key_text": "eighty-"
+    "key_raw": "eighty- eight rials",
+    "key": "eighty- eight rials",
+    "key_text": "eighty- eight rials"
    },
    {
     "n": 8,
@@ -7754,6 +7930,7 @@
   "section": null,
   "name": "Exam",
   "unit": 3,
+  "y0": 265.8,
   "pre": [
    "Task One: For each item, shade in the bubble (",
    "the correct option. Task Two: For each question, write a",
@@ -7852,6 +8029,7 @@
   "section": null,
   "name": "Exam",
   "unit": 3,
+  "y0": 27.9,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -7916,6 +8094,7 @@
   "section": null,
   "name": "Exam",
   "unit": 3,
+  "y0": 278.9,
   "numbered_ok": true,
   "letter": null,
   "keyed": 5,
@@ -7962,9 +8141,9 @@
     "options": [],
     "page": 57,
     "y": 68.5,
-    "key_raw": "False",
-    "key": "False",
-    "key_text": "False"
+    "key_raw": "False (everybody pays in cash)",
+    "key": "False (everybody pays in cash)",
+    "key_text": "False (everybody pays in cash)"
    },
    {
     "n": 5,
@@ -8000,6 +8179,7 @@
   "section": null,
   "name": "Exam",
   "unit": 3,
+  "y0": 378.9,
   "pre": [
    "The Night Market",
    "Every Thursday evening, a night market opens in the old town",
@@ -8090,6 +8270,7 @@
   "section": null,
   "name": "Exam",
   "unit": 3,
+  "y0": 143.8,
   "pre": [
    "Spenders and Savers",
    "Are you a spender or a saver? Spenders love buying new things.",

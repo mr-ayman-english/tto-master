@@ -120,8 +120,12 @@
         '<div><div class="lbl">استمع للتسجيل ثم أجب</div><div class="tm" id="atime">0:00</div></div></div>';
     }
     if (ex.passage) {
+      // A passage with a title prints its first line as the heading; a passage that is one
+      // paragraph has no title, and rendering all of it as a heading made a whole reading
+      // text bold.
       var parts = ex.passage.split('\n');
-      html += '<div class="passage"><h4 dir="auto">' + esc(parts[0]) + '</h4><p dir="auto">' + esc(parts.slice(1).join('\n')) + '</p></div>';
+      var head = parts.length > 1 ? '<h4 dir="auto">' + esc(parts[0]) + '</h4>' : '';
+      html += '<div class="passage">' + head + '<p dir="auto">' + esc(parts.slice(parts.length > 1 ? 1 : 0).join('\n')) + '</p></div>';
     }
     if (ex.img) {
       // the exercise's questions are a printed table: show the table itself

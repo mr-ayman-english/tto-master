@@ -190,30 +190,53 @@ def main():
         t = re.sub(r'[—–-]', ' ', t.lower())
         return re.sub(r'\s+', ' ', t).strip()
 
+    def _continuation(label):
+        """A wrapped label's tail prints as a row of its own: "one out)", "(cloze)", "×7)"."""
+        t = (label or '').strip()
+        if not t or re.search(r'\d', t):
+            return False
+        if re.match(r'^[(\[×]|^pp\.', t):
+            return True
+        return len(t.split()) <= 3 and not re.search(
+            r'quiz|exam|listening|reading|grammar|vocab|practice|writing|speaking|challenge',
+            t.lower())
+
+    def _challenge_rows(unit):
+        """Every printed row for a unit's ★ Challenge, merged into one answer set.
+
+        The label can wrap onto a second row, but the row that follows the challenge is
+        usually the next section's, and taking it handed the challenge that section's answers
+        (a quiz's "1 a (How) · 2 b (started)" landed on a word search's eight items). Only a
+        row that reads as the tail of the same label is joined, and an answer already read
+        from the challenge row itself is never overwritten.
+        """
+        def _is_challenge(label):
+            # the row's own label starts with the challenge marker; a row that merely
+            # mentions it is the page subtitle or another section's prose
+            n = norm_label(label)
+            return n.startswith('challenge') or n.startswith('★')
+
+        merged, rows_u = {}, mrow.get(unit, [])
+        for i, r in enumerate(rows_u):
+            if _is_challenge(r['label']):
+                for k, v in r['answers'].items():
+                    merged.setdefault(k, v)
+                if i + 1 < len(rows_u) and _continuation(rows_u[i + 1]['label']):
+                    for k, v in rows_u[i + 1]['answers'].items():
+                        merged.setdefault(k, v)
+        return merged or None
+
     def from_models(unit, want):
         w = norm_label(want)
         if 'challenge' in w:
-            merged, rows_u = {}, mrow.get(unit, [])
-            for i, r in enumerate(rows_u):
-                if 'challenge' in norm_label(r['label']):
-                    merged.update(r['answers'])
-                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
-                        merged.update(rows_u[i + 1]['answers'])
-            return merged or None
+            return _challenge_rows(unit)
         for r in mrow.get(unit, []):
             if norm_label(r['label']).startswith(w):
                 return r['answers']
         # a Challenge key can wrap its label across two rows ("★ Challenge (odd" /
         # "one out)"); gather every Challenge row of the unit and merge them
         if 'challenge' in w:
-            merged, rows_u = {}, mrow.get(unit, [])
-            for i, r in enumerate(rows_u):
-                if 'challenge' in norm_label(r['label']):
-                    merged.update(r['answers'])
-                    # the label's tail ("one out)") prints as the next row with no digits
-                    if i + 1 < len(rows_u) and not re.search(r'\d', rows_u[i + 1]['label']):
-                        merged.update(rows_u[i + 1]['answers'])
-            return merged or None
+            return _challenge_rows(unit)
         return None
 
     global EXAM_SEQ, QUIZ_SEQ, QUIZ_QI
@@ -336,9 +359,13 @@ def main():
                     # the quiz's parts are separate rows in the table ("Unit Quiz A",
                     # "Unit Quiz B (cloze)"); an "extra" row belongs to the extra practice,
                     # not to the quiz, so it is skipped
+                    # the Welcome quiz prints its parts A, A2 and B, and A2's row is
+                    # labelled "(extra)" although it is a part of the quiz, not extra
+                    # practice: only a row that names no part at all is left out
                     _rows = [r for r in mrow.get(u, [])
                              if 'unit quiz' in norm_label(r['label'])
-                             and 'extra' not in r['label'].lower()]
+                             and ('extra' not in r['label'].lower()
+                                  or re.match(r'^unit quiz\s+[a-z]\d', norm_label(r['label'])))]
                     _qi = QUIZ_QI.get(u, 0)
                     ans = _rows[_qi]['answers'] if _qi < len(_rows) else from_models(u, 'Unit Quiz')
         else:
@@ -403,9 +430,17 @@ def main():
             for it in e.get('items', []):
                 if str(it['n']) == str(k) and (replace or
                                                (it.get('key') is None and not it.get('key_text'))):
+                    v = str(v).strip()
                     it['key_raw'] = v
-                    it['key'] = v
-                    it['key_text'] = v
+                    # a hand-checked answer is written the way the book prints it: a letter
+                    # on a multiple-choice item is the option's place, not the answer's text
+                    m_ltr = re.match(r'^([a-dA-D])$', v)
+                    if m_ltr and it.get('options'):
+                        it['key'] = 'abcd'.index(m_ltr.group(1).lower())
+                        it['key_text'] = None
+                    else:
+                        it['key'] = v
+                        it['key_text'] = v
                     fixed += 1
     if fixed:
         print('  %d hand-checked keys applied' % fixed)
@@ -423,8 +458,13 @@ def main():
             for it in e['items']:
                 it['key'] = None
                 it['key_text'] = None
-            e['noKeyBook'] = True
+            # not noKeyBook: the book does print keys for this section, they were read from
+            # the wrong row, so the items stay in the unmarkable gate instead of vanishing
+            e['keysDropped'] = len(e['items'])
             dropped += len(e['items'])
+            print('  dropped: p%-4d %-12s %-30s %d items' % (
+                e.get('page') or 0, (e.get('name') or '')[:12],
+                (e.get('heading') or '')[:30], len(e['items'])))
     if dropped:
         print('  dropped %d keys that named none of their options' % dropped)
 

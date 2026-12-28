@@ -84,7 +84,8 @@
         "hiking",
         "skating"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "hiking"
       },
       {
        "n": 7,
@@ -300,7 +301,8 @@
         "the wind",
         "heavy rain"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "the wind"
       },
       {
        "n": 5,
@@ -417,8 +419,8 @@
         "was walking",
         "walks"
        ],
-       "key": "b (was",
-       "key_text": "b (was"
+       "key": 1,
+       "key_text": "was walking — past continuous"
       },
       {
        "n": 4,
@@ -439,8 +441,8 @@
         "goes",
         "went"
        ],
-       "key": "a (are",
-       "key_text": "a (are"
+       "key": 0,
+       "key_text": "are going to"
       },
       {
        "n": 6,
@@ -516,7 +518,8 @@
         "adventure",
         "inventions"
        ],
-       "key": 1
+       "key": 1,
+       "key_text": "adventure"
       },
       {
        "n": 4,
@@ -670,8 +673,8 @@
       {
        "n": 3,
        "stem": "_______? — I come from Sur.",
-       "key": "Where do you come",
-       "key_text": "Where do you come"
+       "key": "Where do you come from?",
+       "key_text": "Where do you come from?"
       },
       {
        "n": 4,
@@ -693,31 +696,32 @@
       {
        "n": 1,
        "stem": "X Q F O O T B A L L Z K → the word is there… can you spot the others _______",
-       "key": 0,
-       "key_text": "How"
+       "key": "FOOTBALL",
+       "key_text": "FOOTBALL"
       },
       {
        "n": 2,
        "stem": "P M A G A Z I N E T W _______",
-       "key": 1,
-       "key_text": "started"
+       "key": "MAGAZINE",
+       "key_text": "MAGAZINE"
       },
       {
        "n": 3,
        "stem": "S U N A T U R E B Q _______",
-       "key": 0,
-       "key_text": "timetable"
+       "key": "NATURE",
+       "key_text": "NATURE"
       },
       {
        "n": 4,
        "stem": "K H O B B Y J D _______",
-       "key": 1,
-       "key_text": "have lived"
+       "key": "HOBBY",
+       "key_text": "HOBBY"
       },
       {
        "n": 5,
        "stem": "W A D V E N T U R E P _______",
-       "key": 1
+       "key": "ADVENTURE",
+       "key_text": "ADVENTURE"
       },
       {
        "n": 6,
@@ -742,7 +746,7 @@
     {
      "id": "W.UnitQu1",
      "page": 9,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz A",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -908,8 +912,8 @@
       {
        "n": 7,
        "stem": "What competition did Layla win last year? _______",
-       "key": "a badminton",
-       "key_text": "a badminton"
+       "key": "a badminton competition",
+       "key_text": "a badminton competition"
       },
       {
        "n": 8,
@@ -934,7 +938,7 @@
     {
      "id": "W.UnitQu2",
      "page": 10,
-     "title": "Unit Quiz",
+     "title": "Unit Quiz A2",
      "titleAr": "اختبار الوحدة",
      "marks": 5,
      "type": "choice",
@@ -947,7 +951,9 @@
         "buy",
         "bought",
         "buys"
-       ]
+       ],
+       "key": 1,
+       "key_text": "bought"
       },
       {
        "n": 2,
@@ -956,7 +962,9 @@
         "Where",
         "Who",
         "Why"
-       ]
+       ],
+       "key": 0,
+       "key_text": "Where"
       },
       {
        "n": 3,
@@ -965,7 +973,9 @@
         "watches",
         "was watching",
         "watch"
-       ]
+       ],
+       "key": 1,
+       "key_text": "was watching"
       },
       {
        "n": 4,
@@ -974,7 +984,9 @@
         "collect",
         "collecting",
         "collects"
-       ]
+       ],
+       "key": 1,
+       "key_text": "collecting"
       },
       {
        "n": 5,
@@ -983,7 +995,49 @@
         "wants",
         "yesterday",
         "went"
-       ]
+       ],
+       "key": 0
+      }
+     ]
+    },
+    {
+     "id": "W.UnitQu3",
+     "page": 10,
+     "title": "Unit Quiz B",
+     "titleAr": "اختبار الوحدة",
+     "marks": 5,
+     "type": "typed",
+     "shape": "unit-quiz",
+     "items": [
+      {
+       "n": 1,
+       "stem": "I'm Fahad, and my favourite _______ is taking photographs of nature.",
+       "key": "hobby",
+       "key_text": "hobby"
+      },
+      {
+       "n": 2,
+       "stem": "Our school magazine _______ meets every Monday.",
+       "key": "team",
+       "key_text": "team"
+      },
+      {
+       "n": 3,
+       "stem": "I help to _______ the pages.",
+       "key": "design",
+       "key_text": "design"
+      },
+      {
+       "n": 4,
+       "stem": "Last week I felt _______ before my first photo was printed, but everyone liked it.",
+       "key": "nervous",
+       "key_text": "nervous"
+      },
+      {
+       "n": 5,
+       "stem": "I take pictures of our _______ because we must look after it.",
+       "key": "planet",
+       "key_text": "planet"
       }
      ],
      "wordbox": [
@@ -993,8 +1047,7 @@
       "planet",
       "hobby"
      ],
-     "noKey": true,
-     "noKeyBook": true
+     "passage": "Hi! I'm Fahad, and my favourite (1) ______ is taking photographs of nature. Our school magazine (2) ______ meets every Monday. I help to (3) ______ the pages. Last week I felt (4) ______ before my first photo was printed, but everyone liked it. I take pictures of our (5) ______ because we must look after it. Total: 50 marks · Practice exam — exam-style questions · Listen, read and write carefully."
     },
     {
      "id": "W.Exam4",
@@ -1820,8 +1873,8 @@
       {
        "n": 3,
        "stem": "We made twenty times more plastic 50 years ago than True ○ False ○ _______",
-       "key": "False (we make twenty times MORE than 50 years",
-       "key_text": "False (we make twenty times MORE than 50 years"
+       "key": "False (we make twenty times MORE than 50 years ago)",
+       "key_text": "False (we make twenty times MORE than 50 years ago)"
       },
       {
        "n": 4,
@@ -1832,8 +1885,8 @@
       {
        "n": 5,
        "stem": "Small pieces of plastic are safe for turtles and seals.",
-       "key": "False (small pieces can kill fish and are dangerous to",
-       "key_text": "False (small pieces can kill fish and are dangerous to"
+       "key": "False (small pieces can kill fish and are dangerous to turtles and seals)",
+       "key_text": "False (small pieces can kill fish and are dangerous to turtles and seals)"
       },
       {
        "n": 6,
@@ -1867,14 +1920,14 @@
       {
        "n": 2,
        "stem": "“Did you recycle the bottles?” Mum asked me. → Mum asked me _______",
-       "key": "Mum asked me if I",
-       "key_text": "Mum asked me if I"
+       "key": "Mum asked me if I had recycled the bottles.",
+       "key_text": "Mum asked me if I had recycled the bottles."
       },
       {
        "n": 3,
        "stem": "“How much plastic goes into the sea?” Sara asked. → Sara asked _______",
-       "key": "Sara asked how much plastic went into the",
-       "key_text": "Sara asked how much plastic went into the"
+       "key": "Sara asked how much plastic went into the sea.",
+       "key_text": "Sara asked how much plastic went into the sea."
       },
       {
        "n": 4,
@@ -1908,14 +1961,14 @@
       {
        "n": 2,
        "stem": "“Don't touch the baby turtles.” The officer told the children _______",
-       "key": "The officer told",
-       "key_text": "The officer told"
+       "key": "The officer told the children not to touch the baby turtles.",
+       "key_text": "The officer told the children not to touch the baby turtles."
       },
       {
        "n": 3,
        "stem": "“Put your litter in the bin.” The teacher told us _______",
-       "key": "The teacher told us to put",
-       "key_text": "The teacher told us to put"
+       "key": "The teacher told us to put our litter in the bin.",
+       "key_text": "The teacher told us to put our litter in the bin."
       },
       {
        "n": 4,
@@ -1981,27 +2034,32 @@
       {
        "n": 1,
        "stem": "cyclone · tornado · drought · sandstorm _______",
-       "key": 1
+       "key": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)",
+       "key_text": "drought (the others are wind/water events that happen suddenly; a drought is a long dry period)"
       },
       {
        "n": 2,
        "stem": "recycle · plant trees · waste energy · save water _______",
-       "key": 2
+       "key": "waste energy (the others help the planet)",
+       "key_text": "waste energy (the others help the planet)"
       },
       {
        "n": 3,
        "stem": "volcano · flood · tsunami · jellyfish _______",
-       "key": 1
+       "key": "jellyfish (the others are natural disasters)",
+       "key_text": "jellyfish (the others are natural disasters)"
       },
       {
        "n": 4,
        "stem": "must · need to · shouldn't · yesterday _______",
-       "key": 2
+       "key": "yesterday (the others are modal verbs)",
+       "key_text": "yesterday (the others are modal verbs)"
       },
       {
        "n": 5,
        "stem": "thousand · million · hundred · habitat _______",
-       "key": 1
+       "key": "habitat (the others are large numbers)",
+       "key_text": "habitat (the others are large numbers)"
       }
      ]
     },
@@ -2245,8 +2303,8 @@
       {
        "n": 9,
        "stem": "What kind of showers should we take?",
-       "key": "short",
-       "key_text": "short"
+       "key": "short (showers)",
+       "key_text": "short (showers)"
       },
       {
        "n": 10,
@@ -2292,8 +2350,8 @@
       {
        "n": 5,
        "stem": "Students in the project taught younger children to take True ○ False ○ _______",
-       "key": "False (short",
-       "key_text": "False (short"
+       "key": "False (short showers)",
+       "key_text": "False (short showers)"
       },
       {
        "n": 6,
@@ -3015,8 +3073,8 @@
         "the visitors themselves",
         "tour guides from Spain"
        ],
-       "key": "b (expert",
-       "key_text": "b (expert"
+       "key": 1,
+       "key_text": "expert climbers"
       },
       {
        "n": 7,
@@ -3092,8 +3150,8 @@
       {
        "n": 4,
        "stem": "Where do they watch the sunrise on Friday?",
-       "key": "From",
-       "key_text": "From"
+       "key": "From the hill",
+       "key_text": "From the hill"
       },
       {
        "n": 5,
@@ -3363,14 +3421,14 @@
       {
        "n": 2,
        "stem": "He finished his game. Then he went home. → After he _______",
-       "key": "After he had",
-       "key_text": "After he had"
+       "key": "After he had finished his game, he went home.",
+       "key_text": "After he had finished his game, he went home."
       },
       {
        "n": 3,
        "stem": "They paraglided. Then they ate lunch. → After they _______",
-       "key": "After they had paraglided, they ate",
-       "key_text": "After they had paraglided, they ate"
+       "key": "After they had paraglided, they ate lunch.",
+       "key_text": "After they had paraglided, they ate lunch."
       },
       {
        "n": 4,
@@ -3416,8 +3474,8 @@
       {
        "n": 4,
        "stem": "A: “Would you rather watch the sunrise or the sunset?” B:",
-       "key": "I'd rather",
-       "key_text": "I'd rather"
+       "key": "I'd rather watch",
+       "key_text": "I'd rather watch"
       },
       {
        "n": 5,
@@ -3439,8 +3497,8 @@
       {
        "n": 1,
        "stem": "(go diving / go caving) _______ →",
-       "key": "Would you rather go diving or go caving? → I'd",
-       "key_text": "Would you rather go diving or go caving? → I'd"
+       "key": "Would you rather go diving or go caving? → I'd rather go diving.",
+       "key_text": "Would you rather go diving or go caving? → I'd rather go diving."
       },
       {
        "n": 2,
@@ -3451,8 +3509,8 @@
       {
        "n": 3,
        "stem": "(camp in a wood / camp beside a bay) _______ →",
-       "key": "Would you rather camp in a wood or",
-       "key_text": "Would you rather camp in a wood or"
+       "key": "Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay.",
+       "key_text": "Would you rather camp in a wood or beside a bay? → I'd rather camp beside a bay."
       },
       {
        "n": 4,
@@ -3474,32 +3532,32 @@
       {
        "n": 1,
        "stem": "I hurt me when I fell off my bike.",
-       "key": "Would you rather go diving or go caving? → I'd",
-       "key_text": "Would you rather go diving or go caving? → I'd"
+       "key": "I hurt myself when I fell off my bike",
+       "key_text": "I hurt myself when I fell off my bike"
       },
       {
        "n": 2,
        "stem": "She enjoyed himself at the adventure park.",
-       "key": "Would you rather watch the sunrise or the sunset?",
-       "key_text": "Would you rather watch the sunrise or the sunset?"
+       "key": "She enjoyed herself at the adventure park.",
+       "key_text": "She enjoyed herself at the adventure park."
       },
       {
        "n": 3,
        "stem": "After we had ate lunch, we went caving.",
-       "key": "Would you rather camp in a wood or",
-       "key_text": "Would you rather camp in a wood or"
+       "key": "After we had eaten lunch, we went caving",
+       "key_text": "After we had eaten lunch, we went caving"
       },
       {
        "n": 4,
        "stem": "They taught themself to dive last summer.",
-       "key": "Would you rather try",
-       "key_text": "Would you rather try"
+       "key": "They taught themselves to dive last summer.",
+       "key_text": "They taught themselves to dive last summer."
       },
       {
        "n": 5,
        "stem": "Before the trip, I have packed my bag yesterday.",
-       "key": "Before the trip, I had",
-       "key_text": "Before the trip, I had"
+       "key": "Before the trip, I had packed my bag yesterday.",
+       "key_text": "Before the trip, I had packed my bag yesterday."
       },
       {
        "n": 6,
@@ -3797,8 +3855,8 @@
       {
        "n": 9,
        "stem": "What did they visit on the last day?",
-       "key": "A",
-       "key_text": "A"
+       "key": "A small museum",
+       "key_text": "A small museum"
       },
       {
        "n": 10,
@@ -3844,14 +3902,14 @@
       {
        "n": 5,
        "stem": "Dana climbed to the top very quickly and easily.",
-       "key": "False",
-       "key_text": "False"
+       "key": "False (she climbed slowly; her hands were shaking)",
+       "key_text": "False (she climbed slowly; her hands were shaking)"
       },
       {
        "n": 6,
        "stem": "Omar waited for Dana at the bottom of the cliff.",
-       "key": "False (he waited at the",
-       "key_text": "False (he waited at the"
+       "key": "False (he waited at the top)",
+       "key_text": "False (he waited at the top)"
       },
       {
        "n": 7,
@@ -3908,7 +3966,8 @@
         "at the bottom of a swimming pool",
         "on ice",
         "on a beach"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -3918,7 +3977,9 @@
         "America",
         "the UK",
         "Oman"
-       ]
+       ],
+       "key": 2,
+       "key_text": "the UK"
       },
       {
        "n": 3,
@@ -3928,7 +3989,9 @@
         "bamboo",
         "goal",
         "stick"
-       ]
+       ],
+       "key": 0,
+       "key_text": "puck"
       },
       {
        "n": 4,
@@ -3938,7 +4001,9 @@
         "fifteen minutes",
         "thirty minutes",
         "six minutes"
-       ]
+       ],
+       "key": 1,
+       "key_text": "fifteen minutes"
       },
       {
        "n": 5,
@@ -3948,7 +4013,9 @@
         "China",
         "America",
         "India"
-       ]
+       ],
+       "key": 1,
+       "key_text": "China"
       },
       {
        "n": 6,
@@ -3958,7 +4025,9 @@
         "six metres",
         "nine metres",
         "fifteen metres"
-       ]
+       ],
+       "key": 2,
+       "key_text": "nine metres"
       },
       {
        "n": 7,
@@ -3968,7 +4037,9 @@
         "their hands",
         "a stick",
         "their bike"
-       ]
+       ],
+       "key": 3,
+       "key_text": "their bike"
       },
       {
        "n": 8,
@@ -3978,11 +4049,11 @@
         "the 1950s",
         "a thousand years ago",
         "1983"
-       ]
+       ],
+       "key": 0,
+       "key_text": "1893"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     }
    ]
   },
@@ -4140,8 +4211,8 @@
         "online",
         "second-hand"
        ],
-       "key": "d (second-",
-       "key_text": "d (second-"
+       "key": 3,
+       "key_text": "second- hand"
       }
      ]
     },
@@ -4491,8 +4562,8 @@
       {
        "n": 3,
        "stem": "Kamla will have time to buy the present before next _______",
-       "key": "False (she won't have",
-       "key_text": "False (she won't have"
+       "key": "False (she won't have time unless she goes next weekend)",
+       "key_text": "False (she won't have time unless she goes next weekend)"
       },
       {
        "n": 4,
@@ -4503,8 +4574,8 @@
       {
        "n": 5,
        "stem": "Kamla says that she hates shopping.",
-       "key": "False (she loves",
-       "key_text": "False (she loves"
+       "key": "False (she loves shopping)",
+       "key_text": "False (she loves shopping)"
       },
       {
        "n": 6,
@@ -4631,8 +4702,8 @@
         "will sent",
         "would sends"
        ],
-       "key": "a (can send —",
-       "key_text": "a (can send —"
+       "key": 0,
+       "key_text": "can send — zero"
       },
       {
        "n": 5,
@@ -4995,8 +5066,8 @@
       {
        "n": 7,
        "stem": "How much money had Yusuf saved last week?",
-       "key": "eighty-",
-       "key_text": "eighty-"
+       "key": "eighty- eight rials",
+       "key_text": "eighty- eight rials"
       },
       {
        "n": 8,
@@ -5048,8 +5119,8 @@
       {
        "n": 4,
        "stem": "People can pay with bank cards at the night market.",
-       "key": "False",
-       "key_text": "False"
+       "key": "False (everybody pays in cash)",
+       "key_text": "False (everybody pays in cash)"
       },
       {
        "n": 5,

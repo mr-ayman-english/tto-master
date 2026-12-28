@@ -26,6 +26,10 @@ HEAD = [
     # this they run on under the section heading above them ("8 Unit Quiz") and the app shows
     # the exam's Listening and Reading screens as more of the quiz.
     ('exampart',re.compile(r'^(Listening|Vocabulary|Grammar|Reading)\s*(?:[—–-]\s*Text\s*\d)?\s*\(\s*\d+\s*marks?\s*\)', re.I)),
+    # a quiz's own parts print as "Part A — ...", "Part A2 — ...", "Part B — ..." and each
+    # numbers from 1. Read as part of the block above them, the second and third parts were
+    # lost: the app showed the quiz's first part twice and no third part at all.
+    ('part',    re.compile(r'^Part\s+([A-Z]\d?)\s*[—–-]\s*(.*)$')),
     ('mock',    re.compile(r'^MOCK EXAM\s+(\d+)\b(.*)$')),
     ('end',     re.compile(r'^\[\s*End of (Unit|Welcome) Exam\s*\]')),
 ]
@@ -70,6 +74,13 @@ def main():
                     break
             if kind:
                 k, m = kind
+                if k == 'part' and cur is not None and not cur['items']:
+                    # the part heading belongs to the section heading just read ("8 Unit
+                    # Quiz"): it is the same screen, not a new one
+                    cur['part'] = m.group(1)
+                    cur['letter'] = m.group(1)
+                    i += 1
+                    continue
                 if k == 'end':
                     cur = None
                     i += 1
@@ -79,8 +90,8 @@ def main():
                 if k == 'unit':
                     unit, sect, name = int(m.group(1)), None, m.group(2)
                 cur = {'page': n, 'kind': k, 'heading': t[:160], 'items': [],
-                       'section': sect, 'name': name, 'unit': unit}
-                if k in ('exercise', 'extra', 'listen'):
+                       'section': sect, 'name': name, 'unit': unit, 'y0': ln['y']}
+                if k in ('exercise', 'extra', 'listen', 'part'):
                     cur['letter'] = m.group(1)
                 if k == 'challenge':
                     cur['section'], cur['name'] = None, 'Challenge'
@@ -137,6 +148,28 @@ def main():
                 i += 1
                 continue
             i += 1
+
+    # a word-bank cloze prints its gaps inside the text (")1( ______") and no numbered
+    # lines, so the reader sees a passage with no questions. Each gap becomes an item whose
+    # stem is the sentence around it, and the printed bank is what the student fills it from.
+    for ex in out:
+        if ex['items'] or not ex.get('wordbox'):
+            continue
+        text = ' '.join(ex.get('pre') or [])
+        if not re.search(r'\)\d{1,2}\(', text):
+            continue
+        text = re.sub(r'\)(\d{1,2})\(', r'(\1)', text)
+        segs = re.split(r'\((\d{1,2})\)', text)
+        for i in range(1, len(segs) - 1, 2):
+            before = re.split(r'(?<=[.!?])\s+', segs[i - 1])[-1]
+            after = re.sub(r'^\s*_{2,}\s*', '', segs[i + 1])
+            after = re.split(r'(?<=[.!?])\s+', after)[0]
+            ex['items'].append({'n': int(segs[i]),
+                                'stem': re.sub(r'\s+', ' ', blankify((before + ' _______ ' + after).strip())),
+                                'options': [], 'page': ex['page'], 'y': ex.get('y0', 0)})
+        if ex['items']:
+            ex['passage'] = text
+            ex['cloze'] = True
 
     # a typed item with no blank and no full stop ends where the book printed its rule
     # ("June comes after …"): the answer goes at the end, so the blank goes there

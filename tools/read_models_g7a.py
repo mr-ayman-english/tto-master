@@ -17,7 +17,10 @@ import argparse, json, re
 UNIT = re.compile(r'^Unit\s+(\d+)\s*[—:-]\s*(.+?)\s*:\s*Answer Models')
 WELCOME = re.compile(r'^Welcome\s*[—:-].*Answer Models', re.I)
 TRANS = re.compile(r'^(Listening transcript|Model writing|Examiner notes)', re.I)
-ANS = re.compile(r'(\d{1,2})\s+([^·]+)')
+# a number inside a longer one is not an answer number: "2000 words" printed in a page's
+# footer was read as answer "00", which gave its row one answer too many and knocked the
+# whole exam part out of its slot
+ANS = re.compile(r'(?<![\d.])(\d{1,2})(?!\d)\s+([^·]+)')
 
 def _carries_on(collected):
     if not collected:
@@ -66,6 +69,12 @@ def main():
             if TRANS.match(t):
                 continue
             if unit is None:
+                continue
+            if re.match(r'^Keys for every', t) or 'Full transcripts' in t:
+                # the page's subtitle ("Keys for every exercise, the ★ Challenge, the Unit
+                # Quiz and the Unit 1 Exam · Full transcripts ...") is furniture: read as a
+                # row it is a row called "Challenge" whose one answer is "Exam", and it
+                # overwrote the challenge's first answer
                 continue
             if ln['x0'] < 120 and not re.match(r'^\d', t):
                 # a heading that also carries its answers on the same line ("Exam Reading
@@ -117,7 +126,25 @@ def main():
                 if rest:
                     row['answers'].update(parse_run(rest))
             else:
-                row['answers'].update(parse_run(t))
+                new = parse_run(t)
+                # a plain answer that wraps ("... 2 She enjoyed herself at the" /
+                # "adventure park.") starts with a small letter and has no number of its
+                # own; it finishes the answer above it rather than starting a new one
+                low = bool(t) and (t[0].islower() or t[0] in '([,;')
+                k = row.get('_lastkey')
+                if low and k and k in row['answers']:
+                    if not new:
+                        row['answers'][k] = (row['answers'][k] + ' ' + t).strip(' ·')
+                    else:
+                        m_head = re.search(r'\s(?=\d{1,2}\s)', ' ' + t)
+                        head = t[:m_head.start()].strip(' ·') if m_head else ''
+                        if head:
+                            row['answers'][k] = (row['answers'][k] + ' ' + head).strip(' ·')
+                        row['answers'].update(new)
+                else:
+                    row['answers'].update(new)
+                if new:
+                    row['_lastkey'] = list(new)[-1]
             row['_last'] = t
             row['_raw'] = (row.get('_raw', '') + ' ' + t).strip()
 
