@@ -29,6 +29,7 @@ python3 tools/read_keys_g7a.py --book "$b" --from "$KEY_FROM" --to "$KEY_TO"
 python3 tools/read_models_g7a.py --book "$b" --from "$MODELS_FROM" --to "$MODELS_TO"
 python3 tools/read_exam_keys.py --book "$b" --from "$EXAMS_FROM" --to "$EXAMS_TO"
 python3 tools/join_g7a.py --book "$b"
+[ -f "build/$b/matching.json" ] && python3 tools/apply_matching.py --book "$b"
 python3 tools/build_exams_g7a.py --book "$b" --out "build/$b/exams.json" --audio-dir "audio/$AUDIO"
 python3 tools/build_book_g7a.py --book "$b" --out "build/$b/book.json" \
     --boxes "build/$b/boxes.json" --exams "build/$b/exams.json" $TB

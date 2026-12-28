@@ -7539,7 +7539,9 @@
   "name": "Challenge",
   "unit": 3,
   "y0": 30.9,
-  "numbered_ok": false
+  "numbered_ok": false,
+  "keyed": 0,
+  "total": 0
  },
  {
   "page": 53,
@@ -7549,72 +7551,162 @@
    {
     "n": 1,
     "stem": "If I had a wish, _______",
-    "options": [],
+    "options": [
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
+    ],
     "page": 53,
     "y": 148.0,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 1,
+    "key_text": "I would wish for good health for my family."
    },
    {
     "n": 2,
     "stem": "If we won a cup, _______",
     "options": [
-     "I would wish for good health for my family."
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
     ],
     "page": 53,
     "y": 171.8,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 2,
+    "key_text": "we would donate the prize money to a charity."
    },
    {
     "n": 3,
     "stem": "If he were an inventor, _______",
     "options": [
-     "we would donate the prize money to a charity."
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
     ],
     "page": 53,
     "y": 189.3,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 3,
+    "key_text": "he would invent a car that cleans the air."
    },
    {
     "n": 4,
     "stem": "If she could travel back in time, _______",
     "options": [
-     "he would invent a car that cleans the air."
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
     ],
     "page": 53,
     "y": 206.9,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 4,
+    "key_text": "she would visit her grandmother as a young girl."
    },
    {
     "n": 5,
     "stem": "If I became a book character, _______",
-    "options": [],
+    "options": [
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
+    ],
     "page": 53,
     "y": 230.6,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 5,
+    "key_text": "I would sail across the sea with the hero."
    },
    {
     "n": 6,
     "stem": "If they had a lot of money, _______",
-    "options": [],
+    "options": [
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
+    ],
     "page": 53,
     "y": 254.4,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 6,
+    "key_text": "they would travel the world by ship."
    },
    {
     "n": 7,
     "stem": "If you were invisible for a day, _______",
-    "options": [],
+    "options": [
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
+    ],
     "page": 53,
     "y": 271.9,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 7,
+    "key_text": "you would hear every secret in the school."
    },
    {
     "n": 8,
-    "stem": "If my sister passed all her _______",
-    "options": [],
+    "stem": "If my sister passed all her exams, _______",
+    "options": [
+     "she would get a special present from our parents.",
+     "I would wish for good health for my family.",
+     "we would donate the prize money to a charity.",
+     "he would invent a car that cleans the air.",
+     "she would visit her grandmother as a young girl.",
+     "I would sail across the sea with the hero.",
+     "they would travel the world by ship.",
+     "you would hear every secret in the school."
+    ],
     "page": 53,
     "y": 289.5,
-    "key_raw": null
+    "key_raw": null,
+    "matching": true,
+    "key": 0,
+    "key_text": "she would get a special present from our parents."
    }
   ],
   "section": null,
@@ -7633,7 +7725,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 0,
+  "keyed": 8,
   "total": 8,
   "noKeyBook": true
  },

@@ -4970,7 +4970,7 @@
      "page": 55,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -4978,48 +4978,131 @@
        "n": 1,
        "stem": "I'm going to pack my suitcase tonight _______",
        "options": [
-        "at half past nine tomorrow morning."
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 3,
+       "key_text": "because our trip starts early tomorrow."
       },
       {
        "n": 2,
        "stem": "Watch out! You are going to _______",
        "options": [
-        "the summer holidays!"
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 2,
+       "key_text": "drop your passport!"
       },
       {
        "n": 3,
        "stem": "The train to Sohar leaves _______",
        "options": [
-        "drop your passport!"
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 0,
+       "key_text": "at half past nine tomorrow morning."
       },
       {
        "n": 4,
        "stem": "I promise I will _______",
        "options": [
-        "because our trip starts early tomorrow."
-       ]
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 7,
+       "key_text": "help you carry your heavy bag."
       },
       {
        "n": 5,
-       "stem": "On Monday, we're going to explore _______"
+       "stem": "On Monday, we're going to explore _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 6,
+       "key_text": "the old fort and the souq."
       },
       {
        "n": 6,
-       "stem": "Our plane takes off _______"
+       "stem": "Our plane takes off _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 5,
+       "key_text": "at six o'clock in the morning."
       },
       {
        "n": 7,
-       "stem": "I can't wait for _______"
+       "stem": "I can't wait for _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 1,
+       "key_text": "the summer holidays!"
       },
       {
        "n": 8,
-       "stem": "If you wait a minute, I will _______"
+       "stem": "If you wait a minute, I will _______",
+       "options": [
+        "at half past nine tomorrow morning.",
+        "the summer holidays!",
+        "drop your passport!",
+        "because our trip starts early tomorrow.",
+        "find your ticket for you.",
+        "at six o'clock in the morning.",
+        "the old fort and the souq.",
+        "help you carry your heavy bag."
+       ],
+       "key": 4,
+       "key_text": "find your ticket for you."
       }
      ],
-     "noKey": true,
      "noKeyBook": true
     },
     {

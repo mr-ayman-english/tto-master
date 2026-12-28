@@ -811,7 +811,7 @@
      "page": 11,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -819,48 +819,131 @@
        "n": 1,
        "stem": "People used to travel _______",
        "options": [
-        "at nine o'clock every day."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 4,
+       "key_text": "by horse and carriage."
       },
       {
        "n": 2,
        "stem": "The bus for the city _______",
        "options": [
-        "is a return ticket to Fez?"
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 6,
+       "key_text": "leaves at 9.30 a.m."
       },
       {
        "n": 3,
        "stem": "We are meeting at the station _______",
        "options": [
-        "to and from businesses in the city."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 3,
+       "key_text": "at half past nine tomorrow."
       },
       {
        "n": 4,
        "stem": "Excuse me, how much _______",
        "options": [
-        "at half past nine tomorrow."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 1,
+       "key_text": "is a return ticket to Fez?"
       },
       {
        "n": 5,
-       "stem": "There didn't use to be _______"
+       "stem": "There didn't use to be _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 5,
+       "key_text": "any traffic lights in our village."
       },
       {
        "n": 6,
-       "stem": "The museum opens _______"
+       "stem": "The museum opens _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 0,
+       "key_text": "at nine o'clock every day."
       },
       {
        "n": 7,
-       "stem": "I'm visiting my cousins _______"
+       "stem": "I'm visiting my cousins _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 7,
+       "key_text": "this weekend."
       },
       {
        "n": 8,
-       "stem": "Trains used to take things _______"
+       "stem": "Trains used to take things _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 2,
+       "key_text": "to and from businesses in the city."
       }
      ],
-     "noKey": true,
      "noKeyBook": true
     },
     {

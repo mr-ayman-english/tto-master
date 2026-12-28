@@ -1,0 +1,30 @@
+[
+ {
+  "page": 53,
+  "exercise": "Challenge",
+  "printed": "Unit 3 Challenge, page 53: endings a-h; answer models page 119",
+  "endings": [
+   "she would get a special present from our parents.",
+   "I would wish for good health for my family.",
+   "we would donate the prize money to a charity.",
+   "he would invent a car that cleans the air.",
+   "she would visit her grandmother as a young girl.",
+   "I would sail across the sea with the hero.",
+   "they would travel the world by ship.",
+   "you would hear every secret in the school."
+  ],
+  "pairs": {
+   "1": "b",
+   "2": "c",
+   "3": "d",
+   "4": "e",
+   "5": "f",
+   "6": "g",
+   "7": "h",
+   "8": "a"
+  },
+  "stems": {
+   "8": "If my sister passed all her exams, _______"
+  }
+ }
+]

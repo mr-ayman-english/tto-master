@@ -4835,53 +4835,139 @@
      "page": 53,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
       {
        "n": 1,
-       "stem": "If I had a wish, _______"
+       "stem": "If I had a wish, _______",
+       "options": [
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 1,
+       "key_text": "I would wish for good health for my family."
       },
       {
        "n": 2,
        "stem": "If we won a cup, _______",
        "options": [
-        "I would wish for good health for my family."
-       ]
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 2,
+       "key_text": "we would donate the prize money to a charity."
       },
       {
        "n": 3,
        "stem": "If he were an inventor, _______",
        "options": [
-        "we would donate the prize money to a charity."
-       ]
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 3,
+       "key_text": "he would invent a car that cleans the air."
       },
       {
        "n": 4,
        "stem": "If she could travel back in time, _______",
        "options": [
-        "he would invent a car that cleans the air."
-       ]
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 4,
+       "key_text": "she would visit her grandmother as a young girl."
       },
       {
        "n": 5,
-       "stem": "If I became a book character, _______"
+       "stem": "If I became a book character, _______",
+       "options": [
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 5,
+       "key_text": "I would sail across the sea with the hero."
       },
       {
        "n": 6,
-       "stem": "If they had a lot of money, _______"
+       "stem": "If they had a lot of money, _______",
+       "options": [
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 6,
+       "key_text": "they would travel the world by ship."
       },
       {
        "n": 7,
-       "stem": "If you were invisible for a day, _______"
+       "stem": "If you were invisible for a day, _______",
+       "options": [
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 7,
+       "key_text": "you would hear every secret in the school."
       },
       {
        "n": 8,
-       "stem": "If my sister passed all her _______"
+       "stem": "If my sister passed all her exams, _______",
+       "options": [
+        "she would get a special present from our parents.",
+        "I would wish for good health for my family.",
+        "we would donate the prize money to a charity.",
+        "he would invent a car that cleans the air.",
+        "she would visit her grandmother as a young girl.",
+        "I would sail across the sea with the hero.",
+        "they would travel the world by ship.",
+        "you would hear every secret in the school."
+       ],
+       "key": 0,
+       "key_text": "she would get a special present from our parents."
       }
      ],
-     "noKey": true,
      "noKeyBook": true
     },
     {
