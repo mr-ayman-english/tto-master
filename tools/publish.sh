@@ -18,7 +18,7 @@ git -c credential.helper='!f() { echo "username=mr-ayman-english"; echo "passwor
 cp -r "$src/tools/." "$tmp/tto/tools/"
 [ -d "$src/build" ] && cp -r "$src/build/." "$tmp/tto/build/"
 [ -d "$src/workbook" ] && cp -r "$src/workbook/." "$tmp/tto/workbook/"
-for f in index.html books.js app.js app.css sw.js privacy.html manifest.webmanifest icon-192.png icon-512.png; do
+for f in index.html books.js app.js app.css sw.js privacy.html manifest.webmanifest icon-192.png icon-512.png README.md; do
   [ -f "$src/$f" ] && cp "$src/$f" "$tmp/tto/$f"
 done
 [ -d "$src/books" ] && cp -r "$src/books/." "$tmp/tto/books/"
