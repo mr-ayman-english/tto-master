@@ -168,6 +168,13 @@ def main():
                                 'stem': re.sub(r'\s+', ' ', blankify((before + ' _______ ' + after).strip())),
                                 'options': [], 'page': ex['page'], 'y': ex.get('y0', 0)})
         if ex['items']:
+            # the passage ends with its last gap's sentence: what prints below it is the next
+            # section's instruction line ("Total: 50 marks · Practice exam ..."), and it was
+            # arriving inside the reading text
+            marks = list(re.finditer(r'\(\d{1,2}\)', text))
+            if marks:
+                m_end = re.search(r'[.!?](?=\s|$)', text[marks[-1].end():])
+                text = text[:marks[-1].end() + (m_end.end() if m_end else 0)]
             ex['passage'] = text
             ex['cloze'] = True
 
