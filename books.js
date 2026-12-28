@@ -22,5 +22,16 @@ window.BOOKS = [
   "series": "Team Together Oman 7B",
   "pages": 146,
   "file": "books/g07s2.pdf"
+ },
+ {
+  "id": "g08s1",
+  "grade": 8,
+  "gradeName": "الصف الثامن",
+  "sem": 1,
+  "title": "TTO Master — Grade 8",
+  "short": "الصف الثامن · فصل 1",
+  "series": "Team Together Oman 8A",
+  "pages": 145,
+  "file": "books/g08s1.pdf"
  }
 ];
