@@ -311,8 +311,8 @@
         "paint a picture",
         "watch a football match"
        ],
-       "key": "c (watch a",
-       "key_text": "c (watch a"
+       "key": 2,
+       "key_text": "watch a"
       },
       {
        "n": 6,
@@ -3230,8 +3230,8 @@
         "lakes, ponds and rivers in South",
         "deserts in South America"
        ],
-       "key": "c (lakes, ponds and rivers in",
-       "key_text": "c (lakes, ponds and rivers in"
+       "key": 2,
+       "key_text": "lakes, ponds and rivers in"
       },
       {
        "n": 7,
@@ -4814,8 +4814,8 @@
         "don't be",
         "wasn't"
        ],
-       "key": "a (won't be",
-       "key_text": "a (won't be"
+       "key": 0,
+       "key_text": "won't be"
       }
      ]
     },

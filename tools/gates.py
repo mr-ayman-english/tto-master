@@ -176,6 +176,25 @@ def gate_pictures(data, root):
                     bad.append((e['id'], it['n'], p))
     return bad
 
+def gate_choice_key_is_an_option(data):
+    """A multiple-choice item's answer must be the number of one of its options.
+
+    A printed answer cut off at a line break ("c (lakes, ponds and rivers in") was stored as
+    text, so the app compared the student's choice with a sentence and marked the right answer
+    wrong.
+    """
+    bad = []
+    for u in data['units']:
+        for e in u['exercises']:
+            for it in e.get('items', []):
+                opts = it.get('options') or []
+                k = it.get('key')
+                if not opts or k is None:
+                    continue
+                if not isinstance(k, int) or k < 0 or k >= len(opts):
+                    bad.append((e['id'], it['n'], str(k)[:40], len(opts)))
+    return bad
+
 def gate_keys_in_range(data):
     bad = []
     for u in data['units']:
@@ -320,6 +339,7 @@ def main():
         ('picture that resolves to no file', gate_pictures(data, a.root)),
         ('answer key outside its options', gate_keys_in_range(data)),
         ('answer that is not one of its own options', gate_key_not_an_option(data)),
+        ('multiple-choice answer that is not an option number', gate_choice_key_is_an_option(data)),
         ('question the book answers but the app cannot mark', gate_unkeyed(data)),
         ('section whose keys came from another section\'s row', gate_keys_dropped(data)),
         ('quiz part the book prints with no screen in the app', gate_parts(data, a.raw)),

@@ -570,8 +570,8 @@
     "page": 6,
     "y": 657.4,
     "key_raw": "a (small) notebook",
-    "key": "a (small) notebook",
-    "key_text": "a (small) notebook"
+    "key": 0,
+    "key_text": "small) notebook"
    },
    {
     "n": 7,
@@ -6248,8 +6248,8 @@
     "page": 43,
     "y": 201.4,
     "key_raw": "a (1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
-    "key": "a (1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
-    "key_text": "a (1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+    "key": 0,
+    "key_text": "1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
    }
   ],
   "section": null,
@@ -6954,8 +6954,8 @@
     "page": 49,
     "y": 599.0,
     "key_raw": "a (one) button",
-    "key": "a (one) button",
-    "key_text": "a (one) button"
+    "key": 0,
+    "key_text": "one) button"
    }
   ],
   "section": 3,

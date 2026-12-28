@@ -605,8 +605,8 @@
     "page": 6,
     "y": 617.0,
     "key_raw": "c (watch a",
-    "key": "c (watch a",
-    "key_text": "c (watch a"
+    "key": 2,
+    "key_text": "watch a"
    },
    {
     "n": 6,
@@ -5124,8 +5124,8 @@
     "page": 38,
     "y": 262.9,
     "key_raw": "c (lakes, ponds and rivers in",
-    "key": "c (lakes, ponds and rivers in",
-    "key_text": "c (lakes, ponds and rivers in"
+    "key": 2,
+    "key_text": "lakes, ponds and rivers in"
    },
    {
     "n": 7,
@@ -7401,8 +7401,8 @@
     "page": 53,
     "y": 595.9,
     "key_raw": "a (won't be",
-    "key": "a (won't be",
-    "key_text": "a (won't be"
+    "key": 0,
+    "key_text": "won't be"
    }
   ],
   "section": 5,

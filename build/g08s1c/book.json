@@ -318,8 +318,8 @@
       {
        "n": 6,
        "stem": "What did Mariam buy for her drawings? _______",
-       "key": "a (small) notebook",
-       "key_text": "a (small) notebook"
+       "key": 0,
+       "key_text": "small) notebook"
       },
       {
        "n": 7,
@@ -4050,8 +4050,8 @@
         "a thousand years ago",
         "1983"
        ],
-       "key": "a (1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words",
-       "key_text": "a (1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
+       "key": 0,
+       "key_text": "1893) adjectives 4 · grammar (incl. reflexive pronouns / past perfect where used) 2 · spelling & punctuation 1. Full marks need at least 100 words"
       }
      ]
     }
@@ -4463,8 +4463,8 @@
       {
        "n": 5,
        "stem": "What is missing from the old jacket, besides the broken zip?",
-       "key": "a (one) button",
-       "key_text": "a (one) button"
+       "key": 0,
+       "key_text": "one) button"
       }
      ],
      "audio": true,

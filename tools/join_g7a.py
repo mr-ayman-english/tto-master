@@ -29,6 +29,12 @@ def clean(v):
     m = re.match(r'^([a-d])\s*\((.*)\)\s*$', v.strip())
     if m:
         return m.group(1), 'abcd'.index(m.group(1)), m.group(2)
+    # a printed answer whose bracket never closes ("c (lakes, ponds and rivers in") still
+    # names its letter; read as text, the app compared the student's option with that text and
+    # marked the right answer wrong
+    m = re.match(r'^([a-d])\s*\(', v.strip())
+    if m:
+        return m.group(1), 'abcd'.index(m.group(1)), v.strip()[m.end():].strip()
     m = re.match(r'^([a-d])\b\s*(.*)$', v.strip())
     if m and not m.group(2):
         return m.group(1), 'abcd'.index(m.group(1)), None
