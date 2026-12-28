@@ -1160,7 +1160,9 @@
       },
       {
        "n": 5,
-       "stem": "What did Salim give the bird every morning?"
+       "stem": "What did Salim give the bird every morning?",
+       "key": "Clean water",
+       "key_text": "Clean water"
       }
      ]
     },
@@ -1818,7 +1820,9 @@
         "can",
         "cans",
         "is can"
-       ]
+       ],
+       "key": 0,
+       "key_text": "can"
       },
       {
        "n": 10,

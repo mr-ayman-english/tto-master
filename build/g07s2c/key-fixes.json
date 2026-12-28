@@ -1,0 +1,20 @@
+[
+ {
+  "_page": 45,
+  "_exercise": "Unit Quiz",
+  "_replace": true,
+  "_printed": "page 119 key row: Vocabulary: 1 a . 2 b . 3 b . 4 c . 5 a . Grammar & Reading: 6 b . 7 b . 8 b . 9 b . 10 c (the same row then prints a Mini cloze 1-5, which renumbers over the quiz's own)",
+  "items": {
+   "1": "a",
+   "2": "b",
+   "3": "b",
+   "4": "c",
+   "5": "a",
+   "6": "b",
+   "7": "b",
+   "8": "b",
+   "9": "b",
+   "10": "c"
+  }
+ }
+]

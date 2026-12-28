@@ -5401,8 +5401,7 @@
         "drive the train",
         "swim in a pool",
         "sleep at an airport"
-       ],
-       "key": 0
+       ]
       },
       {
        "n": 2,
@@ -5412,8 +5411,7 @@
         "in the centre of a city",
         "at an airport",
         "on a beach"
-       ],
-       "key": 2
+       ]
       },
       {
        "n": 3,
@@ -5423,8 +5421,7 @@
         "one week",
         "one month",
         "one hour"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 4,
@@ -5434,8 +5431,7 @@
         "warm clothes, a washbag and",
         "a tent and a torch",
         "a guidebook only"
-       ],
-       "key": 2
+       ]
       },
       {
        "n": 5,
@@ -5445,8 +5441,7 @@
         "catch a plane",
         "visit museums",
         "go home"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 6,
@@ -5456,9 +5451,7 @@
         "plane",
         "car or coach",
         "boat"
-       ],
-       "key": "half past six (6.30)",
-       "key_text": "half past six (6.30)"
+       ]
       },
       {
        "n": 7,
@@ -5468,9 +5461,7 @@
         "night journeys",
         "long journeys only",
         "journeys to Russia"
-       ],
-       "key": "a pillow",
-       "key_text": "a pillow"
+       ]
       },
       {
        "n": 8,
@@ -5480,11 +5471,11 @@
         "try the train on their next journey",
         "never take a coach",
         "stay at home"
-       ],
-       "key": "eighteen rials",
-       "key_text": "eighteen rials"
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     }
    ]
   },
@@ -6647,7 +6638,9 @@
       },
       {
        "n": 5,
-       "stem": "What did Salim give the bird every morning?"
+       "stem": "What did Salim give the bird every morning?",
+       "key": "Clean water",
+       "key_text": "Clean water"
       }
      ]
     },
@@ -7305,7 +7298,9 @@
         "can",
         "cans",
         "is can"
-       ]
+       ],
+       "key": 0,
+       "key_text": "can"
       },
       {
        "n": 10,

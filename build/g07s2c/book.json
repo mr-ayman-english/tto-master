@@ -3831,9 +3831,7 @@
         "fantasy story",
         "recipe book",
         "drama"
-       ],
-       "key": "steep",
-       "key_text": "steep"
+       ]
       },
       {
        "n": 2,
@@ -3843,9 +3841,7 @@
         "steep",
         "secret",
         "popular"
-       ],
-       "key": "was built",
-       "key_text": "was built"
+       ]
       },
       {
        "n": 3,
@@ -3855,9 +3851,7 @@
         "assistant",
         "author",
         "bookworm"
-       ],
-       "key": "are read",
-       "key_text": "are read"
+       ]
       },
       {
        "n": 4,
@@ -3867,9 +3861,7 @@
         "slope",
         "peak",
         "glacier"
-       ],
-       "key": "said",
-       "key_text": "said"
+       ]
       },
       {
        "n": 5,
@@ -3879,9 +3871,7 @@
         "the same as",
         "bigger than",
         "smaller than"
-       ],
-       "key": "clue",
-       "key_text": "clue"
+       ]
       },
       {
        "n": 6,
@@ -3891,8 +3881,7 @@
         "was",
         "be",
         "were"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 7,
@@ -3902,8 +3891,7 @@
         "is visited",
         "visited it",
         "visiting"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 8,
@@ -3913,8 +3901,7 @@
         "was stolen",
         "is steal",
         "stole it"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 9,
@@ -3924,8 +3911,7 @@
         "enjoyed",
         "enjoys",
         "enjoying"
-       ],
-       "key": 1
+       ]
       },
       {
        "n": 10,
@@ -3935,10 +3921,11 @@
         "Holmes",
         "Vincent Spaulding",
         "Dr Watson"
-       ],
-       "key": 2
+       ]
       }
-     ]
+     ],
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "6.Exam2",
@@ -4525,7 +4512,9 @@
         "become",
         "becomes",
         "became"
-       ]
+       ],
+       "key": 1,
+       "key_text": "becomes"
       },
       {
        "n": 9,
@@ -5447,7 +5436,9 @@
       },
       {
        "n": 5,
-       "stem": "Which book will Dana vote for next week?"
+       "stem": "Which book will Dana vote for next week?",
+       "key": "The space adventure",
+       "key_text": "The space adventure"
       }
      ]
     },
@@ -5535,7 +5526,9 @@
         "fourteen",
         "sixteen",
         "eighteen"
-       ]
+       ],
+       "key": 5,
+       "key_text": "fourteen"
       }
      ],
      "audio": true,
@@ -5704,7 +5697,9 @@
         "for",
         "to",
         "with"
-       ]
+       ],
+       "key": 0,
+       "key_text": "for"
       },
       {
        "n": 10,
@@ -6102,7 +6097,9 @@
         "and",
         "but",
         "or"
-       ]
+       ],
+       "key": 0,
+       "key_text": "and"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. The Festival in Our City (1) Every year, our city holds a festival March. The festival (2) started twenty years ago by a group of teachers. (3) Streets decorated with lights and flags. Last year, a (4) famous story told by an old sailor in the square. (5) Children sitting around him, listening quietly. This year, (6) a new library bus visit every school in the city. Students (7) will able to borrow books from the bus. I think the (8) festival is best week of the year because it brings (9) people together. Everyone is invited, so bring your (10) family enjoy the stories! 101 101"

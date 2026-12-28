@@ -18,6 +18,11 @@ NAME = re.compile(r'^(Listening\s+\d|Grammar\s*/\s*Vocab(?:ulary)?|Reading\s+\d|
 ANS = re.compile(r'(\d{1,2})\.\s*([^·]+)')
 STOP = re.compile(r'^Listening transcripts')
 
+def _dangling(collected):
+    return bool(collected) and bool(re.search(r'(?:^|[\s·])\d{1,2}\.\s*$',
+                                              collected[-1][1].strip()))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--book', required=True)
@@ -59,11 +64,17 @@ def main():
                 rest = t[nm.end():]
                 for mm in ANS.finditer(rest):
                     sec['answers'][mm.group(1)] = mm.group(2).strip(' ·.')
+                # the label line can end on an answer number whose answer prints below it
+                tail = re.search(r'(\d{1,2})\.\s*$', rest)
+                if tail:
+                    sec['pending'] = tail.group(1)
                 continue
             if re.match(r'^Keep Practising', t) and ln['x0'] < 160:
                 labels.append((ln['y'], None))      # its answers are not part of the exam
                 continue
-            if ANS.search(t) and ln['x0'] >= 150:
+            if ln['x0'] >= 150 and (ANS.search(t) or _dangling(answers)):
+                # an answer printed under its number ("... 5." then "Clean water") carries no
+                # number of its own, so it is taken while the line above waits for one
                 answers.append((ln['y'], t))
         # a marking guide prints a table: the question number in one column and the answer
         # in the next, on the same line
@@ -102,6 +113,7 @@ def main():
                 if v:
                     sec['answers'][mm.group(1)] = v
         # attach each dotted-run answer line to the nearest label on this page
+        prev_line = None
         for y, t in answers:
             if not labels:
                 continue
@@ -109,6 +121,16 @@ def main():
             if best[1] is None:
                 continue
             sec = best[1]
+            # a key split across two lines, with a section label printed between them:
+            # "... 5." then the label, then "Clean water"
+            if prev_line is not None and not re.match(r'^\s*\d', t):
+                m_prev = re.search(r'(\d{1,2})\.\s*$', prev_line.strip())
+                if m_prev:
+                    lead = re.match(r'^([^·\d][^·]*)', t)
+                    if lead:
+                        sec['answers'].setdefault(m_prev.group(1), lead.group(1).strip(' .·'))
+                        t = t[lead.end():]
+            prev_line = t if prev_line is None or re.search(r'\d', t) else t
             # a key split across two lines: "... 8. best · 9." then "get · 10. our". The word
             # before the first middot on this line is answer 9's, printed below its number.
             pend = sec.pop('pending', None)

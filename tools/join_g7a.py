@@ -393,13 +393,16 @@ def main():
     # hand-checked keys, applied only where the reader left an item unkeyed
     fixed = 0
     for e in ex:
-        hit = {}
+        hit, rep = {}, False
         for f in fixes if isinstance(fixes, list) else []:
             if f.get('_page') == e.get('page') and f.get('_exercise') == (e.get('name') or '').strip():
                 hit.update(f.get('items') or {})
+                rep = rep or bool(f.get('_replace'))
         for k, v in hit.items():
+            replace = bool(f.get('_replace'))
             for it in e.get('items', []):
-                if str(it['n']) == str(k) and it.get('key') is None and not it.get('key_text'):
+                if str(it['n']) == str(k) and (replace or
+                                               (it.get('key') is None and not it.get('key_text'))):
                     it['key_raw'] = v
                     it['key'] = v
                     it['key_text'] = v
