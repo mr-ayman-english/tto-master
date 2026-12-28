@@ -551,7 +551,7 @@
     "n": 4,
     "stem": "Grandad's mother used to cook bread _______.",
     "options": [
-     "in a big oven outside",
+     "in a big oven outside the house",
      "in a restaurant",
      "at school"
     ],
@@ -566,7 +566,7 @@
     "stem": "Grandad now lives _______.",
     "options": [
      "in the village",
-     "in the city with Salim's",
+     "in the city with Salim's family",
      "in another country"
     ],
     "page": 7,
@@ -629,7 +629,7 @@
     "options": [
      "six rials",
      "two rials",
-     "three rials and fifty"
+     "three rials and fifty baisa"
     ],
     "page": 7,
     "y": 397.2,
@@ -885,7 +885,7 @@
     "options": [
      "the Whitney Museum",
      "a railway station",
-     "an art gallery and a"
+     "an art gallery and a shopping mall"
     ],
     "page": 9,
     "y": 297.0,
@@ -1221,7 +1221,7 @@
     "stem": "You want to know the price of a return ticket to Fez.",
     "options": [
      "What time is it now?",
-     "Excuse me, how much",
+     "Excuse me, how much is a return ticket to Fez?",
      "Where is the fountain?"
     ],
     "page": 10,
@@ -1234,9 +1234,9 @@
     "n": 2,
     "stem": "You want to know when the next train leaves.",
     "options": [
-     "How much is a single",
+     "How much is a single ticket?",
      "Is this my seat?",
-     "What time is the next"
+     "What time is the next train?"
     ],
     "page": 11,
     "y": 74.2,
@@ -1249,7 +1249,7 @@
     "stem": "The assistant says: “That'll be 12 rials.” You want to check the coach does _______",
     "options": [
      "Is that a direct coach?",
-     "How long is the",
+     "How long is the platform?",
      "Do you like travelling?"
     ],
     "page": 11,
@@ -2071,7 +2071,7 @@
     "n": 4,
     "stem": "In the museum, the students saw old maps, photographs and _______.",
     "options": [
-     "models of famous",
+     "models of famous buildings",
      "old trains",
      "famous paintings"
     ],
@@ -2087,7 +2087,7 @@
     "options": [
      "in the museum café",
      "on the coach",
-     "in a park near a"
+     "in a park near a fountain"
     ],
     "page": 16,
     "y": 311.6,
@@ -2942,7 +2942,7 @@
     "n": 5,
     "stem": "One day, Layla may _______.",
     "options": [
-     "work in another",
+     "work in another country",
      "retire",
      "move house"
     ],
@@ -2995,7 +2995,7 @@
     "stem": "Khalid will be an _______.",
     "options": [
      "architect",
-     "electric vehicle",
+     "electric vehicle technician",
      "inventor"
     ],
     "page": 23,
@@ -3096,7 +3096,7 @@
     "options": [
      "move house",
      "learn French",
-     "find a job and save"
+     "find a job and save money"
     ],
     "page": 24,
     "y": 46.3,
@@ -3123,7 +3123,7 @@
     "stem": "When Yusuf retires, he might _______.",
     "options": [
      "go to school",
-     "move house and live",
+     "move house and live near the sea",
      "become a footballer"
     ],
     "page": 24,
@@ -3761,7 +3761,7 @@
     "n": 1,
     "stem": "In 2050, robots will _______.",
     "options": [
-     "clean houses and cook",
+     "clean houses and cook meals",
      "go to school",
      "write novels only"
     ],
@@ -3805,7 +3805,7 @@
     "options": [
      "cook meals",
      "drive buses",
-     "understand their"
+     "understand their feelings"
     ],
     "page": 29,
     "y": 98.1,
@@ -4189,7 +4189,7 @@
     "n": 1,
     "stem": "Some people think children will study _______.",
     "options": [
-     "at home with",
+     "at home with computers",
      "under the sea",
      "only at night"
     ],
@@ -4217,7 +4217,7 @@
     "n": 3,
     "stem": "Other people say schools are also places where children _______.",
     "options": [
-     "make friends and play",
+     "make friends and play sports",
      "sleep all day",
      "work in factories"
     ],
@@ -4260,7 +4260,7 @@
     "stem": "Students might learn some lessons from _______.",
     "options": [
      "divers",
-     "teachers in other",
+     "teachers in other countries",
      "robots only"
     ],
     "page": 31,
@@ -4273,7 +4273,7 @@
     "n": 7,
     "stem": "Most experts agree that _______.",
     "options": [
-     "schools will never",
+     "schools will never change",
      "schools will close",
      "schools will change"
     ],
@@ -4287,7 +4287,7 @@
     "n": 8,
     "stem": "The text says learning is about _______.",
     "options": [
-     "people, not only",
+     "people, not only information",
      "computers only",
      "homework"
     ],
@@ -5556,7 +5556,7 @@
     "options": [
      "a letter",
      "a sign on the door",
-     "a newspaper"
+     "a newspaper advertisement"
     ],
     "page": 41,
     "y": 530.5,
@@ -5612,7 +5612,7 @@
     "options": [
      "the tunnel fell down",
      "Mr Ross left London",
-     "Holmes understood the"
+     "Holmes understood the plan in time"
     ],
     "page": 42,
     "y": 46.3,
@@ -6805,7 +6805,7 @@
     "stem": "Mr Karim knew the book was strange because _______.",
     "options": [
      "it was very expensive",
-     "it was on the wrong",
+     "it was on the wrong shelf",
      "it was very old"
     ],
     "page": 50,
@@ -6834,7 +6834,7 @@
     "options": [
      "Mr Karim",
      "the old lady",
-     "the best young reader"
+     "the best young reader in town"
     ],
     "page": 50,
     "y": 310.1,

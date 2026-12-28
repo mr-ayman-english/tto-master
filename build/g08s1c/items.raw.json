@@ -453,7 +453,7 @@
     "options": [
      "near the sea",
      "in the desert",
-     "in the mountains near"
+     "in the mountains near Nizwa"
     ],
     "page": 6,
     "y": 547.3
@@ -529,8 +529,8 @@
     "n": 2,
     "stem": "Who was on the WOW! Team last year?",
     "options": [
-     "Ali, Manar, Rosie and",
-     "Majid, Frank, Bayan",
+     "Ali, Manar, Rosie and Eric",
+     "Majid, Frank, Bayan and Emily",
      "Abdulaziz, Razan,"
     ],
     "page": 7,
@@ -3783,7 +3783,7 @@
     "stem": "Last year, Fahad hurt himself because he _______.",
     "options": [
      "fell off his bike",
-     "ran in the dark and cut himself on a",
+     "ran in the dark and cut himself on a stone",
      "fell down a cliff",
      "burnt his hand cooking"
     ],
@@ -3899,7 +3899,7 @@
     "stem": "Bilal does not want to go sandboarding because he _______.",
     "options": [
      "has no board",
-     "hurt himself when he fell off the",
+     "hurt himself when he fell off the board",
      "is scared of the desert",
      "went last weekend"
     ],
@@ -3912,7 +3912,7 @@
     "options": [
      "in the south of the valley",
      "beside the bay",
-     "in the north of the valley, near the",
+     "in the north of the valley, near the wood",
      "on top of a hill"
     ],
     "page": 34,
@@ -3967,9 +3967,9 @@
     "stem": "The brochure was written to _______.",
     "options": [
      "teach readers about animals",
-     "get readers to book an adventure",
+     "get readers to book an adventure holiday",
      "tell a story about a holiday",
-     "warn readers about dangerous"
+     "warn readers about dangerous sports"
     ],
     "page": 35,
     "y": 28.9
@@ -5708,7 +5708,7 @@
     "stem": "Dana's online shoes _______.",
     "options": [
      "never arrived",
-     "were too small, and the exchange",
+     "were too small, and the exchange took two weeks",
      "were a bargain",
      "were second-hand"
     ],
@@ -6663,7 +6663,7 @@
     "stem": "Spenders buy things _______.",
     "options": [
      "only when they need them",
-     "immediately, even if they don't need",
+     "immediately, even if they don't need them",
      "once a year",
      "only online"
     ],

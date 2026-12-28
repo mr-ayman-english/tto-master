@@ -55,6 +55,7 @@ def main():
 
     pages = json.load(open('build/%s/lines.json' % a.book))
     out, cur = [], None
+    opt_xs = []          # where each option of the current item starts, for its wrapped tail
     sect, name, unit = None, None, None
     for p in pages:
         n = p['n']
@@ -121,6 +122,7 @@ def main():
                     it['stem'] = blankify(parts[0].strip())
                     it['options'] = [blankify(x[3:].strip()) for x in parts[1:]]
                 cur['items'].append(it)
+                opt_xs = []
                 i += 1
                 continue
             m = WORD.match(t.replace(' ', ' '))
@@ -145,8 +147,31 @@ def main():
             m = OPT.match(t)
             if m and cur is not None and cur['items']:
                 cur['items'][-1]['options'].append(blankify(m.group(2).strip()))
+                opt_xs.append((ln['x0'], ln['y'], len(cur['items'][-1]['options']) - 1))
                 i += 1
                 continue
+            # an option that wraps prints its tail on the next line with no letter of its own,
+            # at the same left edge ("c. lakes, ponds and rivers in South" / "America"). The
+            # app was showing the first line only, so the choice read "… in South".
+            if cur is not None and cur['items'] and cur['items'][-1]['options'] and opt_xs \
+                    and len(t) < 40 and not re.match(r'^[a-d][.)(]', t) \
+                    and not re.match(r'^\d{1,2}[.)]', t):
+                # the tail is a word ("America") or starts in small letters ("shopping
+                # mall"); a heading or a sentence in capitals is not a tail
+                # a tail never ends a sentence: "… should be clear and organised." is the
+                # writing task's instruction, not the rest of an option
+                tail_ok = ((len(t.split()) == 1 and not t.isupper()) or t[:1].islower()) \
+                    and not t.endswith('.')
+                # the tail is the very next line under its option, never a line further
+                # down the page or on the next one
+                near = [(abs(ln['x0'] - ox), -oi, oi) for ox, oy, oi in opt_xs
+                        if abs(ln['x0'] - ox) <= 6 and 0 <= ln['y'] - oy <= 18]
+                if near and tail_ok:
+                    oi = min(near)[2]
+                    opts = cur['items'][-1]['options']
+                    opts[oi] = (opts[oi] + ' ' + t).strip()
+                    i += 1
+                    continue
             i += 1
 
     # a word-bank cloze prints its gaps inside the text (")1( ______") and no numbered
