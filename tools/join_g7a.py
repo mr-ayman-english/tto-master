@@ -8,7 +8,7 @@ Reads build/<book>/items.raw.json, keys.raw.json (back-matter sections) and mode
 exercise. A choice answer keeps its letter, which becomes the item's key index; a typed
 answer keeps its word. An exercise with no printed key is reported, never filled in.
 """
-import argparse, json, re
+import argparse, json, os, re
 
 def unit_of(page, stamped=None):
     # a book that stamps its unit on every heading (Grade 7B prints "Unit 4 — City life")
@@ -166,6 +166,12 @@ def main():
     a = ap.parse_args()
     ex = json.load(open('build/%s/items.raw.json' % a.book))
     keys = json.load(open('build/%s/keys.raw.json' % a.book))
+    # a hand-checked key for a line the readers cannot place, written down with the page it was
+    # read from. This is data, not a guess: each entry names the printed page and the printed
+    # run it came from, and it is only used for an item that would otherwise have no key.
+    fixes = {}
+    if os.path.exists('build/%s/key-fixes.json' % a.book):
+        fixes = json.load(open('build/%s/key-fixes.json' % a.book))
     models = json.load(open('build/%s/models.raw.json' % a.book))
 
     # index the printed keys two ways: welcome sections, and per-unit tables
@@ -383,6 +389,23 @@ def main():
         if got: covered += got
         else: missed += len(e['items'])
         report.append((e['page'], u, sec[:18], (e.get('letter') or '-'), got, len(e['items'])))
+
+    # hand-checked keys, applied only where the reader left an item unkeyed
+    fixed = 0
+    for e in ex:
+        hit = {}
+        for f in fixes if isinstance(fixes, list) else []:
+            if f.get('_page') == e.get('page') and f.get('_exercise') == (e.get('name') or '').strip():
+                hit.update(f.get('items') or {})
+        for k, v in hit.items():
+            for it in e.get('items', []):
+                if str(it['n']) == str(k) and it.get('key') is None and not it.get('key_text'):
+                    it['key_raw'] = v
+                    it['key'] = v
+                    it['key_text'] = v
+                    fixed += 1
+    if fixed:
+        print('  %d hand-checked keys applied' % fixed)
 
     # a choice entry whose answers name none of its own options was keyed from another
     # section's answers. Leaving it unkeyed shows on the screen; keying it wrong tells a
