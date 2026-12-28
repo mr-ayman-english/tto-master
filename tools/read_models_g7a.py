@@ -89,7 +89,8 @@ def main():
             # a line that begins mid-answer ("a hat and a camera · 10 a soft play centre")
             # continues the row above it; it does not belong to the nearest label, which is how
             # the exam's Listening row lost its tenth answer to the Vocabulary row below it
-            mid = (not ANS.match(t)) and t[:1].islower() and '·' in t
+            mid = (not ANS.match(t)) and (
+                (t[:1].islower() and '·' in t) or _carries_on(answers))
             if mid and last_row is not None:
                 row = last_row
             else:
@@ -143,7 +144,11 @@ def main():
         # a wrapped label's tail can also be the item range ("Grammar/Vocab (Items" / "1–10)"),
         # and the answers that continue on that line belong to the row it wraps onto
         tail_range = re.match(r'^\d{1,2}\s*[–-]\s*\d{1,2}\)$', r['label'].strip())
-        if (re.match(r'^[(×)]|^pp\.', r['label']) or tail_range) and merged \
+        # a label that ends on a dash continues on the next line ("★ Challenge —" / "Hidden
+        # Words"), and the answers printed against that line belong to the row above
+        prev_dash = bool(merged) and merged[-1]['unit'] == r['unit'] and \
+            merged[-1]['label'].rstrip().endswith(('—', '–', '-'))
+        if (re.match(r'^[(×)]|^pp\.', r['label']) or tail_range or prev_dash) and merged \
                 and merged[-1]['unit'] == r['unit']:
             merged[-1]['label'] = (merged[-1]['label'] + ' ' + r['label']).strip()
             merged[-1]['answers'].update(r['answers'])

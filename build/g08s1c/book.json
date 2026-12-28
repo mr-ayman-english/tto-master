@@ -693,32 +693,31 @@
       {
        "n": 1,
        "stem": "X Q F O O T B A L L Z K → the word is there… can you spot the others _______",
-       "key": "FOOTBALL",
-       "key_text": "FOOTBALL"
+       "key": 0,
+       "key_text": "How"
       },
       {
        "n": 2,
        "stem": "P M A G A Z I N E T W _______",
-       "key": "MAGAZINE",
-       "key_text": "MAGAZINE"
+       "key": 1,
+       "key_text": "started"
       },
       {
        "n": 3,
        "stem": "S U N A T U R E B Q _______",
-       "key": "NATURE",
-       "key_text": "NATURE"
+       "key": 0,
+       "key_text": "timetable"
       },
       {
        "n": 4,
        "stem": "K H O B B Y J D _______",
-       "key": "HOBBY",
-       "key_text": "HOBBY"
+       "key": 1,
+       "key_text": "have lived"
       },
       {
        "n": 5,
        "stem": "W A D V E N T U R E P _______",
-       "key": "ADVENTURE",
-       "key_text": "ADVENTURE"
+       "key": 1
       },
       {
        "n": 6,

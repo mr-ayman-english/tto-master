@@ -134,28 +134,19 @@
  },
  {
   "unit": "Welcome",
-  "label": "★ Challenge —",
+  "label": "★ Challenge — Hidden Words",
   "page": 107,
   "answers": {
    "1": "FOOTBALL",
    "2": "MAGAZINE",
    "3": "NATURE",
    "4": "HOBBY",
-   "5": "ADVENTURE"
-  },
-  "_last": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6",
-  "_raw": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6"
- },
- {
-  "unit": "Welcome",
-  "label": "Hidden Words",
-  "page": 107,
-  "answers": {
+   "5": "ADVENTURE",
    "7": "BIRTHDAY",
    "8": "PLANET"
   },
-  "_last": "GLASSES · 7 BIRTHDAY · 8 PLANET",
-  "_raw": "GLASSES · 7 BIRTHDAY · 8 PLANET"
+  "_last": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6",
+  "_raw": "1 FOOTBALL · 2 MAGAZINE · 3 NATURE · 4 HOBBY · 5 ADVENTURE · 6"
  },
  {
   "unit": "Welcome",

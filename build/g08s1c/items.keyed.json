@@ -1027,9 +1027,9 @@
     "options": [],
     "page": 8,
     "y": 493.7,
-    "key_raw": "FOOTBALL",
-    "key": "FOOTBALL",
-    "key_text": "FOOTBALL"
+    "key_raw": "a (How)",
+    "key": 0,
+    "key_text": "How"
    },
    {
     "n": 2,
@@ -1037,9 +1037,9 @@
     "options": [],
     "page": 8,
     "y": 524.3,
-    "key_raw": "MAGAZINE",
-    "key": "MAGAZINE",
-    "key_text": "MAGAZINE"
+    "key_raw": "b (started)",
+    "key": 1,
+    "key_text": "started"
    },
    {
     "n": 3,
@@ -1047,9 +1047,9 @@
     "options": [],
     "page": 8,
     "y": 540.9,
-    "key_raw": "NATURE",
-    "key": "NATURE",
-    "key_text": "NATURE"
+    "key_raw": "a (timetable)",
+    "key": 0,
+    "key_text": "timetable"
    },
    {
     "n": 4,
@@ -1057,9 +1057,9 @@
     "options": [],
     "page": 8,
     "y": 557.5,
-    "key_raw": "HOBBY",
-    "key": "HOBBY",
-    "key_text": "HOBBY"
+    "key_raw": "b (have lived)",
+    "key": 1,
+    "key_text": "have lived"
    },
    {
     "n": 5,
@@ -1067,9 +1067,9 @@
     "options": [],
     "page": 8,
     "y": 574.1,
-    "key_raw": "ADVENTURE",
-    "key": "ADVENTURE",
-    "key_text": "ADVENTURE"
+    "key_raw": "b",
+    "key": 1,
+    "key_text": null
    },
    {
     "n": 6,
