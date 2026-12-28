@@ -4677,12 +4677,14 @@
       {
        "n": 4,
        "stem": "If he _______ (can) travel back in time, he _______ (meet) his",
-       "key": "could · would meet · 5 were · would invent",
-       "key_text": "could · would meet · 5 were · would invent"
+       "key": "could · would meet",
+       "key_text": "could · would meet"
       },
       {
        "n": 5,
-       "stem": "If I _______ (be) an inventor, I _______ (invent) a homework"
+       "stem": "If I _______ (be) an inventor, I _______ (invent) a homework",
+       "key": "were",
+       "key_text": "were"
       }
      ]
     },
@@ -6404,7 +6406,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       }
      ],
      "audio": true,

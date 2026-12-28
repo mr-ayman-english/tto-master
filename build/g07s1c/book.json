@@ -3300,12 +3300,14 @@
       {
        "n": 4,
        "stem": "What time do the monkeys get their food?",
-       "key": "At half past eleven · 5 The penguins (penguins)",
-       "key_text": "At half past eleven · 5 The penguins (penguins)"
+       "key": "At half past eleven",
+       "key_text": "At half past eleven"
       },
       {
        "n": 5,
-       "stem": "Which animals can you watch at two o'clock?"
+       "stem": "Which animals can you watch at two o'clock?",
+       "key": "The penguins (penguins)",
+       "key_text": "The penguins (penguins)"
       }
      ],
      "audio": true,
@@ -3583,12 +3585,14 @@
       {
        "n": 4,
        "stem": "If I see a snake near my house, I _______ .",
-       "key": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
-       "key_text": "…I will run away / I will call for help. · 5 …they will die out. (Accept any"
+       "key": "…I will run away / I will call for help.",
+       "key_text": "…I will run away / I will call for help."
       },
       {
        "n": 5,
-       "stem": "If we don't look after wild animals, they _______ ."
+       "stem": "If we don't look after wild animals, they _______ .",
+       "key": "…they will die out. (Accept any",
+       "key_text": "…they will die out. (Accept any"
       }
      ]
     },
@@ -3651,12 +3655,14 @@
       {
        "n": 2,
        "stem": "(crocodiles) _______ →",
-       "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-       "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
+       "key": "Do you like crocodiles? → I don't like them at all.",
+       "key_text": "Do you like crocodiles? → I don't like them at all."
       },
       {
        "n": 3,
-       "stem": "(cats) _______ → _______"
+       "stem": "(cats) _______ → _______",
+       "key": "Do you like cats? →",
+       "key_text": "Do you like cats? →"
       },
       {
        "n": 4,
@@ -3684,14 +3690,14 @@
       {
        "n": 2,
        "stem": "It can be a fish. Fish don't live in trees.",
-       "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-       "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
+       "key": "Do you like crocodiles? → I don't like them at all.",
+       "key_text": "Do you like crocodiles? → I don't like them at all."
       },
       {
        "n": 3,
        "stem": "If you will come with us, you'll see the oryx.",
-       "key": "If you come with us, you'll see the oryx",
-       "key_text": "If you come with us, you'll see the oryx"
+       "key": "Do you like cats? →",
+       "key_text": "Do you like cats? →"
       },
       {
        "n": 4,

@@ -75,8 +75,16 @@ def main():
         table_rows = []
         for y, cells in sorted(byy.items()):
             cells.sort()
-            if len(cells) >= 2 and cells[0][1].isdigit() and cells[0][0] < 100:
-                table_rows.append((y, '%s. %s' % (cells[0][1], cells[1][1])))
+            if len(cells) >= 2 and cells[0][0] < 100:
+                # the number is usually alone in its cell, but a row can print it with its
+                # answer ("10 True") when the answer is short
+                m_num = re.match(r'^(\d{1,2})(?:\s+(\S.*))?$', cells[0][1])
+                if not m_num:
+                    continue
+                if m_num.group(2):
+                    table_rows.append((y, '%s. %s' % (m_num.group(1), m_num.group(2))))
+                elif cells[1][1]:
+                    table_rows.append((y, '%s. %s' % (m_num.group(1), cells[1][1])))
         # remember the last real label on this page: a table can run over onto the next
         real = [l for l in labels if l[0] >= 0]
         if real:

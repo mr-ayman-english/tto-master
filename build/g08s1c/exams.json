@@ -1168,7 +1168,9 @@
        "options": [
         "True",
         "False"
-       ]
+       ],
+       "key": 0,
+       "key_text": "True"
       }
      ],
      "audio": true,

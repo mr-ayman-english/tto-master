@@ -440,8 +440,8 @@
       {
        "n": 4,
        "stem": "How long does the journey take?",
-       "key": "about two hours · 5 b (bus stop four)",
-       "key_text": "about two hours · 5 b (bus stop four)"
+       "key": "about two hours",
+       "key_text": "about two hours"
       },
       {
        "n": 5,
@@ -450,7 +450,9 @@
         "two",
         "four",
         "five"
-       ]
+       ],
+       "key": 1,
+       "key_text": "bus stop four"
       }
      ],
      "audio": true,
@@ -1049,12 +1051,14 @@
       {
        "n": 9,
        "stem": "What should visitors wear?",
-       "key": "comfortable shoes · 10 twelve o'clock",
-       "key_text": "comfortable shoes · 10 twelve o'clock"
+       "key": "comfortable shoes",
+       "key_text": "comfortable shoes"
       },
       {
        "n": 10,
-       "stem": "At what time does the tour finish?"
+       "stem": "At what time does the tour finish?",
+       "key": "twelve o'clock",
+       "key_text": "twelve o'clock"
       }
      ]
     },
@@ -2319,16 +2323,20 @@
       {
        "n": 8,
        "stem": "What might robots deliver to our doors?",
-       "key": "letters and parcels · 9 at home · 10 2050",
-       "key_text": "letters and parcels · 9 at home · 10 2050"
+       "key": "letters and parcels",
+       "key_text": "letters and parcels"
       },
       {
        "n": 9,
-       "stem": "On rainy days, where may students study?"
+       "stem": "On rainy days, where may students study?",
+       "key": "at home",
+       "key_text": "at home"
       },
       {
        "n": 10,
-       "stem": "In which year is this future?"
+       "stem": "In which year is this future?",
+       "key": "2050",
+       "key_text": "2050"
       }
      ]
     },

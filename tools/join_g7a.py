@@ -55,6 +55,41 @@ def option_fits(key_text, options):
             return True
     return False
 
+
+_ONES = ('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen '
+         'fifteen sixteen seventeen eighteen nineteen').split()
+_TENS = ('', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety')
+
+
+def number_words(n):
+    """95 -> 'ninety-five'. A key printed as digits against options printed as words is the
+    same answer, and the app can only mark the option's own text."""
+    try:
+        n = int(n)
+    except (TypeError, ValueError):
+        return None
+    if n < 20:
+        return _ONES[n]
+    if n < 100:
+        t, o = divmod(n, 10)
+        return _TENS[t] + ('-' + _ONES[o] if o else '')
+    if n < 1000:
+        h, r = divmod(n, 100)
+        out = _ONES[h] + ' hundred'
+        return out + (' and ' + number_words(r) if r else '')
+    return None
+
+
+def key_matches_option_as_number(key_text, options):
+    """Index of the option that spells out a numeric key, or None."""
+    w = number_words(key_text)
+    if not w:
+        return None
+    for i, o in enumerate(options):
+        if re.sub(r'[^a-z -]', '', (o or '').lower()).strip() == w:
+            return i
+    return None
+
 EXAM_ORDER = ['Listening', 'Vocabulary', 'Grammar', 'Reading Text 1', 'Reading Text 2']
 
 def _norm_lab(t):
@@ -245,6 +280,11 @@ def main():
                     it['key_raw'] = None
                     continue
                 ltr, idx, text = clean(v)
+                if idx is None and text:
+                    ni = key_matches_option_as_number(text, it.get('options') or [])
+                    if ni is not None:
+                        idx, text = ni, (it['options'][ni])
+
                 it['key_raw'] = v
                 it['key'] = idx if idx is not None else text
                 it['key_text'] = text
@@ -326,6 +366,11 @@ def main():
                 it['key_raw'] = None
                 continue
             letter, idx, text = clean(v)
+            if idx is None and text:
+                ni = key_matches_option_as_number(text, it.get('options') or [])
+                if ni is not None:
+                    idx, text = ni, it['options'][ni]
+
             it['key_raw'] = v
             it['key'] = idx if idx is not None else text
             it['key_text'] = text

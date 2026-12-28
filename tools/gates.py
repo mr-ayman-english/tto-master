@@ -106,6 +106,12 @@ def gate_key_not_an_option(data):
                 kt = (it.get('key_text') or '').strip()
                 if len(opts) < 2 or not kt:
                     continue
+                # a choice item is marked by its key index; when the printed bracket holds a
+                # note rather than the option's words ("c (95)" against "ninety-five"), the
+                # index still marks correctly and the note is not a wrong answer
+                if isinstance(it.get('key'), int) and 0 <= it['key'] < len(opts) \
+                        and re.fullmatch(r'\d{1,4}', kt.strip()):
+                    continue
                 k = set(toks(kt))
                 if not k:
                     continue

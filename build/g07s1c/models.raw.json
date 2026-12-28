@@ -455,7 +455,8 @@
    "1": "b (nine o'clock)",
    "2": "c (fifty centimetres)",
    "3": "c (in the late afternoon)",
-   "4": "At half past eleven · 5 The penguins (penguins)"
+   "4": "At half past eleven",
+   "5": "The penguins (penguins)"
   },
   "_last": "At half past eleven · 5 The penguins (penguins)",
   "_raw": "1 b (nine o'clock) · 2 c (fifty centimetres) · 3 c (in the late afternoon) · 4 At half past eleven · 5 The penguins (penguins)"
@@ -541,7 +542,8 @@
    "1": "…bees will come to our garden",
    "2": "…you will see the",
    "3": "…it will hunt the smaller animals",
-   "4": "…I will run away / I will call for help. · 5 …they will die out. (Accept any"
+   "4": "…I will run away / I will call for help.",
+   "5": "…they will die out. (Accept any"
   },
   "_last": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
   "_raw": "Sample answers: 1 …bees will come to our garden. · 2 …you will see the animals eating their breakfast. · 3 …it will hunt the smaller animals. · 4 …I will run away / I will call for help. · 5 …they will die out. (Accept any"
@@ -581,7 +583,8 @@
   "answers": {
    "6": "If a bee stings you, it will hurt",
    "1": "Do you like butterflies? → I'm crazy about them!",
-   "2": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
+   "2": "Do you like crocodiles? → I don't like them at all.",
+   "3": "Do you like cats? →",
    "4": "Do you like bees? → I don't mind them — they help"
   },
   "_last": "I quite like them. · 4 Do you like bees? → I don't mind them — they help",

@@ -99,7 +99,12 @@ def main():
             m_dangle = re.search(r'(?:^|[\s·])(\d{1,2})$', row.get('_last', '').strip())
             if m_dangle and not ANS.match(t):
                 kk = m_dangle.group(1)
-                joined = (row['answers'].get(kk, '') + ' ' + t).strip(' ·')
+                # the continuation can carry more than the one answer: "4" then
+                # "could · would meet · 5 were · would invent" is answers 4 and 5
+                m_next = re.search(r'\s(\d{1,2})\s', ' ' + t)
+                head = t[:m_next.start()].strip(' ·') if m_next else t
+                rest = t[m_next.start():].strip() if m_next else ''
+                joined = (row['answers'].get(kk, '') + ' ' + head).strip(' ·')
                 # once the bracket the answer opened is closed, whatever follows is the next
                 # answer ("... · 5 False (Dad has had" is answer 4 closed, then answer 5)
                 cut = joined.find(')', joined.find('('))
@@ -108,6 +113,8 @@ def main():
                     row['answers'].update(parse_run(joined[cut + 1:]))
                 else:
                     row['answers'][kk] = joined
+                if rest:
+                    row['answers'].update(parse_run(rest))
             else:
                 row['answers'].update(parse_run(t))
             row['_last'] = t

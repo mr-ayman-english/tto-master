@@ -4835,9 +4835,9 @@
     "options": [],
     "page": 37,
     "y": 254.6,
-    "key_raw": "At half past eleven · 5 The penguins (penguins)",
-    "key": "At half past eleven · 5 The penguins (penguins)",
-    "key_text": "At half past eleven · 5 The penguins (penguins)"
+    "key_raw": "At half past eleven",
+    "key": "At half past eleven",
+    "key_text": "At half past eleven"
    },
    {
     "n": 5,
@@ -4845,7 +4845,9 @@
     "options": [],
     "page": 37,
     "y": 271.2,
-    "key_raw": null
+    "key_raw": "The penguins (penguins)",
+    "key": "The penguins (penguins)",
+    "key_text": "The penguins (penguins)"
    }
   ],
   "section": 3,
@@ -4862,7 +4864,7 @@
    "next to"
   ],
   "numbered_ok": true,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -5382,9 +5384,9 @@
     "options": [],
     "page": 39,
     "y": 571.6,
-    "key_raw": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
-    "key": "…I will run away / I will call for help. · 5 …they will die out. (Accept any",
-    "key_text": "…I will run away / I will call for help. · 5 …they will die out. (Accept any"
+    "key_raw": "…I will run away / I will call for help.",
+    "key": "…I will run away / I will call for help.",
+    "key_text": "…I will run away / I will call for help."
    },
    {
     "n": 5,
@@ -5392,7 +5394,9 @@
     "options": [],
     "page": 39,
     "y": 588.2,
-    "key_raw": null
+    "key_raw": "…they will die out. (Accept any",
+    "key": "…they will die out. (Accept any",
+    "key_text": "…they will die out. (Accept any"
    }
   ],
   "section": 5,
@@ -5403,7 +5407,7 @@
    "conditional."
   ],
   "numbered_ok": true,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -5491,9 +5495,9 @@
     "options": [],
     "page": 40,
     "y": 242.0,
-    "key_raw": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-    "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-    "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
+    "key_raw": "Do you like crocodiles? → I don't like them at all.",
+    "key": "Do you like crocodiles? → I don't like them at all.",
+    "key_text": "Do you like crocodiles? → I don't like them at all."
    },
    {
     "n": 3,
@@ -5501,7 +5505,9 @@
     "options": [],
     "page": 40,
     "y": 272.6,
-    "key_raw": null
+    "key_raw": "Do you like cats? →",
+    "key": "Do you like cats? →",
+    "key_text": "Do you like cats? →"
    },
    {
     "n": 4,
@@ -5522,7 +5528,7 @@
    "it for yourself with a phrase from the panel."
   ],
   "numbered_ok": true,
-  "keyed": 3,
+  "keyed": 4,
   "total": 4
  },
  {
@@ -5556,9 +5562,9 @@
     "options": [],
     "page": 40,
     "y": 404.1,
-    "key_raw": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-    "key": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →",
-    "key_text": "Do you like crocodiles? → I don't like them at all. · 3 Do you like cats? →"
+    "key_raw": "Do you like crocodiles? → I don't like them at all.",
+    "key": "Do you like crocodiles? → I don't like them at all.",
+    "key_text": "Do you like crocodiles? → I don't like them at all."
    },
    {
     "n": 3,
@@ -5566,9 +5572,9 @@
     "options": [],
     "page": 40,
     "y": 420.7,
-    "key_raw": "If you come with us, you'll see the oryx",
-    "key": "If you come with us, you'll see the oryx",
-    "key_text": "If you come with us, you'll see the oryx"
+    "key_raw": "Do you like cats? →",
+    "key": "Do you like cats? →",
+    "key_text": "Do you like cats? →"
    },
    {
     "n": 4,

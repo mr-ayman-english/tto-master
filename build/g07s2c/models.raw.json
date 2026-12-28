@@ -87,7 +87,8 @@
    "1": "b (six rials)",
    "2": "ten thirty (10.30)",
    "3": "c (three rials and fifty baisa)",
-   "4": "about two hours · 5 b (bus stop four)"
+   "4": "about two hours",
+   "5": "b (bus stop four)"
   },
   "_last": "about two hours · 5 b (bus stop four)",
   "_raw": "1 b (six rials) · 2 ten thirty (10.30) · 3 c (three rials and fifty baisa) · 4 about two hours · 5 b (bus stop four)"
@@ -209,7 +210,8 @@
    "6": "four rials",
    "7": "two rials",
    "8": "the city's sailors",
-   "9": "comfortable shoes · 10 twelve o'clock"
+   "9": "comfortable shoes",
+   "10": "twelve o'clock"
   },
   "_last": "comfortable shoes · 10 twelve o'clock",
   "_raw": "fountain 1 b · 2 c · 3 b · 4 a · 5 c · 6 four rials · 7 two rials · 8 the city's sailors · 9 comfortable shoes · 10 twelve o'clock"
@@ -249,7 +251,8 @@
   "answers": {
    "1": "True",
    "2": "False (the people of the town made it, not a big company)",
-   "3": "True · 4 False (teenagers help to look after the plants)",
+   "3": "True",
+   "4": "False (teenagers help to look after the plants)",
    "5": "True",
    "6": "False"
   },
@@ -507,7 +510,9 @@
    "5": "b",
    "6": "doctors",
    "7": "(to) one hundred / 100 (years old)",
-   "8": "letters and parcels · 9 at home · 10 2050"
+   "8": "letters and parcels",
+   "9": "at home",
+   "10": "2050"
   },
   "_last": "letters and parcels · 9 at home · 10 2050",
   "_raw": "1 a · 2 b · 3 a · 4 c · 5 b · 6 doctors · 7 (to) one hundred / 100 (years old) · 8 letters and parcels · 9 at home · 10 2050"
