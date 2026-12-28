@@ -1,5 +1,5 @@
 // TTO Master service worker: everything the book needs is cached on the first visit.
-const CACHE = 'tto-v19';
+const CACHE = 'tto-v20';
 const FILES = ["index.html", "app.js", "app.css", "books.js", "workbook/wb.js", "workbook/wb.css", "workbook/img/ooka.png", "pdfjs/pdf.js", "pdfjs/pdf.worker.js"];
 self.addEventListener('install', function (e) {
   e.waitUntil((async function () {
@@ -64,6 +64,40 @@ async function rangeResponse(req) {
       'Content-Length': String(end - start + 1)}
   });
 }
+// A book the reader asks to keep offline: the page sends its file list, the worker fetches
+// each file into the cache and reports how far it has got. Dropping it deletes those entries
+// and leaves everything else alone.
+self.addEventListener('message', function (e) {
+  const d = e.data || {};
+  if (d.type === 'tto-cache' && d.files && d.files.length) {
+    e.waitUntil((async function () {
+      const cache = await caches.open(CACHE);
+      let done = 0;
+      for (const f of d.files) {
+        try {
+          const hit = await cache.match(f, {ignoreSearch: true});
+          if (!hit) await cache.add(new Request(f, {cache: 'reload'}));
+        } catch (err) { /* a file the network dropped is reported by the count, not thrown */ }
+        done++;
+        const clients = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+        clients.forEach(function (c) { c.postMessage({type: 'tto-progress', id: d.id, done: done, total: d.files.length}); });
+      }
+      const clients = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+      clients.forEach(function (c) { c.postMessage({type: 'tto-cached', id: d.id, total: d.files.length}); });
+    })());
+  }
+  if (d.type === 'tto-drop' && d.files && d.files.length) {
+    e.waitUntil((async function () {
+      const cache = await caches.open(CACHE);
+      for (const f of d.files) {
+        try { await cache.delete(f, {ignoreSearch: true}); } catch (err) {}
+      }
+      const clients = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+      clients.forEach(function (c) { c.postMessage({type: 'tto-dropped', id: d.id}); });
+    })());
+  }
+});
+
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') return;
   const url = e.request.url;

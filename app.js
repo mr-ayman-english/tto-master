@@ -72,15 +72,77 @@
     return (b && p) ? { book: b, pos: p } : null;
   }
 
+  // A book opens straight from the network. Keeping it on the device is the reader's choice,
+  // and the button says how big that choice is before it is made.
+  function mb(bytes) { return (Math.round(bytes / 104857.6) / 10).toFixed(1); }
+
+  function offlineLabel(id) {
+    var a = (window.BOOK_ASSETS || {})[id];
+    if (!a) return '';
+    var saved = false;
+    try { saved = !!LS.getItem('tto.off.' + id); } catch (e) {}
+    return '<button class="offbtn' + (saved ? ' on' : '') + '" data-off="' + esc(id) + '">' +
+      (saved ? 'محفوظ على الجهاز · ' + mb(a.bytes) + ' ميجابايت · حذف'
+             : 'تحميل للاستخدام بدون إنترنت · ' + mb(a.bytes) + ' ميجابايت') + '</button>';
+  }
+
   function bookCard(b) {
     var p = getProgress(b.id);
-    return '<button class="card" data-id="' + esc(b.id) + '">' +
+    return '<div class="cardwrap">' +
+      '<button class="card" data-id="' + esc(b.id) + '">' +
       '<span class="gname2">' + esc(b.gradeName) + '</span>' +
       '<span class="title">' + esc(b.title) + '</span>' +
       '<span class="meta"><span class="ser">' + esc(b.series || '') + '</span><span>' + b.pages + ' صفحة</span></span>' +
       (p ? '<span class="resume">متابعة من صفحة ' + p.page + '</span>'
          : '<span class="resume start">ابدأ القراءة</span>') +
-      '</button>';
+      '</button>' + offlineLabel(b.id) + '</div>';
+  }
+
+  function refreshOffline(id, text, cls) {
+    var b = libListEl.querySelector('.offbtn[data-off="' + id + '"]');
+    if (!b) return;
+    if (text) { b.textContent = text; }
+    if (cls !== undefined) { b.className = cls; }
+  }
+
+  if (navigator.serviceWorker) {
+    navigator.serviceWorker.addEventListener('message', function (e) {
+      var d = e.data || {};
+      if (d.type === 'tto-progress') {
+        refreshOffline(d.id, 'جارٍ التحميل… ' + Math.round(d.done * 100 / d.total) + '%', 'offbtn busy');
+      } else if (d.type === 'tto-cached') {
+        try { LS.setItem('tto.off.' + d.id, String(Date.now())); } catch (err) {}
+        var a = (window.BOOK_ASSETS || {})[d.id] || {bytes: 0};
+        refreshOffline(d.id, 'محفوظ على الجهاز · ' + mb(a.bytes) + ' ميجابايت · حذف', 'offbtn on');
+      } else if (d.type === 'tto-dropped') {
+        var a2 = (window.BOOK_ASSETS || {})[d.id] || {bytes: 0};
+        refreshOffline(d.id, 'تحميل للاستخدام بدون إنترنت · ' + mb(a2.bytes) + ' ميجابايت', 'offbtn');
+      }
+    });
+  }
+
+  function wireOffline() {
+    var btns = libListEl.querySelectorAll('.offbtn');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        var id = this.getAttribute('data-off');
+        var a = (window.BOOK_ASSETS || {})[id];
+        if (!a || !navigator.serviceWorker || !navigator.serviceWorker.controller) return;
+        var saved = false;
+        try { saved = !!LS.getItem('tto.off.' + id); } catch (e) {}
+        if (saved) {
+          navigator.serviceWorker.controller.postMessage({type: 'tto-drop', id: id, files: a.files});
+          try { LS.removeItem('tto.off.' + id); } catch (e) {}
+          this.className = 'offbtn';
+          this.textContent = 'تحميل للاستخدام بدون إنترنت · ' + mb(a.bytes) + ' ميجابايت';
+          return;
+        }
+        this.className = 'offbtn busy';
+        this.textContent = 'جارٍ التحميل…';
+        navigator.serviceWorker.controller.postMessage({type: 'tto-cache', id: id, files: a.files});
+      });
+    }
   }
 
   function wireCards() {
@@ -124,6 +186,7 @@
     });
     libListEl.innerHTML = html;
     wireCards();
+    wireOffline();
     libFootEl.textContent = window.TRIAL
       ? 'نسخة تجريبية — كتاب واحد للتجربة. بقية الصفوف تُضاف بعد موافقتك.'
       : 'إجمالي الكتب في التطبيق: ' + BOOKS.length;
@@ -141,6 +204,7 @@
     html += '</div>';
     libListEl.innerHTML = html;
     wireCards();
+    wireOffline();
     libEl.scrollTop = 0;
   }
 
