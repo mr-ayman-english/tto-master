@@ -357,6 +357,15 @@ def main():
                     ans = from_models(u, 'Grammar Ex. %s' % letter)
                 elif sec == 'Listening' and letter:
                     ans = from_models(u, 'Listening %s' % letter)
+                    if ans is None:
+                        # a book that keys its first listening exercise under a bare
+                        # "Listening" row left this exercise as "no key printed", so a
+                        # two-question screen on a live book could not be checked at all
+                        for r in mrow.get(u, []):
+                            if norm_label(r['label']) == 'listening' and \
+                                    len(r['answers']) == len(e['items']):
+                                ans = r['answers']
+                                break
                 elif sec == 'Reading':
                     ans = from_models(u, 'Reading')
                 elif sec == 'Challenge':
@@ -381,6 +390,15 @@ def main():
                 ans = from_models(u, 'Grammar Ex. %s' % letter)
             elif sec == 'Listening' and e.get('letter'):
                 ans = from_models(u, 'Listening %s' % e['letter'])
+                if ans is None:
+                    # the first listening exercise is often keyed under a bare "Listening"
+                    # row; it was being left as "the book prints no key", so a two-question
+                    # exercise on a live book could not be checked at all
+                    for r in mrow.get(u, []):
+                        if norm_label(r['label']) == 'listening' and \
+                                len(r['answers']) == len(e['items']):
+                            ans = r['answers']
+                            break
             elif sec == 'Reading':
                 ans = from_models(u, 'Reading')
             elif sec == 'Challenge':

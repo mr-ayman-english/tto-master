@@ -447,7 +447,9 @@
     ],
     "page": 6,
     "y": 351.1,
-    "key_raw": null
+    "key_raw": "b (last month)",
+    "key": 1,
+    "key_text": "last month"
    },
    {
     "n": 2,
@@ -459,7 +461,9 @@
     ],
     "page": 6,
     "y": 383.1,
-    "key_raw": null
+    "key_raw": "b (write articles)",
+    "key": 1,
+    "key_text": "write articles"
    }
   ],
   "section": 3,
@@ -484,9 +488,8 @@
    "Free time"
   ],
   "numbered_ok": true,
-  "keyed": 0,
-  "total": 2,
-  "noKeyBook": true
+  "keyed": 2,
+  "total": 2
  },
  {
   "page": 6,

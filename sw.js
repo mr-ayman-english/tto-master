@@ -1,5 +1,5 @@
 // TTO Master service worker: everything the book needs is cached on the first visit.
-const CACHE = 'tto-v20';
+const CACHE = 'tto-v21';
 const FILES = ["index.html", "app.js", "app.css", "books.js", "workbook/wb.js", "workbook/wb.css", "workbook/img/ooka.png", "pdfjs/pdf.js", "pdfjs/pdf.worker.js"];
 self.addEventListener('install', function (e) {
   e.waitUntil((async function () {

@@ -4649,35 +4649,43 @@
      "page": 52,
      "title": "Listening 3",
      "titleAr": "الاستماع",
-     "marks": null,
+     "marks": 5,
      "type": "typed",
      "shape": "listening",
      "items": [
       {
        "n": 1,
-       "stem": "The flight lands in Salalah at _______"
+       "stem": "The flight lands in Salalah at _______",
+       "key": "twenty to ten (9.40)",
+       "key_text": "twenty to ten (9.40)"
       },
       {
        "n": 2,
-       "stem": "On Tuesday, they are going to visit _______"
+       "stem": "On Tuesday, they are going to visit _______",
+       "key": "the (beautiful) waterfalls",
+       "key_text": "the (beautiful) waterfalls"
       },
       {
        "n": 3,
-       "stem": "They are not going to swim in the _______"
+       "stem": "They are not going to swim in the _______",
+       "key": "it is too rough (in",
+       "key_text": "it is too rough (in"
       },
       {
        "n": 4,
-       "stem": "They are going to stay for _______"
+       "stem": "They are going to stay for _______",
+       "key": "five (days)",
+       "key_text": "five (days)"
       },
       {
        "n": 5,
-       "stem": "The plane home takes off at _______"
+       "stem": "The plane home takes off at _______",
+       "key": "half past six (6.30)",
+       "key_text": "half past six (6.30)"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/3.Listen3.mp3",
-     "noKey": true,
-     "noKeyBook": true
+     "audioUrl": "audio/g07s1/3.Listen3.mp3"
     },
     {
      "id": "3.Readin1",

@@ -352,7 +352,7 @@
      "page": 6,
      "title": "Listening 1",
      "titleAr": "الاستماع",
-     "marks": null,
+     "marks": 2,
      "type": "choice",
      "shape": "listening",
      "items": [
@@ -363,7 +363,9 @@
         "last week",
         "last month",
         "last year"
-       ]
+       ],
+       "key": 1,
+       "key_text": "last month"
       },
       {
        "n": 2,
@@ -372,13 +374,13 @@
         "take photographs",
         "write articles",
         "design the pages"
-       ]
+       ],
+       "key": 1,
+       "key_text": "write articles"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g08s1/W.Listen1.mp3",
-     "noKey": true,
-     "noKeyBook": true
+     "audioUrl": "audio/g08s1/W.Listen1.mp3"
     },
     {
      "id": "W.Gramma1",
