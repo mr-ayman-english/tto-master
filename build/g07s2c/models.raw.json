@@ -130,12 +130,12 @@
    "1": "a",
    "2": "c (didn't use to — no -d after didn't)",
    "3": "b (Did)",
-   "4": "d (be — base form after used to)",
+   "4": "d (be — base",
    "5": "b (be)"
   },
-  "_last": "form after used to) · 5 b (be)",
-  "_raw": "and a shopping mall) 1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base form after used to) · 5 b (be)",
-  "_lastkey": "5"
+  "_last": "1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base",
+  "_raw": "and a shopping mall) 1 a · 2 c (didn't use to — no -d after didn't) · 3 b (Did) · 4 d (be — base",
+  "_lastkey": "4"
  },
  {
   "unit": "Unit 4",
@@ -193,11 +193,12 @@
    "6": "coach",
    "7": "luggage",
    "8": "statue",
-   "9": "monument"
+   "9": "monument",
+   "10": "fountain"
   },
   "_lastkey": "9",
-  "_last": "plan) · 5 b (roundabout) · 6 coach · 7 luggage · 8 statue · 9 monument · 10",
-  "_raw": "1 b · 2 c (didn't use to) · 3 d (leaves — timetable) · 4 a (are visiting — plan) · 5 b (roundabout) · 6 coach · 7 luggage · 8 statue · 9 monument · 10"
+  "_last": "fountain",
+  "_raw": "1 b · 2 c (didn't use to) · 3 d (leaves — timetable) · 4 a (are visiting — plan) · 5 b (roundabout) · 6 coach · 7 luggage · 8 statue · 9 monument · 10 fountain"
  },
  {
   "unit": "Unit 4",
@@ -215,9 +216,9 @@
    "9": "comfortable shoes",
    "10": "twelve o'clock"
   },
+  "_lastkey": "8",
   "_last": "comfortable shoes · 10 twelve o'clock",
-  "_raw": "fountain 1 b · 2 c · 3 b · 4 a · 5 c · 6 four rials · 7 two rials · 8 the city's sailors · 9 comfortable shoes · 10 twelve o'clock",
-  "_lastkey": "8"
+  "_raw": "1 b · 2 c · 3 b · 4 a · 5 c · 6 four rials · 7 two rials · 8 the city's sailors · 9 comfortable shoes · 10 twelve o'clock"
  },
  {
   "unit": "Unit 4",
@@ -424,15 +425,31 @@
    "3": "True",
    "4": "False (Budoor thinks robots will take SOME of our jobs, not all)",
    "5": "False (robots will NEVER have feelings)",
-   "6": "True"
+   "6": "True",
+   "7": "True"
   },
   "_lastkey": "6",
-  "_last": "our jobs, not all) · 5 False (robots will NEVER have feelings) · 6 True · 7",
-  "_raw": "1 True · 2 True · 3 True · 4 False (Budoor thinks robots will take SOME of our jobs, not all) · 5 False (robots will NEVER have feelings) · 6 True · 7"
+  "_last": "True",
+  "_raw": "1 True · 2 True · 3 True · 4 False (Budoor thinks robots will take SOME of our jobs, not all) · 5 False (robots will NEVER have feelings) · 6 True · 7 True"
  },
  {
   "unit": "Unit 5",
   "label": "Grammar Ex. A",
+  "page": 115,
+  "answers": {
+   "1": "a (will be)",
+   "2": "b (will drop)",
+   "3": "c (won't be)",
+   "4": "a (Will … go)",
+   "5": "b (she will)"
+  },
+  "_lastkey": "5",
+  "_last": "will)",
+  "_raw": "1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she will)"
+ },
+ {
+  "unit": "Unit 5",
+  "label": "Grammar Ex. B",
   "page": 115,
   "answers": {
    "1": "might/may/could",
@@ -442,7 +459,7 @@
    "5": "might/may/could"
   },
   "_last": "might/may · 4 may/might/could · 5 might/may/could",
-  "_raw": "True 1 a (will be) · 2 b (will drop) · 3 c (won't be) · 4 a (Will … go) · 5 b (she will) sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/ might/may · 4 may/might/could · 5 might/may/could",
+  "_raw": "Accept might, may or could in every gap (all three make the same “not sure” prediction): 1 might/may/could · 2 could/might/may · 3 could/ might/may · 4 may/might/could · 5 might/may/could",
   "_lastkey": "5"
  },
  {
@@ -463,16 +480,16 @@
   "label": "★ Challenge (error- spotting)",
   "page": 115,
   "answers": {
-   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
+   "1": "I will be a game designer when I grow up. (will to be ✗ — no to after",
    "2": "She might travel abroad next year. (mights — modals never take -s)",
    "3": "Will you come to my party on Friday? (comes — base form after will)",
    "4": "He may be a diver one day. (may is — base form be after may)",
    "5": "They won't save money this year. (won't to save — no to after won't)",
    "6": "I could find a job in a big city. (finds — base form after"
   },
-  "_lastkey": "6",
-  "_last": "won't) · 6 I could find a job in a big city. (finds — base form after",
-  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after will) · 2 She might travel abroad next year. (mights — modals never take -s) · 3 Will you come to my party on Friday? (comes — base form after will) · 4 He may be a diver one day. (may is — base form be after may) · 5 They won't save money this year. (won't to save — no to after won't) · 6 I could find a job in a big city. (finds — base form after"
+  "_lastkey": "1",
+  "_last": "1 I will be a game designer when I grow up. (will to be ✗ — no to after",
+  "_raw": "1 I will be a game designer when I grow up. (will to be ✗ — no to after"
  },
  {
   "unit": "Unit 5",
@@ -480,13 +497,13 @@
   "page": 115,
   "answers": {
    "1": "a blog about robots doing our jobs",
-   "2": "my opinion: we will always need teachers",
+   "2": "my opinion: we will always",
    "3": "reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork",
-   "4": "final idea:"
+   "4": "final idea: robots will help teachers, not replace them (accept any sensible plan"
   },
-  "_lastkey": "4",
-  "_last": "worried children; teachers teach kindness and teamwork · 4 final idea:",
-  "_raw": "1 a blog about robots doing our jobs · 2 my opinion: we will always need teachers · 3 reasons: robots have no feelings; teachers understand worried children; teachers teach kindness and teamwork · 4 final idea:"
+  "_lastkey": "2",
+  "_last": "1 a blog about robots doing our jobs · 2 my opinion: we will always",
+  "_raw": "1 a blog about robots doing our jobs · 2 my opinion: we will always"
  },
  {
   "unit": "Unit 5",
@@ -504,9 +521,9 @@
    "9": "get",
    "10": "may (accept: might/could)"
   },
-  "_lastkey": "10",
   "_last": "might/may) · 9 get · 10 may (accept: might/could)",
-  "_raw": "1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept: might/may) · 9 get · 10 may (accept: might/could)"
+  "_raw": "that matches the student's blog) 1 a · 2 b · 3 a · 4 b · 5 b · 6 will · 7 might (accept: may) · 8 could (accept: might/may) · 9 get · 10 may (accept: might/could)",
+  "_lastkey": "10"
  },
  {
   "unit": "Unit 5",
@@ -637,6 +654,17 @@
  {
   "unit": "Unit 5",
   "label": "Keep Practising F",
+  "page": 116,
+  "answers": {
+   "1": "a (factory)",
+   "2": "b (attic)",
+   "3": "a (patient)",
+   "4": "a (Artificial Intelligence)"
+  }
+ },
+ {
+  "unit": "Unit 5",
+  "label": "Keep Practising C",
   "page": 116,
   "answers": {
    "1": "“Would you like a hand?”",
@@ -774,15 +802,15 @@
   "page": 119,
   "answers": {
    "1": "Tasneem said that she loved detective stories",
-   "2": "The boys said that they were reading a graphic novel.",
+   "2": "The boys said that",
    "3": "Aida told me that her favourite book was this/that classic novel.",
    "4": "Malik said that he didn’t like horror stories.",
    "5": "The girls told us that they enjoyed poetry",
    "6": "Bayan told"
   },
-  "_lastkey": "6",
-  "_last": "stories. · 5 The girls told us that they enjoyed poetry. · 6 Bayan told",
-  "_raw": "1 Tasneem said that she loved detective stories. · 2 The boys said that they were reading a graphic novel. · 3 Aida told me that her favourite book was this/that classic novel. · 4 Malik said that he didn’t like horror stories. · 5 The girls told us that they enjoyed poetry. · 6 Bayan told"
+  "_lastkey": "2",
+  "_last": "1 Tasneem said that she loved detective stories. · 2 The boys said that",
+  "_raw": "1 Tasneem said that she loved detective stories. · 2 The boys said that"
  },
  {
   "unit": "Unit 6",
@@ -807,11 +835,12 @@
    "2": "are taken",
    "3": "was damaged",
    "4": "are bought",
-   "5": "was built"
+   "5": "was built",
+   "6": "are enjoyed"
   },
   "_lastkey": "5",
-  "_last": "1 was used · 2 are taken · 3 was damaged · 4 are bought · 5 was built · 6",
-  "_raw": "1 was used · 2 are taken · 3 was damaged · 4 are bought · 5 was built · 6"
+  "_last": "are enjoyed",
+  "_raw": "1 was used · 2 are taken · 3 was damaged · 4 are bought · 5 was built · 6 are enjoyed"
  },
  {
   "unit": "Unit 6",
@@ -847,7 +876,17 @@
   "page": 119,
   "answers": {
    "1": "recipe book — the others are story/fiction types",
-   "2": "solve — a verb; the others are adjectives",
+   "2": "solve — a verb;"
+  },
+  "_lastkey": "2",
+  "_last": "1 recipe book — the others are story/fiction types · 2 solve — a verb;",
+  "_raw": "1 recipe book — the others are story/fiction types · 2 solve — a verb;"
+ },
+ {
+  "unit": "Unit 6",
+  "label": "one out)",
+  "page": 119,
+  "answers": {
    "3": "tunnel — the others are parts of a mountain",
    "4": "poetry — the others are Geography topics for comparing places",
    "5": "he reads — active; the others are passive",
@@ -855,7 +894,7 @@
   },
   "_lastkey": "6",
   "_last": "places · 5 he reads — active; the others are passive · 6 was stolen — a",
-  "_raw": "1 recipe book — the others are story/fiction types · 2 solve — a verb; the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a"
+  "_raw": "the others are adjectives · 3 tunnel — the others are parts of a mountain · 4 poetry — the others are Geography topics for comparing places · 5 he reads — active; the others are passive · 6 was stolen — a"
  },
  {
   "unit": "Unit 6",

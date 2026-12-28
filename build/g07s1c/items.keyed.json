@@ -2286,9 +2286,9 @@
     ],
     "page": 20,
     "y": 212.9,
-    "key_raw": "a (art gallery)",
-    "key": 0,
-    "key_text": "art gallery"
+    "key_raw": "a (art",
+    "key": "a (art",
+    "key_text": "a (art"
    },
    {
     "n": 5,
@@ -3137,7 +3137,9 @@
     "options": [],
     "page": 23,
     "y": 618.2,
-    "key_raw": null
+    "key_raw": "because (the others are time words)",
+    "key": "because (the others are time words)",
+    "key_text": "because (the others are time words)"
    }
   ],
   "section": null,
@@ -3150,7 +3152,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -3980,7 +3982,9 @@
     "options": [],
     "page": 30,
     "y": 565.9,
-    "key_raw": null
+    "key_raw": "electricity",
+    "key": "electricity",
+    "key_text": "electricity"
    }
   ],
   "section": null,
@@ -3993,7 +3997,7 @@
    "since · stage · December · electricity · audience"
   ],
   "numbered_ok": true,
-  "keyed": 4,
+  "keyed": 5,
   "total": 5
  },
  {
@@ -7233,7 +7237,9 @@
     "options": [],
     "page": 53,
     "y": 130.0,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    },
    {
     "n": 4,
@@ -7271,9 +7277,9 @@
     "options": [],
     "page": 53,
     "y": 219.0,
-    "key_raw": "False (the coach leaves Bahla at",
-    "key": "False (the coach leaves Bahla at",
-    "key_text": "False (the coach leaves Bahla at"
+    "key_raw": "False (the",
+    "key": "False (the",
+    "key_text": "False (the"
    }
   ],
   "section": 4,
@@ -7287,7 +7293,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 7,
   "total": 7
  },
  {

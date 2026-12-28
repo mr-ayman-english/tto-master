@@ -12,6 +12,25 @@ import argparse, json, os, re
 
 LETTERS = 'ABCDEF'
 
+def match_option(v, opts):
+    """The option the printed answer names, or None.
+
+    An option can wrap onto a second line, and the reader takes the tail as an option of its
+    own ("he is afraid of high" / "places"); when the answer is the whole printed option, the
+    tail is joined back on and the joined text is the option the student should see.
+    """
+    want = re.sub(r'\s+', ' ', (v or '').strip()).lower()
+    low = [re.sub(r'\s+', ' ', o).strip().lower() for o in opts]
+    if want in low:
+        return low.index(want)
+    for i in range(len(opts) - 1):
+        joined = (low[i] + ' ' + low[i + 1]).strip()
+        if joined == want:
+            opts[i] = (opts[i].rstrip() + ' ' + opts[i + 1].strip()).strip()
+            del opts[i + 1]
+            return i
+    return None
+
 def norm(s):
     return re.sub(r'\s+', ' ', (s or '')).strip()
 
@@ -93,16 +112,25 @@ def main():
                 v = ans.get(str(it['n']))
                 if v is not None:
                     if name in ('Listening 1', 'Reading 1'):
-                        item['key'] = LETTERS.index(v[0].upper()) if v and v[0].upper() in LETTERS else None
-                        item['key_text'] = v
+                        # this section's answers print either as a bare letter ("1 b") or as
+                        # the answer itself ("1 a doctor"). Reading the first letter of a text
+                        # answer as a letter key put "engineering" at option 4 of three.
+                        vv = v.strip()
+                        m_l = re.match(r'^([A-Ha-h])(\s*\(|$)', vv)
+                        if m_l:
+                            item['key'] = LETTERS.index(m_l.group(1).upper())
+                            item['key_text'] = v
+                        elif item.get('options'):
+                            item['key'] = match_option(v, item['options'])
+                            item['key_text'] = v
+                        else:
+                            item['key'] = v
+                            item['key_text'] = v
                     elif name == 'Listening 2':
                         item['key'] = 0 if v.strip().lower().startswith('t') else 1
                         item['key_text'] = v
                     elif item.get('options'):
-                        try:
-                            item['key'] = [o.lower() for o in item['options']].index(v.lower())
-                        except ValueError:
-                            item['key'] = None
+                        item['key'] = match_option(v, item['options'])
                         item['key_text'] = v
                     else:
                         item['key'] = v

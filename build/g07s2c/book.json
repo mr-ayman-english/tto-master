@@ -611,8 +611,8 @@
         "being",
         "be"
        ],
-       "key": 3,
-       "key_text": "be — base form after used to"
+       "key": "d (be — base",
+       "key_text": "d (be — base"
       },
       {
        "n": 5,
@@ -2090,7 +2090,9 @@
       },
       {
        "n": 7,
-       "stem": "Budoor thinks people will be able to do more _______"
+       "stem": "Budoor thinks people will be able to do more _______",
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -2111,7 +2113,9 @@
         "will to be",
         "am yesterday",
         "be will"
-       ]
+       ],
+       "key": 0,
+       "key_text": "will be"
       },
       {
        "n": 2,
@@ -2121,7 +2125,9 @@
         "will drop",
         "drop will to",
         "will dropping yesterday"
-       ]
+       ],
+       "key": 1,
+       "key_text": "will drop"
       },
       {
        "n": 3,
@@ -2131,7 +2137,9 @@
         "is being yesterday",
         "won't be",
         "be won't"
-       ]
+       ],
+       "key": 2,
+       "key_text": "won't be"
       },
       {
        "n": 4,
@@ -2141,7 +2149,9 @@
         "Will … goes",
         "Does … will go",
         "Will … to go"
-       ]
+       ],
+       "key": 0,
+       "key_text": "Will … go"
       },
       {
        "n": 5,
@@ -2151,43 +2161,52 @@
         "she will",
         "she does will",
         "will she"
-       ]
+       ],
+       "key": 1,
+       "key_text": "she will"
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "5.Gramma2",
      "page": 25,
      "title": "Grammar B",
      "titleAr": "القواعد",
-     "marks": null,
+     "marks": 5,
      "type": "typed",
      "shape": "grammar",
      "items": [
       {
        "n": 1,
-       "stem": "I'm not sure. I _______ study English or Maths at university."
+       "stem": "I'm not sure. I _______ study English or Maths at university.",
+       "key": "might/may/could",
+       "key_text": "might/may/could"
       },
       {
        "n": 2,
-       "stem": "He _______ start a business one day — or he might work for a company."
+       "stem": "He _______ start a business one day — or he might work for a company.",
+       "key": "could/might/may",
+       "key_text": "could/might/may"
       },
       {
        "n": 3,
-       "stem": "We _______ move to a house in the countryside."
+       "stem": "We _______ move to a house in the countryside.",
+       "key": "could/ might/may",
+       "key_text": "could/ might/may"
       },
       {
        "n": 4,
-       "stem": "She _______ learn French or Chinese. She just doesn't know."
+       "stem": "She _______ learn French or Chinese. She just doesn't know.",
+       "key": "may/might/could",
+       "key_text": "may/might/could"
       },
       {
        "n": 5,
-       "stem": "When I retire, I _______ sit by the sea with my family."
+       "stem": "When I retire, I _______ sit by the sea with my family.",
+       "key": "might/may/could",
+       "key_text": "might/may/could"
       }
-     ],
-     "noKey": true,
-     "noKeyBook": true
+     ]
     },
     {
      "id": "5.Gramma3",
@@ -2275,8 +2294,8 @@
       {
        "n": 1,
        "stem": "I will to be a game designer when I grow up.",
-       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
-       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
+       "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
+       "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
       },
       {
        "n": 2,
@@ -2766,32 +2785,32 @@
       {
        "n": 1,
        "stem": "Your mum is carrying heavy shopping bags. → “Would you like _______?”",
-       "key": 0,
-       "key_text": "journalist"
+       "key": "“Would you like a hand?”",
+       "key_text": "“Would you like a hand?”"
       },
       {
        "n": 2,
        "stem": "Your friend's desk is dirty before the lesson. → “I'll _______.”",
-       "key": 1,
-       "key_text": "astronaut"
+       "key": "“I'll clean your desk for you.”",
+       "key_text": "“I'll clean your desk for you.”"
       },
       {
        "n": 3,
        "stem": "Your little brother cannot open his bottle. → “Shall I _______?”",
-       "key": 0,
-       "key_text": "celebration"
+       "key": "“Shall I open it for you?”",
+       "key_text": "“Shall I open it for you?”"
       },
       {
        "n": 4,
        "stem": "Your classmate has ten books to carry. → “Would you like _______?”",
-       "key": 0,
-       "key_text": "blog"
+       "key": "“Would you like a hand with those books?”",
+       "key_text": "“Would you like a hand with those books?”"
       },
       {
        "n": 5,
        "stem": "The classroom shelves are untidy. → “I'll _______.”",
-       "key": 0,
-       "key_text": "librarian"
+       "key": "“I'll clean the shelves.”",
+       "key_text": "“I'll clean the shelves.”"
       }
      ]
     },
@@ -3000,7 +3019,9 @@
         "attic",
         "farm",
         "office"
-       ]
+       ],
+       "key": 0,
+       "key_text": "factory"
       },
       {
        "n": 2,
@@ -3010,7 +3031,9 @@
         "attic",
         "machine",
         "feeling"
-       ]
+       ],
+       "key": 1,
+       "key_text": "attic"
       },
       {
        "n": 3,
@@ -3020,7 +3043,9 @@
         "doctor",
         "robot",
         "manager"
-       ]
+       ],
+       "key": 0,
+       "key_text": "patient"
       },
       {
        "n": 4,
@@ -3030,10 +3055,11 @@
         "Housework",
         "A degree",
         "A factory"
-       ]
+       ],
+       "key": 0,
+       "key_text": "Artificial Intelligence"
       }
-     ],
-     "noKey": true
+     ]
     }
    ]
   },
@@ -3574,8 +3600,8 @@
       {
        "n": 2,
        "stem": "“We are reading a graphic novel,” the boys said.",
-       "key": "The boys said that they were reading a graphic novel.",
-       "key_text": "The boys said that they were reading a graphic novel."
+       "key": "The boys said that",
+       "key_text": "The boys said that"
       },
       {
        "n": 3,
@@ -3754,7 +3780,9 @@
       },
       {
        "n": 6,
-       "stem": "The paintings _______ )enjoy( by tourists today."
+       "stem": "The paintings _______ )enjoy( by tourists today.",
+       "key": "are enjoyed",
+       "key_text": "are enjoyed"
       }
      ]
     },
@@ -3847,8 +3875,8 @@
       {
        "n": 2,
        "stem": "tiny · huge · steep · solve _______",
-       "key": "solve — a verb; the others are adjectives",
-       "key_text": "solve — a verb; the others are adjectives"
+       "key": "solve — a verb;",
+       "key_text": "solve — a verb;"
       },
       {
        "n": 3,
@@ -4395,7 +4423,7 @@
         "by the sea",
         "near the airport"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in the city centre"
       },
       {
@@ -4417,7 +4445,7 @@
         "at ten o'clock",
         "at eleven o'clock"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "at ten o'clock"
       },
       {
@@ -4439,7 +4467,7 @@
         "ten rials",
         "twelve rials"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "twelve rials"
       }
      ],
@@ -4785,7 +4813,7 @@
         "a doctor",
         "an engineer"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a doctor"
       },
       {
@@ -4808,7 +4836,7 @@
         "a teacher",
         "a computer programmer"
        ],
-       "key": 0,
+       "key": 2,
        "key_text": "a computer programmer"
       },
       {
@@ -4819,7 +4847,7 @@
         "engineering",
         "law"
        ],
-       "key": 4,
+       "key": 1,
        "key_text": "engineering"
       },
       {
@@ -4830,7 +4858,7 @@
         "stop studying",
         "become a pilot"
        ],
-       "key": 1,
+       "key": 0,
        "key_text": "become a sports teacher"
       }
      ],
@@ -5187,7 +5215,7 @@
         "a secret letter",
         "a secret map"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a secret letter"
       },
       {
@@ -5200,7 +5228,7 @@
         "moon",
         "mountain"
        ],
-       "key": 0,
+       "key": null,
        "key_text": "a girl who flies to the moon"
       },
       {
@@ -5211,7 +5239,7 @@
         "Albert Einstein",
         "Isaac Newton"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "Thomas Edison"
       },
       {
@@ -5222,7 +5250,7 @@
         "her little brother",
         "her teacher"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "her little brother"
       }
      ],
@@ -5568,7 +5596,7 @@
         "the television",
         "music"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "the radio"
       },
       {
@@ -5579,7 +5607,7 @@
         "oil lamps",
         "torches on phones"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "oil lamps"
       },
       {
@@ -5590,7 +5618,7 @@
         "by car",
         "on foot"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "on foot"
       },
       {
@@ -5602,7 +5630,7 @@
         "by train",
         "boat"
        ],
-       "key": 1,
+       "key": null,
        "key_text": "by donkey, camel and boat"
       },
       {
@@ -5613,7 +5641,7 @@
         "sixteen",
         "eighteen"
        ],
-       "key": 5,
+       "key": 0,
        "key_text": "fourteen"
       }
      ],
@@ -5959,7 +5987,7 @@
         "on the ground floor",
         "next to the gate"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "on the first floor"
       },
       {
@@ -5981,7 +6009,7 @@
         "on Saturday morning",
         "on Sunday morning"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "on Saturday morning"
       },
       {
@@ -6003,7 +6031,7 @@
         "in the café",
         "by the door"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in a glass box"
       }
      ],

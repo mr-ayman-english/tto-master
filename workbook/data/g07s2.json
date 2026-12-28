@@ -147,7 +147,8 @@
         "roundabouts",
         "traffic lights"
        ],
-       "key": 3
+       "key": 3,
+       "key_text": "traffic lights"
       },
       {
        "n": 5,
@@ -439,7 +440,9 @@
       },
       {
        "n": 4,
-       "stem": "How long does the journey take?"
+       "stem": "How long does the journey take?",
+       "key": "about two hours",
+       "key_text": "about two hours"
       },
       {
        "n": 5,
@@ -516,7 +519,9 @@
         "1999",
         "2019",
         "2009"
-       ]
+       ],
+       "key": 2,
+       "key_text": "2009"
       },
       {
        "n": 6,
@@ -806,7 +811,7 @@
      "page": 11,
      "title": "Challenge",
      "titleAr": "تحدٍّ",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "challenge",
      "items": [
@@ -814,48 +819,132 @@
        "n": 1,
        "stem": "People used to travel _______",
        "options": [
-        "at nine o'clock every day."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 4,
+       "key_text": "by horse and carriage."
       },
       {
        "n": 2,
        "stem": "The bus for the city _______",
        "options": [
-        "is a return ticket to Fez?"
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 6,
+       "key_text": "leaves at 9.30 a.m."
       },
       {
        "n": 3,
        "stem": "We are meeting at the station _______",
        "options": [
-        "to and from businesses in the city."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 3,
+       "key_text": "at half past nine tomorrow."
       },
       {
        "n": 4,
        "stem": "Excuse me, how much _______",
        "options": [
-        "at half past nine tomorrow."
-       ]
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 1,
+       "key_text": "is a return ticket to Fez?"
       },
       {
        "n": 5,
-       "stem": "There didn't use to be _______"
+       "stem": "There didn't use to be _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 5,
+       "key_text": "any traffic lights in our village."
       },
       {
        "n": 6,
-       "stem": "The museum opens _______"
+       "stem": "The museum opens _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 0,
+       "key_text": "at nine o'clock every day."
       },
       {
        "n": 7,
-       "stem": "I'm visiting my cousins _______"
+       "stem": "I'm visiting my cousins _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 7,
+       "key_text": "this weekend."
       },
       {
        "n": 8,
-       "stem": "Trains used to take things _______"
+       "stem": "Trains used to take things _______",
+       "options": [
+        "at nine o'clock every day.",
+        "is a return ticket to Fez?",
+        "to and from businesses in the city.",
+        "at half past nine tomorrow.",
+        "by horse and carriage.",
+        "any traffic lights in our village.",
+        "leaves at 9.30 a.m.",
+        "this weekend."
+       ],
+       "key": 2,
+       "key_text": "to and from businesses in the city."
       }
      ],
-     "noKey": true
+     "noKeyBook": true
     },
     {
      "id": "4.box11_2",
@@ -942,8 +1031,8 @@
         "visit yesterday",
         "is visiting"
        ],
-       "key": "a (are visiting —",
-       "key_text": "a (are visiting —"
+       "key": 0,
+       "key_text": "are visiting — plan"
       },
       {
        "n": 5,
@@ -1038,7 +1127,9 @@
       },
       {
        "n": 9,
-       "stem": "What should visitors wear?"
+       "stem": "What should visitors wear?",
+       "key": "comfortable shoes",
+       "key_text": "comfortable shoes"
       },
       {
        "n": 10,
@@ -1102,8 +1193,8 @@
         "are having",
         "have yesterday"
        ],
-       "key": "c (are having —",
-       "key_text": "c (are having —"
+       "key": 2,
+       "key_text": "are having — plan"
       },
       {
        "n": 5,
@@ -1173,7 +1264,8 @@
         "city square",
         "clock tower"
        ],
-       "key": 0
+       "key": 0,
+       "key_text": "neighbourhood"
       },
       {
        "n": 5,
@@ -1200,39 +1292,40 @@
      "items": [
       {
        "n": 1,
-       "stem": "The old railway station closed twenty years ago."
+       "stem": "The old railway station closed twenty years ago.",
+       "key": 1
       },
       {
        "n": 2,
-       "stem": "A big company made the new garden."
+       "stem": "A big company made the new garden.",
+       "key": 2
       },
       {
        "n": 3,
-       "stem": "Volunteers planted flowers, trees and vegetables in the True ○ False ○ _______"
+       "stem": "Volunteers planted flowers, trees and vegetables in the True ○ False ○ _______",
+       "key": 1
       },
       {
        "n": 4,
        "stem": "Teenagers never go to the garden.",
-       "key": "False (teenagers help to look after the plants)",
-       "key_text": "False (teenagers help to look after the plants)"
+       "key": 0
       },
       {
        "n": 5,
        "stem": "There is a small fountain in the middle of the garden.",
-       "key": "True",
-       "key_text": "True"
+       "key": 2
       },
       {
        "n": 6,
        "stem": "The garden is a noisy and busy place.",
-       "key": "False",
-       "key_text": "False"
+       "key": "four rials",
+       "key_text": "four rials"
       },
       {
        "n": 7,
        "stem": "School students visit the garden on school trips.",
-       "key": "True",
-       "key_text": "True"
+       "key": "two rials",
+       "key_text": "two rials"
       }
      ]
     },
@@ -1241,7 +1334,7 @@
      "page": 16,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -1252,7 +1345,8 @@
         "half past seven",
         "quarter to ten",
         "quarter past five"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 2,
@@ -1261,7 +1355,8 @@
         "half past seven",
         "quarter past five",
         "quarter to ten"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 3,
@@ -1270,7 +1365,8 @@
         "coach driver",
         "tour guide",
         "teacher"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 4,
@@ -1279,7 +1375,8 @@
         "models of famous",
         "old trains",
         "famous paintings"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 5,
@@ -1288,7 +1385,8 @@
         "in the museum café",
         "on the coach",
         "in a park near a"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 6,
@@ -1297,7 +1395,8 @@
         "the railway station",
         "the clock tower",
         "the old market"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 7,
@@ -1306,7 +1405,8 @@
         "bought souvenirs",
         "met the tour guide",
         "had lunch"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 8,
@@ -1315,10 +1415,10 @@
         "half past seven",
         "quarter to ten",
         "quarter past five"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "4.Extra1",
@@ -1680,8 +1780,8 @@
       {
        "n": 4,
        "stem": "If you don't spend all your money, you can _______ for the future.",
-       "key": "save",
-       "key_text": "save"
+       "key": "save money",
+       "key_text": "save money"
       },
       {
        "n": 5,
@@ -1973,8 +2073,8 @@
       {
        "n": 4,
        "stem": "Budoor thinks robots will take all of our jobs.",
-       "key": "False (Budoor thinks robots will take SOME of",
-       "key_text": "False (Budoor thinks robots will take SOME of"
+       "key": "False (Budoor thinks robots will take SOME of our jobs, not all)",
+       "key_text": "False (Budoor thinks robots will take SOME of our jobs, not all)"
       },
       {
        "n": 5,
@@ -1990,7 +2090,9 @@
       },
       {
        "n": 7,
-       "stem": "Budoor thinks people will be able to do more _______"
+       "stem": "Budoor thinks people will be able to do more _______",
+       "key": "True",
+       "key_text": "True"
       }
      ]
     },
@@ -2060,8 +2162,8 @@
         "she does will",
         "will she"
        ],
-       "key": "b (she",
-       "key_text": "b (she"
+       "key": 1,
+       "key_text": "she will"
       }
      ]
     },
@@ -2089,8 +2191,8 @@
       {
        "n": 3,
        "stem": "We _______ move to a house in the countryside.",
-       "key": "could/",
-       "key_text": "could/"
+       "key": "could/ might/may",
+       "key_text": "could/ might/may"
       },
       {
        "n": 4,
@@ -2177,7 +2279,8 @@
        "stem": "My final idea:"
       }
      ],
-     "noKey": true
+     "noKey": true,
+     "noKeyBook": true
     },
     {
      "id": "5.Challe1",
@@ -2196,23 +2299,33 @@
       },
       {
        "n": 2,
-       "stem": "She mights travel abroad next year."
+       "stem": "She mights travel abroad next year.",
+       "key": "She might travel abroad next year. (mights — modals never take -s)",
+       "key_text": "She might travel abroad next year. (mights — modals never take -s)"
       },
       {
        "n": 3,
-       "stem": "Will you comes to my party on Friday?"
+       "stem": "Will you comes to my party on Friday?",
+       "key": "Will you come to my party on Friday? (comes — base form after will)",
+       "key_text": "Will you come to my party on Friday? (comes — base form after will)"
       },
       {
        "n": 4,
-       "stem": "He may is a diver one day."
+       "stem": "He may is a diver one day.",
+       "key": "He may be a diver one day. (may is — base form be after may)",
+       "key_text": "He may be a diver one day. (may is — base form be after may)"
       },
       {
        "n": 5,
-       "stem": "They won't to save money this year."
+       "stem": "They won't to save money this year.",
+       "key": "They won't save money this year. (won't to save — no to after won't)",
+       "key_text": "They won't save money this year. (won't to save — no to after won't)"
       },
       {
        "n": 6,
-       "stem": "I could finds a job in a big city."
+       "stem": "I could finds a job in a big city.",
+       "key": "I could find a job in a big city. (finds — base form after",
+       "key_text": "I could find a job in a big city. (finds — base form after"
       }
      ]
     },
@@ -2305,7 +2418,9 @@
       },
       {
        "n": 8,
-       "stem": "What might robots deliver to our doors?"
+       "stem": "What might robots deliver to our doors?",
+       "key": "letters and parcels",
+       "key_text": "letters and parcels"
       },
       {
        "n": 9,
@@ -2530,39 +2645,40 @@
      "items": [
       {
        "n": 1,
-       "stem": "The robots work in a school in Muscat."
+       "stem": "The robots work in a school in Muscat.",
+       "key": 0
       },
       {
        "n": 2,
-       "stem": "The robots carry medicines and clean towels."
+       "stem": "The robots carry medicines and clean towels.",
+       "key": 1
       },
       {
        "n": 3,
-       "stem": "The robots give nurses less time with sick people."
+       "stem": "The robots give nurses less time with sick people.",
+       "key": 0
       },
       {
        "n": 4,
        "stem": "The robots sometimes forget their jobs.",
-       "key": "False (they NEVER",
-       "key_text": "False (they NEVER"
+       "key": 2
       },
       {
        "n": 5,
        "stem": "Robots cannot understand how a patient feels.",
-       "key": "True",
-       "key_text": "True"
+       "key": 1
       },
       {
        "n": 6,
        "stem": "The doctors think people are the most important _______",
-       "key": "True",
-       "key_text": "True"
+       "key": "doctors",
+       "key_text": "doctors"
       },
       {
        "n": 7,
        "stem": "The hospital will have no people in it in the future.",
-       "key": "False (the manager says the hospital",
-       "key_text": "False (the manager says the hospital"
+       "key": "(to) one hundred / 100 (years old)",
+       "key_text": "(to) one hundred / 100 (years old)"
       }
      ]
     },
@@ -2571,7 +2687,7 @@
      "page": 31,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -2582,7 +2698,8 @@
         "at home with",
         "under the sea",
         "only at night"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 2,
@@ -2591,7 +2708,8 @@
         "parents",
         "robot teachers",
         "older students"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 3,
@@ -2600,7 +2718,8 @@
         "make friends and play",
         "sleep all day",
         "work in factories"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 4,
@@ -2609,7 +2728,8 @@
         "give information",
         "laugh at a joke",
         "answer quickly"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 5,
@@ -2618,7 +2738,8 @@
         "screens on every wall",
         "no teachers at all",
         "beds for students"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 6,
@@ -2627,7 +2748,8 @@
         "divers",
         "teachers in other",
         "robots only"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 7,
@@ -2636,7 +2758,8 @@
         "schools will never",
         "schools will close",
         "schools will change"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 8,
@@ -2645,42 +2768,51 @@
         "people, not only",
         "computers only",
         "homework"
-       ]
+       ],
+       "key": 0
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "5.Extra3",
      "page": 33,
      "title": "Extra C",
      "titleAr": "تدريب إضافي",
-     "marks": null,
+     "marks": 5,
      "type": "typed",
      "shape": "extra",
      "items": [
       {
        "n": 1,
-       "stem": "Your mum is carrying heavy shopping bags. → “Would you like _______?”"
+       "stem": "Your mum is carrying heavy shopping bags. → “Would you like _______?”",
+       "key": "“Would you like a hand?”",
+       "key_text": "“Would you like a hand?”"
       },
       {
        "n": 2,
-       "stem": "Your friend's desk is dirty before the lesson. → “I'll _______.”"
+       "stem": "Your friend's desk is dirty before the lesson. → “I'll _______.”",
+       "key": "“I'll clean your desk for you.”",
+       "key_text": "“I'll clean your desk for you.”"
       },
       {
        "n": 3,
-       "stem": "Your little brother cannot open his bottle. → “Shall I _______?”"
+       "stem": "Your little brother cannot open his bottle. → “Shall I _______?”",
+       "key": "“Shall I open it for you?”",
+       "key_text": "“Shall I open it for you?”"
       },
       {
        "n": 4,
-       "stem": "Your classmate has ten books to carry. → “Would you like _______?”"
+       "stem": "Your classmate has ten books to carry. → “Would you like _______?”",
+       "key": "“Would you like a hand with those books?”",
+       "key_text": "“Would you like a hand with those books?”"
       },
       {
        "n": 5,
-       "stem": "The classroom shelves are untidy. → “I'll _______.”"
+       "stem": "The classroom shelves are untidy. → “I'll _______.”",
+       "key": "“I'll clean the shelves.”",
+       "key_text": "“I'll clean the shelves.”"
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "5.Extra1",
@@ -2888,8 +3020,8 @@
         "farm",
         "office"
        ],
-       "key": "“Would you like a hand?”",
-       "key_text": "“Would you like a hand?”"
+       "key": 0,
+       "key_text": "factory"
       },
       {
        "n": 2,
@@ -2900,8 +3032,8 @@
         "machine",
         "feeling"
        ],
-       "key": "“I'll clean your desk for you.”",
-       "key_text": "“I'll clean your desk for you.”"
+       "key": 1,
+       "key_text": "attic"
       },
       {
        "n": 3,
@@ -2912,8 +3044,8 @@
         "robot",
         "manager"
        ],
-       "key": "“Shall I open it for you?”",
-       "key_text": "“Shall I open it for you?”"
+       "key": 0,
+       "key_text": "patient"
       },
       {
        "n": 4,
@@ -2924,8 +3056,8 @@
         "A degree",
         "A factory"
        ],
-       "key": "“Would you like a hand with those books?”",
-       "key_text": "“Would you like a hand with those books?”"
+       "key": 0,
+       "key_text": "Artificial Intelligence"
       }
      ]
     }
@@ -3018,7 +3150,8 @@
         "assistant",
         "bookworm"
        ],
-       "key": 2
+       "key": 2,
+       "key_text": "assistant"
       },
       {
        "n": 6,
@@ -3207,8 +3340,8 @@
       {
        "n": 4,
        "stem": "Where does Lina write her stories?",
-       "key": "in a",
-       "key_text": "in a"
+       "key": "in a small room at home",
+       "key_text": "in a small room at home"
       },
       {
        "n": 5,
@@ -3347,7 +3480,7 @@
      "page": 40,
      "title": "Reading",
      "titleAr": "القراءة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "reading",
      "items": [
@@ -3358,7 +3491,8 @@
         "black hair",
         "red hair",
         "no hair"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -3367,7 +3501,8 @@
         "brother",
         "customer",
         "assistant"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 3,
@@ -3376,7 +3511,8 @@
         "10 a.m. to 2 p.m.",
         "9 a.m. to 5 p.m.",
         "2 p.m. to 6 p.m."
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 4,
@@ -3385,7 +3521,8 @@
         "a letter",
         "a sign on the door",
         "a newspaper"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 5,
@@ -3394,7 +3531,8 @@
         "dirty trousers",
         "red hair",
         "a new hat"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 6,
@@ -3403,7 +3541,8 @@
         "a painting",
         "a tunnel to the bank",
         "a secret room"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 7,
@@ -3412,7 +3551,8 @@
         "buy the shop",
         "rob the bank",
         "close the library"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 8,
@@ -3421,10 +3561,10 @@
         "the tunnel fell down",
         "Mr Ross left London",
         "Holmes understood the"
-       ]
+       ],
+       "key": 2
       }
-     ],
-     "noKey": true
+     ]
     },
     {
      "id": "6.box40_7",
@@ -3466,14 +3606,14 @@
       {
        "n": 3,
        "stem": "“My favourite book is this classic novel,” Aida told me.",
-       "key": "Aida told me that her favourite",
-       "key_text": "Aida told me that her favourite"
+       "key": "Aida told me that her favourite book was this/that classic novel.",
+       "key_text": "Aida told me that her favourite book was this/that classic novel."
       },
       {
        "n": 4,
        "stem": "“I don’t like horror stories,” Malik said.",
-       "key": "Malik said that he didn’t like horror",
-       "key_text": "Malik said that he didn’t like horror"
+       "key": "Malik said that he didn’t like horror stories.",
+       "key_text": "Malik said that he didn’t like horror stories."
       },
       {
        "n": 5,
@@ -3640,7 +3780,9 @@
       },
       {
        "n": 6,
-       "stem": "The paintings _______ )enjoy( by tourists today."
+       "stem": "The paintings _______ )enjoy( by tourists today.",
+       "key": "are enjoyed",
+       "key_text": "are enjoyed"
       }
      ]
     },
@@ -3738,19 +3880,27 @@
       },
       {
        "n": 3,
-       "stem": "peak · slope · foot )of a mountain( · tunnel _______"
+       "stem": "peak · slope · foot )of a mountain( · tunnel _______",
+       "key": "tunnel — the others are parts of a mountain",
+       "key_text": "tunnel — the others are parts of a mountain"
       },
       {
        "n": 4,
-       "stem": "climate · population · location · poetry _______"
+       "stem": "climate · population · location · poetry _______",
+       "key": "poetry — the others are Geography topics for comparing places",
+       "key_text": "poetry — the others are Geography topics for comparing places"
       },
       {
        "n": 5,
-       "stem": "was built · is visited · are taken · he reads _______"
+       "stem": "was built · is visited · are taken · he reads _______",
+       "key": "he reads — active; the others are passive",
+       "key_text": "he reads — active; the others are passive"
       },
       {
        "n": 6,
-       "stem": "bigger than · smaller than · the same as · was stolen _______"
+       "stem": "bigger than · smaller than · the same as · was stolen _______",
+       "key": "was stolen — a",
+       "key_text": "was stolen — a"
       }
      ]
     },
@@ -3788,8 +3938,7 @@
         "recipe book",
         "drama"
        ],
-       "key": "steep",
-       "key_text": "steep"
+       "key": 0
       },
       {
        "n": 2,
@@ -3800,8 +3949,7 @@
         "secret",
         "popular"
        ],
-       "key": "was built",
-       "key_text": "was built"
+       "key": 1
       },
       {
        "n": 3,
@@ -3812,8 +3960,7 @@
         "author",
         "bookworm"
        ],
-       "key": "are read",
-       "key_text": "are read"
+       "key": 1
       },
       {
        "n": 4,
@@ -3824,8 +3971,7 @@
         "peak",
         "glacier"
        ],
-       "key": "said",
-       "key_text": "said"
+       "key": 2
       },
       {
        "n": 5,
@@ -3836,8 +3982,7 @@
         "bigger than",
         "smaller than"
        ],
-       "key": "clue",
-       "key_text": "clue"
+       "key": 0
       },
       {
        "n": 6,
@@ -4036,8 +4181,8 @@
       {
        "n": 8,
        "stem": "What must students write for the competition?",
-       "key": "the",
-       "key_text": "the"
+       "key": "the ending of a short detective story",
+       "key_text": "the ending of a short detective story"
       },
       {
        "n": 9,
@@ -4131,44 +4276,37 @@
       {
        "n": 1,
        "stem": "The castle was built more than 800 years ago.",
-       "key": "True",
-       "key_text": "True"
+       "key": 1
       },
       {
        "n": 2,
        "stem": "The castle was built of glass and metal.",
-       "key": "False (it was built of stone)",
-       "key_text": "False (it was built of stone)"
+       "key": 1
       },
       {
        "n": 3,
        "stem": "Soldiers used the castle in the past.",
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       },
       {
        "n": 4,
        "stem": "The storm damaged the castle about fifty years _______",
-       "key": "True",
-       "key_text": "True"
+       "key": 1
       },
       {
        "n": 5,
        "stem": "After the storm, the castle was opened again _______",
-       "key": "False (it stayed",
-       "key_text": "False (it stayed"
+       "key": 1
       },
       {
        "n": 6,
        "stem": "The roof was repaired by local builders.",
-       "key": "True",
-       "key_text": "True"
+       "key": 2
       },
       {
        "n": 7,
        "stem": "Guides tell visitors interesting stories about the _______",
-       "key": "True",
-       "key_text": "True"
+       "key": 0
       }
      ]
     },
@@ -4177,7 +4315,7 @@
      "page": 50,
      "title": "Exam",
      "titleAr": "امتحان الوحدة",
-     "marks": null,
+     "marks": 8,
      "type": "choice",
      "shape": "exam",
      "items": [
@@ -4188,7 +4326,8 @@
         "every day",
         "every Saturday",
         "every Friday"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 2,
@@ -4197,7 +4336,8 @@
         "Yusuf",
         "Mr Karim",
         "an old lady"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 3,
@@ -4206,7 +4346,8 @@
         "bright red",
         "dark blue",
         "secret"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 4,
@@ -4215,7 +4356,8 @@
         "it was very expensive",
         "it was on the wrong",
         "it was very old"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 5,
@@ -4224,7 +4366,8 @@
         "a tiny key",
         "a piece of paper",
         "a photograph"
-       ]
+       ],
+       "key": 1
       },
       {
        "n": 6,
@@ -4233,7 +4376,8 @@
         "Mr Karim",
         "the old lady",
         "the best young reader"
-       ]
+       ],
+       "key": 2
       },
       {
        "n": 7,
@@ -4242,7 +4386,8 @@
         "the old lady, years ago",
         "Yusuf, last night",
         "Mr Karim, last week"
-       ]
+       ],
+       "key": 0
       },
       {
        "n": 8,
@@ -4251,10 +4396,10 @@
         "gave the book back",
         "bought the book",
         "closed the shop"
-       ]
+       ],
+       "key": 1
       }
-     ],
-     "noKey": true
+     ]
     }
    ]
   },
@@ -4278,7 +4423,7 @@
         "by the sea",
         "near the airport"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in the city centre"
       },
       {
@@ -4300,7 +4445,7 @@
         "at ten o'clock",
         "at eleven o'clock"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "at ten o'clock"
       },
       {
@@ -4322,12 +4467,12 @@
         "ten rials",
         "twelve rials"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "twelve rials"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E1.Listen1.mp3"
     },
     {
      "id": "E1.Listening2",
@@ -4388,7 +4533,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E1.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E1.Listen2.mp3"
     },
     {
      "id": "E1.GrammarVocab",
@@ -4481,7 +4626,9 @@
         "become",
         "becomes",
         "became"
-       ]
+       ],
+       "key": 1,
+       "key_text": "becomes"
       },
       {
        "n": 9,
@@ -4666,7 +4813,7 @@
         "a doctor",
         "an engineer"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a doctor"
       },
       {
@@ -4689,7 +4836,7 @@
         "a teacher",
         "a computer programmer"
        ],
-       "key": 0,
+       "key": 2,
        "key_text": "a computer programmer"
       },
       {
@@ -4699,7 +4846,9 @@
         "medicine",
         "engineering",
         "law"
-       ]
+       ],
+       "key": 1,
+       "key_text": "engineering"
       },
       {
        "n": 5,
@@ -4709,12 +4858,12 @@
         "stop studying",
         "become a pilot"
        ],
-       "key": 1,
+       "key": 0,
        "key_text": "become a sports teacher"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E2.Listen1.mp3"
     },
     {
      "id": "E2.Listening2",
@@ -4775,7 +4924,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E2.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E2.Listen2.mp3"
     },
     {
      "id": "E2.GrammarVocab",
@@ -5066,7 +5215,7 @@
         "a secret letter",
         "a secret map"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a secret letter"
       },
       {
@@ -5079,7 +5228,7 @@
         "moon",
         "mountain"
        ],
-       "key": 0,
+       "key": null,
        "key_text": "a girl who flies to the moon"
       },
       {
@@ -5090,7 +5239,7 @@
         "Albert Einstein",
         "Isaac Newton"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "Thomas Edison"
       },
       {
@@ -5101,12 +5250,12 @@
         "her little brother",
         "her teacher"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "her little brother"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E3.Listen1.mp3"
     },
     {
      "id": "E3.Listening2",
@@ -5167,7 +5316,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E3.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E3.Listen2.mp3"
     },
     {
      "id": "E3.GrammarVocab",
@@ -5401,7 +5550,9 @@
       },
       {
        "n": 5,
-       "stem": "Which book will Dana vote for next week?"
+       "stem": "Which book will Dana vote for next week?",
+       "key": "The space adventure",
+       "key_text": "The space adventure"
       }
      ]
     },
@@ -5445,7 +5596,7 @@
         "the television",
         "music"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "the radio"
       },
       {
@@ -5456,7 +5607,7 @@
         "oil lamps",
         "torches on phones"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "oil lamps"
       },
       {
@@ -5467,7 +5618,7 @@
         "by car",
         "on foot"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "on foot"
       },
       {
@@ -5479,7 +5630,7 @@
         "by train",
         "boat"
        ],
-       "key": 1,
+       "key": null,
        "key_text": "by donkey, camel and boat"
       },
       {
@@ -5489,11 +5640,13 @@
         "fourteen",
         "sixteen",
         "eighteen"
-       ]
+       ],
+       "key": 0,
+       "key_text": "fourteen"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E4.Listen1.mp3"
     },
     {
      "id": "E4.Listening2",
@@ -5554,7 +5707,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E4.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E4.Listen2.mp3"
     },
     {
      "id": "E4.GrammarVocab",
@@ -5658,7 +5811,9 @@
         "for",
         "to",
         "with"
-       ]
+       ],
+       "key": 0,
+       "key_text": "for"
       },
       {
        "n": 10,
@@ -5832,7 +5987,7 @@
         "on the ground floor",
         "next to the gate"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "on the first floor"
       },
       {
@@ -5854,7 +6009,7 @@
         "on Saturday morning",
         "on Sunday morning"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "on Saturday morning"
       },
       {
@@ -5876,12 +6031,12 @@
         "in the café",
         "by the door"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in a glass box"
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen1.mp3"
+     "audioUrl": "audio/g07s2/E5.Listen1.mp3"
     },
     {
      "id": "E5.Listening2",
@@ -5942,7 +6097,7 @@
       }
      ],
      "audio": true,
-     "audioUrl": "audio/g07s1/E5.Listen2.mp3"
+     "audioUrl": "audio/g07s2/E5.Listen2.mp3"
     },
     {
      "id": "E5.GrammarVocab",
@@ -6033,7 +6188,6 @@
        "stem": "",
        "options": [
         "the",
-        "a",
         "an"
        ],
        "key": 0,
@@ -6057,7 +6211,9 @@
         "and",
         "but",
         "or"
-       ]
+       ],
+       "key": 0,
+       "key_text": "and"
       }
      ],
      "passage": "(10 marks) Read the text. For each item, shade in the bubble ( ) next to the correct option. The Festival in Our City (1) Every year, our city holds a festival March. The festival (2) started twenty years ago by a group of teachers. (3) Streets decorated with lights and flags. Last year, a (4) famous story told by an old sailor in the square. (5) Children sitting around him, listening quietly. This year, (6) a new library bus visit every school in the city. Students (7) will able to borrow books from the bus. I think the (8) festival is best week of the year because it brings (9) people together. Everyone is invited, so bring your (10) family enjoy the stories! 101 101"

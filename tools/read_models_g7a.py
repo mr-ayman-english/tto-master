@@ -86,21 +86,36 @@ def main():
                 labels.append((ln['y'], row))
                 if tail and ANS.search(tail):
                     answers.append((ln['y'], tail))
-            elif ln['x0'] >= 120 and (ANS.search(t) or _carries_on(answers)):
+            elif ln['x0'] >= 120 and (ANS.search(t) or _carries_on(answers)
+                                      or t.count('(') > t.count(')')):
                 # a line that continues the answer above it does not start with a number
                 # ("explore" under "... · 10"), so it is taken while the line above is
                 # still waiting for its answer
                 answers.append((ln['y'], t))
         last_row = None
-        for y, t in answers:
+        for ai, (y, t) in enumerate(answers):
             if not labels:
                 continue
+            # a run that ended on a bare answer number ("... · 6") prints that answer on the
+            # line below, which often sits level with a wrapped label ("(passive)") and was
+            # being read as that label's answer instead of the one above it
+            prev = answers[ai - 1][1].strip() if ai else ''
+            prev_dangle = re.search(r'(?:^|[\s·])(\d{1,2})$', prev)
             # a line that begins mid-answer ("a hat and a camera · 10 a soft play centre")
             # continues the row above it; it does not belong to the nearest label, which is how
             # the exam's Listening row lost its tenth answer to the Vocabulary row below it
             mid = (not ANS.match(t)) and (
                 (t[:1].islower() and '·' in t) or _carries_on(answers))
-            if mid and last_row is not None:
+            # a row's own line: the label and its answers print on the same line, so a line
+            # that sits exactly at a label belongs to it, whatever the row above looks like
+            # (a section whose answers start with prose - "Accept might, may or could ..." -
+            # was being read as the continuation of the row above it)
+            same = [l for l in labels if abs(l[0] - y) <= 2.5]
+            if prev_dangle and last_row is not None and not ANS.match(t):
+                row = last_row
+            elif same:
+                row = max(same, key=lambda l: l[0])[1]
+            elif mid and last_row is not None:
                 row = last_row
             else:
                 row = min(labels, key=lambda l: (abs(l[0] - y), -l[0]))[1]
@@ -154,6 +169,11 @@ def main():
     expanded = []
     for r in rows:
         raw = r.get('_raw', '')
+        # a cell can also open a letter's block with a bracket instead of a colon ("Extra C
+        # (sample offers — accept any ...)"); without a split there, that block's answers ran
+        # into the block before it and overwrote them (the vocabulary answers of Extra F were
+        # replaced by the sample replies of Extra C)
+        raw = re.sub(r'Extra\s+([A-H])\s*\(', r'Extra \1: ', raw)
         parts = re.split(r'(?:^|\s·\s|\s)(?:Extra\s+)?([A-H])\s*:\s*', raw)
         if len(parts) >= 3:
             for i in range(1, len(parts) - 1, 2):

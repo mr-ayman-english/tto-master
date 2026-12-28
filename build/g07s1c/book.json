@@ -1379,8 +1379,8 @@
         "safari park",
         "stage"
        ],
-       "key": 0,
-       "key_text": "art gallery"
+       "key": "a (art",
+       "key_text": "a (art"
       },
       {
        "n": 5,
@@ -2064,7 +2064,9 @@
       },
       {
        "n": 5,
-       "stem": "since · for · tonight · because _______"
+       "stem": "since · for · tonight · because _______",
+       "key": "because (the others are time words)",
+       "key_text": "because (the others are time words)"
       }
      ]
     },
@@ -2669,7 +2671,9 @@
       },
       {
        "n": 5,
-       "stem": "A 3D cinema needs _______ for its special glasses and screens."
+       "stem": "A 3D cinema needs _______ for its special glasses and screens.",
+       "key": "electricity",
+       "key_text": "electricity"
       }
      ]
     },
@@ -4692,7 +4696,9 @@
       },
       {
        "n": 3,
-       "stem": "The express coach arrives in Bahla at 6.30 p.m."
+       "stem": "The express coach arrives in Bahla at 6.30 p.m.",
+       "key": "True",
+       "key_text": "True"
       },
       {
        "n": 4,
@@ -4715,8 +4721,8 @@
       {
        "n": 7,
        "stem": "The coach back to Muscat leaves Bahla at 11 a.m.",
-       "key": "False (the coach leaves Bahla at",
-       "key_text": "False (the coach leaves Bahla at"
+       "key": "False (the",
+       "key_text": "False (the"
       }
      ]
     },

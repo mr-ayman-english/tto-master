@@ -21,7 +21,7 @@
         "by the sea",
         "near the airport"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in the city centre"
       },
       {
@@ -43,7 +43,7 @@
         "at ten o'clock",
         "at eleven o'clock"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "at ten o'clock"
       },
       {
@@ -65,7 +65,7 @@
         "ten rials",
         "twelve rials"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "twelve rials"
       }
      ],
@@ -411,7 +411,7 @@
         "a doctor",
         "an engineer"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a doctor"
       },
       {
@@ -434,7 +434,7 @@
         "a teacher",
         "a computer programmer"
        ],
-       "key": 0,
+       "key": 2,
        "key_text": "a computer programmer"
       },
       {
@@ -445,7 +445,7 @@
         "engineering",
         "law"
        ],
-       "key": 4,
+       "key": 1,
        "key_text": "engineering"
       },
       {
@@ -456,7 +456,7 @@
         "stop studying",
         "become a pilot"
        ],
-       "key": 1,
+       "key": 0,
        "key_text": "become a sports teacher"
       }
      ],
@@ -813,7 +813,7 @@
         "a secret letter",
         "a secret map"
        ],
-       "key": 0,
+       "key": 1,
        "key_text": "a secret letter"
       },
       {
@@ -826,7 +826,7 @@
         "moon",
         "mountain"
        ],
-       "key": 0,
+       "key": null,
        "key_text": "a girl who flies to the moon"
       },
       {
@@ -837,7 +837,7 @@
         "Albert Einstein",
         "Isaac Newton"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "Thomas Edison"
       },
       {
@@ -848,7 +848,7 @@
         "her little brother",
         "her teacher"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "her little brother"
       }
      ],
@@ -1194,7 +1194,7 @@
         "the television",
         "music"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "the radio"
       },
       {
@@ -1205,7 +1205,7 @@
         "oil lamps",
         "torches on phones"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "oil lamps"
       },
       {
@@ -1216,7 +1216,7 @@
         "by car",
         "on foot"
        ],
-       "key": null,
+       "key": 2,
        "key_text": "on foot"
       },
       {
@@ -1228,7 +1228,7 @@
         "by train",
         "boat"
        ],
-       "key": 1,
+       "key": null,
        "key_text": "by donkey, camel and boat"
       },
       {
@@ -1239,7 +1239,7 @@
         "sixteen",
         "eighteen"
        ],
-       "key": 5,
+       "key": 0,
        "key_text": "fourteen"
       }
      ],
@@ -1585,7 +1585,7 @@
         "on the ground floor",
         "next to the gate"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "on the first floor"
       },
       {
@@ -1607,7 +1607,7 @@
         "on Saturday morning",
         "on Sunday morning"
        ],
-       "key": null,
+       "key": 1,
        "key_text": "on Saturday morning"
       },
       {
@@ -1629,7 +1629,7 @@
         "in the café",
         "by the door"
        ],
-       "key": null,
+       "key": 0,
        "key_text": "in a glass box"
       }
      ],

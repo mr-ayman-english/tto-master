@@ -37,12 +37,12 @@
    "1": "a (theme park)",
    "2": "b (comedian)",
    "3": "c (soft play centre)",
-   "4": "a (art gallery)",
+   "4": "a (art",
    "5": "b (stunt performers)"
   },
-  "_lastkey": "5",
-  "_last": "gallery) · 5 b (stunt performers)",
-  "_raw": "1 a (theme park) · 2 b (comedian) · 3 c (soft play centre) · 4 a (art gallery) · 5 b (stunt performers)"
+  "_lastkey": "4",
+  "_last": "1 a (theme park) · 2 b (comedian) · 3 c (soft play centre) · 4 a (art",
+  "_raw": "1 a (theme park) · 2 b (comedian) · 3 c (soft play centre) · 4 a (art"
  },
  {
   "unit": "Unit 1",
@@ -197,11 +197,12 @@
   "page": 127,
   "answers": {
    "3": "winter (the others are months; winter is a season)",
-   "4": "ticket (the others are kinds of energy)"
+   "4": "ticket (the others are kinds of energy)",
+   "5": "because (the others are time words)"
   },
   "_lastkey": "4",
-  "_last": "months; winter is a season) · 4 ticket (the others are kinds of energy) · 5",
-  "_raw": "(the others are places of entertainment) · 3 winter (the others are months; winter is a season) · 4 ticket (the others are kinds of energy) · 5"
+  "_last": "because (the others are time words)",
+  "_raw": "(the others are places of entertainment) · 3 winter (the others are months; winter is a season) · 4 ticket (the others are kinds of energy) · 5 because (the others are time words)"
  },
  {
   "unit": "Unit 1",
@@ -219,9 +220,9 @@
    "9": "needs",
    "10": "doesn't"
   },
+  "_lastkey": "9",
   "_last": "doesn't",
-  "_raw": "because (the others are time words) 1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't",
-  "_lastkey": "9"
+  "_raw": "1 a · 2 b · 3 a · 4 b · 5 c · 6 presenter · 7 for · 8 is visiting · 9 needs · 10 doesn't"
  },
  {
   "unit": "Unit 1",
@@ -328,7 +329,8 @@
    "1": "stage",
    "2": "since",
    "3": "December",
-   "4": "audience"
+   "4": "audience",
+   "5": "electricity"
   }
  },
  {
@@ -726,47 +728,29 @@
   "page": 134,
   "answers": {
    "1": "fin",
-   "2": "antennae"
-  },
-  "_lastkey": "2",
-  "_last": " 1 fin · 2 antennae · 3",
-  "_raw": "1 fin · 2 antennae · 3"
- },
- {
-  "unit": "Unit 2",
-  "label": "flew ·",
-  "page": 134,
-  "answers": {
+   "2": "antennae",
+   "3": "",
    "4": "must",
    "5": "are"
   },
-  "_lastkey": "5",
+  "_lastkey": "2",
   "_last": " 4 must · 5 are.",
-  "_raw": "4 must · 5 are."
+  "_raw": "1 fin · 2 antennae · 3  4 must · 5 are."
  },
  {
   "unit": "Unit 2",
   "label": "Keep-practising answers (Unit book, after the exam) — deduction revision:",
   "page": 134,
   "answers": {
-   "1": "might"
-  },
-  "_lastkey": "1",
-  "_last": " 1 might · 2",
-  "_raw": "1 might · 2"
- },
- {
-  "unit": "Unit 2",
-  "label": "must ·",
-  "page": 134,
-  "answers": {
+   "1": "might",
+   "2": "",
    "3": "can't",
    "4": "see",
    "5": "will miss"
   },
-  "_lastkey": "5",
+  "_lastkey": "1",
   "_last": " 3 can't · 4 see · 5 will miss.",
-  "_raw": "3 can't · 4 see · 5 will miss."
+  "_raw": "1 might · 2  3 can't · 4 see · 5 will miss."
  },
  {
   "unit": "Unit 2",
@@ -788,22 +772,12 @@
   "label": "Teacher checklist — Unit",
   "page": 134,
   "answers": {
-   "2": "outcomes: by the end of the unit, students can (1) name the 12"
-  },
-  "_lastkey": "2",
-  "_last": " 2 outcomes: by the end of the unit, students can (1) name the 12",
-  "_raw": "2 outcomes: by the end of the unit, students can (1) name the 12"
- },
- {
-  "unit": "Unit 2",
-  "label": "animal body parts and use the",
-  "page": 134,
-  "answers": {
+   "2": "outcomes: by the end of the unit, students can (1) name the 12",
    "12": "animal verbs; (2) make deductions with may / might /"
   },
-  "_lastkey": "12",
+  "_lastkey": "2",
   "_last": " 12 animal verbs; (2) make deductions with may / might /",
-  "_raw": "12 animal verbs; (2) make deductions with may / might /"
+  "_raw": "2 outcomes: by the end of the unit, students can (1) name the 12  12 animal verbs; (2) make deductions with may / might /"
  },
  {
   "unit": "Unit 3",
@@ -917,15 +891,16 @@
   "answers": {
    "1": "True",
    "2": "False (students arrive at 4 p.m.; the coach leaves at 4.30)",
+   "3": "True",
    "4": "False (the pool is brand-new)",
    "5": "True",
    "6": "True",
-   "7": "False (the coach leaves Bahla at",
+   "7": "False (the",
    "9": "a.m. and arrives at school at about 11 a.m.)"
   },
   "_lastkey": "2",
-  "_last": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3",
-  "_raw": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3"
+  "_last": "True · 4 False (the pool is brand-new) · 5 True · 6 True · 7 False (the",
+  "_raw": "1 True · 2 False (students arrive at 4 p.m.; the coach leaves at 4.30) · 3 True · 4 False (the pool is brand-new) · 5 True · 6 True · 7 False (the"
  },
  {
   "unit": "Unit 3",
@@ -1119,11 +1094,12 @@
    "1": "are going to explore",
    "2": "takes off",
    "3": "will carry",
-   "4": "isn't going to take"
+   "4": "isn't going to take",
+   "5": "﴿ ة َي آ ﴾"
   },
   "_lastkey": "4",
-  "_last": " 1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5",
-  "_raw": "1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5"
+  "_last": "﴿ ة َي آ ﴾",
+  "_raw": "1 are going to explore · 2 takes off · 3 will carry · 4 isn't going to take · 5 ﴿ ة َي آ ﴾"
  },
  {
   "unit": "Unit 3",

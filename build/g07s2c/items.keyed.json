@@ -996,9 +996,9 @@
     ],
     "page": 9,
     "y": 631.7,
-    "key_raw": "d (be — base form after used to)",
-    "key": 3,
-    "key_text": "be — base form after used to"
+    "key_raw": "d (be — base",
+    "key": "d (be — base",
+    "key_text": "d (be — base"
    },
    {
     "n": 5,
@@ -3220,7 +3220,9 @@
     "options": [],
     "page": 25,
     "y": 151.5,
-    "key_raw": null
+    "key_raw": "True",
+    "key": "True",
+    "key_text": "True"
    }
   ],
   "section": 4,
@@ -3255,7 +3257,7 @@
   ],
   "numbered_ok": true,
   "letter": null,
-  "keyed": 6,
+  "keyed": 7,
   "total": 7
  },
  {
@@ -3274,9 +3276,9 @@
     ],
     "page": 25,
     "y": 295.2,
-    "key_raw": "might/may/could",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (will be)",
+    "key": 0,
+    "key_text": "will be"
    },
    {
     "n": 2,
@@ -3289,9 +3291,9 @@
     ],
     "page": 25,
     "y": 342.0,
-    "key_raw": "could/might/may",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (will drop)",
+    "key": 1,
+    "key_text": "will drop"
    },
    {
     "n": 3,
@@ -3304,9 +3306,9 @@
     ],
     "page": 25,
     "y": 388.8,
-    "key_raw": "could/ might/may",
-    "key": null,
-    "key_text": null
+    "key_raw": "c (won't be)",
+    "key": 2,
+    "key_text": "won't be"
    },
    {
     "n": 4,
@@ -3319,9 +3321,9 @@
     ],
     "page": 25,
     "y": 435.6,
-    "key_raw": "may/might/could",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (Will … go)",
+    "key": 0,
+    "key_text": "Will … go"
    },
    {
     "n": 5,
@@ -3334,9 +3336,9 @@
     ],
     "page": 25,
     "y": 482.4,
-    "key_raw": "might/may/could",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (she will)",
+    "key": 1,
+    "key_text": "she will"
    }
   ],
   "section": 5,
@@ -3355,8 +3357,7 @@
   "numbered_ok": true,
   "letter": "A",
   "keyed": 5,
-  "total": 5,
-  "keysDropped": 5
+  "total": 5
  },
  {
   "page": 25,
@@ -3369,7 +3370,9 @@
     "options": [],
     "page": 25,
     "y": 559.6,
-    "key_raw": null
+    "key_raw": "might/may/could",
+    "key": "might/may/could",
+    "key_text": "might/may/could"
    },
    {
     "n": 2,
@@ -3377,7 +3380,9 @@
     "options": [],
     "page": 25,
     "y": 576.2,
-    "key_raw": null
+    "key_raw": "could/might/may",
+    "key": "could/might/may",
+    "key_text": "could/might/may"
    },
    {
     "n": 3,
@@ -3385,7 +3390,9 @@
     "options": [],
     "page": 25,
     "y": 592.8,
-    "key_raw": null
+    "key_raw": "could/ might/may",
+    "key": "could/ might/may",
+    "key_text": "could/ might/may"
    },
    {
     "n": 4,
@@ -3393,7 +3400,9 @@
     "options": [],
     "page": 25,
     "y": 609.3,
-    "key_raw": null
+    "key_raw": "may/might/could",
+    "key": "may/might/could",
+    "key_text": "may/might/could"
    },
    {
     "n": 5,
@@ -3401,7 +3410,9 @@
     "options": [],
     "page": 25,
     "y": 625.9,
-    "key_raw": null
+    "key_raw": "might/may/could",
+    "key": "might/may/could",
+    "key_text": "might/may/could"
    }
   ],
   "section": 5,
@@ -3409,9 +3420,8 @@
   "letter": "B",
   "unit": 5,
   "numbered_ok": true,
-  "keyed": 0,
-  "total": 5,
-  "noKeyBook": true
+  "keyed": 5,
+  "total": 5
  },
  {
   "page": 26,
@@ -3480,9 +3490,9 @@
     "options": [],
     "page": 26,
     "y": 260.1,
-    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
-    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after will)",
-    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after will)"
+    "key_raw": "I will be a game designer when I grow up. (will to be ✗ — no to after",
+    "key": "I will be a game designer when I grow up. (will to be ✗ — no to after",
+    "key_text": "I will be a game designer when I grow up. (will to be ✗ — no to after"
    },
    {
     "n": 2,
@@ -4462,9 +4472,9 @@
     "options": [],
     "page": 33,
     "y": 645.7,
-    "key_raw": "a (journalist)",
-    "key": 0,
-    "key_text": "journalist"
+    "key_raw": "“Would you like a hand?”",
+    "key": "“Would you like a hand?”",
+    "key_text": "“Would you like a hand?”"
    },
    {
     "n": 2,
@@ -4472,9 +4482,9 @@
     "options": [],
     "page": 34,
     "y": 29.4,
-    "key_raw": "b (astronaut)",
-    "key": 1,
-    "key_text": "astronaut"
+    "key_raw": "“I'll clean your desk for you.”",
+    "key": "“I'll clean your desk for you.”",
+    "key_text": "“I'll clean your desk for you.”"
    },
    {
     "n": 3,
@@ -4482,9 +4492,9 @@
     "options": [],
     "page": 34,
     "y": 47.4,
-    "key_raw": "a (celebration)",
-    "key": 0,
-    "key_text": "celebration"
+    "key_raw": "“Shall I open it for you?”",
+    "key": "“Shall I open it for you?”",
+    "key_text": "“Shall I open it for you?”"
    },
    {
     "n": 4,
@@ -4492,9 +4502,9 @@
     "options": [],
     "page": 34,
     "y": 65.4,
-    "key_raw": "a (blog)",
-    "key": 0,
-    "key_text": "blog"
+    "key_raw": "“Would you like a hand with those books?”",
+    "key": "“Would you like a hand with those books?”",
+    "key_text": "“Would you like a hand with those books?”"
    },
    {
     "n": 5,
@@ -4502,9 +4512,9 @@
     "options": [],
     "page": 34,
     "y": 83.5,
-    "key_raw": "a (librarian)",
-    "key": 0,
-    "key_text": "librarian"
+    "key_raw": "“I'll clean the shelves.”",
+    "key": "“I'll clean the shelves.”",
+    "key_text": "“I'll clean the shelves.”"
    }
   ],
   "section": null,
@@ -4637,9 +4647,9 @@
     ],
     "page": 34,
     "y": 343.3,
-    "key_raw": "“Would you like a hand?”",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (factory)",
+    "key": 0,
+    "key_text": "factory"
    },
    {
     "n": 2,
@@ -4652,9 +4662,9 @@
     ],
     "page": 34,
     "y": 393.3,
-    "key_raw": "“I'll clean your desk for you.”",
-    "key": null,
-    "key_text": null
+    "key_raw": "b (attic)",
+    "key": 1,
+    "key_text": "attic"
    },
    {
     "n": 3,
@@ -4667,9 +4677,9 @@
     ],
     "page": 34,
     "y": 443.2,
-    "key_raw": "“Shall I open it for you?”",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (patient)",
+    "key": 0,
+    "key_text": "patient"
    },
    {
     "n": 4,
@@ -4682,9 +4692,9 @@
     ],
     "page": 34,
     "y": 493.2,
-    "key_raw": "“Would you like a hand with those books?”",
-    "key": null,
-    "key_text": null
+    "key_raw": "a (Artificial Intelligence)",
+    "key": 0,
+    "key_text": "Artificial Intelligence"
    }
   ],
   "section": null,
@@ -4694,8 +4704,7 @@
   "letter": "F",
   "numbered_ok": true,
   "keyed": 4,
-  "total": 4,
-  "keysDropped": 4
+  "total": 4
  },
  {
   "page": 36,
@@ -5687,9 +5696,9 @@
     "options": [],
     "page": 42,
     "y": 235.8,
-    "key_raw": "The boys said that they were reading a graphic novel.",
-    "key": "The boys said that they were reading a graphic novel.",
-    "key_text": "The boys said that they were reading a graphic novel."
+    "key_raw": "The boys said that",
+    "key": "The boys said that",
+    "key_text": "The boys said that"
    },
    {
     "n": 3,
@@ -5884,7 +5893,9 @@
     "options": [],
     "page": 43,
     "y": 211.4,
-    "key_raw": null
+    "key_raw": "are enjoyed",
+    "key": "are enjoyed",
+    "key_text": "are enjoyed"
    }
   ],
   "section": 5,
@@ -5892,7 +5903,7 @@
   "letter": "C",
   "unit": 6,
   "numbered_ok": true,
-  "keyed": 5,
+  "keyed": 6,
   "total": 6
  },
  {
@@ -6085,9 +6096,9 @@
     "options": [],
     "page": 44,
     "y": 302.9,
-    "key_raw": "solve — a verb; the others are adjectives",
-    "key": "solve — a verb; the others are adjectives",
-    "key_text": "solve — a verb; the others are adjectives"
+    "key_raw": "solve — a verb;",
+    "key": "solve — a verb;",
+    "key_text": "solve — a verb;"
    },
    {
     "n": 3,
